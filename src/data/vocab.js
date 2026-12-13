@@ -241,5 +241,23 @@ export const OBJECTS = [
   O("offering_fruit", "altar_room", "🍊", "N5+", J("お供え物", "おそなえもの", "osonaemono"), "buah sesajen", "fruit offering", [
     P(J("果物をお供えします。", "くだものを おそなえします。", "kudamono o osonae shimasu."), J("果物をお供えする。", "くだものを おそなえする。", "kudamono o osonae suru."), "Saya persembahkan buah.", "I offer fruit.", "fruit_offer"),
     P(J("お供え物をいただきます。", "おそなえものを いただきます。", "osonaemono o itadakimasu."), J("お供え物をいただく。", "おそなえものを いただく。", "osonaemono o itadaku."), "Saya makan buah sesajen.", "We share the offering fruit.", "eat")]),
+  O("dehumidifier", "basement", "💧", "N5+", J("除湿機", "じょしつき", "joshitsuki"), "alat pengering udara", "dehumidifier", [
+    P(J("除湿機をつけます。", "じょしつきを つけます。", "joshitsuki o tsukemasu."), J("除湿機をつける。", "じょしつきを つける。", "joshitsuki o tsukeru."), "Saya nyalakan alat pengering udara.", "I turn on the dehumidifier.", "dehumid_on"),
+    P(J("地下は湿気が多いです。", "ちかは しっけが おおいです。", "chika wa shikke ga ooi desu."), J("地下は湿気が多い。", "ちかは しっけが おおい。", "chika wa shikke ga ooi."), "Di bawah tanah lembap.", "It's humid down in the basement.", "dehumid_on")]),
+  O("treadmill", "basement", "🏃", "N5+", J("ランニングマシン", "ランニングマシン", "ranningu mashin"), "treadmill", "treadmill", [
+    P(J("ランニングマシンで走ります。", "ランニングマシンで はしります。", "ranningu mashin de hashirimasu."), J("ランニングマシンで走る。", "ランニングマシンで はしる。", "ranningu mashin de hashiru."), "Saya lari di treadmill.", "I run on the treadmill.", "treadmill_run"),
+    P(J("毎日運動します。", "まいにち うんどうします。", "mainichi undou shimasu."), J("毎日運動する。", "まいにち うんどうする。", "mainichi undou suru."), "Saya olahraga setiap hari.", "I exercise every day.", "treadmill_run")]),
+  O("projector", "basement", "📽️", "N5+", J("プロジェクター", "プロジェクター", "purojekutaa"), "proyektor", "projector", [
+    P(J("映画を見ます。", "えいがを みます。", "eiga o mimasu."), J("映画を見る。", "えいがを みる。", "eiga o miru."), "Saya nonton film.", "I watch a movie.", "projector_on"),
+    P(J("プロジェクターをつけます。", "プロジェクターを つけます。", "purojekutaa o tsukemasu."), J("プロジェクターをつける。", "プロジェクターを つける。", "purojekutaa o tsukeru."), "Saya nyalakan proyektor.", "I turn on the projector.", "projector_on")]),
+  O("freezer", "basement", "🧊", "N5+", J("冷凍庫", "れいとうこ", "reitouko"), "lemari es beku", "freezer", [
+    P(J("冷凍庫を開けます。", "れいとうこを あけます。", "reitouko o akemasu."), J("冷凍庫を開ける。", "れいとうこを あける。", "reitouko o akeru."), "Saya buka freezer.", "I open the freezer.", "freezer_open"),
+    P(J("アイスを出します。", "アイスを だします。", "aisu o dashimasu."), J("アイスを出す。", "アイスを だす。", "aisu o dasu."), "Saya ambil es krim.", "I take out some ice cream.", "freezer_open")]),
+  O("water_heater", "basement", "🔥", "N5+", J("給湯器", "きゅうとうき", "kyuutouki"), "pemanas air", "water heater", [
+    P(J("お湯を沸かします。", "おゆを わかします。", "oyu o wakashimasu."), J("お湯を沸かす。", "おゆを わかす。", "oyu o wakasu."), "Saya panaskan air.", "I heat the water.", "heater_on"),
+    P(J("給湯器を点検します。", "きゅうとうきを てんけんします。", "kyuutouki o tenken shimasu."), J("給湯器を点検する。", "きゅうとうきを てんけんする。", "kyuutouki o tenken suru."), "Saya periksa pemanas air.", "I check the water heater.", "heater_on")]),
+  O("flashlight", "basement", "🔦", "N5+", J("懐中電灯", "かいちゅうでんとう", "kaichuu dentou"), "senter", "flashlight", [
+    P(J("懐中電灯をつけます。", "かいちゅうでんとうを つけます。", "kaichuu dentou o tsukemasu."), J("懐中電灯をつける。", "かいちゅうでんとうを つける。", "kaichuu dentou o tsukeru."), "Saya nyalakan senter.", "I turn on the flashlight.", "flashlight_on"),
+    P(J("暗いところを照らします。", "くらい ところを てらします。", "kurai tokoro o terashimasu."), J("暗いところを照らす。", "くらい ところを てらす。", "kurai tokoro o terasu."), "Saya menyinari tempat gelap.", "I light up the dark corner.", "flashlight_on")]),
 ];
 export const OBJ = Object.fromEntries(OBJECTS.map((o) => [o.id, o]));

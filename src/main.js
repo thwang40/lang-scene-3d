@@ -175,7 +175,7 @@ $("#tab-quiz").addEventListener("click", (e) => {
 
 function renderAll() {
   const lg = L(); document.querySelectorAll(".lang-btn").forEach((b) => b.classList.toggle("active", b.dataset.lang === state.lang));
-  $("#subtitle").textContent = cat().emoji + " " + cat().zh + "（3 層樓＋陽台＋電梯＋前院＋停車場）・正在學 " + lg.flag + " " + lg.label + "（" + lg.levelName + "）";
+  $("#subtitle").textContent = cat().emoji + " " + cat().zh + "（B1～3F＋陽台＋電梯＋前院＋停車場）・正在學 " + lg.flag + " " + lg.label + "（" + lg.levelName + "）";
   renderNav(); renderLabels(); renderTopBtns();
   if (state.tab === "vocab") renderVocab(); else if (state.tab === "dialog") renderDialog(); else renderQuiz();
 }

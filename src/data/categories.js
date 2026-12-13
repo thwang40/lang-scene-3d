@@ -7,6 +7,7 @@ export const CATEGORIES = [
     name: { ja: J("家", "いえ", "ie"), id: { text: "Rumah" }, en: { text: "Home" } },
     floors: [
       { id: "G", zh: "戶外", emoji: "🌳", level: 0 },
+      { id: "B1", zh: "B1", emoji: "⬇️", level: -1 },
       { id: "1F", zh: "1F", emoji: "1️⃣", level: 0 },
       { id: "2F", zh: "2F", emoji: "2️⃣", level: 1 },
       { id: "3F", zh: "3F", emoji: "3️⃣", level: 2 },
@@ -14,6 +15,7 @@ export const CATEGORIES = [
     rooms: [
       { id: "garden", floor: "G", zh: "前院・花園", emoji: "🌷", bounds: [-7, 5, 7, 10], name: { ja: J("庭", "にわ", "niwa"), id: { text: "Halaman Depan" }, en: { text: "Front Yard" } } },
       { id: "parking", floor: "G", zh: "停車場", emoji: "🚗", bounds: [7.6, 3.6, 13.6, 10.4], name: { ja: J("駐車場", "ちゅうしゃじょう", "chuushajou"), id: { text: "Tempat Parkir" }, en: { text: "Parking" } } },
+      { id: "basement", floor: "B1", zh: "地下室", emoji: "🔦", bounds: [-7, -5, 7, 5], name: { ja: J("地下室", "ちかしつ", "chikashitsu"), id: { text: "Ruang Bawah Tanah" }, en: { text: "Basement" } } },
       { id: "entrance", floor: "1F", zh: "玄關", emoji: "🚪", bounds: [-1, 1, 3, 5], name: { ja: J("玄関", "げんかん", "genkan"), id: { text: "Pintu Masuk" }, en: { text: "Entrance" } } },
       { id: "living", floor: "1F", zh: "客廳", emoji: "🛋️", bounds: [-7, -5, 1, 1], name: { ja: J("リビング", "リビング", "ribingu"), id: { text: "Ruang Tamu" }, en: { text: "Living Room" } } },
       { id: "kitchen", floor: "1F", zh: "廚房", emoji: "🍳", bounds: [1, -5, 7, 1], name: { ja: J("台所", "だいどころ", "daidokoro"), id: { text: "Dapur" }, en: { text: "Kitchen" } } },

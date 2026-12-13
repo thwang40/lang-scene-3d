@@ -1900,6 +1900,156 @@
   "voice": "ja-JP-NanamiNeural"
  },
  {
+  "file": "ja/w_dehumidifier.mp3",
+  "text": "じょしつき",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_dehumidifier_0.mp3",
+  "text": "除湿機をつけます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_dehumidifier_0.mp3",
+  "text": "除湿機をつける。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_dehumidifier_1.mp3",
+  "text": "地下は湿気が多いです。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_dehumidifier_1.mp3",
+  "text": "地下は湿気が多い。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_treadmill.mp3",
+  "text": "ランニングマシン",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_treadmill_0.mp3",
+  "text": "ランニングマシンで走ります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_treadmill_0.mp3",
+  "text": "ランニングマシンで走る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_treadmill_1.mp3",
+  "text": "毎日運動します。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_treadmill_1.mp3",
+  "text": "毎日運動する。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_projector.mp3",
+  "text": "プロジェクター",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_projector_0.mp3",
+  "text": "映画を見ます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_projector_0.mp3",
+  "text": "映画を見る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_projector_1.mp3",
+  "text": "プロジェクターをつけます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_projector_1.mp3",
+  "text": "プロジェクターをつける。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_freezer.mp3",
+  "text": "れいとうこ",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_freezer_0.mp3",
+  "text": "冷凍庫を開けます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_freezer_0.mp3",
+  "text": "冷凍庫を開ける。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_freezer_1.mp3",
+  "text": "アイスを出します。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_freezer_1.mp3",
+  "text": "アイスを出す。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_water_heater.mp3",
+  "text": "きゅうとうき",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_water_heater_0.mp3",
+  "text": "お湯を沸かします。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_water_heater_0.mp3",
+  "text": "お湯を沸かす。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_water_heater_1.mp3",
+  "text": "給湯器を点検します。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_water_heater_1.mp3",
+  "text": "給湯器を点検する。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_flashlight.mp3",
+  "text": "かいちゅうでんとう",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_flashlight_0.mp3",
+  "text": "懐中電灯をつけます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_flashlight_0.mp3",
+  "text": "懐中電灯をつける。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_flashlight_1.mp3",
+  "text": "暗いところを照らします。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_flashlight_1.mp3",
+  "text": "暗いところを照らす。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
   "file": "ja/d_garden_1_0.mp3",
   "text": "きれいな花ですね。",
   "voice": "ja-JP-NanamiNeural"
@@ -2437,6 +2587,46 @@
  {
   "file": "ja/d_altar_2_3.mp3",
   "text": "はい、火に気をつけてください。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ {
+  "file": "ja/d_basement_1_0.mp3",
+  "text": "地下室は暗いですね。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/d_basement_1_1.mp3",
+  "text": "懐中電灯をどうぞ。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ {
+  "file": "ja/d_basement_1_2.mp3",
+  "text": "ちょっと湿気が多いですね。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/d_basement_1_3.mp3",
+  "text": "除湿機をつけましょう。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ {
+  "file": "ja/d_basement_2_0.mp3",
+  "text": "三十分走りました。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/d_basement_2_1.mp3",
+  "text": "すごいですね。映画を見ませんか。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ {
+  "file": "ja/d_basement_2_2.mp3",
+  "text": "いいですね。アイスもありますか。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/d_basement_2_3.mp3",
+  "text": "冷凍庫にありますよ。",
   "voice": "ja-JP-KeitaNeural"
  },
  {
@@ -3580,6 +3770,96 @@
   "voice": "id-ID-GadisNeural"
  },
  {
+  "file": "id/w_dehumidifier.mp3",
+  "text": "alat pengering udara",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_dehumidifier_0.mp3",
+  "text": "Saya nyalakan alat pengering udara.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_dehumidifier_1.mp3",
+  "text": "Di bawah tanah lembap.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_treadmill.mp3",
+  "text": "treadmill",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_treadmill_0.mp3",
+  "text": "Saya lari di treadmill.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_treadmill_1.mp3",
+  "text": "Saya olahraga setiap hari.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_projector.mp3",
+  "text": "proyektor",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_projector_0.mp3",
+  "text": "Saya nonton film.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_projector_1.mp3",
+  "text": "Saya nyalakan proyektor.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_freezer.mp3",
+  "text": "lemari es beku",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_freezer_0.mp3",
+  "text": "Saya buka freezer.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_freezer_1.mp3",
+  "text": "Saya ambil es krim.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_water_heater.mp3",
+  "text": "pemanas air",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_water_heater_0.mp3",
+  "text": "Saya panaskan air.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_water_heater_1.mp3",
+  "text": "Saya periksa pemanas air.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_flashlight.mp3",
+  "text": "senter",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_flashlight_0.mp3",
+  "text": "Saya nyalakan senter.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_flashlight_1.mp3",
+  "text": "Saya menyinari tempat gelap.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
   "file": "id/d_garden_1_0.mp3",
   "text": "Bunganya cantik, ya.",
   "voice": "id-ID-GadisNeural"
@@ -4117,6 +4397,46 @@
  {
   "file": "id/d_altar_2_3.mp3",
   "text": "Iya, hati-hati dengan apinya.",
+  "voice": "id-ID-ArdiNeural"
+ },
+ {
+  "file": "id/d_basement_1_0.mp3",
+  "text": "Ruang bawah tanah gelap, ya.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/d_basement_1_1.mp3",
+  "text": "Ini senternya.",
+  "voice": "id-ID-ArdiNeural"
+ },
+ {
+  "file": "id/d_basement_1_2.mp3",
+  "text": "Agak lembap, ya.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/d_basement_1_3.mp3",
+  "text": "Ayo nyalakan alat pengering udara.",
+  "voice": "id-ID-ArdiNeural"
+ },
+ {
+  "file": "id/d_basement_2_0.mp3",
+  "text": "Saya sudah lari tiga puluh menit.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/d_basement_2_1.mp3",
+  "text": "Hebat. Mau nonton film?",
+  "voice": "id-ID-ArdiNeural"
+ },
+ {
+  "file": "id/d_basement_2_2.mp3",
+  "text": "Boleh. Ada es krim juga?",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/d_basement_2_3.mp3",
+  "text": "Ada di freezer.",
   "voice": "id-ID-ArdiNeural"
  },
  {
@@ -5260,6 +5580,96 @@
   "voice": "en-US-JennyNeural"
  },
  {
+  "file": "en/w_dehumidifier.mp3",
+  "text": "dehumidifier",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_dehumidifier_0.mp3",
+  "text": "I turn on the dehumidifier.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_dehumidifier_1.mp3",
+  "text": "It's humid down in the basement.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_treadmill.mp3",
+  "text": "treadmill",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_treadmill_0.mp3",
+  "text": "I run on the treadmill.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_treadmill_1.mp3",
+  "text": "I exercise every day.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_projector.mp3",
+  "text": "projector",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_projector_0.mp3",
+  "text": "I watch a movie.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_projector_1.mp3",
+  "text": "I turn on the projector.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_freezer.mp3",
+  "text": "freezer",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_freezer_0.mp3",
+  "text": "I open the freezer.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_freezer_1.mp3",
+  "text": "I take out some ice cream.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_water_heater.mp3",
+  "text": "water heater",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_water_heater_0.mp3",
+  "text": "I heat the water.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_water_heater_1.mp3",
+  "text": "I check the water heater.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_flashlight.mp3",
+  "text": "flashlight",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_flashlight_0.mp3",
+  "text": "I turn on the flashlight.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_flashlight_1.mp3",
+  "text": "I light up the dark corner.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
   "file": "en/d_garden_1_0.mp3",
   "text": "What pretty flowers!",
   "voice": "en-US-JennyNeural"
@@ -5797,6 +6207,46 @@
  {
   "file": "en/d_altar_2_3.mp3",
   "text": "Yes, please be careful with the flame.",
+  "voice": "en-US-GuyNeural"
+ },
+ {
+  "file": "en/d_basement_1_0.mp3",
+  "text": "The basement is dark.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/d_basement_1_1.mp3",
+  "text": "Here's a flashlight.",
+  "voice": "en-US-GuyNeural"
+ },
+ {
+  "file": "en/d_basement_1_2.mp3",
+  "text": "It's a bit humid.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/d_basement_1_3.mp3",
+  "text": "Let's turn on the dehumidifier.",
+  "voice": "en-US-GuyNeural"
+ },
+ {
+  "file": "en/d_basement_2_0.mp3",
+  "text": "I ran for thirty minutes.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/d_basement_2_1.mp3",
+  "text": "Great job! Want to watch a movie?",
+  "voice": "en-US-GuyNeural"
+ },
+ {
+  "file": "en/d_basement_2_2.mp3",
+  "text": "Sounds good. Is there ice cream too?",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/d_basement_2_3.mp3",
+  "text": "There's some in the freezer.",
   "voice": "en-US-GuyNeural"
  }
 ]

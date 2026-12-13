@@ -137,4 +137,14 @@ export const DIALOGUES = [
     L("B", J("じゃあ、お供えしましょう。", "じゃあ、おそなえ しましょう。", "jaa, osonae shimashou."), "Kalau begitu, kita persembahkan.", "Then let's offer it."),
     L("A", J("ろうそくもつけますか。", "ろうそくも つけますか。", "rousoku mo tsukemasu ka."), "Lilinnya juga dinyalakan?", "Should I light the candles too?"),
     L("B", J("はい、火に気をつけてください。", "はい、ひに きを つけて ください。", "hai, hi ni ki o tsukete kudasai."), "Iya, hati-hati dengan apinya.", "Yes, please be careful with the flame.")] },
+  { id: "basement_1", room: "basement", title: "地下室好潮濕", objects: ["dehumidifier", "flashlight", "water_heater"], lines: [
+    L("A", J("地下室は暗いですね。", "ちかしつは くらいですね。", "chikashitsu wa kurai desu ne."), "Ruang bawah tanah gelap, ya.", "The basement is dark."),
+    L("B", J("懐中電灯をどうぞ。", "かいちゅうでんとうを どうぞ。", "kaichuu dentou o douzo."), "Ini senternya.", "Here's a flashlight."),
+    L("A", J("ちょっと湿気が多いですね。", "ちょっと しっけが おおいですね。", "chotto shikke ga ooi desu ne."), "Agak lembap, ya.", "It's a bit humid."),
+    L("B", J("除湿機をつけましょう。", "じょしつきを つけましょう。", "joshitsuki o tsukemashou."), "Ayo nyalakan alat pengering udara.", "Let's turn on the dehumidifier.")] },
+  { id: "basement_2", room: "basement", title: "運動完看電影", objects: ["treadmill", "projector", "freezer"], lines: [
+    L("A", J("三十分走りました。", "さんじゅっぷん はしりました。", "sanjuppun hashirimashita."), "Saya sudah lari tiga puluh menit.", "I ran for thirty minutes."),
+    L("B", J("すごいですね。映画を見ませんか。", "すごいですね。えいがを みませんか。", "sugoi desu ne. eiga o mimasen ka."), "Hebat. Mau nonton film?", "Great job! Want to watch a movie?"),
+    L("A", J("いいですね。アイスもありますか。", "いいですね。アイスも ありますか。", "ii desu ne. aisu mo arimasu ka."), "Boleh. Ada es krim juga?", "Sounds good. Is there ice cream too?"),
+    L("B", J("冷凍庫にありますよ。", "れいとうこに ありますよ。", "reitouko ni arimasu yo."), "Ada di freezer.", "There's some in the freezer.")] },
 ];
