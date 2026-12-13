@@ -2,6 +2,7 @@
 const BASE = import.meta.env.BASE_URL + "audio/";
 export const wordSrc = (lang, objId) => BASE + lang + "/w_" + objId + ".mp3";
 export const phraseSrc = (lang, objId, i) => BASE + lang + "/p_" + objId + "_" + i + ".mp3";
+export const altSrc = (lang, name) => BASE + lang + "/" + name + ".mp3";
 export const dictSrc = (lang, objId, i) => BASE + lang + "/x_" + objId + "_" + i + ".mp3";
 export const lineSrc = (lang, dlgId, i) => BASE + lang + "/d_" + dlgId + "_" + i + ".mp3";
 const el = new Audio(); el.preload = "auto"; let finish = null, session = 0;

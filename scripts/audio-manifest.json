@@ -291,12 +291,12 @@
  },
  {
   "file": "ja/p_mirror_1.mp3",
-  "text": "鏡はきれいです。",
+  "text": "鏡を拭きます。",
   "voice": "ja-JP-NanamiNeural"
  },
  {
   "file": "ja/x_mirror_1.mp3",
-  "text": "鏡はきれいだ。",
+  "text": "鏡を拭く。",
   "voice": "ja-JP-NanamiNeural"
  },
  {
@@ -416,12 +416,12 @@
  },
  {
   "file": "ja/p_clock_1.mp3",
-  "text": "時計は壁にあります。",
+  "text": "時計を壁に掛けます。",
   "voice": "ja-JP-NanamiNeural"
  },
  {
   "file": "ja/x_clock_1.mp3",
-  "text": "時計は壁にある。",
+  "text": "時計を壁に掛ける。",
   "voice": "ja-JP-NanamiNeural"
  },
  {
@@ -566,12 +566,12 @@
  },
  {
   "file": "ja/p_cup_1.mp3",
-  "text": "コップはテーブルの上です。",
+  "text": "コップをテーブルに置きます。",
   "voice": "ja-JP-NanamiNeural"
  },
  {
   "file": "ja/x_cup_1.mp3",
-  "text": "コップはテーブルの上だ。",
+  "text": "コップをテーブルに置く。",
   "voice": "ja-JP-NanamiNeural"
  },
  {
@@ -831,12 +831,12 @@
  },
  {
   "file": "ja/p_pillow_0.mp3",
-  "text": "枕はベッドの上です。",
+  "text": "枕をベッドに置きます。",
   "voice": "ja-JP-NanamiNeural"
  },
  {
   "file": "ja/x_pillow_0.mp3",
-  "text": "枕はベッドの上だ。",
+  "text": "枕をベッドに置く。",
   "voice": "ja-JP-NanamiNeural"
  },
  {
@@ -931,12 +931,12 @@
  },
  {
   "file": "ja/p_wardrobe_0.mp3",
-  "text": "服はクローゼットの中です。",
+  "text": "服をクローゼットに掛けます。",
   "voice": "ja-JP-NanamiNeural"
  },
  {
   "file": "ja/x_wardrobe_0.mp3",
-  "text": "服はクローゼットの中だ。",
+  "text": "服をクローゼットに掛ける。",
   "voice": "ja-JP-NanamiNeural"
  },
  {
@@ -1275,13 +1275,18 @@
   "voice": "ja-JP-NanamiNeural"
  },
  {
-  "file": "ja/p_car_2.mp3",
+  "file": "ja/a_car_2.mp3",
   "text": "車から降ります。",
   "voice": "ja-JP-NanamiNeural"
  },
  {
+  "file": "ja/p_car_2.mp3",
+  "text": "車を降ります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
   "file": "ja/x_car_2.mp3",
-  "text": "車から降りる。",
+  "text": "車を降りる。",
   "voice": "ja-JP-NanamiNeural"
  },
  {
@@ -1295,6 +1300,16 @@
   "voice": "ja-JP-NanamiNeural"
  },
  {
+  "file": "ja/a_car_4a.mp3",
+  "text": "左に寄せて止めます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/a_car_4b.mp3",
+  "text": "路肩に止めます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
   "file": "ja/p_car_4.mp3",
   "text": "車を端に寄せて止めます。",
   "voice": "ja-JP-NanamiNeural"
@@ -1302,6 +1317,16 @@
  {
   "file": "ja/x_car_4.mp3",
   "text": "車を端に寄せて止める。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_car_5.mp3",
+  "text": "車を少し前に出します。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_car_5.mp3",
+  "text": "車を少し前に出す。",
   "voice": "ja-JP-NanamiNeural"
  },
  {
@@ -2066,12 +2091,12 @@
  },
  {
   "file": "ja/p_water_heater_1.mp3",
-  "text": "給湯器を点検します。",
+  "text": "給湯器をつけます。",
   "voice": "ja-JP-NanamiNeural"
  },
  {
   "file": "ja/x_water_heater_1.mp3",
-  "text": "給湯器を点検する。",
+  "text": "給湯器をつける。",
   "voice": "ja-JP-NanamiNeural"
  },
  {
@@ -2686,7 +2711,7 @@
  },
  {
   "file": "id/p_flower_0.mp3",
-  "text": "Saya menyiram bunga.",
+  "text": "Saya siram bunga.",
   "voice": "id-ID-GadisNeural"
  },
  {
@@ -2751,7 +2776,7 @@
  },
  {
   "file": "id/p_watering_can_1.mp3",
-  "text": "Saya menyiram bunga pakai penyiram.",
+  "text": "Saya siram bunga pakai penyiram.",
   "voice": "id-ID-GadisNeural"
  },
  {
@@ -2856,7 +2881,7 @@
  },
  {
   "file": "id/p_mirror_1.mp3",
-  "text": "Cerminnya bersih.",
+  "text": "Saya lap cermin.",
   "voice": "id-ID-GadisNeural"
  },
  {
@@ -2931,7 +2956,7 @@
  },
  {
   "file": "id/p_clock_1.mp3",
-  "text": "Jamnya ada di dinding.",
+  "text": "Saya gantung jam di dinding.",
   "voice": "id-ID-GadisNeural"
  },
  {
@@ -3021,7 +3046,7 @@
  },
  {
   "file": "id/p_cup_1.mp3",
-  "text": "Gelasnya di atas meja.",
+  "text": "Saya taruh gelas di meja.",
   "voice": "id-ID-GadisNeural"
  },
  {
@@ -3181,7 +3206,7 @@
  },
  {
   "file": "id/p_pillow_0.mp3",
-  "text": "Bantalnya di atas tempat tidur.",
+  "text": "Saya taruh bantal di tempat tidur.",
   "voice": "id-ID-GadisNeural"
  },
  {
@@ -3216,7 +3241,7 @@
  },
  {
   "file": "id/p_computer_1.mp3",
-  "text": "Saya menulis email di komputer.",
+  "text": "Saya nulis email di komputer.",
   "voice": "id-ID-GadisNeural"
  },
  {
@@ -3241,7 +3266,7 @@
  },
  {
   "file": "id/p_wardrobe_0.mp3",
-  "text": "Bajunya di dalam lemari.",
+  "text": "Saya gantung baju di lemari.",
   "voice": "id-ID-GadisNeural"
  },
  {
@@ -3256,7 +3281,7 @@
  },
  {
   "file": "id/p_washing_machine_0.mp3",
-  "text": "Saya mencuci baju.",
+  "text": "Saya cuci baju.",
   "voice": "id-ID-GadisNeural"
  },
  {
@@ -3426,7 +3451,7 @@
  },
  {
   "file": "id/p_guitar_1.mp3",
-  "text": "Saya menyanyi.",
+  "text": "Saya nyanyi.",
   "voice": "id-ID-GadisNeural"
  },
  {
@@ -3450,13 +3475,33 @@
   "voice": "id-ID-GadisNeural"
  },
  {
+  "file": "id/a_car_3.mp3",
+  "text": "Saya mundurin mobil sedikit.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
   "file": "id/p_car_3.mp3",
-  "text": "Saya memundurkan mobil sedikit.",
+  "text": "Saya mundur sedikit.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/a_car_4.mp3",
+  "text": "Saya minggir dulu.",
   "voice": "id-ID-GadisNeural"
  },
  {
   "file": "id/p_car_4.mp3",
-  "text": "Saya menepikan mobil.",
+  "text": "Saya berhenti di pinggir.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/a_car_5.mp3",
+  "text": "Saya majuin mobil sedikit.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_car_5.mp3",
+  "text": "Saya maju sedikit.",
   "voice": "id-ID-GadisNeural"
  },
  {
@@ -3496,7 +3541,7 @@
  },
  {
   "file": "id/p_garage_gate_3.mp3",
-  "text": "Saya membuka pintu garasi dengan remote.",
+  "text": "Saya buka pintu garasi dengan remote.",
   "voice": "id-ID-GadisNeural"
  },
  {
@@ -3551,7 +3596,7 @@
  },
  {
   "file": "id/p_vacuum_0.mp3",
-  "text": "Saya menyedot debu.",
+  "text": "Saya sedot debu.",
   "voice": "id-ID-GadisNeural"
  },
  {
@@ -3566,7 +3611,7 @@
  },
  {
   "file": "id/p_toolbox_0.mp3",
-  "text": "Saya keluarkan kotak perkakas.",
+  "text": "Saya ambil kotak perkakas.",
   "voice": "id-ID-GadisNeural"
  },
  {
@@ -3761,7 +3806,7 @@
  },
  {
   "file": "id/p_iron_0.mp3",
-  "text": "Saya menyetrika.",
+  "text": "Saya setrika baju.",
   "voice": "id-ID-GadisNeural"
  },
  {
@@ -3791,7 +3836,7 @@
  },
  {
   "file": "id/p_incense_0.mp3",
-  "text": "Saya menyalakan dupa.",
+  "text": "Saya nyalakan dupa.",
   "voice": "id-ID-GadisNeural"
  },
  {
@@ -3806,7 +3851,7 @@
  },
  {
   "file": "id/p_incense_burner_0.mp3",
-  "text": "Saya tancapkan dupa di tempat dupa.",
+  "text": "Saya pasang dupa di tempat dupa.",
   "voice": "id-ID-GadisNeural"
  },
  {
@@ -3836,7 +3881,7 @@
  },
  {
   "file": "id/p_offering_fruit_0.mp3",
-  "text": "Saya persembahkan buah.",
+  "text": "Saya taruh buah di altar.",
   "voice": "id-ID-GadisNeural"
  },
  {
@@ -3856,7 +3901,7 @@
  },
  {
   "file": "id/p_dehumidifier_1.mp3",
-  "text": "Di bawah tanah lembap.",
+  "text": "Di basement lembap.",
   "voice": "id-ID-GadisNeural"
  },
  {
@@ -3916,7 +3961,7 @@
  },
  {
   "file": "id/p_water_heater_1.mp3",
-  "text": "Saya periksa pemanas air.",
+  "text": "Saya nyalakan pemanas air.",
   "voice": "id-ID-GadisNeural"
  },
  {
@@ -3931,7 +3976,7 @@
  },
  {
   "file": "id/p_flashlight_1.mp3",
-  "text": "Saya menyinari tempat gelap.",
+  "text": "Saya sorot tempat gelap.",
   "voice": "id-ID-GadisNeural"
  },
  {
@@ -4691,7 +4736,7 @@
  },
  {
   "file": "en/p_mirror_1.mp3",
-  "text": "The mirror is clean.",
+  "text": "I wipe the mirror.",
   "voice": "en-US-JennyNeural"
  },
  {
@@ -4766,7 +4811,7 @@
  },
  {
   "file": "en/p_clock_1.mp3",
-  "text": "The clock is on the wall.",
+  "text": "I hang the clock on the wall.",
   "voice": "en-US-JennyNeural"
  },
  {
@@ -4856,7 +4901,7 @@
  },
  {
   "file": "en/p_cup_1.mp3",
-  "text": "The cup is on the table.",
+  "text": "I put the cup on the table.",
   "voice": "en-US-JennyNeural"
  },
  {
@@ -5016,7 +5061,7 @@
  },
  {
   "file": "en/p_pillow_0.mp3",
-  "text": "The pillow is on the bed.",
+  "text": "I put the pillow on the bed.",
   "voice": "en-US-JennyNeural"
  },
  {
@@ -5076,7 +5121,7 @@
  },
  {
   "file": "en/p_wardrobe_0.mp3",
-  "text": "My clothes are in the wardrobe.",
+  "text": "I hang my clothes in the wardrobe.",
   "voice": "en-US-JennyNeural"
  },
  {
@@ -5292,6 +5337,11 @@
  {
   "file": "en/p_car_4.mp3",
   "text": "I pull over to the side.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_car_5.mp3",
+  "text": "I move the car forward a little bit.",
   "voice": "en-US-JennyNeural"
  },
  {
@@ -5751,7 +5801,7 @@
  },
  {
   "file": "en/p_water_heater_1.mp3",
-  "text": "I check the water heater.",
+  "text": "I turn on the water heater.",
   "voice": "en-US-JennyNeural"
  },
  {
