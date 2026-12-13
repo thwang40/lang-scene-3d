@@ -203,3 +203,10 @@ h3.sec{margin:16px 0 8px;font-size:11.5px;letter-spacing:.09em;color:var(--acc);
 .line-acts{display:inline-flex;flex-direction:column;gap:4px;align-items:center}
 .listen-only .line-copy{display:none}
 .listen-only .line:has(.bub.reveal) .line-copy{display:inline-flex}
+
+/* v7 同詞延伸返回 */
+.back-row{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-bottom:8px}
+.back-row .back{margin-bottom:0}
+.xr-back{border:1px solid rgba(255,183,77,.75);background:linear-gradient(135deg,rgba(255,183,77,.28),rgba(255,140,60,.18));color:#ffe2b0;border-radius:999px;padding:5px 12px;font-size:12.5px;font-weight:700;cursor:pointer;box-shadow:0 0 0 2px rgba(255,183,77,.12)}
+.xr-back:hover{background:rgba(255,183,77,.4);color:#fff}
+.xr-back small{font-weight:500;opacity:.85}

@@ -45,21 +45,24 @@ function onHover(id, e) { const t = $("#tooltip"); if (!id || performance.now() 
 function onPick(id) { lastPick = performance.now(); $("#tooltip").hidden = true;
   if (state.tab === "quiz" && state.quiz.target) { if (id) answerQuiz(id); return; }
   if (id) selectObject(id); }
+const xrefStack = [];
+let xrefNav = false;
 function selectObject(id, fly = true, quiet = false) {
+  if (!xrefNav) xrefStack.length = 0;
   const o = OBJ[id], r = roomOf(o.room); state.obj = id;
   if (state.room !== o.room) { state.room = o.room; state.floor = r.floor; sc.setView(r.floor, o.room); renderNav(); renderLabels(); setTimeout(() => sc.focusObject(id, fly), 650); } else sc.focusObject(id, fly);
   sc.mark([]); if (state.tab !== "vocab") setTab("vocab"); else renderVocab();
   if (!quiet) audio.play(wordItem(o), 1); openPanel(); bmPaint();
 }
-function setFloor(f) { if (f) { state.isolate = true; sc.setIsolate(true); } state.floor = f; state.room = null; state.obj = null; sc.clearSelection(); sc.mark([]); sc.setView(f, null); renderNav(); renderAll(); }
-function setRoom(id) { const r = roomOf(id); state.room = id; state.floor = r.floor; state.obj = null; sc.clearSelection(); sc.mark([]); sc.setView(r.floor, id); renderNav(); renderAll(); }
+function setFloor(f) { xrefStack.length = 0; if (f) { state.isolate = true; sc.setIsolate(true); } state.floor = f; state.room = null; state.obj = null; sc.clearSelection(); sc.mark([]); sc.setView(f, null); renderNav(); renderAll(); }
+function setRoom(id) { xrefStack.length = 0; const r = roomOf(id); state.room = id; state.floor = r.floor; state.obj = null; sc.clearSelection(); sc.mark([]); sc.setView(r.floor, id); renderNav(); renderAll(); }
 function hideTip() { $("#tooltip").hidden = true; }
 
 // ---------- 頂部 ----------
 $("#cat").innerHTML = CATEGORIES.map((c) => '<option value="' + c.id + '">' + c.emoji + " " + esc(c.zh) + "</option>").join("") + '<option disabled>🍜 餐廳（即將推出）</option><option disabled>🚉 車站（即將推出）</option><option disabled>🛒 超市（即將推出）</option><option disabled>🏢 辦公室（即將推出）</option>';
 $("#langs").innerHTML = LANGUAGES.map((l) => '<button class="lang-btn" role="tab" data-lang="' + l.code + '" title="' + esc(l.label + "（" + l.levelName + "）") + '">' + l.flag + ' <span class="nm">' + esc(l.label) + '</span><span class="lv">' + esc(l.badge) + "</span></button>").join("");
 $("#langs").addEventListener("click", (e) => { const b = e.target.closest(".lang-btn"); if (b) setLang(b.dataset.lang); });
-function setLang(code) { state.lang = code; persist(); audio.stop(); state.quiz.target = null; renderAll(); }
+function setLang(code) { xrefStack.length = 0; state.lang = code; persist(); audio.stop(); state.quiz.target = null; renderAll(); }
 $("#label-btn").addEventListener("click", () => { state.labels = !state.labels; persist(); renderTopBtns(); });
 $("#en-btn").addEventListener("click", () => { state.showEn = !state.showEn; document.querySelectorAll(".gl.peek").forEach((x) => x.classList.remove("peek")); renderTopBtns(); });
 function renderTopBtns() { const b = $("#label-btn"); b.classList.toggle("on", state.labels); b.querySelector("span").textContent = state.labels ? "隱藏標籤" : "顯示標籤"; sc.setLabelsVisible(state.labels);
@@ -93,7 +96,7 @@ function renderVocab0() {
   const el = $("#tab-vocab"), lg = L();
   if (state.obj) {
     const o = OBJ[state.obj], w = W(o), r = roomOf(o.room);
-    el.innerHTML = '<button class="back" data-act="back">← ' + esc(r.zh) + "的所有物品</button>" +
+    el.innerHTML = '<div class="back-row"><button class="back" data-act="back">← ' + esc(r.zh) + "的所有物品</button>" + xrefBackHtml() + "</div>" +
       '<div class="card"><div class="word-top"><span>' + o.emoji + " " + esc(r.zh) + "</span>" + badge(lvl(o)) + '<button class="ph-copy" data-act="copyword" title="複製單字">📋</button><button class="bm-btn" data-bm="' + bmKey("obj", o.id) + '"></button></div>' +
       '<div class="big">' + esc(w.text) + "</div>" + (lg.showReading && w.reading && w.reading !== w.text ? '<div class="reading">' + esc(w.reading) + "</div>" : "") + (lg.showRomaji && w.romaji ? '<div class="romaji">' + esc(w.romaji) + "</div>" : "") +
       '<div class="meaning">' + gloss(o.w.en.text) + "</div>" +
@@ -120,14 +123,30 @@ function xrefHtml(o, i) {
     return '<div class="xr-row"><span class="xr-k">' + (kind === "v" ? "動詞" : "名詞") + '</span><b class="xr-t">' + esc(g.key) + "</b>" + list.map((l) => '<button class="xref-chip" data-xref-obj="' + l.o + '" data-xref-ph="' + l.i + '" title="' + esc(roomOf(l.room)?.name[state.lang]?.text || "") + '">' + OBJ[l.o].emoji + " " + esc(W(OBJ[l.o]).text) + "</button>").join("") + (more > 0 ? '<button class="xref-chip more" data-act="xrmore" data-xr="' + id + '">+' + more + "</button>" : open ? '<button class="xref-chip more" data-act="xrmore" data-xr="' + id + '">−</button>' : "") + "</div>"; };
   const rows = x.verbs.slice(0, 2).map((g) => row("v", g)).concat(x.nouns.slice(0, 2).map((g) => row("n", g))); return rows.length ? '<div class="xref">' + rows.join("") + "</div>" : "";
 }
-function xrefGo(id, i) {
+function xrefBackHtml() {
+  if (!xrefStack.length) return "";
+  const top = xrefStack[xrefStack.length - 1], o = OBJ[top.objId]; if (!o) return "";
+  return '<button class="xr-back" data-act="xrback" title="回到原本的句子">↩ 回到原本的句子（' + o.emoji + " " + esc(W(o).text) + "）" + (xrefStack.length > 1 ? '<small> · 還有 ' + (xrefStack.length - 1) + " 層</small>" : "") + "</button>";
+}
+function xrefBack() {
+  const top = xrefStack.pop(); if (!top || !OBJ[top.objId]) { renderVocab(); return; }
+  state.isolate = true; sc.setIsolate(true); if (innerWidth <= 860) document.body.classList.remove("panel-min");
+  if (top.wasRevealed && top.phIdx >= 0) state.phOv[top.objId + ":" + top.phIdx] = true;
+  xrefNav = true; try { state.tab = "vocab"; document.querySelectorAll(".tab").forEach((b) => b.classList.toggle("active", b.dataset.tab === "vocab")); for (const k of ["vocab", "dialog", "quiz"]) $("#tab-" + k).hidden = k !== "vocab"; state.room = null; selectObject(top.objId, true, true); } finally { xrefNav = false; }
+  setTimeout(() => flashEl(top.phIdx >= 0 ? document.querySelector('.ph-block[data-i="' + top.phIdx + '"]') : document.querySelector("#tab-vocab .card")), 150);
+}
+function xrefGo(id, i, fromIdx) {
+  if (state.obj && fromIdx != null) xrefStack.push({ objId: state.obj, phIdx: fromIdx, wasRevealed: phShown(state.obj, fromIdx) });
+  xrefNav = true; try { xrefGo0(id, i); } finally { xrefNav = false; }
+}
+function xrefGo0(id, i) {
   if (!OBJ[id]) return; state.isolate = true; sc.setIsolate(true); if (innerWidth <= 860) document.body.classList.remove("panel-min");
   state.tab = "vocab"; document.querySelectorAll(".tab").forEach((b) => b.classList.toggle("active", b.dataset.tab === "vocab")); for (const k of ["vocab", "dialog", "quiz"]) $("#tab-" + k).hidden = k !== "vocab"; state.room = null; selectObject(id, true, true);
   setTimeout(() => flashEl(i >= 0 ? document.querySelector('.ph-block[data-i="' + i + '"]') : document.querySelector("#tab-vocab .card")), 150);
 }
 $("#tab-vocab").addEventListener("click", (e) => {
   if (e.target.closest("[data-bm]")) return;
-  const xc = e.target.closest("[data-xref-obj]"); if (xc) return xrefGo(xc.dataset.xrefObj, +xc.dataset.xrefPh);
+  const xc = e.target.closest("[data-xref-obj]"); if (xc) { const blk = xc.closest(".ph-block"); return xrefGo(xc.dataset.xrefObj, +xc.dataset.xrefPh, blk ? +blk.dataset.i : -1); }
   if (window.getSelection && String(window.getSelection())) return;
   const hb = e.target.closest(".ph-block.hid");
   if (hb && !e.target.closest("button.icon, .bm-btn, .ph-eye")) { e.stopPropagation(); state.phOv[state.obj + ":" + hb.dataset.i] = true; return renderVocab(); }
@@ -141,7 +160,8 @@ $("#tab-vocab").addEventListener("click", (e) => {
   if (a === "copyword") { const w = W(o); const lines = [w.text]; if (state.lang === "ja" && w.reading && w.reading !== w.text) lines.push(w.reading); return copyText(lines.join("\n"), b, "📋 已複製單字"); }
   if (a === "phall") { state.showPhrase = !state.showPhrase; state.phOv = {}; return renderVocab(); }
   if (a === "pheye") { state.phOv[o.id + ":" + i] = !phShown(o.id, i); return renderVocab(); }
-  if (a === "back") { state.obj = null; sc.clearSelection(); if (state.room) sc.setView(state.floor, state.room); renderVocab(); }
+  if (a === "xrback") return xrefBack();
+  if (a === "back") { xrefStack.length = 0; state.obj = null; sc.clearSelection(); if (state.room) sc.setView(state.floor, state.room); renderVocab(); }
   if (a === "word") audio.play(wordItem(o), +b.dataset.rate);
   if (a === "ph" || a === "phs") { flashIcon(b); audio.play(phraseItem(o, i), a === "phs" ? 0.75 : 1); act(o, i); }
   if (a === "dict" || a === "dicts") { flashIcon(b); audio.play(dictItem(o, i), a === "dicts" ? 0.75 : 1); act(o, i); }
@@ -284,6 +304,7 @@ function bmGo(key) {
   state.isolate = true; sc.setIsolate(true);
   if (innerWidth <= 860) document.body.classList.remove("panel-min");
   if (it.kind === "dlg") { const d = DIALOGUES.find((x) => x.id === it.id); if (!d) return; setRoom(d.room); state.tab = "dialog"; setTab("dialog"); sc.mark(d.objects); setTimeout(() => flashEl(document.querySelector('.dlg[data-d="' + it.id + '"]')), 120); return; }
+  xrefStack.length = 0;
   if (!OBJ[it.id]) return; state.tab = "vocab"; document.querySelectorAll(".tab").forEach((b) => b.classList.toggle("active", b.dataset.tab === "vocab")); for (const k of ["vocab", "dialog", "quiz"]) $("#tab-" + k).hidden = k !== "vocab"; state.room = null; selectObject(it.id, true, true);
   setTimeout(() => flashEl(it.kind === "ph" ? document.querySelector('.ph-block[data-i="' + it.i + '"]') : document.querySelector("#tab-vocab .card")), 150);
 }
