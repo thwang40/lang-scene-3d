@@ -1,5 +1,155 @@
 [
  {
+  "file": "ja/w_flower.mp3",
+  "text": "はな",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_flower_0.mp3",
+  "text": "花に水をやります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_flower_0.mp3",
+  "text": "花に水をやる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_flower_1.mp3",
+  "text": "きれいな花ですね。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_flower_1.mp3",
+  "text": "きれいな花だね。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_tree.mp3",
+  "text": "き",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_tree_0.mp3",
+  "text": "木の下で休みます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_tree_0.mp3",
+  "text": "木の下で休む。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_tree_1.mp3",
+  "text": "大きい木があります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_tree_1.mp3",
+  "text": "大きい木がある。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_mailbox.mp3",
+  "text": "ポスト",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_mailbox_0.mp3",
+  "text": "ポストを見ます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_mailbox_0.mp3",
+  "text": "ポストを見る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_mailbox_1.mp3",
+  "text": "手紙が来ました。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_mailbox_1.mp3",
+  "text": "手紙が来る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_bicycle.mp3",
+  "text": "じてんしゃ",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_bicycle_0.mp3",
+  "text": "自転車に乗ります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_bicycle_0.mp3",
+  "text": "自転車に乗る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_bicycle_1.mp3",
+  "text": "自転車で学校へ行きます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_bicycle_1.mp3",
+  "text": "自転車で学校へ行く。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_watering_can.mp3",
+  "text": "じょうろ",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_watering_can_0.mp3",
+  "text": "じょうろに水を入れます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_watering_can_0.mp3",
+  "text": "じょうろに水を入れる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_watering_can_1.mp3",
+  "text": "じょうろで花に水をやります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_watering_can_1.mp3",
+  "text": "じょうろで花に水をやる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_bench.mp3",
+  "text": "ベンチ",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_bench_0.mp3",
+  "text": "ベンチに座ります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_bench_0.mp3",
+  "text": "ベンチに座る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_bench_1.mp3",
+  "text": "庭で本を読みます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_bench_1.mp3",
+  "text": "庭で本を読む。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
   "file": "ja/w_door.mp3",
   "text": "ドア",
   "voice": "ja-JP-NanamiNeural"
@@ -10,8 +160,18 @@
   "voice": "ja-JP-NanamiNeural"
  },
  {
+  "file": "ja/x_door_0.mp3",
+  "text": "ドアを開ける。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
   "file": "ja/p_door_1.mp3",
   "text": "ドアを閉めてください。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_door_1.mp3",
+  "text": "ドアを閉める。",
   "voice": "ja-JP-NanamiNeural"
  },
  {
@@ -25,8 +185,18 @@
   "voice": "ja-JP-NanamiNeural"
  },
  {
+  "file": "ja/x_shoes_0.mp3",
+  "text": "靴を脱ぐ。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
   "file": "ja/p_shoes_1.mp3",
   "text": "靴を履きます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_shoes_1.mp3",
+  "text": "靴を履く。",
   "voice": "ja-JP-NanamiNeural"
  },
  {
@@ -40,8 +210,18 @@
   "voice": "ja-JP-NanamiNeural"
  },
  {
+  "file": "ja/x_shoe_rack_0.mp3",
+  "text": "靴を靴箱に入れる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
   "file": "ja/p_shoe_rack_1.mp3",
   "text": "靴箱にスリッパがあります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_shoe_rack_1.mp3",
+  "text": "靴箱にスリッパがある。",
   "voice": "ja-JP-NanamiNeural"
  },
  {
@@ -55,8 +235,18 @@
   "voice": "ja-JP-NanamiNeural"
  },
  {
+  "file": "ja/x_keys_0.mp3",
+  "text": "鍵はどこ？",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
   "file": "ja/p_keys_1.mp3",
   "text": "鍵をかけます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_keys_1.mp3",
+  "text": "鍵をかける。",
   "voice": "ja-JP-NanamiNeural"
  },
  {
@@ -70,8 +260,18 @@
   "voice": "ja-JP-NanamiNeural"
  },
  {
+  "file": "ja/x_umbrella_0.mp3",
+  "text": "傘を持って行く。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
   "file": "ja/p_umbrella_1.mp3",
   "text": "外は雨です。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_umbrella_1.mp3",
+  "text": "外は雨だ。",
   "voice": "ja-JP-NanamiNeural"
  },
  {
@@ -85,8 +285,18 @@
   "voice": "ja-JP-NanamiNeural"
  },
  {
+  "file": "ja/x_mirror_0.mp3",
+  "text": "鏡を見る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
   "file": "ja/p_mirror_1.mp3",
   "text": "鏡はきれいです。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_mirror_1.mp3",
+  "text": "鏡はきれいだ。",
   "voice": "ja-JP-NanamiNeural"
  },
  {
@@ -100,8 +310,18 @@
   "voice": "ja-JP-NanamiNeural"
  },
  {
+  "file": "ja/x_sofa_0.mp3",
+  "text": "ソファに座る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
   "file": "ja/p_sofa_1.mp3",
   "text": "このソファは大きいです。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_sofa_1.mp3",
+  "text": "このソファは大きい。",
   "voice": "ja-JP-NanamiNeural"
  },
  {
@@ -115,8 +335,18 @@
   "voice": "ja-JP-NanamiNeural"
  },
  {
+  "file": "ja/x_tv_0.mp3",
+  "text": "テレビを見る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
   "file": "ja/p_tv_1.mp3",
   "text": "テレビをつけてください。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_tv_1.mp3",
+  "text": "テレビをつける。",
   "voice": "ja-JP-NanamiNeural"
  },
  {
@@ -130,8 +360,18 @@
   "voice": "ja-JP-NanamiNeural"
  },
  {
+  "file": "ja/x_table_0.mp3",
+  "text": "テーブルの上に新聞がある。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
   "file": "ja/p_table_1.mp3",
   "text": "テーブルに置いてください。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_table_1.mp3",
+  "text": "テーブルに置く。",
   "voice": "ja-JP-NanamiNeural"
  },
  {
@@ -145,8 +385,18 @@
   "voice": "ja-JP-NanamiNeural"
  },
  {
+  "file": "ja/x_chair_0.mp3",
+  "text": "椅子に座る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
   "file": "ja/p_chair_1.mp3",
   "text": "この椅子、いいですか。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_chair_1.mp3",
+  "text": "この椅子、いい？",
   "voice": "ja-JP-NanamiNeural"
  },
  {
@@ -160,8 +410,18 @@
   "voice": "ja-JP-NanamiNeural"
  },
  {
+  "file": "ja/x_clock_0.mp3",
+  "text": "今何時？",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
   "file": "ja/p_clock_1.mp3",
   "text": "時計は壁にあります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_clock_1.mp3",
+  "text": "時計は壁にある。",
   "voice": "ja-JP-NanamiNeural"
  },
  {
@@ -175,8 +435,18 @@
   "voice": "ja-JP-NanamiNeural"
  },
  {
+  "file": "ja/x_window_0.mp3",
+  "text": "窓を開ける。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
   "file": "ja/p_window_1.mp3",
   "text": "窓を閉めてください。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_window_1.mp3",
+  "text": "窓を閉める。",
   "voice": "ja-JP-NanamiNeural"
  },
  {
@@ -190,8 +460,18 @@
   "voice": "ja-JP-NanamiNeural"
  },
  {
+  "file": "ja/x_lamp_0.mp3",
+  "text": "電気をつける。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
   "file": "ja/p_lamp_1.mp3",
   "text": "電気を消してください。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_lamp_1.mp3",
+  "text": "電気を消す。",
   "voice": "ja-JP-NanamiNeural"
  },
  {
@@ -205,8 +485,18 @@
   "voice": "ja-JP-NanamiNeural"
  },
  {
+  "file": "ja/x_fridge_0.mp3",
+  "text": "冷蔵庫を開ける。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
   "file": "ja/p_fridge_1.mp3",
   "text": "冷蔵庫に牛乳があります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_fridge_1.mp3",
+  "text": "冷蔵庫に牛乳がある。",
   "voice": "ja-JP-NanamiNeural"
  },
  {
@@ -220,8 +510,18 @@
   "voice": "ja-JP-NanamiNeural"
  },
  {
+  "file": "ja/x_stove_0.mp3",
+  "text": "コンロの火をつける。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
   "file": "ja/p_stove_1.mp3",
   "text": "熱いですから、気をつけて。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_stove_1.mp3",
+  "text": "熱いから、気をつける。",
   "voice": "ja-JP-NanamiNeural"
  },
  {
@@ -235,8 +535,18 @@
   "voice": "ja-JP-NanamiNeural"
  },
  {
+  "file": "ja/x_sink_0.mp3",
+  "text": "流しでお皿を洗う。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
   "file": "ja/p_sink_1.mp3",
   "text": "手を洗います。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_sink_1.mp3",
+  "text": "手を洗う。",
   "voice": "ja-JP-NanamiNeural"
  },
  {
@@ -250,8 +560,18 @@
   "voice": "ja-JP-NanamiNeural"
  },
  {
+  "file": "ja/x_cup_0.mp3",
+  "text": "水を一杯もらう。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
   "file": "ja/p_cup_1.mp3",
   "text": "コップはテーブルの上です。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_cup_1.mp3",
+  "text": "コップはテーブルの上だ。",
   "voice": "ja-JP-NanamiNeural"
  },
  {
@@ -265,8 +585,18 @@
   "voice": "ja-JP-NanamiNeural"
  },
  {
+  "file": "ja/x_plate_0.mp3",
+  "text": "お皿を出す。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
   "file": "ja/p_plate_1.mp3",
   "text": "このお皿はきれいです。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_plate_1.mp3",
+  "text": "このお皿はきれいだ。",
   "voice": "ja-JP-NanamiNeural"
  },
  {
@@ -280,8 +610,18 @@
   "voice": "ja-JP-NanamiNeural"
  },
  {
+  "file": "ja/x_pot_0.mp3",
+  "text": "鍋でスープを作る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
   "file": "ja/p_pot_1.mp3",
   "text": "この鍋は重いです。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_pot_1.mp3",
+  "text": "この鍋は重い。",
   "voice": "ja-JP-NanamiNeural"
  },
  {
@@ -295,98 +635,18 @@
   "voice": "ja-JP-NanamiNeural"
  },
  {
+  "file": "ja/x_apple_0.mp3",
+  "text": "りんごを食べる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
   "file": "ja/p_apple_1.mp3",
   "text": "このりんごはおいしいです。",
   "voice": "ja-JP-NanamiNeural"
  },
  {
-  "file": "ja/w_bed.mp3",
-  "text": "ベッド",
-  "voice": "ja-JP-NanamiNeural"
- },
- {
-  "file": "ja/p_bed_0.mp3",
-  "text": "ベッドで寝ます。",
-  "voice": "ja-JP-NanamiNeural"
- },
- {
-  "file": "ja/p_bed_1.mp3",
-  "text": "朝七時に起きます。",
-  "voice": "ja-JP-NanamiNeural"
- },
- {
-  "file": "ja/w_pillow.mp3",
-  "text": "まくら",
-  "voice": "ja-JP-NanamiNeural"
- },
- {
-  "file": "ja/p_pillow_0.mp3",
-  "text": "枕はベッドの上です。",
-  "voice": "ja-JP-NanamiNeural"
- },
- {
-  "file": "ja/p_pillow_1.mp3",
-  "text": "枕をもう一つください。",
-  "voice": "ja-JP-NanamiNeural"
- },
- {
-  "file": "ja/w_desk.mp3",
-  "text": "つくえ",
-  "voice": "ja-JP-NanamiNeural"
- },
- {
-  "file": "ja/p_desk_0.mp3",
-  "text": "机で勉強します。",
-  "voice": "ja-JP-NanamiNeural"
- },
- {
-  "file": "ja/p_desk_1.mp3",
-  "text": "机の上にペンがあります。",
-  "voice": "ja-JP-NanamiNeural"
- },
- {
-  "file": "ja/w_computer.mp3",
-  "text": "パソコン",
-  "voice": "ja-JP-NanamiNeural"
- },
- {
-  "file": "ja/p_computer_0.mp3",
-  "text": "パソコンを使います。",
-  "voice": "ja-JP-NanamiNeural"
- },
- {
-  "file": "ja/p_computer_1.mp3",
-  "text": "パソコンでメールを書きます。",
-  "voice": "ja-JP-NanamiNeural"
- },
- {
-  "file": "ja/w_book.mp3",
-  "text": "ほん",
-  "voice": "ja-JP-NanamiNeural"
- },
- {
-  "file": "ja/p_book_0.mp3",
-  "text": "本を読みます。",
-  "voice": "ja-JP-NanamiNeural"
- },
- {
-  "file": "ja/p_book_1.mp3",
-  "text": "この本はおもしろいです。",
-  "voice": "ja-JP-NanamiNeural"
- },
- {
-  "file": "ja/w_wardrobe.mp3",
-  "text": "クローゼット",
-  "voice": "ja-JP-NanamiNeural"
- },
- {
-  "file": "ja/p_wardrobe_0.mp3",
-  "text": "服はクローゼットの中です。",
-  "voice": "ja-JP-NanamiNeural"
- },
- {
-  "file": "ja/p_wardrobe_1.mp3",
-  "text": "服を着ます。",
+  "file": "ja/x_apple_1.mp3",
+  "text": "このりんごはおいしい。",
   "voice": "ja-JP-NanamiNeural"
  },
  {
@@ -400,8 +660,18 @@
   "voice": "ja-JP-NanamiNeural"
  },
  {
+  "file": "ja/x_toilet_0.mp3",
+  "text": "トイレはどこ？",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
   "file": "ja/p_toilet_1.mp3",
   "text": "ちょっとトイレに行きます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_toilet_1.mp3",
+  "text": "ちょっとトイレに行く。",
   "voice": "ja-JP-NanamiNeural"
  },
  {
@@ -415,8 +685,18 @@
   "voice": "ja-JP-NanamiNeural"
  },
  {
+  "file": "ja/x_washbasin_0.mp3",
+  "text": "顔を洗う。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
   "file": "ja/p_washbasin_1.mp3",
   "text": "タオルは洗面台の上です。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_washbasin_1.mp3",
+  "text": "タオルは洗面台の上だ。",
   "voice": "ja-JP-NanamiNeural"
  },
  {
@@ -430,8 +710,18 @@
   "voice": "ja-JP-NanamiNeural"
  },
  {
+  "file": "ja/x_shower_0.mp3",
+  "text": "シャワーを浴びる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
   "file": "ja/p_shower_1.mp3",
   "text": "お湯が熱いです。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_shower_1.mp3",
+  "text": "お湯が熱い。",
   "voice": "ja-JP-NanamiNeural"
  },
  {
@@ -445,8 +735,18 @@
   "voice": "ja-JP-NanamiNeural"
  },
  {
+  "file": "ja/x_towel_0.mp3",
+  "text": "タオルで手をふく。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
   "file": "ja/p_towel_1.mp3",
   "text": "タオルをください。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_towel_1.mp3",
+  "text": "タオルをもらう。",
   "voice": "ja-JP-NanamiNeural"
  },
  {
@@ -460,8 +760,18 @@
   "voice": "ja-JP-NanamiNeural"
  },
  {
+  "file": "ja/x_toothbrush_0.mp3",
+  "text": "歯を磨く。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
   "file": "ja/p_toothbrush_1.mp3",
   "text": "私の歯ブラシは青いです。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_toothbrush_1.mp3",
+  "text": "私の歯ブラシは青い。",
   "voice": "ja-JP-NanamiNeural"
  },
  {
@@ -475,9 +785,589 @@
   "voice": "ja-JP-NanamiNeural"
  },
  {
+  "file": "ja/x_toilet_paper_0.mp3",
+  "text": "トイレットペーパーがない。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
   "file": "ja/p_toilet_paper_1.mp3",
   "text": "トイレットペーパーはここです。",
   "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_toilet_paper_1.mp3",
+  "text": "トイレットペーパーはここだ。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_bed.mp3",
+  "text": "ベッド",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_bed_0.mp3",
+  "text": "ベッドで寝ます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_bed_0.mp3",
+  "text": "ベッドで寝る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_bed_1.mp3",
+  "text": "朝七時に起きます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_bed_1.mp3",
+  "text": "朝七時に起きる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_pillow.mp3",
+  "text": "まくら",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_pillow_0.mp3",
+  "text": "枕はベッドの上です。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_pillow_0.mp3",
+  "text": "枕はベッドの上だ。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_pillow_1.mp3",
+  "text": "枕をもう一つください。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_pillow_1.mp3",
+  "text": "枕をもう一つもらう。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_desk.mp3",
+  "text": "つくえ",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_desk_0.mp3",
+  "text": "机で勉強します。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_desk_0.mp3",
+  "text": "机で勉強する。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_desk_1.mp3",
+  "text": "机の上にペンがあります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_desk_1.mp3",
+  "text": "机の上にペンがある。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_computer.mp3",
+  "text": "パソコン",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_computer_0.mp3",
+  "text": "パソコンを使います。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_computer_0.mp3",
+  "text": "パソコンを使う。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_computer_1.mp3",
+  "text": "パソコンでメールを書きます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_computer_1.mp3",
+  "text": "パソコンでメールを書く。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_book.mp3",
+  "text": "ほん",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_book_0.mp3",
+  "text": "本を読みます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_book_0.mp3",
+  "text": "本を読む。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_book_1.mp3",
+  "text": "この本はおもしろいです。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_book_1.mp3",
+  "text": "この本はおもしろい。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_wardrobe.mp3",
+  "text": "クローゼット",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_wardrobe_0.mp3",
+  "text": "服はクローゼットの中です。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_wardrobe_0.mp3",
+  "text": "服はクローゼットの中だ。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_wardrobe_1.mp3",
+  "text": "服を着ます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_wardrobe_1.mp3",
+  "text": "服を着る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_washing_machine.mp3",
+  "text": "せんたくき",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_washing_machine_0.mp3",
+  "text": "洗濯をします。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_washing_machine_0.mp3",
+  "text": "洗濯をする。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_washing_machine_1.mp3",
+  "text": "洗濯機を回します。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_washing_machine_1.mp3",
+  "text": "洗濯機を回す。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_clothesline.mp3",
+  "text": "ものほしざお",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_clothesline_0.mp3",
+  "text": "服を干します。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_clothesline_0.mp3",
+  "text": "服を干す。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_clothesline_1.mp3",
+  "text": "今日はよく乾きます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_clothesline_1.mp3",
+  "text": "今日はよく乾く。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_clothes.mp3",
+  "text": "ふく",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_clothes_0.mp3",
+  "text": "服をたたみます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_clothes_0.mp3",
+  "text": "服をたたむ。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_clothes_1.mp3",
+  "text": "服が乾きました。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_clothes_1.mp3",
+  "text": "服が乾く。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_potted_plant.mp3",
+  "text": "はちうえ",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_potted_plant_0.mp3",
+  "text": "鉢植えに水をやります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_potted_plant_0.mp3",
+  "text": "鉢植えに水をやる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_potted_plant_1.mp3",
+  "text": "葉が大きくなりました。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_potted_plant_1.mp3",
+  "text": "葉が大きくなる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_slippers.mp3",
+  "text": "スリッパ",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_slippers_0.mp3",
+  "text": "スリッパを履きます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_slippers_0.mp3",
+  "text": "スリッパを履く。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_slippers_1.mp3",
+  "text": "ベランダでスリッパを脱ぎます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_slippers_1.mp3",
+  "text": "ベランダでスリッパを脱ぐ。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_balcony_chair.mp3",
+  "text": "ベランダの いす",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_balcony_chair_0.mp3",
+  "text": "ベランダで休みます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_balcony_chair_0.mp3",
+  "text": "ベランダで休む。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_balcony_chair_1.mp3",
+  "text": "ここでお茶を飲みます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_balcony_chair_1.mp3",
+  "text": "ここでお茶を飲む。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_stairs.mp3",
+  "text": "かいだん",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_stairs_0.mp3",
+  "text": "階段を上ります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_stairs_0.mp3",
+  "text": "階段を上る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_stairs_1.mp3",
+  "text": "階段を降ります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_stairs_1.mp3",
+  "text": "階段を降りる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_air_conditioner.mp3",
+  "text": "エアコン",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_air_conditioner_0.mp3",
+  "text": "エアコンをつけます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_air_conditioner_0.mp3",
+  "text": "エアコンをつける。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_air_conditioner_1.mp3",
+  "text": "部屋が涼しいです。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_air_conditioner_1.mp3",
+  "text": "部屋が涼しい。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_fan.mp3",
+  "text": "せんぷうき",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_fan_0.mp3",
+  "text": "扇風機をつけます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_fan_0.mp3",
+  "text": "扇風機をつける。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_fan_1.mp3",
+  "text": "今日は暑いです。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_fan_1.mp3",
+  "text": "今日は暑い。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_curtain.mp3",
+  "text": "カーテン",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_curtain_0.mp3",
+  "text": "カーテンを開けます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_curtain_0.mp3",
+  "text": "カーテンを開ける。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_curtain_1.mp3",
+  "text": "カーテンを閉めます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_curtain_1.mp3",
+  "text": "カーテンを閉める。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_suitcase.mp3",
+  "text": "スーツケース",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_suitcase_0.mp3",
+  "text": "スーツケースに服を入れます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_suitcase_0.mp3",
+  "text": "スーツケースに服を入れる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_suitcase_1.mp3",
+  "text": "明日、旅行に行きます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_suitcase_1.mp3",
+  "text": "明日、旅行に行く。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_guitar.mp3",
+  "text": "ギター",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_guitar_0.mp3",
+  "text": "ギターを弾きます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_guitar_0.mp3",
+  "text": "ギターを弾く。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_guitar_1.mp3",
+  "text": "歌を歌います。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_guitar_1.mp3",
+  "text": "歌を歌う。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/d_garden_1_0.mp3",
+  "text": "きれいな花ですね。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/d_garden_1_1.mp3",
+  "text": "毎朝水をやります。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ {
+  "file": "ja/d_garden_1_2.mp3",
+  "text": "じょうろはどこですか。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/d_garden_1_3.mp3",
+  "text": "木の下にありますよ。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ {
+  "file": "ja/d_garden_2_0.mp3",
+  "text": "自転車で出かけますか。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/d_garden_2_1.mp3",
+  "text": "はい、駅まで行きます。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ {
+  "file": "ja/d_garden_2_2.mp3",
+  "text": "ポストに手紙がありますよ。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/d_garden_2_3.mp3",
+  "text": "ありがとう。ベンチで読みます。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ {
+  "file": "ja/d_balcony_1_0.mp3",
+  "text": "今日はいい天気ですね。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/d_balcony_1_1.mp3",
+  "text": "洗濯をしましょう。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ {
+  "file": "ja/d_balcony_1_2.mp3",
+  "text": "洗濯機はもう終わりました。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/d_balcony_1_3.mp3",
+  "text": "じゃあ、服を干します。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ {
+  "file": "ja/d_balcony_2_0.mp3",
+  "text": "スリッパを履いてください。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/d_balcony_2_1.mp3",
+  "text": "はい。ベランダは気持ちがいいですね。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ {
+  "file": "ja/d_balcony_2_2.mp3",
+  "text": "椅子に座って、お茶を飲みましょう。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/d_balcony_2_3.mp3",
+  "text": "この鉢植え、きれいですね。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ {
+  "file": "ja/d_third_1_0.mp3",
+  "text": "暑いですね。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/d_third_1_1.mp3",
+  "text": "エアコンをつけましょうか。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ {
+  "file": "ja/d_third_1_2.mp3",
+  "text": "いいえ、扇風機でいいです。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/d_third_1_3.mp3",
+  "text": "じゃあ、カーテンも閉めますね。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ {
+  "file": "ja/d_third_2_0.mp3",
+  "text": "スーツケースはどこですか。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/d_third_2_1.mp3",
+  "text": "三階にありますよ。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ {
+  "file": "ja/d_third_2_2.mp3",
+  "text": "ギターも持って行きますか。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/d_third_2_3.mp3",
+  "text": "はい、旅行で弾きたいです。",
+  "voice": "ja-JP-KeitaNeural"
  },
  {
   "file": "ja/d_entrance_1_0.mp3",
@@ -678,6 +1568,96 @@
   "file": "ja/d_bathroom_2_3.mp3",
   "text": "洗面台の上のコップの中です。",
   "voice": "ja-JP-KeitaNeural"
+ },
+ {
+  "file": "id/w_flower.mp3",
+  "text": "bunga",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_flower_0.mp3",
+  "text": "Saya menyiram bunga.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_flower_1.mp3",
+  "text": "Bunganya cantik, ya.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_tree.mp3",
+  "text": "pohon",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_tree_0.mp3",
+  "text": "Saya istirahat di bawah pohon.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_tree_1.mp3",
+  "text": "Ada pohon besar.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_mailbox.mp3",
+  "text": "kotak surat",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_mailbox_0.mp3",
+  "text": "Saya cek kotak surat.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_mailbox_1.mp3",
+  "text": "Ada surat datang.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_bicycle.mp3",
+  "text": "sepeda",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_bicycle_0.mp3",
+  "text": "Saya naik sepeda.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_bicycle_1.mp3",
+  "text": "Saya ke sekolah naik sepeda.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_watering_can.mp3",
+  "text": "penyiram tanaman",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_watering_can_0.mp3",
+  "text": "Saya isi penyiram dengan air.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_watering_can_1.mp3",
+  "text": "Saya menyiram bunga pakai penyiram.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_bench.mp3",
+  "text": "bangku",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_bench_0.mp3",
+  "text": "Saya duduk di bangku.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_bench_1.mp3",
+  "text": "Saya baca buku di taman.",
+  "voice": "id-ID-GadisNeural"
  },
  {
   "file": "id/w_door.mp3",
@@ -980,6 +1960,96 @@
   "voice": "id-ID-GadisNeural"
  },
  {
+  "file": "id/w_toilet.mp3",
+  "text": "kloset",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_toilet_0.mp3",
+  "text": "Toiletnya di mana?",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_toilet_1.mp3",
+  "text": "Saya ke toilet sebentar.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_washbasin.mp3",
+  "text": "wastafel",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_washbasin_0.mp3",
+  "text": "Saya cuci muka.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_washbasin_1.mp3",
+  "text": "Handuknya di atas wastafel.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_shower.mp3",
+  "text": "pancuran",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_shower_0.mp3",
+  "text": "Saya mandi.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_shower_1.mp3",
+  "text": "Airnya panas.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_towel.mp3",
+  "text": "handuk",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_towel_0.mp3",
+  "text": "Saya lap tangan pakai handuk.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_towel_1.mp3",
+  "text": "Minta handuk.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_toothbrush.mp3",
+  "text": "sikat gigi",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_toothbrush_0.mp3",
+  "text": "Saya sikat gigi.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_toothbrush_1.mp3",
+  "text": "Sikat gigi saya yang biru.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_toilet_paper.mp3",
+  "text": "tisu toilet",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_toilet_paper_0.mp3",
+  "text": "Tisu toiletnya habis.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_toilet_paper_1.mp3",
+  "text": "Tisu toiletnya di sini.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
   "file": "id/w_bed.mp3",
   "text": "tempat tidur",
   "voice": "id-ID-GadisNeural"
@@ -1070,94 +2140,304 @@
   "voice": "id-ID-GadisNeural"
  },
  {
-  "file": "id/w_toilet.mp3",
-  "text": "kloset",
+  "file": "id/w_washing_machine.mp3",
+  "text": "mesin cuci",
   "voice": "id-ID-GadisNeural"
  },
  {
-  "file": "id/p_toilet_0.mp3",
-  "text": "Toiletnya di mana?",
+  "file": "id/p_washing_machine_0.mp3",
+  "text": "Saya mencuci baju.",
   "voice": "id-ID-GadisNeural"
  },
  {
-  "file": "id/p_toilet_1.mp3",
-  "text": "Saya ke toilet sebentar.",
+  "file": "id/p_washing_machine_1.mp3",
+  "text": "Saya nyalakan mesin cuci.",
   "voice": "id-ID-GadisNeural"
  },
  {
-  "file": "id/w_washbasin.mp3",
-  "text": "wastafel",
+  "file": "id/w_clothesline.mp3",
+  "text": "jemuran",
   "voice": "id-ID-GadisNeural"
  },
  {
-  "file": "id/p_washbasin_0.mp3",
-  "text": "Saya cuci muka.",
+  "file": "id/p_clothesline_0.mp3",
+  "text": "Saya jemur baju.",
   "voice": "id-ID-GadisNeural"
  },
  {
-  "file": "id/p_washbasin_1.mp3",
-  "text": "Handuknya di atas wastafel.",
+  "file": "id/p_clothesline_1.mp3",
+  "text": "Hari ini cepat kering.",
   "voice": "id-ID-GadisNeural"
  },
  {
-  "file": "id/w_shower.mp3",
-  "text": "pancuran",
+  "file": "id/w_clothes.mp3",
+  "text": "baju",
   "voice": "id-ID-GadisNeural"
  },
  {
-  "file": "id/p_shower_0.mp3",
-  "text": "Saya mandi.",
+  "file": "id/p_clothes_0.mp3",
+  "text": "Saya lipat baju.",
   "voice": "id-ID-GadisNeural"
  },
  {
-  "file": "id/p_shower_1.mp3",
-  "text": "Airnya panas.",
+  "file": "id/p_clothes_1.mp3",
+  "text": "Bajunya sudah kering.",
   "voice": "id-ID-GadisNeural"
  },
  {
-  "file": "id/w_towel.mp3",
-  "text": "handuk",
+  "file": "id/w_potted_plant.mp3",
+  "text": "tanaman pot",
   "voice": "id-ID-GadisNeural"
  },
  {
-  "file": "id/p_towel_0.mp3",
-  "text": "Saya lap tangan pakai handuk.",
+  "file": "id/p_potted_plant_0.mp3",
+  "text": "Saya siram tanaman pot.",
   "voice": "id-ID-GadisNeural"
  },
  {
-  "file": "id/p_towel_1.mp3",
-  "text": "Minta handuk.",
+  "file": "id/p_potted_plant_1.mp3",
+  "text": "Daunnya jadi besar.",
   "voice": "id-ID-GadisNeural"
  },
  {
-  "file": "id/w_toothbrush.mp3",
-  "text": "sikat gigi",
+  "file": "id/w_slippers.mp3",
+  "text": "sandal",
   "voice": "id-ID-GadisNeural"
  },
  {
-  "file": "id/p_toothbrush_0.mp3",
-  "text": "Saya sikat gigi.",
+  "file": "id/p_slippers_0.mp3",
+  "text": "Saya pakai sandal.",
   "voice": "id-ID-GadisNeural"
  },
  {
-  "file": "id/p_toothbrush_1.mp3",
-  "text": "Sikat gigi saya yang biru.",
+  "file": "id/p_slippers_1.mp3",
+  "text": "Saya lepas sandal di balkon.",
   "voice": "id-ID-GadisNeural"
  },
  {
-  "file": "id/w_toilet_paper.mp3",
-  "text": "tisu toilet",
+  "file": "id/w_balcony_chair.mp3",
+  "text": "kursi balkon",
   "voice": "id-ID-GadisNeural"
  },
  {
-  "file": "id/p_toilet_paper_0.mp3",
-  "text": "Tisu toiletnya habis.",
+  "file": "id/p_balcony_chair_0.mp3",
+  "text": "Saya santai di balkon.",
   "voice": "id-ID-GadisNeural"
  },
  {
-  "file": "id/p_toilet_paper_1.mp3",
-  "text": "Tisu toiletnya di sini.",
+  "file": "id/p_balcony_chair_1.mp3",
+  "text": "Saya minum teh di sini.",
   "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_stairs.mp3",
+  "text": "tangga",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_stairs_0.mp3",
+  "text": "Saya naik tangga.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_stairs_1.mp3",
+  "text": "Saya turun tangga.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_air_conditioner.mp3",
+  "text": "AC",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_air_conditioner_0.mp3",
+  "text": "Saya nyalakan AC.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_air_conditioner_1.mp3",
+  "text": "Kamarnya sejuk.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_fan.mp3",
+  "text": "kipas angin",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_fan_0.mp3",
+  "text": "Saya nyalakan kipas angin.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_fan_1.mp3",
+  "text": "Hari ini panas.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_curtain.mp3",
+  "text": "gorden",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_curtain_0.mp3",
+  "text": "Saya buka gorden.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_curtain_1.mp3",
+  "text": "Saya tutup gorden.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_suitcase.mp3",
+  "text": "koper",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_suitcase_0.mp3",
+  "text": "Saya masukkan baju ke koper.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_suitcase_1.mp3",
+  "text": "Besok saya pergi liburan.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_guitar.mp3",
+  "text": "gitar",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_guitar_0.mp3",
+  "text": "Saya main gitar.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_guitar_1.mp3",
+  "text": "Saya menyanyi.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/d_garden_1_0.mp3",
+  "text": "Bunganya cantik, ya.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/d_garden_1_1.mp3",
+  "text": "Saya siram setiap pagi.",
+  "voice": "id-ID-ArdiNeural"
+ },
+ {
+  "file": "id/d_garden_1_2.mp3",
+  "text": "Penyiramnya di mana?",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/d_garden_1_3.mp3",
+  "text": "Ada di bawah pohon.",
+  "voice": "id-ID-ArdiNeural"
+ },
+ {
+  "file": "id/d_garden_2_0.mp3",
+  "text": "Mau pergi naik sepeda?",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/d_garden_2_1.mp3",
+  "text": "Iya, ke stasiun.",
+  "voice": "id-ID-ArdiNeural"
+ },
+ {
+  "file": "id/d_garden_2_2.mp3",
+  "text": "Ada surat di kotak surat.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/d_garden_2_3.mp3",
+  "text": "Makasih. Aku baca di bangku.",
+  "voice": "id-ID-ArdiNeural"
+ },
+ {
+  "file": "id/d_balcony_1_0.mp3",
+  "text": "Hari ini cerah, ya.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/d_balcony_1_1.mp3",
+  "text": "Ayo cuci baju.",
+  "voice": "id-ID-ArdiNeural"
+ },
+ {
+  "file": "id/d_balcony_1_2.mp3",
+  "text": "Mesin cucinya sudah selesai.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/d_balcony_1_3.mp3",
+  "text": "Oke, aku jemur bajunya.",
+  "voice": "id-ID-ArdiNeural"
+ },
+ {
+  "file": "id/d_balcony_2_0.mp3",
+  "text": "Pakai sandalnya, ya.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/d_balcony_2_1.mp3",
+  "text": "Oke. Balkonnya enak, ya.",
+  "voice": "id-ID-ArdiNeural"
+ },
+ {
+  "file": "id/d_balcony_2_2.mp3",
+  "text": "Ayo duduk dan minum teh.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/d_balcony_2_3.mp3",
+  "text": "Tanaman pot ini cantik, ya.",
+  "voice": "id-ID-ArdiNeural"
+ },
+ {
+  "file": "id/d_third_1_0.mp3",
+  "text": "Panas, ya.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/d_third_1_1.mp3",
+  "text": "Mau aku nyalakan AC?",
+  "voice": "id-ID-ArdiNeural"
+ },
+ {
+  "file": "id/d_third_1_2.mp3",
+  "text": "Nggak usah, kipas angin aja.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/d_third_1_3.mp3",
+  "text": "Oke, gordennya juga aku tutup.",
+  "voice": "id-ID-ArdiNeural"
+ },
+ {
+  "file": "id/d_third_2_0.mp3",
+  "text": "Kopernya di mana?",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/d_third_2_1.mp3",
+  "text": "Ada di lantai tiga.",
+  "voice": "id-ID-ArdiNeural"
+ },
+ {
+  "file": "id/d_third_2_2.mp3",
+  "text": "Gitarnya dibawa juga?",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/d_third_2_3.mp3",
+  "text": "Iya, aku mau main gitar waktu liburan.",
+  "voice": "id-ID-ArdiNeural"
  },
  {
   "file": "id/d_entrance_1_0.mp3",
@@ -1358,6 +2638,96 @@
   "file": "id/d_bathroom_2_3.mp3",
   "text": "Di dalam gelas di atas wastafel.",
   "voice": "id-ID-ArdiNeural"
+ },
+ {
+  "file": "en/w_flower.mp3",
+  "text": "flower",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_flower_0.mp3",
+  "text": "I water the flowers.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_flower_1.mp3",
+  "text": "What pretty flowers!",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_tree.mp3",
+  "text": "tree",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_tree_0.mp3",
+  "text": "I rest under the tree.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_tree_1.mp3",
+  "text": "There's a big tree.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_mailbox.mp3",
+  "text": "mailbox",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_mailbox_0.mp3",
+  "text": "I check the mailbox.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_mailbox_1.mp3",
+  "text": "A letter came.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_bicycle.mp3",
+  "text": "bicycle",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_bicycle_0.mp3",
+  "text": "I ride my bike.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_bicycle_1.mp3",
+  "text": "I go to school by bike.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_watering_can.mp3",
+  "text": "watering can",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_watering_can_0.mp3",
+  "text": "I fill the watering can with water.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_watering_can_1.mp3",
+  "text": "I water the flowers with the watering can.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_bench.mp3",
+  "text": "bench",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_bench_0.mp3",
+  "text": "I sit on the bench.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_bench_1.mp3",
+  "text": "I read a book in the garden.",
+  "voice": "en-US-JennyNeural"
  },
  {
   "file": "en/w_door.mp3",
@@ -1660,6 +3030,96 @@
   "voice": "en-US-JennyNeural"
  },
  {
+  "file": "en/w_toilet.mp3",
+  "text": "toilet",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_toilet_0.mp3",
+  "text": "Where's the bathroom?",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_toilet_1.mp3",
+  "text": "I'm just going to the bathroom.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_washbasin.mp3",
+  "text": "washbasin",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_washbasin_0.mp3",
+  "text": "I wash my face.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_washbasin_1.mp3",
+  "text": "The towel is by the washbasin.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_shower.mp3",
+  "text": "shower",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_shower_0.mp3",
+  "text": "I take a shower.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_shower_1.mp3",
+  "text": "The water is hot.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_towel.mp3",
+  "text": "towel",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_towel_0.mp3",
+  "text": "I dry my hands with a towel.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_towel_1.mp3",
+  "text": "Can I have a towel?",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_toothbrush.mp3",
+  "text": "toothbrush",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_toothbrush_0.mp3",
+  "text": "I brush my teeth.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_toothbrush_1.mp3",
+  "text": "My toothbrush is the blue one.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_toilet_paper.mp3",
+  "text": "toilet paper",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_toilet_paper_0.mp3",
+  "text": "We're out of toilet paper.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_toilet_paper_1.mp3",
+  "text": "The toilet paper is here.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
   "file": "en/w_bed.mp3",
   "text": "bed",
   "voice": "en-US-JennyNeural"
@@ -1750,94 +3210,304 @@
   "voice": "en-US-JennyNeural"
  },
  {
-  "file": "en/w_toilet.mp3",
-  "text": "toilet",
+  "file": "en/w_washing_machine.mp3",
+  "text": "washing machine",
   "voice": "en-US-JennyNeural"
  },
  {
-  "file": "en/p_toilet_0.mp3",
-  "text": "Where's the bathroom?",
+  "file": "en/p_washing_machine_0.mp3",
+  "text": "I do the laundry.",
   "voice": "en-US-JennyNeural"
  },
  {
-  "file": "en/p_toilet_1.mp3",
-  "text": "I'm just going to the bathroom.",
+  "file": "en/p_washing_machine_1.mp3",
+  "text": "I run the washing machine.",
   "voice": "en-US-JennyNeural"
  },
  {
-  "file": "en/w_washbasin.mp3",
-  "text": "washbasin",
+  "file": "en/w_clothesline.mp3",
+  "text": "clothesline",
   "voice": "en-US-JennyNeural"
  },
  {
-  "file": "en/p_washbasin_0.mp3",
-  "text": "I wash my face.",
+  "file": "en/p_clothesline_0.mp3",
+  "text": "I hang the clothes out to dry.",
   "voice": "en-US-JennyNeural"
  },
  {
-  "file": "en/p_washbasin_1.mp3",
-  "text": "The towel is by the washbasin.",
+  "file": "en/p_clothesline_1.mp3",
+  "text": "Things dry fast today.",
   "voice": "en-US-JennyNeural"
  },
  {
-  "file": "en/w_shower.mp3",
-  "text": "shower",
+  "file": "en/w_clothes.mp3",
+  "text": "clothes",
   "voice": "en-US-JennyNeural"
  },
  {
-  "file": "en/p_shower_0.mp3",
-  "text": "I take a shower.",
+  "file": "en/p_clothes_0.mp3",
+  "text": "I fold the clothes.",
   "voice": "en-US-JennyNeural"
  },
  {
-  "file": "en/p_shower_1.mp3",
-  "text": "The water is hot.",
+  "file": "en/p_clothes_1.mp3",
+  "text": "The clothes are dry.",
   "voice": "en-US-JennyNeural"
  },
  {
-  "file": "en/w_towel.mp3",
-  "text": "towel",
+  "file": "en/w_potted_plant.mp3",
+  "text": "potted plant",
   "voice": "en-US-JennyNeural"
  },
  {
-  "file": "en/p_towel_0.mp3",
-  "text": "I dry my hands with a towel.",
+  "file": "en/p_potted_plant_0.mp3",
+  "text": "I water the potted plant.",
   "voice": "en-US-JennyNeural"
  },
  {
-  "file": "en/p_towel_1.mp3",
-  "text": "Can I have a towel?",
+  "file": "en/p_potted_plant_1.mp3",
+  "text": "The leaves have gotten big.",
   "voice": "en-US-JennyNeural"
  },
  {
-  "file": "en/w_toothbrush.mp3",
-  "text": "toothbrush",
+  "file": "en/w_slippers.mp3",
+  "text": "slippers",
   "voice": "en-US-JennyNeural"
  },
  {
-  "file": "en/p_toothbrush_0.mp3",
-  "text": "I brush my teeth.",
+  "file": "en/p_slippers_0.mp3",
+  "text": "I put on slippers.",
   "voice": "en-US-JennyNeural"
  },
  {
-  "file": "en/p_toothbrush_1.mp3",
-  "text": "My toothbrush is the blue one.",
+  "file": "en/p_slippers_1.mp3",
+  "text": "I take off my slippers on the balcony.",
   "voice": "en-US-JennyNeural"
  },
  {
-  "file": "en/w_toilet_paper.mp3",
-  "text": "toilet paper",
+  "file": "en/w_balcony_chair.mp3",
+  "text": "balcony chair",
   "voice": "en-US-JennyNeural"
  },
  {
-  "file": "en/p_toilet_paper_0.mp3",
-  "text": "We're out of toilet paper.",
+  "file": "en/p_balcony_chair_0.mp3",
+  "text": "I relax on the balcony.",
   "voice": "en-US-JennyNeural"
  },
  {
-  "file": "en/p_toilet_paper_1.mp3",
-  "text": "The toilet paper is here.",
+  "file": "en/p_balcony_chair_1.mp3",
+  "text": "I drink tea here.",
   "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_stairs.mp3",
+  "text": "stairs",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_stairs_0.mp3",
+  "text": "I go up the stairs.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_stairs_1.mp3",
+  "text": "I go down the stairs.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_air_conditioner.mp3",
+  "text": "air conditioner",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_air_conditioner_0.mp3",
+  "text": "I turn on the AC.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_air_conditioner_1.mp3",
+  "text": "The room is cool.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_fan.mp3",
+  "text": "fan",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_fan_0.mp3",
+  "text": "I turn on the fan.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_fan_1.mp3",
+  "text": "It's hot today.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_curtain.mp3",
+  "text": "curtain",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_curtain_0.mp3",
+  "text": "I open the curtains.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_curtain_1.mp3",
+  "text": "I close the curtains.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_suitcase.mp3",
+  "text": "suitcase",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_suitcase_0.mp3",
+  "text": "I pack clothes in my suitcase.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_suitcase_1.mp3",
+  "text": "I'm going on a trip tomorrow.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_guitar.mp3",
+  "text": "guitar",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_guitar_0.mp3",
+  "text": "I play the guitar.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_guitar_1.mp3",
+  "text": "I sing a song.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/d_garden_1_0.mp3",
+  "text": "What pretty flowers!",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/d_garden_1_1.mp3",
+  "text": "I water them every morning.",
+  "voice": "en-US-GuyNeural"
+ },
+ {
+  "file": "en/d_garden_1_2.mp3",
+  "text": "Where's the watering can?",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/d_garden_1_3.mp3",
+  "text": "It's under the tree.",
+  "voice": "en-US-GuyNeural"
+ },
+ {
+  "file": "en/d_garden_2_0.mp3",
+  "text": "Are you going out on your bike?",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/d_garden_2_1.mp3",
+  "text": "Yeah, I'm going to the station.",
+  "voice": "en-US-GuyNeural"
+ },
+ {
+  "file": "en/d_garden_2_2.mp3",
+  "text": "There's a letter in the mailbox.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/d_garden_2_3.mp3",
+  "text": "Thanks. I'll read it on the bench.",
+  "voice": "en-US-GuyNeural"
+ },
+ {
+  "file": "en/d_balcony_1_0.mp3",
+  "text": "Nice weather today, isn't it?",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/d_balcony_1_1.mp3",
+  "text": "Let's do the laundry.",
+  "voice": "en-US-GuyNeural"
+ },
+ {
+  "file": "en/d_balcony_1_2.mp3",
+  "text": "The washing machine's already done.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/d_balcony_1_3.mp3",
+  "text": "Okay, I'll hang the clothes out.",
+  "voice": "en-US-GuyNeural"
+ },
+ {
+  "file": "en/d_balcony_2_0.mp3",
+  "text": "Please put on the slippers.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/d_balcony_2_1.mp3",
+  "text": "Sure. It's really nice out on the balcony.",
+  "voice": "en-US-GuyNeural"
+ },
+ {
+  "file": "en/d_balcony_2_2.mp3",
+  "text": "Let's sit down and have some tea.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/d_balcony_2_3.mp3",
+  "text": "This potted plant is lovely.",
+  "voice": "en-US-GuyNeural"
+ },
+ {
+  "file": "en/d_third_1_0.mp3",
+  "text": "It's hot, isn't it?",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/d_third_1_1.mp3",
+  "text": "Shall I turn on the AC?",
+  "voice": "en-US-GuyNeural"
+ },
+ {
+  "file": "en/d_third_1_2.mp3",
+  "text": "No, the fan is fine.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/d_third_1_3.mp3",
+  "text": "Okay, I'll close the curtains too.",
+  "voice": "en-US-GuyNeural"
+ },
+ {
+  "file": "en/d_third_2_0.mp3",
+  "text": "Where's the suitcase?",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/d_third_2_1.mp3",
+  "text": "It's on the third floor.",
+  "voice": "en-US-GuyNeural"
+ },
+ {
+  "file": "en/d_third_2_2.mp3",
+  "text": "Are you taking the guitar too?",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/d_third_2_3.mp3",
+  "text": "Yes, I want to play it on the trip.",
+  "voice": "en-US-GuyNeural"
  },
  {
   "file": "en/d_entrance_1_0.mp3",

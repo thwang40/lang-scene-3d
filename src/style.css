@@ -86,3 +86,31 @@ h3.sec{margin:16px 0 8px;font-size:11.5px;letter-spacing:.09em;color:var(--acc);
   .views{left:50%;bottom:calc(52vh + 8px);max-width:calc(100vw - 16px)}body.panel-min .views{bottom:66px}
   .big{font-size:32px}
 }
+
+/* v2：樓層列、英文提示（預設隱藏）、辭書形、動作 */
+.views{flex-direction:column;align-items:center;gap:4px}
+.floors{display:flex;gap:4px;justify-content:center;flex-wrap:wrap}
+.rooms{display:flex;gap:2px;overflow-x:auto;max-width:100%;scrollbar-width:none}
+.floor-btn{background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12);color:#cdd8ea;border-radius:999px;padding:4px 12px;font-size:12.5px;cursor:pointer;white-space:nowrap}
+.floor-btn:hover{background:rgba(255,255,255,.1)}.floor-btn.active{background:rgba(124,196,255,.22);border-color:#7cc4ff;color:#fff}
+.gl{display:inline-flex;align-items:center;gap:6px;vertical-align:middle}
+.en-pill{font-size:10px;font-weight:700;letter-spacing:.5px;padding:1px 6px;border-radius:6px;border:1px solid rgba(124,196,255,.55);background:rgba(124,196,255,.12);color:#9fd3ff;cursor:pointer}
+.en-t{filter:blur(6px);opacity:.45;user-select:none;color:#cdd8ea;font-size:13px}
+.show-en .en-t,.gl.peek .en-t{filter:none;opacity:1;user-select:auto}
+.show-en .en-pill{opacity:.5}
+.obj-chip .en-hint{display:none;color:#9fd3ff}.show-en .obj-chip .en-hint{display:block}
+.meaning .en-t{font-size:16px}
+.ph-block{border-bottom:1px solid rgba(255,255,255,.07);padding-bottom:6px;margin-bottom:6px}.ph-block:last-child{border-bottom:0;margin-bottom:0}
+.ph-block .phrase{border:0;padding-bottom:2px}
+.ph-gl{padding-left:44px;min-height:4px}
+.phrase .tx{cursor:pointer}
+.form{display:inline-block;font-size:10px;padding:1px 6px;border-radius:5px;background:rgba(255,195,90,.16);color:#ffd88a;margin-bottom:2px}
+.form.dictf{background:rgba(61,220,132,.16);color:#8ef0b6}
+.phrase.dict{margin-top:2px;padding-top:4px;border-top:1px dashed rgba(255,255,255,.1)}
+.phrase.dict .t1{font-size:14.5px;color:#d9ffe8}
+.ghosticon{visibility:hidden}
+.icon.act{background:rgba(255,195,90,.14)}
+.icon.playing{box-shadow:0 0 0 2px #ffc35a inset}
+.hint-s{font-size:11px;color:var(--mut);font-weight:400}
+.room-group h4{margin:12px 0 6px;font-size:13px;color:#cdd8ea}
+#toast b{color:#ffd88a;margin-left:4px}

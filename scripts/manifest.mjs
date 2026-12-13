@@ -9,7 +9,7 @@ for (const L of LANGUAGES) {
   for (const o of OBJECTS) {
     const w = o.w[c]; if (!w) continue;
     items.push({ file: c + "/w_" + o.id + ".mp3", text: w.reading || w.text, voice: L.ttsVoice.A });
-    o.ph.forEach((p, i) => p[c] && items.push({ file: c + "/p_" + o.id + "_" + i + ".mp3", text: p[c].text, voice: L.ttsVoice.A }));
+    o.ph.forEach((p, i) => { if (!p[c]) return; items.push({ file: c + "/p_" + o.id + "_" + i + ".mp3", text: p[c].text, voice: L.ttsVoice.A }); if (p[c].dictText) items.push({ file: c + "/x_" + o.id + "_" + i + ".mp3", text: p[c].dictText, voice: L.ttsVoice.A }); });
   }
   for (const d of DIALOGUES) d.lines.forEach((ln, i) => ln[c] && items.push({ file: c + "/d_" + d.id + "_" + i + ".mp3", text: ln[c].text, voice: L.ttsVoice[ln.who] }));
 }
