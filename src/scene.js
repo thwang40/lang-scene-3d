@@ -30,13 +30,13 @@ export function createScene(canvas, category, { onPick, onHover } = {}) {
   const outline = new THREE.LineLoop(new THREE.BufferGeometry(), new THREE.LineBasicMaterial({ color: "#ffc35a", transparent: true, opacity: 0.9 })); outline.visible = false; scene.add(outline);
 
   const v3 = (x, y, z) => new THREE.Vector3(x, y, z);
-  const VIEWS = { all: { pos: v3(17, 18.5, 27), target: v3(1.2, 3.2, 2.5) }, G: { pos: v3(7, 8.5, 20.5), target: v3(0, 0.6, 7.2) }, "1F": { pos: v3(8.5, 13.5, 15.5), target: v3(0, 0, 0.3) }, "2F": { pos: v3(10.5, 16.5, 16), target: v3(1.2, H, 0.5) }, "3F": { pos: v3(7, 19, 14.5), target: v3(-2, 2 * H, 0) } };
+  const VIEWS = { all: { pos: v3(24, 20, 29), target: v3(5.5, 3.0, 2.8) }, G: { pos: v3(15, 11.5, 23), target: v3(6.2, 0.4, 6.6) }, "1F": { pos: v3(10.5, 13.5, 15.5), target: v3(2.0, 0, 0.3) }, "2F": { pos: v3(12.5, 16.5, 16), target: v3(3.0, H, 0.3) }, "3F": { pos: v3(10.5, 18.5, 15), target: v3(1.5, 2 * H, -0.5) } };
   camera.position.copy(VIEWS.all.pos); controls.target.copy(VIEWS.all.target);
   let fly = null; const ease = (t) => (t < 0.5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2);
   function flyTo(pos, target, dur = 1000) { fly = { p0: camera.position.clone(), t0: controls.target.clone(), p1: pos, t1: target, start: performance.now(), dur }; }
-  let activeRoom = null, activeFloor = null, dimT = 0, dimCur = 0;
+  let activeRoom = null, activeFloor = null, dimT = 0, dimCur = 0, isolate = true;
   // 樓層可見度：1F 隱藏 2F/3F；2F 隱藏 3F；前院/3F/全棟 全部顯示
-  function applyFloor(f) { const hide = f === "1F" ? ["2F", "3F"] : f === "2F" ? ["3F"] : []; for (const [id, g] of Object.entries(floors)) g.visible = !hide.includes(id); }
+  function applyFloor(f) { if (isolate && f) { for (const [id, g] of Object.entries(floors)) g.visible = id === f; return; } const hide = f === "1F" ? ["2F", "3F"] : f === "2F" ? ["3F"] : []; for (const [id, g] of Object.entries(floors)) g.visible = !hide.includes(id); }
   const floorY = (fid) => floors[fid].position.y;
   function roomView(r) { const [x0, z0, x1, z1] = r.bounds; const y = floorY(r.floor); const c = v3((x0 + x1) / 2, y + 0.4, (z0 + z1) / 2); const s = Math.max(x1 - x0, z1 - z0) * (r.id === "third_floor" ? 0.75 : 1); return { pos: c.clone().add(v3(s * 0.32, s * 0.95 + 2.2, s * 0.95 + 2.4)), target: c }; }
   function setView(floor, roomId) {
@@ -97,5 +97,6 @@ export function createScene(canvas, category, { onPick, onHover } = {}) {
     renderer.render(scene, camera); requestAnimationFrame(frame);
   }
   requestAnimationFrame(frame);
-  return { setView, focusObject, clearSelection, mark, flash, setLabels, setLabelsVisible, setLabelFilter, objects, floors, anim, roomFloor, get activeRoom() { return activeRoom; }, get activeFloor() { return activeFloor; }, camera, controls, renderer };
+  function setIsolate(b) { isolate = !!b; applyFloor(activeFloor); }
+  return { setView, setIsolate, get isolate() { return isolate; }, focusObject, clearSelection, mark, flash, setLabels, setLabelsVisible, setLabelFilter, objects, floors, anim, roomFloor, get activeRoom() { return activeRoom; }, get activeFloor() { return activeFloor; }, camera, controls, renderer };
 }

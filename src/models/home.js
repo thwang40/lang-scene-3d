@@ -1,4 +1,4 @@
-// 「家裡」場景：三層透天剖面屋＋2F 陽台＋前院花園，8 個空間、50 個可點物品。各物品在 userData.parts 提供動畫用零件。
+// 「家裡」場景：三層透天剖面屋＋2F 陽台＋前院花園＋停車場＋電梯，14 個空間、76 個可點物品。各物品在 userData.parts 提供動畫用零件。
 import * as THREE from "three";
 import { mat, box, rbox, cyl, sph, tor, cone, halfSphere, hit, canvasTex, woodTex, tileTex } from "./kit.js";
 const PI = Math.PI;
@@ -383,15 +383,184 @@ Object.assign(B, {
 });
 
 // 物品擺放（樓層本地座標）：[id, room, x, y, z, rotY]
+
+// ---------- v3 新物品：停車場、儲藏室、電梯、小朋友房間、洗衣間、佛廳 ----------
+const GLASS = () => mat("#9fc9e8", { t: 0.45, r: 0.05 });
+const STEEL = (c = "#c9d0d6") => mat(c, { m: 0.85, r: 0.3 });
+Object.assign(B, {
+  car(g) {
+    const paint = mat("#c0392b", { m: 0.5, r: 0.3 }), tire = mat("#1b1b1b", { r: 0.9 });
+    rbox(g, 1.8, 0.55, 4.0, 0.18, paint, 0, 0.6, 0); rbox(g, 1.58, 0.5, 2.1, 0.16, paint, 0, 1.1, -0.25);
+    box(g, 1.62, 0.34, 1.8, GLASS(), 0, 1.12, -0.25); box(g, 0.3, 0.12, 0.05, mat("#f2f2f2"), 0, 0.5, 2.01);
+    const wheels = []; for (const x of [-0.84, 0.84]) for (const z of [-1.3, 1.3]) { const w = cyl(g, 0.34, 0.34, 0.24, tire, x, 0.34, z, 20); w.rotation.z = PI / 2; cyl(w, 0.17, 0.17, 0.25, STEEL(), 0, 0, 0, 12); wheels.push(w); }
+    const lights = [-0.6, 0.6].map((x) => sph(g, 0.11, mat("#fffbe6", { e: "#fff3c4", ei: 0.3 }), x, 0.68, 1.98, 1, 0.6, 0.3));
+    const tails = [-0.62, 0.62].map((x) => box(g, 0.28, 0.1, 0.03, mat("#c0161b", { e: "#ff2020", ei: 0.3 }), x, 0.72, -2.01));
+    g.userData.parts = { lights, tails, wheels };
+  },
+  scooter(g) {
+    const body = mat("#2e86c1", { m: 0.4, r: 0.35 }), tire = mat("#1b1b1b", { r: 0.9 });
+    rbox(g, 0.36, 0.3, 1.1, 0.08, body, 0, 0.42, -0.05); rbox(g, 0.34, 0.1, 0.62, 0.04, mat("#222", { r: 0.8 }), 0, 0.78, -0.2); rbox(g, 0.34, 0.25, 0.5, 0.06, body, 0, 0.62, -0.3);
+    rbox(g, 0.36, 0.7, 0.12, 0.05, body, 0, 0.75, 0.48); const hb = cyl(g, 0.02, 0.02, 0.6, STEEL("#444"), 0, 1.12, 0.5, 8); hb.rotation.z = PI / 2;
+    const light = sph(g, 0.07, mat("#fffbe6", { e: "#fff3c4", ei: 0.3 }), 0, 0.98, 0.56, 1, 0.8, 0.5);
+    const wheels = [-0.52, 0.55].map((z) => { const w = cyl(g, 0.21, 0.21, 0.1, tire, 0, 0.21, z, 18); w.rotation.z = PI / 2; return w; });
+    g.userData.parts = { light, lights: [light], wheels };
+  },
+  garage_gate(g) {
+    const fr = STEEL("#7f8c8d"); box(g, 0.14, 2.5, 0.14, fr, -2.75, 1.25, 0); box(g, 0.14, 2.5, 0.14, fr, 2.75, 1.25, 0);
+    const hs = cyl(g, 0.22, 0.22, 5.62, STEEL("#95a5a6"), 0, 2.48, 0, 20); hs.rotation.z = PI / 2;
+    const roll = new THREE.Group(); roll.position.set(0, 2.3, 0); g.add(roll);
+    for (let i = 0; i < 11; i++) box(roll, 5.3, 0.19, 0.04, mat(i % 2 ? "#bdc3c7" : "#aab3b9", { m: 0.6, r: 0.4 }), 0, -0.105 - i * 0.205, 0);
+    roll.scale.y = 0.06; g.userData.parts = { roll };
+  },
+  helmet(g) {
+    const s = sph(g, 0.16, mat("#f1c40f", { m: 0.3, r: 0.25 }), 0, 0.14, 0, 1, 0.85, 1.12); box(g, 0.24, 0.08, 0.04, mat("#333", { t: 0.8 }), 0, 0.12, 0.17);
+    g.userData.parts = { shell: s };
+  },
+  tire(g) {
+    const t = mat("#1b1b1b", { r: 0.9 }); const a = tor(g, 0.24, 0.1, t, 0, 0.1, 0); a.rotation.x = PI / 2; cyl(g, 0.15, 0.15, 0.12, STEEL(), 0, 0.1, 0, 16);
+    const top = new THREE.Group(); top.position.y = 0.31; g.add(top); const b = tor(top, 0.24, 0.1, t, 0, 0, 0); b.rotation.x = PI / 2; cyl(top, 0.15, 0.15, 0.12, STEEL(), 0, 0, 0, 16);
+    g.userData.parts = { top };
+  },
+  cardboard_box(g) {
+    const k = mat("#c49a6c", { r: 0.95 }); box(g, 0.6, 0.44, 0.46, k, 0, 0.22, 0); box(g, 0.5, 0.36, 0.4, k, 0.62, 0.18, 0.05).rotation.y = 0.2;
+    const flaps = [[-0.23, 1], [0.23, -1]].map(([z, s]) => { const p = new THREE.Group(); p.position.set(0, 0.445, z); g.add(p); box(p, 0.6, 0.01, 0.23, mat("#b98b5c", { r: 0.95 }), 0, 0, s * 0.115); p.userData.s = s; return p; });
+    box(g, 0.08, 0.012, 0.47, mat("#e9d8a6"), 0, 0.452, 0); g.userData.parts = { flaps };
+  },
+  vacuum(g) {
+    cyl(g, 0.11, 0.12, 0.34, mat("#8e44ad", { r: 0.4 }), 0, 0.3, -0.05, 18); const st = cyl(g, 0.016, 0.016, 1.0, STEEL(), 0, 0.62, 0.05, 8); st.rotation.x = 0.18;
+    rbox(g, 0.36, 0.05, 0.13, 0.02, mat("#333", { r: 0.7 }), 0, 0.03, 0.18); tor(g, 0.06, 0.012, mat("#222"), 0, 1.13, 0.14);
+  },
+  toolbox(g) {
+    rbox(g, 0.5, 0.2, 0.25, 0.02, mat("#c0392b", { m: 0.3, r: 0.4 }), 0, 0.1, 0); box(g, 0.2, 0.03, 0.04, STEEL(), 0.05, 0.2, 0); box(g, 0.08, 0.06, 0.02, STEEL("#e5c158"), -0.15, 0.19, 0);
+    const lid = new THREE.Group(); lid.position.set(0, 0.205, -0.125); g.add(lid); box(lid, 0.5, 0.05, 0.25, mat("#e74c3c", { m: 0.3, r: 0.4 }), 0, 0.025, 0.125); const h = tor(lid, 0.07, 0.012, STEEL("#333"), 0, 0.07, 0.125, PI); h.rotation.y = 0;
+    g.userData.parts = { lid };
+  },
+  ladder(g) {
+    const al = STEEL("#b8c2cc"); const steps = [];
+    const fr = new THREE.Group(); fr.rotation.x = -0.17; g.add(fr); const bk = new THREE.Group(); bk.rotation.x = 0.17; g.add(bk);
+    for (const x of [-0.22, 0.22]) { box(fr, 0.04, 1.5, 0.05, al, x, 0.75, 0); box(bk, 0.04, 1.5, 0.05, al, x, 0.75, 0); }
+    for (const y of [0.38, 0.74, 1.1]) steps.push(box(fr, 0.44, 0.03, 0.1, mat("#f39c12", { r: 0.5 }), 0, y, 0.02));
+    box(g, 0.5, 0.05, 0.22, mat("#f39c12", { r: 0.5 }), 0, 1.48, 0); g.userData.parts = { steps };
+  },
+  broom(g) {
+    const s = new THREE.Group(); g.add(s); cyl(s, 0.015, 0.015, 1.2, mat("#a0522d", WOOD), 0, 0.75, 0, 8); box(s, 0.3, 0.06, 0.06, mat("#c0392b"), 0, 0.17, 0); box(s, 0.32, 0.15, 0.05, mat("#e3c26a", { r: 1 }), 0, 0.075, 0);
+    s.rotation.x = -0.12; g.userData.parts = { stick: s };
+  },
+  elevator_car(g) {
+    const cab = new THREE.Group(); g.add(cab); const wall = STEEL("#d5dbe0");
+    box(cab, 1.4, 0.06, 1.4, mat("#6d6d6d", { r: 0.6 }), 0, 0.04, 0); box(cab, 1.4, 2.3, 0.04, wall, 0, 1.2, -0.68);
+    for (const x of [-0.68, 0.68]) box(cab, 0.04, 2.3, 1.4, wall, x, 1.2, 0);
+    box(cab, 1.4, 0.05, 1.4, wall, 0, 2.37, 0); const light = box(cab, 0.8, 0.02, 0.8, mat("#fffbe6", { e: "#fff6d8", ei: 0.4 }), 0, 2.33, 0);
+    box(cab, 1.2, 0.03, 0.03, STEEL("#888"), 0, 0.95, -0.64); box(cab, 0.9, 1.3, 0.01, mat("#9cc3dd", { m: 0.9, r: 0.05 }), 0, 1.45, -0.655);
+    g.userData.parts = { cabin: cab, light };
+  },
+  elevator_button(g) {
+    box(g, 0.13, 0.32, 0.02, STEEL("#aeb6bd"), 0, 1.12, 0.01);
+    const btns = [1.19, 1.05].map((y) => { const b = cyl(g, 0.026, 0.026, 0.016, mat("#f5f5f5", { e: "#9ad1ff", ei: 0.15 }), 0, y, 0.026, 16); b.rotation.x = PI / 2; return b; });
+    g.userData.parts = { btns };
+  },
+  bunk_bed(g) {
+    const wd = mat("#e0b07a", WOOD); for (const x of [-0.97, 0.97]) for (const z of [-0.47, 0.47]) box(g, 0.07, 1.8, 0.07, wd, x, 0.9, z);
+    for (const y of [0.25, 1.2]) box(g, 1.98, 0.08, 1.0, wd, 0, y, 0);
+    box(g, 1.88, 0.16, 0.9, mat("#fdfdfd"), 0, 0.37, 0); const top = box(g, 1.88, 0.16, 0.9, mat("#fdfdfd"), 0, 1.32, 0);
+    box(g, 1.3, 0.05, 0.92, mat("#5dade2", { r: 1 }), 0.25, 0.47, 0); box(g, 1.3, 0.05, 0.92, mat("#f5b041", { r: 1 }), 0.25, 1.42, 0);
+    rbox(g, 0.4, 0.1, 0.6, 0.04, mat("#fff"), -0.7, 0.5, 0); rbox(g, 0.4, 0.1, 0.6, 0.04, mat("#fff"), -0.7, 1.45, 0);
+    box(g, 1.2, 0.16, 0.04, wd, -0.3, 1.58, 0.48); const ladder = new THREE.Group(); ladder.position.set(0.72, 0, 0.53); g.add(ladder);
+    for (const x of [-0.18, 0.18]) box(ladder, 0.04, 1.6, 0.04, wd, x, 0.8, 0); const rungs = [0.35, 0.7, 1.05, 1.4].map((y) => box(ladder, 0.36, 0.035, 0.05, wd, 0, y, 0));
+    g.userData.parts = { top, rungs };
+  },
+  toys(g) {
+    const items = [];
+    [["#e74c3c", -0.25, 0], ["#3498db", -0.05, 0.12], ["#f1c40f", 0.15, -0.05]].forEach(([c, x, z]) => items.push(rbox(g, 0.14, 0.14, 0.14, 0.02, mat(c, { r: 0.5 }), x, 0.07, z)));
+    items.push(sph(g, 0.1, mat("#2ecc71", { r: 0.4 }), 0.35, 0.1, 0.15)); const car = new THREE.Group(); car.position.set(0.05, 0, -0.25); g.add(car);
+    rbox(car, 0.22, 0.08, 0.12, 0.03, mat("#9b59b6"), 0, 0.07, 0); for (const x of [-0.07, 0.07]) for (const z of [-0.06, 0.06]) { const w = cyl(car, 0.03, 0.03, 0.02, mat("#222"), x, 0.03, z, 10); w.rotation.x = PI / 2; }
+    items.push(car); g.userData.parts = { items };
+  },
+  plush_toy(g) {
+    const fur = mat("#b9805a", { r: 1 }), lt = mat("#e9c9a6", { r: 1 }), blk = mat("#222");
+    sph(g, 0.15, fur, 0, 0.16, 0, 1, 1.1, 0.9); sph(g, 0.09, lt, 0, 0.16, 0.1, 1, 1.1, 0.5); const head = new THREE.Group(); head.position.y = 0.38; g.add(head);
+    sph(head, 0.115, fur, 0, 0, 0); sph(head, 0.045, lt, 0, -0.02, 0.1); sph(head, 0.016, blk, 0, -0.005, 0.145); for (const x of [-0.08, 0.08]) { sph(head, 0.042, fur, x, 0.09, 0); sph(head, 0.014, blk, x * 0.55, 0.03, 0.1); }
+    const armL = sph(g, 0.05, fur, -0.15, 0.22, 0.03, 0.8, 1.4, 0.8); const armR = new THREE.Group(); armR.position.set(0.14, 0.27, 0.03); g.add(armR); sph(armR, 0.05, fur, 0.02, -0.06, 0, 0.8, 1.4, 0.8);
+    for (const x of [-0.08, 0.08]) sph(g, 0.06, fur, x, 0.04, 0.08, 1, 0.7, 1.2); box(g, 0.14, 0.03, 0.02, mat("#e74c3c"), 0, 0.29, 0.1);
+    g.userData.parts = { head, armR };
+  },
+  backpack(g) {
+    const c = mat("#e67e22", { r: 0.8 }); rbox(g, 0.34, 0.42, 0.18, 0.06, c, 0, 0.21, 0); rbox(g, 0.26, 0.16, 0.06, 0.03, mat("#d35400", { r: 0.8 }), 0, 0.14, 0.1);
+    const flap = new THREE.Group(); flap.position.set(0, 0.42, -0.09); g.add(flap); rbox(flap, 0.34, 0.04, 0.2, 0.02, mat("#d35400", { r: 0.8 }), 0, 0, 0.1);
+    for (const x of [-0.1, 0.1]) box(g, 0.04, 0.34, 0.02, mat("#444"), x, 0.25, -0.1); g.userData.parts = { flap };
+  },
+  globe(g) {
+    cyl(g, 0.14, 0.16, 0.03, mat("#6e4b2a", WOOD), 0, 0.015, 0, 24); cyl(g, 0.02, 0.02, 0.3, mat("#c9a14a", { m: 0.8, r: 0.3 }), 0, 0.18, 0, 8);
+    const tilt = new THREE.Group(); tilt.position.y = 0.52; tilt.rotation.z = 0.41; g.add(tilt);
+    const tex = canvasTex(256, 128, (c, w, h) => { c.fillStyle = "#2f80c9"; c.fillRect(0, 0, w, h); c.fillStyle = "#58b45a"; for (const [x, y, rx, ry] of [[40, 45, 28, 18], [70, 85, 14, 22], [130, 40, 30, 14], [150, 75, 18, 20], [210, 50, 26, 16], [220, 95, 12, 8], [200, 30, 6, 6]]) { c.beginPath(); c.ellipse(x, y, rx, ry, 0, 0, 7); c.fill(); } c.fillStyle = "#f4f6f7"; c.fillRect(0, 0, w, 8); c.fillRect(0, h - 8, w, 8); });
+    const ball = new THREE.Mesh(new THREE.SphereGeometry(0.19, 28, 18), mat("#fff", { map: tex, r: 0.5 })); ball.castShadow = true; tilt.add(ball);
+    const ring = tor(tilt, 0.215, 0.01, mat("#c9a14a", { m: 0.8, r: 0.3 }), 0, 0, 0, PI); ring.rotation.z = PI / 2; ring.rotation.y = PI / 2;
+    g.userData.parts = { ball };
+  },
+  dryer(g) {
+    rbox(g, 0.62, 0.86, 0.6, 0.04, mat("#e8edf2", { r: 0.3 }), 0, 0.43, 0); box(g, 0.58, 0.1, 0.02, mat("#cfd8df"), 0, 0.78, 0.3);
+    cyl(g, 0.02, 0.02, 0.02, mat("#e67e22", { e: "#e67e22", ei: 0.4 }), -0.2, 0.78, 0.31, 10).rotation.x = PI / 2;
+    tor(g, 0.2, 0.03, STEEL(), 0, 0.4, 0.305); const drum = new THREE.Group(); drum.position.set(0, 0.4, 0.29); g.add(drum);
+    cyl(drum, 0.19, 0.19, 0.01, mat("#3a3f44", { t: 0.7, r: 0.05 }), 0, 0, 0.01, 32).rotation.x = PI / 2;
+    for (const [x, y, c] of [[-0.07, 0.04, "#9b59b6"], [0.06, -0.05, "#1abc9c"], [0.03, 0.08, "#ecf0f1"]]) box(drum, 0.1, 0.06, 0.01, mat(c), x, y, -0.005);
+    g.userData.parts = { drum };
+  },
+  detergent(g) {
+    rbox(g, 0.16, 0.26, 0.1, 0.03, mat("#2e86de", { r: 0.3 }), 0, 0.13, 0); cyl(g, 0.03, 0.03, 0.05, mat("#f39c12"), 0.04, 0.285, 0, 12); box(g, 0.12, 0.1, 0.005, mat("#fff"), 0, 0.13, 0.052);
+  },
+  laundry_basket(g) {
+    const wk = mat("#d9b779", { r: 0.95, side: THREE.DoubleSide }); cyl(g, 0.26, 0.21, 0.4, wk, 0, 0.2, 0, 24, true); cyl(g, 0.21, 0.21, 0.02, wk, 0, 0.01, 0, 24); tor(g, 0.26, 0.02, mat("#c49a5c"), 0, 0.4, 0).rotation.x = PI / 2;
+    const clothes = new THREE.Group(); g.add(clothes); [["#e74c3c", -0.08, 0.3, 0.02], ["#f1c40f", 0.07, 0.32, -0.05], ["#3498db", 0.02, 0.36, 0.08]].forEach(([c, x, y, z]) => sph(clothes, 0.1, mat(c, { r: 1 }), x, y, z, 1.2, 0.5, 1));
+    g.userData.parts = { clothes };
+  },
+  iron(g) {
+    const b = new THREE.Group(); g.add(b); rbox(b, 0.12, 0.07, 0.24, 0.03, mat("#16a085", { r: 0.35 }), 0, 0.045, 0); box(b, 0.12, 0.012, 0.24, STEEL(), 0, 0.006, 0);
+    const h = tor(b, 0.07, 0.014, mat("#ecf0f1"), 0, 0.09, -0.02, PI); h.rotation.y = PI / 2; g.userData.parts = { body: b };
+  },
+  altar_table(g) {
+    const mh = mat("#6b2318", { r: 0.45 }), gold = mat("#d4a537", { m: 0.85, r: 0.3 });
+    box(g, 1.72, 0.06, 0.66, mh, 0, 0.97, 0); box(g, 1.6, 0.92, 0.56, mh, 0, 0.47, -0.02); box(g, 1.3, 0.5, 0.02, gold, 0, 0.58, 0.27);
+    box(g, 1.2, 0.05, 0.5, mh, 0, 0.72, 0.62); for (const x of [-0.55, 0.55]) for (const z of [0.42, 0.82]) box(g, 0.05, 0.7, 0.05, mh, x, 0.35, z);
+    box(g, 1.8, 1.7, 0.04, mat("#8e1b12", { r: 0.6 }), 0, 1.9, -0.31); const halo = cyl(g, 0.42, 0.42, 0.02, mat("#f7d774", { e: "#ffcf4a", ei: 0.35, m: 0.6, r: 0.3 }), 0, 1.75, -0.28, 40); halo.rotation.x = PI / 2;
+    for (let i = 0; i < 8; i++) { const a = (i / 8) * PI * 2; const p = sph(g, 0.08, gold, Math.cos(a) * 0.14, 1.06, -0.12 + Math.sin(a) * 0.08, 1, 0.45, 0.6); p.rotation.y = -a; }
+    sph(g, 0.13, gold, 0, 1.24, -0.12, 1, 1.15, 0.85); sph(g, 0.075, gold, 0, 1.45, -0.12);
+    for (const x of [-0.78, 0.78]) { cyl(g, 0.09, 0.09, 0.2, mat("#e8341c", { e: "#ff4a2a", ei: 0.35 }), x, 2.35, -0.15, 16); cyl(g, 0.006, 0.006, 0.12, mat("#d4a537"), x, 2.5, -0.15, 6); }
+    g.userData.parts = { halo };
+  },
+  incense(g) {
+    const tips = []; for (const [x, rz] of [[-0.03, 0.12], [0, 0], [0.03, -0.12]]) { const s = new THREE.Group(); s.position.set(x, 0, 0); s.rotation.z = rz; g.add(s); cyl(s, 0.005, 0.005, 0.34, mat("#7b4a2a"), 0, 0.17, 0, 6); cyl(s, 0.006, 0.006, 0.08, mat("#c0392b"), 0, 0.04, 0, 6); tips.push(sph(s, 0.011, mat("#ff7a2a", { e: "#ff5a1a", ei: 1.2 }), 0, 0.345, 0)); }
+    g.userData.parts = { tips };
+  },
+  incense_burner(g) {
+    const br = mat("#8a6a2f", { m: 0.85, r: 0.35 }); cyl(g, 0.13, 0.1, 0.12, br, 0, 0.08, 0, 24); tor(g, 0.13, 0.012, br, 0, 0.14, 0).rotation.x = PI / 2; cyl(g, 0.12, 0.12, 0.01, mat("#cfc6b8", { r: 1 }), 0, 0.147, 0, 24);
+    for (let i = 0; i < 3; i++) { const a = (i / 3) * PI * 2; cyl(g, 0.015, 0.012, 0.03, br, Math.cos(a) * 0.08, 0.015, Math.sin(a) * 0.08, 8); }
+  },
+  candle(g) {
+    const flames = []; for (const x of [-0.72, 0.72]) { cyl(g, 0.06, 0.07, 0.03, mat("#d4a537", { m: 0.85, r: 0.3 }), x, 0.015, 0, 16); cyl(g, 0.032, 0.032, 0.24, mat("#d81e1e", { r: 0.5 }), x, 0.15, 0, 16); flames.push(sph(g, 0.022, mat("#ffd36a", { e: "#ffb52a", ei: 1.0 }), x, 0.3, 0, 1, 1.8, 1)); }
+    g.userData.parts = { flames };
+  },
+  offering_fruit(g) {
+    cyl(g, 0.16, 0.12, 0.03, mat("#d4a537", { m: 0.8, r: 0.3 }), 0, 0.015, 0, 24); const fruits = new THREE.Group(); g.add(fruits); const og = mat("#f39c12", { r: 0.6 });
+    for (const [x, y, z] of [[-0.06, 0.07, -0.04], [0.06, 0.07, -0.04], [0, 0.07, 0.07], [0, 0.15, 0]]) sph(fruits, 0.05, og, x, y, z);
+    sph(fruits, 0.05, mat("#c0392b", { r: 0.5 }), 0.12, 0.07, 0.06); g.userData.parts = { fruits };
+  },
+});
+
 const PLACE = [
   ["flower", "garden", -3.0, 0, 6.6, 0], ["tree", "garden", -5.4, 0, 8.4, 0], ["mailbox", "garden", 2.6, 0, 9.5, 0], ["bicycle", "garden", 4.7, 0, 6.6, PI / 2 - 0.3], ["watering_can", "garden", -1.4, 0, 6.4, -0.6], ["bench", "garden", 4.6, 0, 8.9, PI],
   ["door", "entrance", 1.0, 0, 5.0, 0], ["shoes", "entrance", 0.3, 0, 4.25, 0], ["shoe_rack", "entrance", -0.78, 0, 3.4, PI / 2], ["keys", "entrance", -0.72, 0.935, 3.15, 0.4], ["umbrella", "entrance", 2.55, 0, 4.45, 0], ["mirror", "entrance", 2.9, 0, 3.4, -PI / 2],
   ["sofa", "living", -3.1, 0, -0.75, PI], ["tv", "living", -3.1, 0, -4.6, 0], ["table", "living", -3.1, 0, -2.5, 0], ["chair", "living", -5.2, 0, -2.4, PI / 2], ["clock", "living", -0.9, 0, -4.93, 0], ["window", "living", -6.93, 0, -2.4, PI / 2], ["lamp", "living", -6.4, 0, -4.4, 0],
   ["fridge", "kitchen", 1.6, 0, -4.55, 0], ["stove", "kitchen", 3.25, 0, -4.6, 0], ["sink", "kitchen", 5.0, 0, -4.6, 0], ["cup", "kitchen", 4.45, 0.76, -1.55, 0], ["plate", "kitchen", 3.65, 0.76, -1.75, 0], ["pot", "kitchen", 3.06, 0.93, -4.58, 0], ["apple", "kitchen", 4.15, 0.76, -2.15, 0],
   ["toilet", "bathroom", 6.55, 0, 2.35, -PI / 2], ["washbasin", "bathroom", 4.3, 0, 1.33, 0], ["shower", "bathroom", 6.45, 0, 4.45, 0], ["towel", "bathroom", 4.66, 0.83, 1.32, 0.1], ["toothbrush", "bathroom", 3.92, 0.83, 1.15, 0], ["toilet_paper", "bathroom", 6.62, 0, 3.05, -PI / 2],
-  ["bed", "bedroom", -5.95, 0, 2.6, PI / 2], ["pillow", "bedroom", -6.55, 0.53, 2.6, PI / 2], ["desk", "bedroom", 0.55, 0, 1.6, -PI / 2], ["computer", "bedroom", 0.47, 0.76, 1.7, -PI / 2], ["book", "bedroom", 0.55, 0.76, 1.1, -0.3], ["wardrobe", "bedroom", -3.4, 0, -0.65, 0],
-  ["washing_machine", "balcony", 7.5, 0, -1.9, PI / 2], ["clothesline", "balcony", 9.15, 0, 0.6, PI / 2], ["clothes", "balcony", 8.1, 0, 1.2, 0], ["potted_plant", "balcony", 9.35, 0, 3.05, 0], ["slippers", "balcony", 7.45, 0, 2.3, PI / 2], ["balcony_chair", "balcony", 8.2, 0, -0.7, PI / 2],
+  ["bed", "master_bedroom", -5.95, 0, -2.0, PI / 2], ["pillow", "master_bedroom", -6.55, 0.53, -2.0, PI / 2], ["desk", "master_bedroom", -0.45, 0, -4.0, -PI / 2], ["computer", "master_bedroom", -0.53, 0.76, -3.9, -PI / 2], ["book", "master_bedroom", -0.45, 0.76, -4.5, -0.3], ["wardrobe", "master_bedroom", -3.4, 0, -4.6, 0],
+  ["clothesline", "balcony", 9.15, 0, 0.6, PI / 2], ["clothes", "balcony", 8.1, 0, 1.2, 0], ["potted_plant", "balcony", 9.35, 0, 3.05, 0], ["slippers", "balcony", 7.45, 0, 2.3, PI / 2], ["balcony_chair", "balcony", 8.2, 0, -0.7, PI / 2],
   ["stairs", "third_floor", -1.4, 0, 4.5, 0], ["air_conditioner", "third_floor", -3.0, 0, -4.9, 0], ["fan", "third_floor", -0.8, 0, -2.6, -0.5], ["curtain", "third_floor", -6.92, 0, -1.2, PI / 2], ["suitcase", "third_floor", 1.6, 0, -3.4, -0.4], ["guitar", "third_floor", -4.9, 0.02, -4.75, 0],
+  ["car", "parking", 10.6, 0, 6.6, 0], ["scooter", "parking", 8.5, 0, 7.4, 0], ["garage_gate", "parking", 10.6, 0, 10.25, 0], ["helmet", "parking", 8.5, 0.84, 7.22, 0], ["tire", "parking", 12.9, 0, 4.6, 0],
+  ["cardboard_box", "storage", -5.3, 0, 1.55, 0.2], ["vacuum", "storage", -4.55, 0, 3.45, 0.3], ["toolbox", "storage", -5.9, 0, 3.55, 0], ["ladder", "storage", -5.35, 0, 2.6, PI / 2], ["broom", "storage", -4.35, 0, 1.35, 0],
+  ["elevator_car", "elevator", -2.4, 0, 2.4, 0], ["elevator_button", "elevator", -1.74, 0, 3.235, 0],
+  ["bunk_bed", "kids_room", 5.85, 0, -4.42, 0], ["toys", "kids_room", 2.6, 0.036, -2.3, 0.3], ["plush_toy", "kids_room", 4.3, 0, -4.5, 0.4], ["backpack", "kids_room", 3.0, 0, -0.95, 0], ["globe", "kids_room", 1.0, 0, -4.3, 0],
+  ["washing_machine", "laundry", 6.6, 0, 0.25, -PI / 2], ["dryer", "laundry", 6.6, 0, 1.0, -PI / 2], ["detergent", "laundry", 6.6, 0.86, 0.25, -PI / 2], ["laundry_basket", "laundry", 5.6, 0, 0.5, 0], ["iron", "laundry", 4.8, 0.87, 3.2, PI / 2],
+  ["altar_table", "altar_room", 5.0, 0, -4.55, 0], ["incense_burner", "altar_room", 5.0, 1.0, -4.35, 0], ["incense", "altar_room", 5.0, 1.1, -4.35, 0], ["candle", "altar_room", 5.0, 1.0, -4.45, 0], ["offering_fruit", "altar_room", 4.6, 1.0, -4.3, 0],
 ];
 
 function flight(p, H, mat2) { const n = 16, run = 5.0 / n, rise = H / n; for (let i = 0; i < n; i++) { box(p, run + 0.02, 0.06, 0.8, mat("#b98555", WOOD), -1.4 - i * run, (i + 1) * rise - 0.03, 4.5); box(p, run, rise, 0.8, mat("#e9e2d6"), -1.4 - i * run, (i + 0.5) * rise - 0.03, 4.5); }
@@ -401,7 +570,7 @@ export function buildHome(root, category) {
   const H = 3.2, floors = {}, rooms = {};
   for (const f of category.floors) { const g = new THREE.Group(); g.name = "floor-" + f.id; g.position.y = f.level * H; root.add(g); floors[f.id] = g; }
   for (const r of category.rooms) { rooms[r.id] = new THREE.Group(); rooms[r.id].name = r.id; floors[r.floor].add(rooms[r.id]); }
-  const base = new THREE.Mesh(new THREE.BoxGeometry(14.8, 0.36, 10.8), mat("#2a2f3a", { r: 0.8 })); base.position.y = -0.28; base.receiveShadow = true; root.add(base);
+  const base = new THREE.Mesh(new THREE.BoxGeometry(14.8, 0.36, 10.8), mat("#2a2f3a", { r: 0.8 })); base.position.y = -0.28; base.receiveShadow = true; floors.G.add(base);
   const ground = new THREE.Mesh(new THREE.CircleGeometry(34, 64), mat("#141a26", { r: 1 })); ground.rotation.x = -PI / 2; ground.position.y = -0.46; ground.receiveShadow = true; root.add(ground);
   // 前院草地、步道、圍籬
   const G = rooms.garden;
@@ -414,16 +583,20 @@ export function buildHome(root, category) {
     entrance: () => mat("#fff", { map: tileTex("#9a9a94", "#8d8d86", "#6e6e68", 6, [2, 2]), r: 0.85 }),
     living: () => mat("#fff", { map: woodTex("#b98555", [2.4, 1.8]), r: 0.55 }),
     kitchen: () => mat("#fff", { map: tileTex("#efe6d6", "#c9b79c", "#b9ab95", 8, [2, 2], true), r: 0.4 }),
-    bedroom: () => mat("#fff", { map: woodTex("#c89a6a", [2.2, 1.4]), r: 0.6 }),
+    master_bedroom: () => mat("#fff", { map: woodTex("#c89a6a", [2.2, 1.4]), r: 0.6 }),
+    kids_room: () => mat("#fff", { map: woodTex("#e3c08d", [2.2, 1.4]), r: 0.6 }),
+    laundry: () => mat("#fff", { map: tileTex("#dfe9ee", "#cbdbe3", "#9fb3bd", 8, [1.4, 1.8]), r: 0.35 }),
+    storage: () => mat("#fff", { map: tileTex("#a7a9ab", "#9a9c9e", "#7c7e80", 6, [1, 1]), r: 0.85 }),
+    altar_room: () => mat("#fff", { map: woodTex("#7a3b22", [1.6, 2]), r: 0.5 }),
     bathroom: () => mat("#fff", { map: tileTex("#e9f2f6", "#d6e7ef", "#a9bcc6", 10, [1.4, 1.4]), r: 0.3 }),
     balcony: () => mat("#fff", { map: tileTex("#c9a27a", "#b48c62", "#8a6a4a", 6, [1, 2]), r: 0.7 }),
     third_floor: () => mat("#fff", { map: woodTex("#a8754a", [2.6, 2]), r: 0.55 }),
   };
-  for (const r of category.rooms) { if (!floorMat[r.id]) continue; const [x0, z0, x1, z1] = r.bounds; const th = r.id === "balcony" ? 0.2 : 0.1; const f = new THREE.Mesh(new THREE.BoxGeometry(x1 - x0, th, z1 - z0), floorMat[r.id]()); f.position.set((x0 + x1) / 2, -th / 2 + (["bedroom", "third_floor"].includes(r.id) ? 0.012 : 0), (z0 + z1) / 2); f.receiveShadow = true; f.castShadow = r.id === "balcony"; rooms[r.id].add(f); }
+  for (const r of category.rooms) { if (!floorMat[r.id]) continue; const [x0, z0, x1, z1] = r.bounds; const th = r.id === "balcony" ? 0.2 : 0.1; const f = new THREE.Mesh(new THREE.BoxGeometry(x1 - x0, th, z1 - z0), floorMat[r.id]()); f.position.set((x0 + x1) / 2, -th / 2 + (["master_bedroom", "kids_room", "laundry", "storage", "third_floor", "altar_room"].includes(r.id) ? 0.012 : 0), (z0 + z1) / 2); f.receiveShadow = true; f.castShadow = r.id === "balcony"; rooms[r.id].add(f); }
   // 樓板（留樓梯口 x[-7,-1] z[4,5]）
   const slab = (fg, x0, z0, x1, z1, c) => { const m = new THREE.Mesh(new THREE.BoxGeometry(x1 - x0, 0.22, z1 - z0), c); m.position.set((x0 + x1) / 2, -0.11, (z0 + z1) / 2); m.receiveShadow = m.castShadow = true; fg.add(m); };
   const hall = () => mat("#fff", { map: woodTex("#d2b48c", [3, 2]), r: 0.6 });
-  slab(floors["2F"], -7, -5, 7, 4, hall()); slab(floors["2F"], -1, 4, 7, 5, hall()); slab(floors["3F"], -7, -5, 3, 4, mat("#ddd")); slab(floors["3F"], -1, 4, 3, 5, mat("#ddd"));
+  for (const [fl, xr, c] of [["2F", 7, hall], ["3F", 3, () => mat("#ddd")]]) { const f = floors[fl]; slab(f, -7, -5, xr, 1.55, c()); slab(f, -7, 1.55, -3.25, 3.25, c()); slab(f, -1.55, 1.55, xr, 3.25, c()); slab(f, -7, 3.25, xr, 4, c()); slab(f, -1, 4, xr, 5, c()); }
   slab(floors["3F"], 3, -5, 7, 5, mat("#8d939b", { r: 0.9 })); // 2F 屋頂平台
   slab(floors["1F"], -7, 1, -1, 5, hall()); // 1F 樓梯間
   // 牆：[floor, x0,z0,x1,z1,h,room|null]
@@ -435,14 +608,18 @@ export function buildHome(root, category) {
     ["1F", -7, 1, -2.4, 1, 1.25, "living"], ["1F", 1, 1, 3, 1, 1.25, "entrance"], ["1F", 3, 1, 7, 1, 1.25, "bathroom"],
     ["1F", 1, -5, 1, -3.4, 1.25, "kitchen"], ["1F", -1, 1, -1, 1.2, 1.25, "entrance"], ["1F", -1, 2.1, -1, 3.95, 1.25, "entrance"], ["1F", 3, 1, 3, 1.2, 1.25, "bathroom"], ["1F", 3, 2.1, 3, 5, 1.25, "bathroom"],
     ["2F", -7, -5, 7, -5, 2.6, null], ["2F", -7, -5, -7, 5, 2.6, null], ["2F", -7, 5, 7, 5, 0.45, null], ["2F", 7, -5, 7, -2.5, 0.45, null], ["2F", 7, 3.5, 7, 5, 0.45, null],
-    ["2F", -7, -1, -4.4, -1, 1.25, "bedroom"], ["2F", -2.4, -1, 1, -1, 1.25, "bedroom"], ["2F", 1, -1, 1, 0.4, 1.25, "bedroom"], ["2F", 1, 2.6, 1, 4, 1.25, "bedroom"], ["2F", -7, 4, -1.2, 4, 0.9, "bedroom"],
-    ["3F", -7, -5, 3, -5, 2.6, "third_floor"], ["3F", -7, -5, -7, 5, 2.6, "third_floor"], ["3F", -7, 5, 3, 5, 0.45, "third_floor"], ["3F", 3, -5, 3, 5, 0.6, "third_floor"],
+    ["2F", 0, -5, 0, -3.4, 1.25, "master_bedroom"], ["2F", 0, -2.4, 0, 1, 1.25, "master_bedroom"], ["2F", -7, 1, -1.6, 1, 1.25, "master_bedroom"], ["2F", -0.6, 1, 0, 1, 1.25, "master_bedroom"],
+    ["2F", 0, -0.5, 1, -0.5, 1.25, "kids_room"], ["2F", 2, -0.5, 3.5, -0.5, 1.25, "kids_room"], ["2F", 3.5, -0.5, 7, -0.5, 1.25, "laundry"],
+    ["2F", 3.5, -0.5, 3.5, 1.4, 1.25, "laundry"], ["2F", 3.5, 2.4, 3.5, 4, 1.25, "laundry"], ["2F", 3.5, 4, 7, 4, 1.25, "laundry"], ["2F", -7, 4, -1.2, 4, 0.9, null],
+    ["1F", -4, 1, -4, 2, 1.25, "storage"], ["1F", -4, 3, -4, 4, 1.25, "storage"], ["1F", -7, 4, -4, 4, 1.25, "storage"],
+    ["3F", -7, -5, 3, -5, 2.6, "third_floor"], ["3F", -7, -5, -7, 5, 2.6, "third_floor"], ["3F", -7, 5, 3, 5, 0.45, "third_floor"], ["3F", 3, -5, 3, -1.1, 1.25, "altar_room"], ["3F", 3, -0.1, 3, 1, 1.25, "altar_room"], ["3F", 3, 1, 3, 5, 0.6, "third_floor"],
+    ["3F", 3, -5, 7, -5, 2.6, "altar_room"], ["3F", 7, -5, 7, 1, 0.45, "altar_room"], ["3F", 3, 1, 7, 1, 0.9, "altar_room"], ["3F", 3, 5, 7, 5, 0.45, null], ["3F", 7, 1, 7, 5, 0.45, null],
   ];
   for (const [fl, x0, z0, x1, z1, h, rid] of W) { const t = 0.12, w = Math.abs(x1 - x0) || t, d = Math.abs(z1 - z0) || t;
     const m = new THREE.Mesh(new THREE.BoxGeometry(w + (z0 === z1 ? t : 0), h, d + (x0 === x1 ? t : 0)), wallM(h)); m.position.set((x0 + x1) / 2, h / 2, (z0 + z1) / 2); m.castShadow = m.receiveShadow = true; (rid ? rooms[rid] : floors[fl]).add(m);
     const c = new THREE.Mesh(new THREE.BoxGeometry(m.geometry.parameters.width + 0.02, 0.03, m.geometry.parameters.depth + 0.02), capM.clone()); c.position.set(m.position.x, h + 0.015, m.position.z); (rid ? rooms[rid] : floors[fl]).add(c); }
   // 外牆樓層帶（讓 2F/3F 看起來是一棟）
-  for (const fl of ["2F", "3F"]) box(floors[fl], fl === "2F" ? 14.24 : 10.24, 0.22, 0.12, mat("#b9a68c"), fl === "2F" ? 0 : -2, -0.11, 5.06);
+  for (const fl of ["2F", "3F"]) box(floors[fl], 14.24, 0.22, 0.12, mat("#b9a68c"), 0, -0.11, 5.06);
   // 樓梯 1F→2F（不可點的場景）
   flight(floors["1F"], H);
   // 陽台：欄杆＋落地窗
@@ -460,16 +637,43 @@ export function buildHome(root, category) {
     box(g, 0.8, 0.12, 0.5, mat("#bfc6cc", { m: 0.7, r: 0.3 }), 3.25, 1.82, -4.7); box(g, 0.3, 0.6, 0.25, mat("#bfc6cc", { m: 0.7, r: 0.3 }), 3.25, 2.18, -4.82);
     cyl(g, 0.55, 0.55, 0.04, mat("#d6b38a", WOOD), 4.05, 0.74, -1.85, 40); cyl(g, 0.06, 0.12, 0.72, mat("#7a5434"), 4.05, 0.36, -1.85, 16);
     for (const [x, z] of [[3.25, -1.3], [4.85, -2.4]]) { cyl(g, 0.18, 0.18, 0.05, mat("#3d6b8f"), x, 0.62, z); for (const a of [0, 1, 2, 3]) cyl(g, 0.015, 0.015, 0.6, mat("#2b2b2b", { m: 0.6 }), x + Math.cos(a * PI / 2 + 0.8) * 0.13, 0.3, z + Math.sin(a * PI / 2 + 0.8) * 0.13, 6); } });
-  deco("bedroom", (g) => { rbox(g, 2.4, 0.02, 1.6, 0.01, mat("#9fb7d4", { r: 1 }), -3.2, 0.028, 1.8);
-    cyl(g, 0.24, 0.24, 0.05, mat("#333"), -0.1, 0.45, 1.6); rbox(g, 0.42, 0.42, 0.06, 0.03, mat("#333"), -0.33, 0.72, 1.6).rotation.y = PI / 2; cyl(g, 0.025, 0.025, 0.4, mat("#888", { m: 0.8 }), -0.1, 0.22, 1.6, 8); cyl(g, 0.22, 0.22, 0.03, mat("#222"), -0.1, 0.03, 1.6);
-    box(g, 0.45, 0.5, 0.42, mat("#e8dccb", WOOD), -6.7, 0.25, 1.4); });
+  deco("master_bedroom", (g) => { rbox(g, 2.4, 0.02, 1.6, 0.01, mat("#9fb7d4", { r: 1 }), -3.6, 0.036, -1.8);
+    cyl(g, 0.24, 0.24, 0.05, mat("#333"), -1.1, 0.45, -4.0); rbox(g, 0.42, 0.42, 0.06, 0.03, mat("#333"), -1.33, 0.72, -4.0).rotation.y = PI / 2; cyl(g, 0.025, 0.025, 0.4, mat("#888", { m: 0.8 }), -1.1, 0.22, -4.0, 8); cyl(g, 0.22, 0.22, 0.03, mat("#222"), -1.1, 0.027, -4.0);
+    box(g, 0.45, 0.5, 0.42, mat("#e8dccb", WOOD), -6.7, 0.262, -3.3); });
   deco("entrance", (g) => { box(g, 3.9, 0.08, 0.9, mat("#b98555", WOOD), 1.0, 0.04, 1.5); box(g, 1.0, 0.015, 0.6, mat("#8c3b2e", { r: 1 }), 1.0, 0.01, 3.9); });
   deco("bathroom", (g) => { rbox(g, 0.7, 0.02, 0.45, 0.01, mat("#7cb7d8", { r: 1 }), 4.3, 0.012, 2.0); });
   deco("third_floor", (g) => { rbox(g, 3.2, 0.02, 2.2, 0.01, mat("#e8c07d", { r: 1 }), -3.2, 0.034, -1.8);
     const so = mat("#6c5b7b", { r: 0.95 }); rbox(g, 2.0, 0.36, 0.8, 0.06, so, -3.6, 0.22, 0.4); rbox(g, 2.0, 0.5, 0.2, 0.06, so, -3.6, 0.55, 0.75); rbox(g, 0.4, 0.3, 0.12, 0.05, mat("#f8b195", { r: 0.9 }), -4.1, 0.55, 0.55);
     box(g, 0.4, 2.0, 1.4, mat("#8b6142", WOOD), 2.7, 1.0, -2.0); for (let s = 0; s < 4; s++) for (let i = 0; i < 6; i++) box(g, 0.25, 0.3, 0.06, mat(["#e74c3c", "#3498db", "#f1c40f", "#2ecc71", "#9b59b6", "#e67e22"][(i + s) % 6]), 2.55, 0.3 + s * 0.48, -2.55 + i * 0.2); });
+  // v3：儲藏室層架、小朋友房間、洗衣間、佛廳、停車場
+  deco("storage", (g) => { const st = mat("#8a9299", { m: 0.6, r: 0.4 }); for (const z of [1.45, 3.55]) for (const x of [-6.92, -6.44]) box(g, 0.04, 1.85, 0.04, st, x, 0.937, z);
+    for (const y of [0.32, 0.77, 1.22, 1.67]) box(g, 0.5, 0.03, 2.14, st, -6.68, y, 2.5);
+    [["#e74c3c", 1.9, 0.34], ["#3498db", 2.6, 0.34], ["#c49a6c", 3.2, 0.79], ["#2ecc71", 1.8, 0.79], ["#c49a6c", 2.4, 1.24], ["#f1c40f", 3.1, 1.24], ["#9b59b6", 2.0, 1.69]].forEach(([c, z, y]) => box(g, 0.4, 0.28, 0.42, mat(c, { r: 0.8 }), -6.68, y + 0.155, z)); });
+  deco("kids_room", (g) => { cyl(g, 1.0, 1.0, 0.02, mat("#f8c471", { r: 1 }), 2.6, 0.026, -2.3, 40); cyl(g, 0.6, 0.6, 0.02, mat("#82e0aa", { r: 1 }), 2.6, 0.034, -2.3, 40);
+    box(g, 0.9, 0.04, 0.5, mat("#f5f5f5", WOOD), 2.3, 0.6, -4.6); for (const x of [1.9, 2.7]) box(g, 0.04, 0.58, 0.46, mat("#f5f5f5", WOOD), x, 0.3, -4.6);
+    box(g, 0.6, 0.45, 0.02, mat("#ffffff", { map: canvasTex(128, 96, (c, w, h) => { c.fillStyle = "#fffdf5"; c.fillRect(0, 0, w, h); c.fillStyle = "#f1948a"; c.beginPath(); c.arc(30, 30, 16, 0, 7); c.fill(); c.fillStyle = "#5dade2"; c.fillRect(56, 50, 50, 30); c.fillStyle = "#f7dc6f"; c.beginPath(); c.moveTo(20, 85); c.lineTo(45, 55); c.lineTo(70, 85); c.fill(); }) }), 2.3, 1.5, -4.92); });
+  deco("laundry", (g) => { box(g, 0.38, 0.6, 1.4, mat("#f4f1ea", WOOD), 6.76, 1.95, 0.62); box(g, 1.2, 0.03, 0.36, mat("#7fb3d5", { r: 0.9 }), 4.8, 0.85, 3.2);
+    for (const x of [4.5, 5.1]) { const l = box(g, 0.03, 0.9, 0.03, STEEL("#888"), x, 0.42, 3.2); l.rotation.z = x < 5 ? 0.35 : -0.35; } });
+  deco("altar_room", (g) => { rbox(g, 1.6, 0.02, 1.0, 0.01, mat("#b03a2e", { r: 1 }), 5.0, 0.034, -2.9); for (const x of [4.6, 5.4]) rbox(g, 0.4, 0.08, 0.4, 0.04, mat("#d4a537", { r: 0.9 }), x, 0.08, -2.9);
+    box(g, 0.1, 0.25, 0.1, mat("#ecf0f1", { r: 0.3 }), 5.45, 1.125, -4.4); for (let i = 0; i < 5; i++) sph(g, 0.04, mat(i % 2 ? "#f5b7b1" : "#f9e79f"), 5.45 + Math.cos(i) * 0.05, 1.3 + (i % 2) * 0.04, -4.4 + Math.sin(i) * 0.05); });
+  { const PK = rooms.parking; const pad = new THREE.Mesh(new THREE.BoxGeometry(6.0, 0.3, 6.8), mat("#fff", { map: tileTex("#6b6f74", "#63676c", "#55595d", 4, [2, 2]), r: 0.95 })); pad.position.set(10.6, -0.18, 7.0); pad.receiveShadow = true; PK.add(pad);
+    const line = mat("#f4f4f4", { r: 0.8 }); for (const x of [8.0, 9.4, 11.9, 13.2]) box(PK, 0.08, 0.022, 5.4, line, x, -0.029, 6.8); box(PK, 5.3, 0.022, 0.08, line, 10.6, -0.029, 4.15);
+    const post = STEEL("#566573"); for (const x of [7.8, 13.4]) for (const z of [4.0, 9.6]) box(PK, 0.1, 2.5, 0.1, post, x, 1.25, z);
+    box(PK, 6.0, 0.06, 6.2, mat("#aed6f1", { t: 0.35, r: 0.1 }), 10.6, 2.53, 6.8); for (const z of [4.0, 9.6]) box(PK, 5.7, 0.08, 0.08, post, 10.6, 2.46, z); }
+  // 電梯井（每層一段：玻璃井道、不鏽鋼門、樓層顯示、叫車按鈕）
+  const elevDoors = {};
+  for (const [fl, n] of [["1F", "1"], ["2F", "2"], ["3F", "3"]]) { const f = floors[fl]; const h = fl === "3F" ? 2.8 : H - 0.22; const post = STEEL("#5d6d7e"), gl = mat("#cfe6f5", { t: 0.28, r: 0.05 }), st = STEEL("#c3cbd2");
+    for (const x of [-3.16, -1.64]) for (const z of [1.64, 3.16]) box(f, 0.08, h, 0.08, post, x, h / 2, z);
+    box(f, 1.44, h, 0.03, gl, -2.4, h / 2, 1.64); for (const x of [-3.16, -1.64]) box(f, 0.03, h, 1.44, gl, x, h / 2, 2.4);
+    for (const x of [-3.06, -1.74]) box(f, 0.28, h, 0.06, st, x, h / 2, 3.2); box(f, 1.04, h - 2.3, 0.06, st, -2.4, 2.3 + (h - 2.3) / 2, 3.2);
+    const tex = canvasTex(64, 32, (c, w, hh) => { c.fillStyle = "#101418"; c.fillRect(0, 0, w, hh); c.fillStyle = "#ff8a3d"; c.font = "bold 26px sans-serif"; c.textAlign = "center"; c.textBaseline = "middle"; c.fillText("▲" + n, w / 2, hh / 2 + 1); });
+    box(f, 0.3, 0.14, 0.02, mat("#fff", { map: tex, emap: tex, e: "#ffffff", ei: 0.9 }), -2.4, 2.48, 3.245);
+    const L = box(f, 0.52, 2.3, 0.03, STEEL("#dfe4e8"), -2.66, 1.15, 3.255), R = box(f, 0.52, 2.3, 0.03, STEEL("#dfe4e8"), -2.14, 1.15, 3.255); L.userData.x0 = L.position.x; R.userData.x0 = R.position.x; elevDoors[fl] = [L, R];
+    if (fl !== "1F") { box(f, 0.13, 0.32, 0.02, STEEL("#aeb6bd"), -1.74, 1.12, 3.245); for (const y of [1.19, 1.05]) { const b = cyl(f, 0.026, 0.026, 0.016, mat("#f5f5f5", { e: "#9ad1ff", ei: 0.15 }), -1.74, y, 3.261, 16); b.rotation.x = PI / 2; } }
+    if (fl === "3F") box(f, 1.7, 0.1, 1.7, post, -2.4, h + 0.05, 2.4); }
   // 物品
   const objects = {};
   for (const [id, rid, x, y, z, ry] of PLACE) { const g = new THREE.Group(); g.userData.H = H; B[id](g); g.position.set(x, y, z); g.rotation.y = ry; g.userData.objId = id; g.userData.room = rid; rooms[rid].add(g); objects[id] = g; }
+  objects.elevator_car.userData.parts.doors = elevDoors; objects.elevator_car.userData.parts.H = H;
   return { rooms, objects, floors, H };
 }
