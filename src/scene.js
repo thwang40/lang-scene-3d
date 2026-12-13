@@ -72,11 +72,11 @@ export function createScene(canvas, category, { onPick, onHover } = {}) {
   function frame(now) {
     if (fly) { const t = Math.min(1, (now - fly.start) / fly.dur), k = ease(t); camera.position.lerpVectors(fly.p0, fly.p1, k); controls.target.lerpVectors(fly.t0, fly.t1, k); if (t >= 1) fly = null; }
     controls.update();
-    const prev = dimCur; dimCur += (dimT - dimCur) * 0.12; if (Math.abs(dimT - dimCur) < 0.002) dimCur = dimT;
+    const dt = Math.min(0.4, (now - (frame.last || now)) / 1000); frame.last = now; dimCur += (dimT - dimCur) * Math.min(1, dt * 7); if (Math.abs(dimT - dimCur) < 0.002) dimCur = dimT;
     const pulse = 0.5 + 0.5 * Math.sin(now / 260);
     for (const [m, rid] of meshRoom) {
       let p = m.parent; while (p && !p.userData.objId && p !== root) p = p.parent; const oid = p && p.userData.objId;
-      const f = activeRoom && rid !== activeRoom ? 1 - 0.68 * dimCur : 1; m.material.color.copy(m.userData.base).multiplyScalar(f);
+      const f = activeRoom && rid !== activeRoom ? 1 - 0.72 * dimCur : 1; m.material.color.copy(m.userData.base).multiplyScalar(f);
       let e = null, ei = 0; const fl = oid && objects[oid].userData.flash;
       if (fl && now - fl.t < 900) { e = fl.ok ? cOk : cBad; ei = 0.6 * (1 - (now - fl.t) / 900) + 0.2; }
       else if (oid && oid === selected) { e = cSel; ei = 0.18 + 0.32 * pulse; }

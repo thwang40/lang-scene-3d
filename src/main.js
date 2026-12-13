@@ -28,8 +28,10 @@ const lineItem = (d, i) => ({ src: audio.lineSrc(state.lang, d.id, i), text: d.l
 const sc = createScene($("#scene"), cat(), { onPick, onHover });
 window.__lang = { state, sc, audio, OBJECTS, DIALOGUES };
 $("#loading").remove();
-function onHover(id, e) { const t = $("#tooltip"); if (!id) { t.hidden = true; return; } const o = OBJ[id]; t.hidden = false; t.textContent = o.emoji + " " + W(o).text + "・" + o.zh; t.style.left = e.clientX + 14 + "px"; t.style.top = e.clientY + 12 + "px"; }
+function onHover(id, e) { const t = $("#tooltip"); if (!id || performance.now() - lastPick < 600) { t.hidden = true; return; } const o = OBJ[id]; t.hidden = false; t.textContent = o.emoji + " " + W(o).text + "・" + o.zh; t.style.left = e.clientX + 14 + "px"; t.style.top = e.clientY + 12 + "px"; }
+let lastPick = 0;
 function onPick(id) {
+  lastPick = performance.now(); $("#tooltip").hidden = true;
   if (state.tab === "quiz" && state.quiz.target) { if (id) answerQuiz(id); return; }
   if (!id) return; selectObject(id);
 }
@@ -39,7 +41,7 @@ function selectObject(id, fly = true) {
   sc.mark([]); if (state.tab !== "vocab") setTab("vocab"); else renderVocab();
   audio.play(wordItem(o), 1); openPanel();
 }
-function setRoom(id) { state.room = id; state.obj = null; sc.clearSelection(); sc.mark([]); sc.setRoom(id); renderRooms(); renderAll(); }
+function setRoom(id) { $("#tooltip").hidden = true; state.room = id; state.obj = null; sc.clearSelection(); sc.mark([]); sc.setRoom(id); renderRooms(); renderAll(); }
 
 // ---------- 頂部 ----------
 $("#cat").innerHTML = CATEGORIES.map((c) => '<option value="' + c.id + '">' + c.emoji + " " + esc(c.zh) + "</option>").join("") + '<option disabled>🍜 餐廳（即將推出）</option><option disabled>🚉 車站（即將推出）</option><option disabled>🛒 超市（即將推出）</option><option disabled>🏢 辦公室（即將推出）</option>';
