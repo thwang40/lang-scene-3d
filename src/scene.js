@@ -13,7 +13,7 @@ export function createScene(canvas, category, { onPick, onHover } = {}) {
   renderer.toneMapping = THREE.ACESFilmicToneMapping; renderer.toneMappingExposure = 1.05; renderer.outputColorSpace = THREE.SRGBColorSpace;
   const scene = new THREE.Scene();
   const pmrem = new THREE.PMREMGenerator(renderer); scene.environment = pmrem.fromScene(new RoomEnvironment(), 0.04).texture; scene.environmentIntensity = 0.45;
-  const camera = new THREE.PerspectiveCamera(40, innerWidth / innerHeight, 0.1, 300);
+  const camera = new THREE.PerspectiveCamera(40, innerWidth / innerHeight, 0.3, 200);
   const controls = new OrbitControls(camera, canvas); controls.enableDamping = true; controls.dampingFactor = 0.08; controls.maxPolarAngle = Math.PI * 0.47; controls.minDistance = 1.2; controls.maxDistance = 60;
   scene.add(new THREE.HemisphereLight("#dfe8ff", "#3a2e24", 0.9));
   const key = new THREE.DirectionalLight("#fff4e2", 2.3); key.position.set(10, 22, 14); key.castShadow = true; key.shadow.mapSize.set(2048, 2048);

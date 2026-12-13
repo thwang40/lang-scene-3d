@@ -407,7 +407,7 @@ export function buildHome(root, category) {
   const G = rooms.garden;
   { const lawn = new THREE.Mesh(new THREE.BoxGeometry(14.8, 0.36, 5.0), mat("#fff", { map: canvasTex(256, 256, (c, w, h) => { c.fillStyle = "#5fa55a"; c.fillRect(0, 0, w, h); for (let i = 0; i < 2500; i++) { c.fillStyle = Math.random() < 0.5 ? "#6cb766" : "#4f9449"; c.fillRect(Math.random() * w, Math.random() * h, 2, 3); } }, [5, 2]), r: 1 })); lawn.position.set(0, -0.2, 7.9); lawn.receiveShadow = true; G.add(lawn);
     for (let i = 0; i < 7; i++) { const s = rbox(G, 0.9, 0.04, 0.5, 0.05, mat("#c9c3b6", { r: 0.9 }), 1.0 + (i % 2 ? 0.08 : -0.08), 0.0, 5.5 + i * 0.66); s.receiveShadow = true; }
-    const fm = mat("#f4efe6", WOOD); for (let x = -7.2; x <= 7.2; x += 0.4) { if (x > 0.3 && x < 1.7) continue; box(G, 0.08, 0.6, 0.05, fm, x, 0.3, 10.15); } box(G, 6.9, 0.06, 0.04, fm, -3.45 + 0.05, 0.45, 10.15); box(G, 5.4, 0.06, 0.04, fm, 4.5, 0.45, 10.15);
+    const fm = mat("#f4efe6", WOOD); for (let x = -7.2; x <= 7.2; x += 0.4) { if (x > 0.3 && x < 1.7) continue; box(G, 0.08, 0.6, 0.05, fm, x, 0.3, 10.15); } box(G, 6.9, 0.06, 0.04, fm, -3.45 + 0.05, 0.455, 10.15); box(G, 5.4, 0.06, 0.04, fm, 4.5, 0.455, 10.15);
     for (const [x, z, r] of [[-6.5, 6.0, 0.35], [6.5, 9.5, 0.4], [-1.9, 9.6, 0.3], [6.6, 5.9, 0.32]]) sph(G, r, mat("#3c8d40", { r: 0.9 }), x, r * 0.8, z); }
   // 地板
   const floorMat = {
@@ -419,7 +419,7 @@ export function buildHome(root, category) {
     balcony: () => mat("#fff", { map: tileTex("#c9a27a", "#b48c62", "#8a6a4a", 6, [1, 2]), r: 0.7 }),
     third_floor: () => mat("#fff", { map: woodTex("#a8754a", [2.6, 2]), r: 0.55 }),
   };
-  for (const r of category.rooms) { if (!floorMat[r.id]) continue; const [x0, z0, x1, z1] = r.bounds; const th = r.id === "balcony" ? 0.2 : 0.1; const f = new THREE.Mesh(new THREE.BoxGeometry(x1 - x0, th, z1 - z0), floorMat[r.id]()); f.position.set((x0 + x1) / 2, -th / 2 + (r.floor === "2F" && r.id === "bedroom" ? 0.01 : 0), (z0 + z1) / 2); f.receiveShadow = true; f.castShadow = r.id === "balcony"; rooms[r.id].add(f); }
+  for (const r of category.rooms) { if (!floorMat[r.id]) continue; const [x0, z0, x1, z1] = r.bounds; const th = r.id === "balcony" ? 0.2 : 0.1; const f = new THREE.Mesh(new THREE.BoxGeometry(x1 - x0, th, z1 - z0), floorMat[r.id]()); f.position.set((x0 + x1) / 2, -th / 2 + (["bedroom", "third_floor"].includes(r.id) ? 0.012 : 0), (z0 + z1) / 2); f.receiveShadow = true; f.castShadow = r.id === "balcony"; rooms[r.id].add(f); }
   // 樓板（留樓梯口 x[-7,-1] z[4,5]）
   const slab = (fg, x0, z0, x1, z1, c) => { const m = new THREE.Mesh(new THREE.BoxGeometry(x1 - x0, 0.22, z1 - z0), c); m.position.set((x0 + x1) / 2, -0.11, (z0 + z1) / 2); m.receiveShadow = m.castShadow = true; fg.add(m); };
   const hall = () => mat("#fff", { map: woodTex("#d2b48c", [3, 2]), r: 0.6 });
@@ -452,7 +452,7 @@ export function buildHome(root, category) {
   box(BA, 0.03, 2.2, 2.9, mat("#cfe8f7", { t: 0.3, r: 0.05 }), 7.0, 1.1, -1.0); box(BA, 0.03, 2.2, 2.9, mat("#cfe8f7", { t: 0.3, r: 0.05 }), 7.05, 1.1, 1.6);
   // 場景家具（不可點）
   const deco = (rid, fn) => { const g = new THREE.Group(); fn(g); rooms[rid].add(g); return g; };
-  deco("living", (g) => { rbox(g, 3.0, 0.02, 2.2, 0.01, mat("#c8553d", { r: 1 }), -3.1, 0.012, -2.3); rbox(g, 2.6, 0.022, 1.8, 0.01, mat("#e8c07d", { r: 1 }), -3.1, 0.014, -2.3);
+  deco("living", (g) => { rbox(g, 3.0, 0.02, 2.2, 0.01, mat("#c8553d", { r: 1 }), -3.1, 0.016, -2.3); rbox(g, 2.6, 0.022, 1.8, 0.01, mat("#e8c07d", { r: 1 }), -3.1, 0.022, -2.3);
     cyl(g, 0.18, 0.14, 0.38, mat("#f2efe9"), -0.5, 0.19, -0.5); for (let i = 0; i < 7; i++) sph(g, 0.16, mat(i % 2 ? "#3f8f4f" : "#2f7a42", { r: 0.9 }), -0.5 + Math.sin(i) * 0.12, 0.55 + (i % 3) * 0.14, -0.5 + Math.cos(i * 1.7) * 0.12); });
   deco("kitchen", (g) => { const top = mat("#d9d4cc", { r: 0.35 });
     box(g, 0.85, 0.86, 0.6, mat("#f3efe7", WOOD), 4.05, 0.43, -4.6); box(g, 0.87, 0.04, 0.63, top, 4.05, 0.88, -4.6); box(g, 1.2, 0.86, 0.6, mat("#f3efe7", WOOD), 6.1, 0.43, -4.6); box(g, 1.22, 0.04, 0.63, top, 6.1, 0.88, -4.6);
@@ -460,12 +460,12 @@ export function buildHome(root, category) {
     box(g, 0.8, 0.12, 0.5, mat("#bfc6cc", { m: 0.7, r: 0.3 }), 3.25, 1.82, -4.7); box(g, 0.3, 0.6, 0.25, mat("#bfc6cc", { m: 0.7, r: 0.3 }), 3.25, 2.18, -4.82);
     cyl(g, 0.55, 0.55, 0.04, mat("#d6b38a", WOOD), 4.05, 0.74, -1.85, 40); cyl(g, 0.06, 0.12, 0.72, mat("#7a5434"), 4.05, 0.36, -1.85, 16);
     for (const [x, z] of [[3.25, -1.3], [4.85, -2.4]]) { cyl(g, 0.18, 0.18, 0.05, mat("#3d6b8f"), x, 0.62, z); for (const a of [0, 1, 2, 3]) cyl(g, 0.015, 0.015, 0.6, mat("#2b2b2b", { m: 0.6 }), x + Math.cos(a * PI / 2 + 0.8) * 0.13, 0.3, z + Math.sin(a * PI / 2 + 0.8) * 0.13, 6); } });
-  deco("bedroom", (g) => { rbox(g, 2.4, 0.02, 1.6, 0.01, mat("#9fb7d4", { r: 1 }), -3.2, 0.02, 1.8);
+  deco("bedroom", (g) => { rbox(g, 2.4, 0.02, 1.6, 0.01, mat("#9fb7d4", { r: 1 }), -3.2, 0.028, 1.8);
     cyl(g, 0.24, 0.24, 0.05, mat("#333"), -0.1, 0.45, 1.6); rbox(g, 0.42, 0.42, 0.06, 0.03, mat("#333"), -0.33, 0.72, 1.6).rotation.y = PI / 2; cyl(g, 0.025, 0.025, 0.4, mat("#888", { m: 0.8 }), -0.1, 0.22, 1.6, 8); cyl(g, 0.22, 0.22, 0.03, mat("#222"), -0.1, 0.03, 1.6);
     box(g, 0.45, 0.5, 0.42, mat("#e8dccb", WOOD), -6.7, 0.25, 1.4); });
   deco("entrance", (g) => { box(g, 3.9, 0.08, 0.9, mat("#b98555", WOOD), 1.0, 0.04, 1.5); box(g, 1.0, 0.015, 0.6, mat("#8c3b2e", { r: 1 }), 1.0, 0.01, 3.9); });
   deco("bathroom", (g) => { rbox(g, 0.7, 0.02, 0.45, 0.01, mat("#7cb7d8", { r: 1 }), 4.3, 0.012, 2.0); });
-  deco("third_floor", (g) => { rbox(g, 3.2, 0.02, 2.2, 0.01, mat("#e8c07d", { r: 1 }), -3.2, 0.012, -1.8);
+  deco("third_floor", (g) => { rbox(g, 3.2, 0.02, 2.2, 0.01, mat("#e8c07d", { r: 1 }), -3.2, 0.034, -1.8);
     const so = mat("#6c5b7b", { r: 0.95 }); rbox(g, 2.0, 0.36, 0.8, 0.06, so, -3.6, 0.22, 0.4); rbox(g, 2.0, 0.5, 0.2, 0.06, so, -3.6, 0.55, 0.75); rbox(g, 0.4, 0.3, 0.12, 0.05, mat("#f8b195", { r: 0.9 }), -4.1, 0.55, 0.55);
     box(g, 0.4, 2.0, 1.4, mat("#8b6142", WOOD), 2.7, 1.0, -2.0); for (let s = 0; s < 4; s++) for (let i = 0; i < 6; i++) box(g, 0.25, 0.3, 0.06, mat(["#e74c3c", "#3498db", "#f1c40f", "#2ecc71", "#9b59b6", "#e67e22"][(i + s) % 6]), 2.55, 0.3 + s * 0.48, -2.55 + i * 0.2); });
   // 物品
