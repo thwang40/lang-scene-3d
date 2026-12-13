@@ -21,7 +21,7 @@ const cat = () => CATEGORY[state.cat];
 const L = () => LANG[state.lang];
 const roomOf = (id) => cat().rooms.find((r) => r.id === id);
 const floorRooms = (f) => cat().rooms.filter((r) => !f || r.floor === f);
-const objsIn = (rid) => OBJECTS.filter((o) => !rid || o.room === rid);
+const objsIn = (rid) => OBJECTS.filter((o) => !rid || o.room === rid).sort((a, b) => (b.isRoomWord ? 1 : 0) - (a.isRoomWord ? 1 : 0)); // 空間單字排在最前面
 const scopeObjs = () => (state.room ? objsIn(state.room) : state.floor ? OBJECTS.filter((o) => roomOf(o.room).floor === state.floor) : OBJECTS);
 const W = (o, l = state.lang) => o.w[l] || { text: "—" };
 const lvl = (o, l = state.lang) => o.level?.[l] || LANG[l].badge;
@@ -50,7 +50,8 @@ let xrefNav = false;
 function selectObject(id, fly = true, quiet = false) {
   if (!xrefNav) xrefStack.length = 0;
   const o = OBJ[id], r = roomOf(o.room); state.obj = id;
-  if (state.room !== o.room) { state.room = o.room; state.floor = r.floor; sc.setView(r.floor, o.room); renderNav(); renderLabels(); setTimeout(() => sc.focusObject(id, fly), 650); } else sc.focusObject(id, fly);
+  if (o.isRoomWord) { state.room = o.room; state.floor = r.floor; sc.setView(r.floor, o.room); sc.highlightRoom(o.room); renderNav(); renderLabels(); }
+  else if (state.room !== o.room) { state.room = o.room; state.floor = r.floor; sc.setView(r.floor, o.room); renderNav(); renderLabels(); setTimeout(() => sc.focusObject(id, fly), 650); } else sc.focusObject(id, fly);
   sc.mark([]); if (state.tab !== "vocab") setTab("vocab"); else renderVocab();
   if (!quiet) audio.play(wordItem(o), 1); openPanel(); bmPaint();
 }
@@ -88,7 +89,7 @@ function setTab(t) { state.tab = t; audio.stop(); document.querySelectorAll(".ta
 $("#panel-handle").addEventListener("click", () => document.body.classList.toggle("panel-min"));
 function openPanel() { document.body.classList.remove("panel-min"); }
 let toastT = 0;
-function act(o, i) { const ph = o.ph[i]; const dur = sc.anim.play(o.id, ph.anim); const t = $("#toast"); t.hidden = false; t.innerHTML = "🎬 演出中…" + (phShown(o.id, i) ? " <b>" + esc(ph[state.lang]?.text || "") + "</b>" : ""); clearTimeout(toastT); toastT = setTimeout(() => (t.hidden = true), dur || 2800); }
+function act(o, i) { const ph = o.ph[i]; const tid = ph.animOn || o.id; if (o.isRoomWord && !(ph.anim && sc.objects[tid])) { sc.setView(state.floor, o.room); sc.highlightRoom(o.room); return; } const dur = sc.anim.play(tid, ph.anim); const t = $("#toast"); t.hidden = false; t.innerHTML = "🎬 演出中…" + (phShown(o.id, i) ? " <b>" + esc(ph[state.lang]?.text || "") + "</b>" : ""); clearTimeout(toastT); toastT = setTimeout(() => (t.hidden = true), dur || 2800); }
 
 // 物品單字
 function renderVocab() { renderVocab0(); bmPaint(); }
@@ -97,7 +98,7 @@ function renderVocab0() {
   if (state.obj) {
     const o = OBJ[state.obj], w = W(o), r = roomOf(o.room);
     el.innerHTML = '<div class="back-row"><button class="back" data-act="back">← ' + esc(r.zh) + "的所有物品</button>" + xrefBackHtml() + "</div>" +
-      '<div class="card"><div class="word-top"><span>' + o.emoji + " " + esc(r.zh) + "</span>" + badge(lvl(o)) + '<button class="ph-copy" data-act="copyword" title="複製單字">📋</button><button class="bm-btn" data-bm="' + bmKey("obj", o.id) + '"></button></div>' +
+      '<div class="card"><div class="word-top"><span>' + o.emoji + " " + esc(r.zh) + "</span>" + badge(lvl(o)) + (o.isRoomWord ? '<span class="badge space" title="房間／空間的名稱">空間</span>' : "") + '<button class="ph-copy" data-act="copyword" title="複製單字">📋</button><button class="bm-btn" data-bm="' + bmKey("obj", o.id) + '"></button></div>' +
       '<div class="big">' + esc(w.text) + "</div>" + (lg.showReading && w.reading && w.reading !== w.text ? '<div class="reading">' + esc(w.reading) + "</div>" : "") + (lg.showRomaji && w.romaji ? '<div class="romaji">' + esc(w.romaji) + "</div>" : "") +
       '<div class="meaning">' + gloss(o.w.en.text) + "</div>" +
       '<div class="play-row"><button class="btn" data-act="word" data-rate="1">🔊 播放發音・1.0× 正常</button><button class="btn ghost" data-act="word" data-rate="0.75">🐢 0.75× 慢速</button></div></div>' +
@@ -107,14 +108,14 @@ function renderVocab0() {
         let h = '<div class="phrase" data-i="' + i + '"><button class="icon act" data-act="ph" data-i="' + i + '" title="播放＋3D 動作">🎬</button><div class="tx" data-act="ph" data-i="' + i + '">' + (lg.code === "ja" ? '<span class="form">ます形</span>' : "") + '<div class="t1">' + esc(t.text) + "</div>" + readingHtml(t) + "</div>" + '<div class="btns"><button class="icon" data-act="ph" data-i="' + i + '" title="1.0×">🔊</button><button class="icon" data-act="phs" data-i="' + i + '" title="0.75× 慢速">🐢</button></div></div>';
         if (!hid && t.alt) h += t.alt.map((a, k) => '<div class="phrase alt"><span class="icon ghosticon"></span><div class="tx" data-act="alt" data-i="' + i + '" data-a="' + k + '"><span class="form altf">另說</span><div class="t1">' + esc(a.text) + "</div>" + readingHtml({ text: a.text, reading: a.kana, romaji: a.romaji }) + '</div><div class="btns"><button class="icon" data-act="alt" data-i="' + i + '" data-a="' + k + '" title="另說 1.0×">🔊</button><button class="icon" data-act="alts" data-i="' + i + '" data-a="' + k + '" title="另說 0.75×">🐢</button></div></div>').join("");
         if (lg.code === "ja" && t.dictText) h += '<div class="phrase dict"><span class="icon ghosticon"></span><div class="tx" data-act="dict" data-i="' + i + '"><span class="form dictf">辞書形</span><div class="t1">' + esc(t.dictText) + "</div>" + (t.dictReading !== t.dictText ? '<div class="t2">' + esc(t.dictReading) + "</div>" : "") + '<div class="t3">' + esc(t.dictRomaji) + '</div></div><div class="btns"><button class="icon" data-act="dict" data-i="' + i + '" title="辞書形 1.0×">🔊</button><button class="icon" data-act="dicts" data-i="' + i + '" title="辞書形 0.75×">🐢</button></div></div>';
-        return '<div class="ph-block' + (hid ? " hid" : "") + '" data-i="' + i + '">' + h + '<div class="ph-gl">' + gloss(p.en.text) + '<span class="ph-acts">' + gramBtn + (hid ? "" : '<button class="ph-copy" data-act="copyph" data-i="' + i + '" title="複製整段例句">📋</button>') + '<button class="ph-eye" data-act="pheye" data-i="' + i + '" title="顯示／隱藏這句文字">' + (hid ? "👁" : "🙈") + '</button><button class="bm-btn" data-bm="' + bmKey("ph", o.id, i) + '"></button></span></div>' + extra + "</div>"; }).join("") + "</div>" +
+        return '<div class="ph-block' + (hid ? " hid" : "") + '" data-i="' + i + '">' + h + '<div class="ph-gl">' + gloss(p.en.text) + '<span class="ph-acts">' + gramBtn + (hid ? "" : '<button class="ph-copy" data-act="copyph" data-i="' + i + '" title="複製整段例句">📋</button>') + '<button class="ph-eye" data-act="pheye" data-i="' + i + '" title="顯示／隱藏這句文字">' + (hid ? "👁" : "🙈 收合") + '</button><button class="bm-btn" data-bm="' + bmKey("ph", o.id, i) + '"></button></span></div>' + extra + "</div>"; }).join("") + "</div>" +
       '<h3 class="sec">三語對照小卡（點一下聽發音）</h3><div class="tri">' + LANGUAGES.map((l) => { const x = W(o, l.code); return '<div class="cell' + (l.code === state.lang ? " cur" : "") + '" data-act="tri" data-l="' + l.code + '"><small>' + l.flag + " " + esc(l.label) + " " + esc(lvl(o, l.code)) + "</small><b>" + esc(x.text) + "</b>" + (l.showReading && x.reading && x.reading !== x.text ? "<i>" + esc(x.reading) + "</i>" : l.showRomaji && x.romaji ? "<i>" + esc(x.romaji) + "</i>" : "") + "</div>"; }).join("") + "</div>";
     return;
   }
   const rooms = state.room ? [roomOf(state.room)] : floorRooms(state.floor);
   el.innerHTML = '<div class="room-head"><b>' + (state.room ? rooms[0].emoji + " " + esc(rooms[0].zh) : state.floor ? (state.floor === "G" ? "🌳 戶外" : "🏠 " + state.floor) : "🏠 全棟總覽") + "</b><span>" + esc(state.room ? rooms[0].name[state.lang]?.text : cat().name[state.lang]?.text) + "</span></div>" +
     '<p class="muted">點物品（或 3D 場景裡的物品）會飛過去並打開學習卡。目前語言：' + lg.flag + " " + esc(lg.label) + " " + esc(lg.levelName) + "</p>" +
-    rooms.map((r) => '<div class="room-group">' + (state.room ? "" : "<h4>" + r.emoji + " " + esc(r.zh) + "・" + esc(r.name[state.lang]?.text) + "</h4>") + '<div class="grid">' + objsIn(r.id).map((o) => { const w = W(o); return '<button class="obj-chip" data-obj="' + o.id + '"><span class="em">' + o.emoji + '</span><span class="t"><b>' + esc(w.text) + "</b><small>" + (lg.showReading && w.reading !== w.text ? esc(w.reading) : lg.showRomaji ? esc(w.romaji) : "&nbsp;") + "</small>" + (state.lang !== "en" ? '<small class="en-hint">' + esc(o.w.en.text) + "</small>" : "") + "</span></button>"; }).join("") + "</div></div>").join("");
+    rooms.map((r) => '<div class="room-group">' + (state.room ? "" : "<h4>" + r.emoji + " " + esc(r.zh) + "・" + esc(r.name[state.lang]?.text) + "</h4>") + '<div class="grid">' + objsIn(r.id).map((o) => { const w = W(o); return '<button class="obj-chip" data-obj="' + o.id + '"><span class="em">' + o.emoji + '</span><span class="t"><b>' + esc(w.text) + (o.isRoomWord ? '<i class="space-pill">空間</i>' : "") + "</b><small>" + (lg.showReading && w.reading !== w.text ? esc(w.reading) : lg.showRomaji ? esc(w.romaji) : "&nbsp;") + "</small>" + (state.lang !== "en" ? '<small class="en-hint">' + esc(o.w.en.text) + "</small>" : "") + "</span></button>"; }).join("") + "</div></div>").join("");
 }
 function gramHtml(key, en) { return '<div class="gram"><div class="gram-t">📖 文法</div><div class="gram-b">' + GRAMMAR[key].split(" · ").map((x) => "<span>" + esc(x) + "</span>").join("") + '</div><div class="gram-m">→ “' + esc(en) + "”</div></div>"; }
 function pickDiverse(links, n) { const by = {}; links.forEach((l) => (by[l.room] ||= []).push(l)); const out = []; const qs = Object.values(by); for (let r = 0; out.length < n && r < 50; r++) for (const q of qs) if (q[r] && out.length < n) out.push(q[r]); return out; }
@@ -221,7 +222,7 @@ function renderQuiz() {
 const wd = (o) => esc(W(o).text) + " " + o.emoji;
 function nextQuestion() {
   const q = state.quiz; if (q.scope === "all" && (state.room || state.floor)) { state.room = null; state.floor = null; sc.setView(null, null); renderNav(); renderLabels(); }
-  const pool = (q.scope === "all" ? OBJECTS : scopeObjs()).filter((o) => o.id !== q.target);
+  const pool = (q.scope === "all" ? OBJECTS : scopeObjs()).filter((o) => o.id !== q.target && !o.isRoomWord); // 空間單字沒有對應的 3D 物品，不出題
   q.target = pool[Math.floor(Math.random() * pool.length)].id; q.fb = null; sc.clearSelection(); state.obj = null; renderQuiz(); audio.play(wordItem(OBJ[q.target]));
 }
 function answerQuiz(id) {

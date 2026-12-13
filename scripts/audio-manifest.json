@@ -2125,6 +2125,341 @@
   "voice": "ja-JP-NanamiNeural"
  },
  {
+  "file": "ja/w_room_parking.mp3",
+  "text": "ちゅうしゃじょう",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_parking_0.mp3",
+  "text": "駐車場に車を止めます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_parking_0.mp3",
+  "text": "駐車場に車を止める。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_parking_1.mp3",
+  "text": "駐車場から車を出します。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_parking_1.mp3",
+  "text": "駐車場から車を出す。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_parking_2.mp3",
+  "text": "駐車場が空いています。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_parking_2.mp3",
+  "text": "駐車場が空いている。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_room_garden.mp3",
+  "text": "にわ",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_garden_0.mp3",
+  "text": "庭の花に水をやります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_garden_0.mp3",
+  "text": "庭の花に水をやる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_garden_1.mp3",
+  "text": "庭で休みます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_garden_1.mp3",
+  "text": "庭で休む。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_room_basement.mp3",
+  "text": "ちかしつ",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_basement_0.mp3",
+  "text": "地下室に入ります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_basement_0.mp3",
+  "text": "地下室に入る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_basement_1.mp3",
+  "text": "地下室を片付けます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_basement_1.mp3",
+  "text": "地下室を片付ける。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_room_entrance.mp3",
+  "text": "げんかん",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_entrance_0.mp3",
+  "text": "玄関で靴を脱ぎます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_entrance_0.mp3",
+  "text": "玄関で靴を脱ぐ。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_entrance_1.mp3",
+  "text": "玄関の電気をつけます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_entrance_1.mp3",
+  "text": "玄関の電気をつける。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_room_living.mp3",
+  "text": "リビング",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_living_0.mp3",
+  "text": "リビングでテレビを見ます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_living_0.mp3",
+  "text": "リビングでテレビを見る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_living_1.mp3",
+  "text": "リビングを掃除します。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_living_1.mp3",
+  "text": "リビングを掃除する。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_room_kitchen.mp3",
+  "text": "だいどころ",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_kitchen_0.mp3",
+  "text": "台所で夕ご飯を作ります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_kitchen_0.mp3",
+  "text": "台所で夕ご飯を作る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_kitchen_1.mp3",
+  "text": "台所を片付けます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_kitchen_1.mp3",
+  "text": "台所を片付ける。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_room_storage.mp3",
+  "text": "ものおき",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_storage_0.mp3",
+  "text": "物置に掃除機を入れます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_storage_0.mp3",
+  "text": "物置に掃除機を入れる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_storage_1.mp3",
+  "text": "物置からはしごを出します。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_storage_1.mp3",
+  "text": "物置からはしごを出す。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_room_master_bedroom.mp3",
+  "text": "しんしつ",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_master_bedroom_0.mp3",
+  "text": "寝室で寝ます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_master_bedroom_0.mp3",
+  "text": "寝室で寝る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_master_bedroom_1.mp3",
+  "text": "寝室のカーテンを閉めます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_master_bedroom_1.mp3",
+  "text": "寝室のカーテンを閉める。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_room_kids_room.mp3",
+  "text": "こどもべや",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_kids_room_0.mp3",
+  "text": "子どもが子ども部屋で遊びます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_kids_room_0.mp3",
+  "text": "子どもが子ども部屋で遊ぶ。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_kids_room_1.mp3",
+  "text": "子ども部屋を片付けます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_kids_room_1.mp3",
+  "text": "子ども部屋を片付ける。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_room_laundry.mp3",
+  "text": "せんたくしつ",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_laundry_0.mp3",
+  "text": "洗濯室で洗濯をします。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_laundry_0.mp3",
+  "text": "洗濯室で洗濯をする。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_laundry_1.mp3",
+  "text": "洗濯室で服をたたみます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_laundry_1.mp3",
+  "text": "洗濯室で服をたたむ。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_room_balcony.mp3",
+  "text": "ベランダ",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_balcony_0.mp3",
+  "text": "ベランダで服を干します。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_balcony_0.mp3",
+  "text": "ベランダで服を干す。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_balcony_1.mp3",
+  "text": "ベランダに出ます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_balcony_1.mp3",
+  "text": "ベランダに出る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_room_altar_room.mp3",
+  "text": "ぶつま",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_altar_room_0.mp3",
+  "text": "仏間で手を合わせます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_altar_room_0.mp3",
+  "text": "仏間で手を合わせる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_altar_room_1.mp3",
+  "text": "仏間を掃除します。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_altar_room_1.mp3",
+  "text": "仏間を掃除する。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_room_third_floor.mp3",
+  "text": "さんがい",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_third_floor_0.mp3",
+  "text": "階段で三階に上ります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_third_floor_0.mp3",
+  "text": "階段で三階に上る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_third_floor_1.mp3",
+  "text": "三階でギターを弾きます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_third_floor_1.mp3",
+  "text": "三階でギターを弾く。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
   "file": "ja/d_garden_1_0.mp3",
   "text": "きれいな花ですね。",
   "voice": "ja-JP-NanamiNeural"
@@ -3980,6 +4315,206 @@
   "voice": "id-ID-GadisNeural"
  },
  {
+  "file": "id/w_room_parking.mp3",
+  "text": "tempat parkir",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_parking_0.mp3",
+  "text": "Aku parkir mobil di tempat parkir.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_parking_1.mp3",
+  "text": "Aku keluarin mobil dari tempat parkir.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_parking_2.mp3",
+  "text": "Tempat parkirnya kosong.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_room_garden.mp3",
+  "text": "halaman depan",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_garden_0.mp3",
+  "text": "Aku siram bunga di halaman depan.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_garden_1.mp3",
+  "text": "Aku santai di halaman depan.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_room_basement.mp3",
+  "text": "ruang bawah tanah",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_basement_0.mp3",
+  "text": "Aku masuk ke ruang bawah tanah.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_basement_1.mp3",
+  "text": "Aku beresin ruang bawah tanah.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_room_entrance.mp3",
+  "text": "pintu masuk",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_entrance_0.mp3",
+  "text": "Aku lepas sepatu di pintu masuk.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_entrance_1.mp3",
+  "text": "Aku nyalakan lampu di pintu masuk.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_room_living.mp3",
+  "text": "ruang tamu",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_living_0.mp3",
+  "text": "Aku nonton TV di ruang tamu.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_living_1.mp3",
+  "text": "Aku bersihkan ruang tamu.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_room_kitchen.mp3",
+  "text": "dapur",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_kitchen_0.mp3",
+  "text": "Aku masak makan malam di dapur.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_kitchen_1.mp3",
+  "text": "Aku beresin dapur.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_room_storage.mp3",
+  "text": "gudang",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_storage_0.mp3",
+  "text": "Aku masukkan penyedot debu ke gudang.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_storage_1.mp3",
+  "text": "Aku keluarin tangga lipat dari gudang.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_room_master_bedroom.mp3",
+  "text": "kamar tidur utama",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_master_bedroom_0.mp3",
+  "text": "Aku tidur di kamar tidur utama.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_master_bedroom_1.mp3",
+  "text": "Aku tutup gorden kamar tidur utama.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_room_kids_room.mp3",
+  "text": "kamar anak",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_kids_room_0.mp3",
+  "text": "Anak-anak main di kamar anak.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_kids_room_1.mp3",
+  "text": "Aku beresin kamar anak.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_room_laundry.mp3",
+  "text": "ruang cuci",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_laundry_0.mp3",
+  "text": "Aku cuci baju di ruang cuci.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_laundry_1.mp3",
+  "text": "Aku lipat baju di ruang cuci.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_room_balcony.mp3",
+  "text": "balkon",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_balcony_0.mp3",
+  "text": "Aku jemur baju di balkon.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_balcony_1.mp3",
+  "text": "Aku keluar ke balkon.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_room_altar_room.mp3",
+  "text": "ruang altar",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_altar_room_0.mp3",
+  "text": "Aku berdoa di ruang altar.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_altar_room_1.mp3",
+  "text": "Aku bersihkan ruang altar.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_room_third_floor.mp3",
+  "text": "lantai tiga",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_third_floor_0.mp3",
+  "text": "Aku naik tangga ke lantai tiga.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_third_floor_1.mp3",
+  "text": "Aku main gitar di lantai tiga.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
   "file": "id/d_garden_1_0.mp3",
   "text": "Bunganya cantik, ya.",
   "voice": "id-ID-GadisNeural"
@@ -5817,6 +6352,206 @@
  {
   "file": "en/p_flashlight_1.mp3",
   "text": "I light up the dark corner with the flashlight.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_room_parking.mp3",
+  "text": "parking lot",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_parking_0.mp3",
+  "text": "I park the car in the parking lot.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_parking_1.mp3",
+  "text": "I pull the car out of the parking lot.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_parking_2.mp3",
+  "text": "The parking lot has open spots.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_room_garden.mp3",
+  "text": "front yard",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_garden_0.mp3",
+  "text": "I water the flowers in the front yard.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_garden_1.mp3",
+  "text": "I relax in the front yard.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_room_basement.mp3",
+  "text": "basement",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_basement_0.mp3",
+  "text": "I go into the basement.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_basement_1.mp3",
+  "text": "I tidy up the basement.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_room_entrance.mp3",
+  "text": "entrance",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_entrance_0.mp3",
+  "text": "I take off my shoes at the entrance.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_entrance_1.mp3",
+  "text": "I turn on the light at the entrance.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_room_living.mp3",
+  "text": "living room",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_living_0.mp3",
+  "text": "I watch TV in the living room.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_living_1.mp3",
+  "text": "I clean the living room.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_room_kitchen.mp3",
+  "text": "kitchen",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_kitchen_0.mp3",
+  "text": "I make dinner in the kitchen.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_kitchen_1.mp3",
+  "text": "I tidy up the kitchen.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_room_storage.mp3",
+  "text": "storage room",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_storage_0.mp3",
+  "text": "I put the vacuum cleaner in the storage room.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_storage_1.mp3",
+  "text": "I take the ladder out of the storage room.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_room_master_bedroom.mp3",
+  "text": "master bedroom",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_master_bedroom_0.mp3",
+  "text": "I sleep in the master bedroom.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_master_bedroom_1.mp3",
+  "text": "I close the master bedroom curtains.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_room_kids_room.mp3",
+  "text": "kids' room",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_kids_room_0.mp3",
+  "text": "The kids play in the kids' room.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_kids_room_1.mp3",
+  "text": "I tidy up the kids' room.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_room_laundry.mp3",
+  "text": "laundry room",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_laundry_0.mp3",
+  "text": "I do the laundry in the laundry room.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_laundry_1.mp3",
+  "text": "I fold clothes in the laundry room.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_room_balcony.mp3",
+  "text": "balcony",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_balcony_0.mp3",
+  "text": "I hang clothes on the balcony.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_balcony_1.mp3",
+  "text": "I step out onto the balcony.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_room_altar_room.mp3",
+  "text": "altar room",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_altar_room_0.mp3",
+  "text": "I pray in the altar room.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_altar_room_1.mp3",
+  "text": "I clean the altar room.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_room_third_floor.mp3",
+  "text": "third floor",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_third_floor_0.mp3",
+  "text": "I walk up to the third floor.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_third_floor_1.mp3",
+  "text": "I play the guitar on the third floor.",
   "voice": "en-US-JennyNeural"
  },
  {

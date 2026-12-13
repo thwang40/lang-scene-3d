@@ -1,0 +1,40 @@
+room_parking|parking|🅿️|駐車場|ちゅうしゃじょう|chuushajou|tempat parkir|parking lot
+ 駐車場に車を止めます。|ちゅうしゃじょうに くるまを とめます。|chuushajou ni kuruma o tomemasu.|駐車場に車を止める。|ちゅうしゃじょうに くるまを とめる。|chuushajou ni kuruma o tomeru.|Aku parkir mobil di tempat parkir.|I park the car in the parking lot.|car_park|car|駐車場 (parking lot) + に [where it ends up] · 車 (car) + を [object] · 止めます (stop / park)
+ 駐車場から車を出します。|ちゅうしゃじょうから くるまを だします。|chuushajou kara kuruma o dashimasu.|駐車場から車を出す。|ちゅうしゃじょうから くるまを だす。|chuushajou kara kuruma o dasu.|Aku keluarin mobil dari tempat parkir.|I pull the car out of the parking lot.|car_drive|car|駐車場 (parking lot) + から [from] · 車 (car) + を [object] · 出します (take out / bring out)
+ 駐車場が空いています。|ちゅうしゃじょうが あいて います。|chuushajou ga aite imasu.|駐車場が空いている。|ちゅうしゃじょうが あいて いる。|chuushajou ga aite iru.|Tempat parkirnya kosong.|The parking lot has open spots.|||駐車場 (parking lot) + が [subject] · 空いています (is empty / has free space · ている = a state)
+room_garden|garden|🌷|庭|にわ|niwa|halaman depan|front yard
+ 庭の花に水をやります。|にわの はなに みずを やります。|niwa no hana ni mizu o yarimasu.|庭の花に水をやる。|にわの はなに みずを やる。|niwa no hana ni mizu o yaru.|Aku siram bunga di halaman depan.|I water the flowers in the front yard.|water_flowers|flower|庭 (yard) + の [of] · 花 (flowers) + に [target] · 水 (water) + を [object] · やります (give; the verb for watering plants)
+ 庭で休みます。|にわで やすみます。|niwa de yasumimasu.|庭で休む。|にわで やすむ。|niwa de yasumu.|Aku santai di halaman depan.|I relax in the front yard.|||庭 (yard) + で [where] · 休みます (rest)
+room_basement|basement|🔦|地下室|ちかしつ|chikashitsu|ruang bawah tanah|basement
+ 地下室に入ります。|ちかしつに はいります。|chikashitsu ni hairimasu.|地下室に入る。|ちかしつに はいる。|chikashitsu ni hairu.|Aku masuk ke ruang bawah tanah.|I go into the basement.|||地下室 (basement) + に [where you enter] · 入ります (enter)
+ 地下室を片付けます。|ちかしつを かたづけます。|chikashitsu o katazukemasu.|地下室を片付ける。|ちかしつを かたづける。|chikashitsu o katazukeru.|Aku beresin ruang bawah tanah.|I tidy up the basement.|||地下室 (basement) + を [object] · 片付けます (tidy up)
+room_entrance|entrance|🚪|玄関|げんかん|genkan|pintu masuk|entrance
+ 玄関で靴を脱ぎます。|げんかんで くつを ぬぎます。|genkan de kutsu o nugimasu.|玄関で靴を脱ぐ。|げんかんで くつを ぬぐ。|genkan de kutsu o nugu.|Aku lepas sepatu di pintu masuk.|I take off my shoes at the entrance.|take_off_shoes|shoes|玄関 (entrance) + で [where] · 靴 (shoes) + を [object] · 脱ぎます (take off)
+ 玄関の電気をつけます。|げんかんの でんきを つけます。|genkan no denki o tsukemasu.|玄関の電気をつける。|げんかんの でんきを つける。|genkan no denki o tsukeru.|Aku nyalakan lampu di pintu masuk.|I turn on the light at the entrance.|||玄関 (entrance) + の [of] · 電気 (light) + を [object] · つけます (turn on)
+room_living|living|🛋️|リビング|リビング|ribingu|ruang tamu|living room
+ リビングでテレビを見ます。|リビングで テレビを みます。|ribingu de terebi o mimasu.|リビングでテレビを見る。|リビングで テレビを みる。|ribingu de terebi o miru.|Aku nonton TV di ruang tamu.|I watch TV in the living room.|tv_on|tv|リビング (living room) + で [where] · テレビ (TV) + を [object] · 見ます (watch)
+ リビングを掃除します。|リビングを そうじします。|ribingu o souji shimasu.|リビングを掃除する。|リビングを そうじする。|ribingu o souji suru.|Aku bersihkan ruang tamu.|I clean the living room.|||リビング (living room) + を [object] · 掃除します (clean)
+room_kitchen|kitchen|🍳|台所|だいどころ|daidokoro|dapur|kitchen
+ 台所で夕ご飯を作ります。|だいどころで ゆうごはんを つくります。|daidokoro de yuugohan o tsukurimasu.|台所で夕ご飯を作る。|だいどころで ゆうごはんを つくる。|daidokoro de yuugohan o tsukuru.|Aku masak makan malam di dapur.|I make dinner in the kitchen.|stove_on|stove|台所 (kitchen) + で [where] · 夕ご飯 (dinner) + を [object] · 作ります (make / cook)
+ 台所を片付けます。|だいどころを かたづけます。|daidokoro o katazukemasu.|台所を片付ける。|だいどころを かたづける。|daidokoro o katazukeru.|Aku beresin dapur.|I tidy up the kitchen.|||台所 (kitchen) + を [object] · 片付けます (tidy up)
+room_storage|storage|📦|物置|ものおき|monooki|gudang|storage room
+ 物置に掃除機を入れます。|ものおきに そうじきを いれます。|monooki ni soujiki o iremasu.|物置に掃除機を入れる。|ものおきに そうじきを いれる。|monooki ni soujiki o ireru.|Aku masukkan penyedot debu ke gudang.|I put the vacuum cleaner in the storage room.|||物置 (storage room) + に [where it goes] · 掃除機 (vacuum cleaner) + を [object] · 入れます (put in)
+ 物置からはしごを出します。|ものおきから はしごを だします。|monooki kara hashigo o dashimasu.|物置からはしごを出す。|ものおきから はしごを だす。|monooki kara hashigo o dasu.|Aku keluarin tangga lipat dari gudang.|I take the ladder out of the storage room.|||物置 (storage room) + から [from] · はしご (ladder) + を [object] · 出します (take out)
+room_master_bedroom|master_bedroom|🛏️|寝室|しんしつ|shinshitsu|kamar tidur utama|master bedroom
+ 寝室で寝ます。|しんしつで ねます。|shinshitsu de nemasu.|寝室で寝る。|しんしつで ねる。|shinshitsu de neru.|Aku tidur di kamar tidur utama.|I sleep in the master bedroom.|sleep|bed|寝室 (bedroom) + で [where] · 寝ます (sleep)
+ 寝室のカーテンを閉めます。|しんしつの カーテンを しめます。|shinshitsu no kaaten o shimemasu.|寝室のカーテンを閉める。|しんしつの カーテンを しめる。|shinshitsu no kaaten o shimeru.|Aku tutup gorden kamar tidur utama.|I close the master bedroom curtains.|||寝室 (bedroom) + の [of] · カーテン (curtains) + を [object] · 閉めます (close)
+room_kids_room|kids_room|🧸|子ども部屋|こどもべや|kodomobeya|kamar anak|kids' room
+ 子どもが子ども部屋で遊びます。|こどもが こどもべやで あそびます。|kodomo ga kodomobeya de asobimasu.|子どもが子ども部屋で遊ぶ。|こどもが こどもべやで あそぶ。|kodomo ga kodomobeya de asobu.|Anak-anak main di kamar anak.|The kids play in the kids' room.|toys_hop|toys|子ども (child) + が [subject] · 子ども部屋 (kids' room) + で [where] · 遊びます (play)
+ 子ども部屋を片付けます。|こどもべやを かたづけます。|kodomobeya o katazukemasu.|子ども部屋を片付ける。|こどもべやを かたづける。|kodomobeya o katazukeru.|Aku beresin kamar anak.|I tidy up the kids' room.|toys_tidy|toys|子ども部屋 (kids' room) + を [object] · 片付けます (tidy up)
+room_laundry|laundry|🫧|洗濯室|せんたくしつ|sentakushitsu|ruang cuci|laundry room
+ 洗濯室で洗濯をします。|せんたくしつで せんたくを します。|sentakushitsu de sentaku o shimasu.|洗濯室で洗濯をする。|せんたくしつで せんたくを する。|sentakushitsu de sentaku o suru.|Aku cuci baju di ruang cuci.|I do the laundry in the laundry room.|wash_clothes|washing_machine|洗濯室 (laundry room) + で [where] · 洗濯 (laundry) + を [object] · します (do)
+ 洗濯室で服をたたみます。|せんたくしつで ふくを たたみます。|sentakushitsu de fuku o tatamimasu.|洗濯室で服をたたむ。|せんたくしつで ふくを たたむ。|sentakushitsu de fuku o tatamu.|Aku lipat baju di ruang cuci.|I fold clothes in the laundry room.|||洗濯室 (laundry room) + で [where] · 服 (clothes) + を [object] · たたみます (fold)
+room_balcony|balcony|🧺|ベランダ|ベランダ|beranda|balkon|balcony
+ ベランダで服を干します。|ベランダで ふくを ほします。|beranda de fuku o hoshimasu.|ベランダで服を干す。|ベランダで ふくを ほす。|beranda de fuku o hosu.|Aku jemur baju di balkon.|I hang clothes on the balcony.|hang_clothes|clothesline|ベランダ (balcony) + で [where] · 服 (clothes) + を [object] · 干します (hang out to dry)
+ ベランダに出ます。|ベランダに でます。|beranda ni demasu.|ベランダに出る。|ベランダに でる。|beranda ni deru.|Aku keluar ke balkon.|I step out onto the balcony.|||ベランダ (balcony) + に [where you go out to] · 出ます (go out)
+room_altar_room|altar_room|🪷|仏間|ぶつま|butsuma|ruang altar|altar room
+ 仏間で手を合わせます。|ぶつまで てを あわせます。|butsuma de te o awasemasu.|仏間で手を合わせる。|ぶつまで てを あわせる。|butsuma de te o awaseru.|Aku berdoa di ruang altar.|I pray in the altar room.|pray|altar_table|仏間 (altar room) + で [where] · 手 (hands) + を [object] · 合わせます (put together; 手を合わせる = to pray)
+ 仏間を掃除します。|ぶつまを そうじします。|butsuma o souji shimasu.|仏間を掃除する。|ぶつまを そうじする。|butsuma o souji suru.|Aku bersihkan ruang altar.|I clean the altar room.|||仏間 (altar room) + を [object] · 掃除します (clean)
+room_third_floor|third_floor|3️⃣|三階|さんがい|sangai|lantai tiga|third floor
+ 階段で三階に上ります。|かいだんで さんがいに のぼります。|kaidan de sangai ni noborimasu.|階段で三階に上る。|かいだんで さんがいに のぼる。|kaidan de sangai ni noboru.|Aku naik tangga ke lantai tiga.|I walk up to the third floor.|climb_stairs|stairs|階段 (stairs) + で [by means of] · 三階 (third floor) + に [goal] · 上ります (go up)
+ 三階でギターを弾きます。|さんがいで ギターを ひきます。|sangai de gitaa o hikimasu.|三階でギターを弾く。|さんがいで ギターを ひく。|sangai de gitaa o hiku.|Aku main gitar di lantai tiga.|I play the guitar on the third floor.|play_guitar|guitar|三階 (third floor) + で [where] · ギター (guitar) + を [object] · 弾きます (play)

@@ -24,6 +24,7 @@ export function createScene(canvas, category, { onPick, onHover } = {}) {
   scene.updateMatrixWorld(true);
   const roomFloor = Object.fromEntries(category.rooms.map((r) => [r.id, r.floor]));
   const meshRoom = []; for (const [rid, g] of Object.entries(rooms)) g.traverse((m) => { if (m.isMesh && !m.userData.hit) { m.material = m.material.clone(); m.userData.base = m.material.color.clone(); m.userData.baseE = m.material.emissive.clone(); m.userData.baseEI = m.material.emissiveIntensity; let p = m.parent; while (p && !p.userData.objId && p !== root) p = p.parent; meshRoom.push([m, rid, p && p.userData.objId]); } });
+  for (const e of meshRoom) if (!e[2]) { const s = new THREE.Box3().setFromObject(e[0]).getSize(new THREE.Vector3()); e[0].userData.flat = s.y < 0.3 && s.x * s.z > 1; } // 地板／地面薄片：空間單字的柔和高亮用
   const anchors = {}; for (const [id, g] of Object.entries(objects)) { const bb = new THREE.Box3().setFromObject(g); anchors[id] = new THREE.Vector3((bb.min.x + bb.max.x) / 2, bb.max.y + 0.18, (bb.min.z + bb.max.z) / 2); g.userData.center = bb.getCenter(new THREE.Vector3()); g.userData.size = bb.getSize(new THREE.Vector3()).length(); g.userData.minY = bb.min.y; }
   const anim = createAnimator(scene, objects);
   const outline = new THREE.LineLoop(new THREE.BufferGeometry(), new THREE.LineBasicMaterial({ color: "#ffc35a", transparent: true, opacity: 0.9 })); outline.visible = false; scene.add(outline);
@@ -46,14 +47,15 @@ export function createScene(canvas, category, { onPick, onHover } = {}) {
     dimT = r ? 1 : 0;
   }
   const shown = (o) => { for (let p = o; p; p = p.parent) if (!p.visible) return false; return true; };
-  let selected = null, marked = new Set();
+  let selected = null, marked = new Set(), roomHi = null;
   function focusObject(id, fly2 = true) {
-    selected = id; const g = objects[id]; if (!g) return;
+    selected = id; roomHi = null; const g = objects[id]; if (!g) return;
     const c = g.userData.center;
     if (fly2) { const d = Math.max(2.4, Math.min(7, g.userData.size * 2.1)); const dir = camera.position.clone().sub(controls.target).setY(0).normalize(); if (!isFinite(dir.x)) dir.set(0.3, 0, 1).normalize();
       flyTo(c.clone().add(dir.multiplyScalar(d)).add(v3(0, d * 0.75, 0)), c.clone(), 900); }
   }
-  function clearSelection() { selected = null; }
+  function clearSelection() { selected = null; roomHi = null; }
+  function highlightRoom(rid) { roomHi = rid || null; selected = null; }
   function mark(ids) { marked = new Set(ids || []); }
   function flash(id, ok) { const g = objects[id]; if (g) g.userData.flash = { t: performance.now(), ok }; }
 
@@ -85,6 +87,7 @@ export function createScene(canvas, category, { onPick, onHover } = {}) {
       if (m.userData.animE) { e = m.userData.animE; ei = m.userData.animEI; }
       else if (fl && now - fl.t < 900) { e = fl.ok ? cOk : cBad; ei = 0.6 * (1 - (now - fl.t) / 900) + 0.2; }
       else if (oid && oid === selected) { e = cSel; ei = 0.34 + 0.34 * pulse; }
+      else if (!oid && roomHi && rid === roomHi && m.userData.flat) { e = cSel; ei = 0.16 + 0.2 * pulse; }
       else if (oid && marked.has(oid)) { e = cMark; ei = 0.15 + 0.3 * pulse; }
       if (e) { m.material.emissive.copy(e); m.material.emissiveIntensity = ei; } else { m.material.emissive.copy(m.userData.baseE).multiplyScalar(f); m.material.emissiveIntensity = m.userData.baseEI; }
     }
@@ -96,5 +99,5 @@ export function createScene(canvas, category, { onPick, onHover } = {}) {
   }
   requestAnimationFrame(frame);
   function setIsolate(b) { isolate = !!b; applyFloor(activeFloor); }
-  return { setView, setIsolate, get isolate() { return isolate; }, focusObject, clearSelection, mark, flash, setLabels, setLabelsVisible, setLabelFilter, objects, floors, anim, roomFloor, get activeRoom() { return activeRoom; }, get activeFloor() { return activeFloor; }, camera, controls, renderer };
+  return { setView, setIsolate, get isolate() { return isolate; }, focusObject, clearSelection, highlightRoom, mark, flash, setLabels, setLabelsVisible, setLabelFilter, objects, floors, anim, roomFloor, get activeRoom() { return activeRoom; }, get activeFloor() { return activeFloor; }, camera, controls, renderer };
 }

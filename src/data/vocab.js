@@ -6,6 +6,9 @@ const P = (ja, d, id, en, anim) => ({ anim, ja: { ...ja, dictText: d.text, dictR
 // alt：另說（同一句的另一種說法），顯示在句子文字展開後，附獨立語音（檔名 = audio 欄位）
 const ALT = (ph, alt, lang = "ja") => { ph[lang].alt = alt; return ph; };
 const O = (id, room, emoji, jaLevel, ja, idw, en, ph) => ({ id, room, emoji, level: { ja: jaLevel, id: "高頻", en: "日常" }, w: { ja, id: { text: idw }, en: { text: en } }, ph });
+// 空間單字：房間名稱本身（isRoomWord）；T = 指定這句要播動畫的 3D 物品（animOn）
+const R = (id, room, emoji, ja, idw, en, ph) => ({ ...O(id, room, emoji, "N5+", ja, idw, en, ph), isRoomWord: true });
+const T = (ph, on) => { ph.animOn = on; return ph; };
 export const OBJECTS = [
   // ===== 前院・花園 =====
   O("flower", "garden", "🌷", "N5", J("花", "はな", "hana"), "bunga", "flower", [
@@ -267,5 +270,46 @@ export const OBJECTS = [
   O("flashlight", "basement", "🔦", "N5+", J("懐中電灯", "かいちゅうでんとう", "kaichuu dentou"), "senter", "flashlight", [
     P(J("懐中電灯をつけます。", "かいちゅうでんとうを つけます。", "kaichuu dentou o tsukemasu."), J("懐中電灯をつける。", "かいちゅうでんとうを つける。", "kaichuu dentou o tsukeru."), "Aku nyalakan senter.", "I turn on the flashlight.", "flashlight_on"),
     P(J("懐中電灯で暗いところを照らします。", "かいちゅうでんとうで くらい ところを てらします。", "kaichuu dentou de kurai tokoro o terashimasu."), J("懐中電灯で暗いところを照らす。", "かいちゅうでんとうで くらい ところを てらす。", "kaichuu dentou de kurai tokoro o terasu."), "Aku sorot tempat gelap pakai senter.", "I light up the dark corner with the flashlight.", "flashlight_on")]),
+  // ===== 空間單字（房間名稱；isRoomWord：不進入「找物品測驗」，點選時鏡頭飛到該空間）=====
+  R("room_parking", "parking", "🅿️", J("駐車場", "ちゅうしゃじょう", "chuushajou"), "tempat parkir", "parking lot", [
+    T(P(J("駐車場に車を止めます。", "ちゅうしゃじょうに くるまを とめます。", "chuushajou ni kuruma o tomemasu."), J("駐車場に車を止める。", "ちゅうしゃじょうに くるまを とめる。", "chuushajou ni kuruma o tomeru."), "Aku parkir mobil di tempat parkir.", "I park the car in the parking lot.", "car_park"), "car"),
+    T(P(J("駐車場から車を出します。", "ちゅうしゃじょうから くるまを だします。", "chuushajou kara kuruma o dashimasu."), J("駐車場から車を出す。", "ちゅうしゃじょうから くるまを だす。", "chuushajou kara kuruma o dasu."), "Aku keluarin mobil dari tempat parkir.", "I pull the car out of the parking lot.", "car_drive"), "car"),
+    P(J("駐車場が空いています。", "ちゅうしゃじょうが あいて います。", "chuushajou ga aite imasu."), J("駐車場が空いている。", "ちゅうしゃじょうが あいて いる。", "chuushajou ga aite iru."), "Tempat parkirnya kosong.", "The parking lot has open spots.", null)]),
+  R("room_garden", "garden", "🌷", J("庭", "にわ", "niwa"), "halaman depan", "front yard", [
+    T(P(J("庭の花に水をやります。", "にわの はなに みずを やります。", "niwa no hana ni mizu o yarimasu."), J("庭の花に水をやる。", "にわの はなに みずを やる。", "niwa no hana ni mizu o yaru."), "Aku siram bunga di halaman depan.", "I water the flowers in the front yard.", "water_flowers"), "flower"),
+    P(J("庭で休みます。", "にわで やすみます。", "niwa de yasumimasu."), J("庭で休む。", "にわで やすむ。", "niwa de yasumu."), "Aku santai di halaman depan.", "I relax in the front yard.", null)]),
+  R("room_basement", "basement", "🔦", J("地下室", "ちかしつ", "chikashitsu"), "ruang bawah tanah", "basement", [
+    P(J("地下室に入ります。", "ちかしつに はいります。", "chikashitsu ni hairimasu."), J("地下室に入る。", "ちかしつに はいる。", "chikashitsu ni hairu."), "Aku masuk ke ruang bawah tanah.", "I go into the basement.", null),
+    P(J("地下室を片付けます。", "ちかしつを かたづけます。", "chikashitsu o katazukemasu."), J("地下室を片付ける。", "ちかしつを かたづける。", "chikashitsu o katazukeru."), "Aku beresin ruang bawah tanah.", "I tidy up the basement.", null)]),
+  R("room_entrance", "entrance", "🚪", J("玄関", "げんかん", "genkan"), "pintu masuk", "entrance", [
+    T(P(J("玄関で靴を脱ぎます。", "げんかんで くつを ぬぎます。", "genkan de kutsu o nugimasu."), J("玄関で靴を脱ぐ。", "げんかんで くつを ぬぐ。", "genkan de kutsu o nugu."), "Aku lepas sepatu di pintu masuk.", "I take off my shoes at the entrance.", "take_off_shoes"), "shoes"),
+    P(J("玄関の電気をつけます。", "げんかんの でんきを つけます。", "genkan no denki o tsukemasu."), J("玄関の電気をつける。", "げんかんの でんきを つける。", "genkan no denki o tsukeru."), "Aku nyalakan lampu di pintu masuk.", "I turn on the light at the entrance.", null)]),
+  R("room_living", "living", "🛋️", J("リビング", "リビング", "ribingu"), "ruang tamu", "living room", [
+    T(P(J("リビングでテレビを見ます。", "リビングで テレビを みます。", "ribingu de terebi o mimasu."), J("リビングでテレビを見る。", "リビングで テレビを みる。", "ribingu de terebi o miru."), "Aku nonton TV di ruang tamu.", "I watch TV in the living room.", "tv_on"), "tv"),
+    P(J("リビングを掃除します。", "リビングを そうじします。", "ribingu o souji shimasu."), J("リビングを掃除する。", "リビングを そうじする。", "ribingu o souji suru."), "Aku bersihkan ruang tamu.", "I clean the living room.", null)]),
+  R("room_kitchen", "kitchen", "🍳", J("台所", "だいどころ", "daidokoro"), "dapur", "kitchen", [
+    T(P(J("台所で夕ご飯を作ります。", "だいどころで ゆうごはんを つくります。", "daidokoro de yuugohan o tsukurimasu."), J("台所で夕ご飯を作る。", "だいどころで ゆうごはんを つくる。", "daidokoro de yuugohan o tsukuru."), "Aku masak makan malam di dapur.", "I make dinner in the kitchen.", "stove_on"), "stove"),
+    P(J("台所を片付けます。", "だいどころを かたづけます。", "daidokoro o katazukemasu."), J("台所を片付ける。", "だいどころを かたづける。", "daidokoro o katazukeru."), "Aku beresin dapur.", "I tidy up the kitchen.", null)]),
+  R("room_storage", "storage", "📦", J("物置", "ものおき", "monooki"), "gudang", "storage room", [
+    P(J("物置に掃除機を入れます。", "ものおきに そうじきを いれます。", "monooki ni soujiki o iremasu."), J("物置に掃除機を入れる。", "ものおきに そうじきを いれる。", "monooki ni soujiki o ireru."), "Aku masukkan penyedot debu ke gudang.", "I put the vacuum cleaner in the storage room.", null),
+    P(J("物置からはしごを出します。", "ものおきから はしごを だします。", "monooki kara hashigo o dashimasu."), J("物置からはしごを出す。", "ものおきから はしごを だす。", "monooki kara hashigo o dasu."), "Aku keluarin tangga lipat dari gudang.", "I take the ladder out of the storage room.", null)]),
+  R("room_master_bedroom", "master_bedroom", "🛏️", J("寝室", "しんしつ", "shinshitsu"), "kamar tidur utama", "master bedroom", [
+    T(P(J("寝室で寝ます。", "しんしつで ねます。", "shinshitsu de nemasu."), J("寝室で寝る。", "しんしつで ねる。", "shinshitsu de neru."), "Aku tidur di kamar tidur utama.", "I sleep in the master bedroom.", "sleep"), "bed"),
+    P(J("寝室のカーテンを閉めます。", "しんしつの カーテンを しめます。", "shinshitsu no kaaten o shimemasu."), J("寝室のカーテンを閉める。", "しんしつの カーテンを しめる。", "shinshitsu no kaaten o shimeru."), "Aku tutup gorden kamar tidur utama.", "I close the master bedroom curtains.", null)]),
+  R("room_kids_room", "kids_room", "🧸", J("子ども部屋", "こどもべや", "kodomobeya"), "kamar anak", "kids' room", [
+    T(P(J("子どもが子ども部屋で遊びます。", "こどもが こどもべやで あそびます。", "kodomo ga kodomobeya de asobimasu."), J("子どもが子ども部屋で遊ぶ。", "こどもが こどもべやで あそぶ。", "kodomo ga kodomobeya de asobu."), "Anak-anak main di kamar anak.", "The kids play in the kids' room.", "toys_hop"), "toys"),
+    T(P(J("子ども部屋を片付けます。", "こどもべやを かたづけます。", "kodomobeya o katazukemasu."), J("子ども部屋を片付ける。", "こどもべやを かたづける。", "kodomobeya o katazukeru."), "Aku beresin kamar anak.", "I tidy up the kids' room.", "toys_tidy"), "toys")]),
+  R("room_laundry", "laundry", "🫧", J("洗濯室", "せんたくしつ", "sentakushitsu"), "ruang cuci", "laundry room", [
+    T(P(J("洗濯室で洗濯をします。", "せんたくしつで せんたくを します。", "sentakushitsu de sentaku o shimasu."), J("洗濯室で洗濯をする。", "せんたくしつで せんたくを する。", "sentakushitsu de sentaku o suru."), "Aku cuci baju di ruang cuci.", "I do the laundry in the laundry room.", "wash_clothes"), "washing_machine"),
+    P(J("洗濯室で服をたたみます。", "せんたくしつで ふくを たたみます。", "sentakushitsu de fuku o tatamimasu."), J("洗濯室で服をたたむ。", "せんたくしつで ふくを たたむ。", "sentakushitsu de fuku o tatamu."), "Aku lipat baju di ruang cuci.", "I fold clothes in the laundry room.", null)]),
+  R("room_balcony", "balcony", "🧺", J("ベランダ", "ベランダ", "beranda"), "balkon", "balcony", [
+    T(P(J("ベランダで服を干します。", "ベランダで ふくを ほします。", "beranda de fuku o hoshimasu."), J("ベランダで服を干す。", "ベランダで ふくを ほす。", "beranda de fuku o hosu."), "Aku jemur baju di balkon.", "I hang clothes on the balcony.", "hang_clothes"), "clothesline"),
+    P(J("ベランダに出ます。", "ベランダに でます。", "beranda ni demasu."), J("ベランダに出る。", "ベランダに でる。", "beranda ni deru."), "Aku keluar ke balkon.", "I step out onto the balcony.", null)]),
+  R("room_altar_room", "altar_room", "🪷", J("仏間", "ぶつま", "butsuma"), "ruang altar", "altar room", [
+    T(P(J("仏間で手を合わせます。", "ぶつまで てを あわせます。", "butsuma de te o awasemasu."), J("仏間で手を合わせる。", "ぶつまで てを あわせる。", "butsuma de te o awaseru."), "Aku berdoa di ruang altar.", "I pray in the altar room.", "pray"), "altar_table"),
+    P(J("仏間を掃除します。", "ぶつまを そうじします。", "butsuma o souji shimasu."), J("仏間を掃除する。", "ぶつまを そうじする。", "butsuma o souji suru."), "Aku bersihkan ruang altar.", "I clean the altar room.", null)]),
+  R("room_third_floor", "third_floor", "3️⃣", J("三階", "さんがい", "sangai"), "lantai tiga", "third floor", [
+    T(P(J("階段で三階に上ります。", "かいだんで さんがいに のぼります。", "kaidan de sangai ni noborimasu."), J("階段で三階に上る。", "かいだんで さんがいに のぼる。", "kaidan de sangai ni noboru."), "Aku naik tangga ke lantai tiga.", "I walk up to the third floor.", "climb_stairs"), "stairs"),
+    T(P(J("三階でギターを弾きます。", "さんがいで ギターを ひきます。", "sangai de gitaa o hikimasu."), J("三階でギターを弾く。", "さんがいで ギターを ひく。", "sangai de gitaa o hiku."), "Aku main gitar di lantai tiga.", "I play the guitar on the third floor.", "play_guitar"), "guitar")]),
 ];
 export const OBJ = Object.fromEntries(OBJECTS.map((o) => [o.id, o]));
