@@ -395,7 +395,9 @@ Object.assign(B, {
     const wheels = []; for (const x of [-0.84, 0.84]) for (const z of [-1.3, 1.3]) { const w = cyl(g, 0.34, 0.34, 0.24, tire, x, 0.34, z, 20); w.rotation.z = PI / 2; cyl(w, 0.17, 0.17, 0.25, STEEL(), 0, 0, 0, 12); wheels.push(w); }
     const lights = [-0.6, 0.6].map((x) => sph(g, 0.11, mat("#fffbe6", { e: "#fff3c4", ei: 0.3 }), x, 0.68, 1.98, 1, 0.6, 0.3));
     const tails = [-0.62, 0.62].map((x) => box(g, 0.28, 0.1, 0.03, mat("#c0161b", { e: "#ff2020", ei: 0.3 }), x, 0.72, -2.01));
-    g.userData.parts = { lights, tails, wheels };
+    const door = new THREE.Group(); door.position.set(0.93, 0.65, 0.6); g.add(door);
+    box(door, 0.05, 0.5, 1.1, paint, 0, 0, -0.55); box(door, 0.04, 0.3, 0.95, GLASS(), -0.08, 0.47, -0.5); box(door, 0.07, 0.04, 0.16, mat("#e8e8e8", { m: 0.8, r: 0.3 }), 0.01, 0.12, -0.95);
+    g.userData.parts = { lights, tails, wheels, door };
   },
   scooter(g) {
     const body = mat("#2e86c1", { m: 0.4, r: 0.35 }), tire = mat("#1b1b1b", { r: 0.9 });

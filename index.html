@@ -17,7 +17,9 @@
   <label class="cat"><span>大分類</span><select id="cat"></select></label>
   <div class="langs" id="langs" role="tablist" aria-label="學習語言"></div>
   <button id="en-btn" class="tool-btn" title="顯示／隱藏英文提示">👁 <span>顯示英文提示</span></button>
-  <button id="label-btn" class="tool-btn on" title="顯示／隱藏 3D 標籤">🏷️ <span>顯示標籤</span></button>
+  <button id="label-btn" class="tool-btn on" title="顯示／隱藏 3D 標籤">🔤 <span>顯示標籤</span></button>
+  <button id="sync-btn" class="tool-btn sync-btn out" title="用 Google 登入同步">☁️<span class="sdot"></span><span class="slab">登入同步</span></button>
+  <button id="bm-top" class="tool-btn bm-top" data-bma="all" title="全部時間註記">🏷<span id="bm-count"></span></button>
 </header>
 <nav class="views" id="nav" aria-label="樓層與房間"><div class="floors" id="floors"></div><div class="rooms" id="rooms"></div></nav>
 <aside id="panel">
@@ -33,6 +35,8 @@
 </aside>
 <div id="tooltip" hidden></div>
 <div id="toast" hidden></div>
+<div id="sync-pop" role="dialog" hidden></div>
+<div id="bm-modal" hidden><div class="bm-dlg" role="dialog" aria-modal="true" aria-labelledby="bm-mtitle"><div class="bm-head"><h3 id="bm-mtitle"></h3><button class="tool-btn" data-bma="close" title="關閉">✕</button></div><div id="bm-syncbar" class="bm-syncbar"></div><div id="bm-filter" class="bm-filter"></div><div id="bm-list"></div><div class="bm-foot" id="bm-foot"></div></div></div>
 <svg width="0" height="0" style="position:absolute"><defs><symbol id="logo" viewBox="0 0 64 64"><path d="M8 30 32 10l24 20" fill="none" stroke="#ffc35a" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M14 27v27h36V27" fill="none" stroke="#7cc4ff" stroke-width="4" stroke-linejoin="round"/><rect x="27" y="38" width="10" height="16" rx="2" fill="#7cc4ff"/><circle cx="46" cy="18" r="7" fill="#ff6b8a"/><text x="46" y="21.5" font-size="9" text-anchor="middle" fill="#fff" font-family="sans-serif" font-weight="700">あ</text></symbol></defs></svg>
 <script type="module" src="/src/main.js"></script>
 </body>

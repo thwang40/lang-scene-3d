@@ -1275,6 +1275,36 @@
   "voice": "ja-JP-NanamiNeural"
  },
  {
+  "file": "ja/p_car_2.mp3",
+  "text": "車から降ります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_car_2.mp3",
+  "text": "車から降りる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_car_3.mp3",
+  "text": "車を少しバックします。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_car_3.mp3",
+  "text": "車を少しバックする。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_car_4.mp3",
+  "text": "車を端に寄せて止めます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_car_4.mp3",
+  "text": "車を端に寄せて止める。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
   "file": "ja/w_scooter.mp3",
   "text": "バイク",
   "voice": "ja-JP-NanamiNeural"
@@ -1322,6 +1352,26 @@
  {
   "file": "ja/x_garage_gate_1.mp3",
   "text": "ガレージを閉める。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_garage_gate_2.mp3",
+  "text": "ガレージが壊れて、途中で止まりました。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_garage_gate_2.mp3",
+  "text": "ガレージが壊れて、途中で止まる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_garage_gate_3.mp3",
+  "text": "リモコンでガレージを開けます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_garage_gate_3.mp3",
+  "text": "リモコンでガレージを開ける。",
   "voice": "ja-JP-NanamiNeural"
  },
  {
@@ -3395,6 +3445,21 @@
   "voice": "id-ID-GadisNeural"
  },
  {
+  "file": "id/p_car_2.mp3",
+  "text": "Saya turun dari mobil.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_car_3.mp3",
+  "text": "Saya memundurkan mobil sedikit.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_car_4.mp3",
+  "text": "Saya menepikan mobil.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
   "file": "id/w_scooter.mp3",
   "text": "sepeda motor",
   "voice": "id-ID-GadisNeural"
@@ -3422,6 +3487,16 @@
  {
   "file": "id/p_garage_gate_1.mp3",
   "text": "Saya tutup pintu garasi.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_garage_gate_2.mp3",
+  "text": "Pintu garasi rusak dan macet di tengah.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_garage_gate_3.mp3",
+  "text": "Saya membuka pintu garasi dengan remote.",
   "voice": "id-ID-GadisNeural"
  },
  {
@@ -5205,6 +5280,21 @@
   "voice": "en-US-JennyNeural"
  },
  {
+  "file": "en/p_car_2.mp3",
+  "text": "I get out of the car.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_car_3.mp3",
+  "text": "I back the car up a little.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_car_4.mp3",
+  "text": "I pull over to the side.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
   "file": "en/w_scooter.mp3",
   "text": "scooter",
   "voice": "en-US-JennyNeural"
@@ -5232,6 +5322,16 @@
  {
   "file": "en/p_garage_gate_1.mp3",
   "text": "I close the garage gate.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_garage_gate_2.mp3",
+  "text": "The garage door is broken and stuck halfway.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_garage_gate_3.mp3",
+  "text": "I open the garage door with the remote.",
   "voice": "en-US-JennyNeural"
  },
  {

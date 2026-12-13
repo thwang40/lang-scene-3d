@@ -39,6 +39,49 @@ export function createAnimator(scene, objects) {
   const sparkles = (g, n = 2, col = "#ffe27a", y = 0.6) => { if (Math.random() < n * 0.08) spawn(at(g, rnd(0.6), y + Math.random() * 0.3, rnd(0.6)), { ch: "✦", color: col, size: 0.12, vel: V(0, 0.35, 0), life: 1.0, grow: 0.05 }); };
   const objFeet = (g, P) => ({ base: P.pairs && P.pairs[0] ? V(P.pairs[0].position.x, 0, P.pairs[0].position.z) : V(0, 0, 0) });
 
+
+  // 安全帽：半透明騎士頭肩剪影＋安全帽弧線軌跡。on=true 戴上、false 脫下。
+  function helmetAnim({ g }, on) {
+    let rider, mats = [], ring, ringMat;
+    const S = () => V(g.userData.bx, g.userData.by, g.userData.bz), H = 0.86, W = () => V(g.userData.bx, g.userData.by + H - 0.14, g.userData.bz - 0.2);
+    const setRider = (o) => mats.forEach((m) => (m.opacity = o));
+    const place = (v, tilt) => { g.position.copy(v); g.rotation.x = tilt; };
+    return {
+      dur: 4.4,
+      start: () => {
+        const parent = g.parent, b = S(); rider = new THREE.Group(); rider.position.set(b.x, b.y + H, b.z - 0.2); parent.add(rider);
+        const mk = (geo, x, y, z, sx = 1, sy = 1, sz = 1) => { const m = new THREE.MeshBasicMaterial({ color: "#8fd3ff", transparent: true, opacity: 0, depthWrite: false }); mats.push(m); const o = new THREE.Mesh(geo, m); o.position.set(x, y, z); o.scale.set(sx, sy, sz); rider.add(o); return o; };
+        mk(sphereGeo, 0, 0, 0, 0.135, 0.15, 0.14);
+        mk(new THREE.CylinderGeometry(0.045, 0.055, 0.12, 12), 0, -0.17, 0);
+        mk(sphereGeo, 0, -0.31, 0, 0.3, 0.1, 0.14);
+        mk(new THREE.CylinderGeometry(0.2, 0.26, 0.3, 14), 0, -0.5, 0);
+        ringMat = new THREE.MeshBasicMaterial({ color: "#35e07a", transparent: true, opacity: 0, depthWrite: false, side: THREE.DoubleSide });
+        const rg = new THREE.RingGeometry(0.2, 0.235, 40); rg.rotateX(-Math.PI / 2); ring = new THREE.Mesh(rg, ringMat); ring.position.set(0, -0.06, 0); rider.add(ring);
+      },
+      update: (t) => {
+        const s0 = S(), w = W(), top = w.clone().add(V(0, 0.14, 0));
+        const fadeIn = ss(t / 0.1), fadeOut = t > 0.86 ? 1 - ss((t - 0.86) / 0.14) : 1; setRider(0.34 * fadeIn * fadeOut);
+        if (on) {
+          if (t < 0.12) place(s0, 0);
+          else if (t < 0.58) { const e = ss((t - 0.12) / 0.46); const p = s0.clone().lerp(top, e); p.y += 0.3 * Math.sin(Math.PI * e); p.x += 0.12 * Math.sin(Math.PI * e); place(p, -0.55 * Math.sin(Math.PI * e)); }
+          else if (t < 0.7) { const e = ss((t - 0.58) / 0.12); const p = top.clone().lerp(w, e); p.y -= 0.025 * Math.sin(Math.PI * e); place(p, 0); }
+          else if (t < 0.86) place(w, 0);
+          else { const e = ss((t - 0.86) / 0.14); place(w.clone().lerp(s0, e), 0); }
+          const r = t > 0.66 && t < 0.9 ? (t - 0.66) / 0.24 : -1; ringMat.opacity = r >= 0 ? 0.85 * (1 - r) : 0; if (r >= 0) ring.scale.setScalar(1 + 1.3 * r);
+          const lock = t > 0.66 && t < 0.86 ? 1 - Math.abs((t - 0.76) / 0.1) : 0; if (lock > 0) { g.traverse((m) => { if (m.isMesh && !m.userData.hit) { m.userData.animE = new THREE.Color("#35e07a"); m.userData.animEI = 1.4 * lock; } }); } else g.traverse((m) => { if (m.isMesh) { delete m.userData.animE; delete m.userData.animEI; } });
+          if (t > 0.68 && t < 0.8 && Math.random() < 0.3) spawn(at(g, rnd(0.3), 0.9, rnd(0.3) - 0.2), { ch: "✔", color: "#35e07a", size: 0.14, vel: V(0, 0.35, 0), life: 0.8, grow: 0.04 });
+        } else {
+          const lift = w.clone().add(V(0, 0.26, 0.04));
+          if (t < 0.14) place(w, 0);
+          else if (t < 0.36) { const e = ss((t - 0.14) / 0.22); place(w.clone().lerp(lift, e), 0.5 * Math.sin(Math.PI * Math.min(1, e * 0.9))); }
+          else if (t < 0.8) { const e = ss((t - 0.36) / 0.44); const p = lift.clone().lerp(s0, e); p.x += 0.14 * Math.sin(Math.PI * e); place(p, 0.35 * (1 - e)); }
+          else place(s0, 0);
+          if (t > 0.78 && t < 0.92 && Math.random() < 0.25) spawn(at(g, rnd(0.3), 0.3, rnd(0.3)), { ch: "✦", color: "#fff27a", size: 0.12, vel: V(0, 0.3, 0), life: 0.8, grow: 0.04 });
+        }
+      },
+      end: () => { if (rider) { rider.parent?.remove(rider); rider.traverse((o) => { if (o.isMesh && o.geometry !== sphereGeo) o.geometry.dispose?.(); if (o.material) o.material.dispose(); }); } g.traverse((m) => { if (m.isMesh) { delete m.userData.animE; delete m.userData.animEI; } }); },
+    };
+  }
   // ---- 動畫表：fn(ctx) → { touch?, dur?, start?(), update(t, dt), end?() }
   const A = {
     open_door: ({ P }) => ({ update: (t) => { P.pivot.rotation.y = 1.31 * hold(t, 0.35, 0.8); } }),
@@ -120,10 +163,19 @@ export function createAnimator(scene, objects) {
     // ---- v3 ----
     car_drive: ({ g, P }) => ({ update: (t, dt) => { const k = hold(t, 0.12, 0.88); P.lights.forEach((l) => { l.userData.animE = new THREE.Color("#fff3b0"); l.userData.animEI = 3 * k; }); const f = V(0, 0, 1).applyQuaternion(g.quaternion); const d = 0.7 * ss((t - 0.2) / 0.4) * (t < 0.8 ? 1 : 1 - ss((t - 0.8) / 0.2)); g.position.set(g.userData.bx + f.x * d, g.userData.by, g.userData.bz + f.z * d); P.wheels.forEach((w) => (w.rotation.x += dt * 8 * k)); if (Math.random() < 0.35 * k) spawn(at(g, 0.5, 0.25, -2.1), { color: "#cfd6dc", size: 0.06, vel: wdir(g, rnd(0.1), 0.25, -0.5), life: 1.0, opacity: 0.5, grow: 0.12 }); } }),
     car_park: ({ g, P }) => ({ update: (t, dt) => { const blink = Math.sin(t * 30) > 0 ? 1 : 0; P.tails.forEach((l) => { l.userData.animE = new THREE.Color("#ff3030"); l.userData.animEI = 2.5 * blink * (t < 0.9 ? 1 : 0); }); P.lights.forEach((l) => { l.userData.animE = new THREE.Color("#ffb347"); l.userData.animEI = 2 * blink * (t < 0.9 ? 1 : 0); }); const f = V(0, 0, 1).applyQuaternion(g.quaternion); const d = -0.5 * Math.sin(Math.PI * ss(t / 0.8)); g.position.set(g.userData.bx + f.x * d, g.userData.by, g.userData.bz + f.z * d); P.wheels.forEach((w) => (w.rotation.x -= dt * 5 * (t < 0.8 ? 1 : 0))); } }),
+    car_exit: ({ g, P }) => ({ dur: 3.2, update: (t) => { const k = hold(t, 0.2, 0.72); P.door.rotation.y = -1.05 * k; P.door.traverse((m) => { if (m.isMesh) { m.userData.animE = new THREE.Color("#8fd0ff"); m.userData.animEI = 0.9 * k; } }); const b = t > 0.38 && t < 0.62 ? Math.sin(Math.PI * (t - 0.38) / 0.24) : 0; g.position.y = g.userData.by + 0.06 * b; if (t > 0.35 && t < 0.78 && Math.random() < 0.3) spawn(at(g, 1.6 + Math.random() * 0.5, 0.05, 0.1 - (t - 0.35) * 1.2), { ch: "👣", color: "#fff", size: 0.2, vel: wdir(g, 0.25, 0.1, 0), life: 0.9, grow: 0.02 }); if (t > 0.35 && t < 0.7 && Math.random() < 0.25) spawn(at(g, 1.3, 0.9, 0), { ch: "✦", color: "#9ad1ff", size: 0.13, vel: V(0, 0.4, 0), life: 0.9, grow: 0.05 }); } }),
+    car_back: ({ g, P }) => ({ dur: 3.6, update: (t, dt) => { const k = hold(t, 0.12, 0.88); P.tails.forEach((l) => { l.userData.animE = new THREE.Color("#ffffff"); l.userData.animEI = 3.2 * k; }); const m = t < 0.45 ? ss(t / 0.45) : t < 0.58 ? 1 : 1 - ss((t - 0.58) / 0.35); const d = -0.85 * m; const f = V(0, 0, 1).applyQuaternion(g.quaternion); g.position.set(g.userData.bx + f.x * d, g.userData.by, g.userData.bz + f.z * d); const mv = t < 0.45 ? 1 : t > 0.58 && t < 0.93 ? -1 : 0; P.wheels.forEach((w) => (w.rotation.x -= dt * 4 * mv)); if (mv !== 0 && Math.random() < 0.3) spawn(at(g, rnd(1.2), 0.25, -2.1), { color: "#cfd6dc", size: 0.06, vel: wdir(g, rnd(0.1), 0.2, -0.3), life: 0.9, opacity: 0.45, grow: 0.12 }); if (t < 0.5 && Math.random() < 0.08) spawn(at(g, rnd(0.6), 1.7, -2.2), { ch: "◂", color: "#fff", size: 0.16, vel: wdir(g, 0, 0.1, -0.4), life: 0.8, grow: 0.02 }); } }),
+    car_pull: ({ g, P }) => { let fw, rt; return { dur: 3.8, start: () => { fw = V(0, 0, 1).applyQuaternion(g.quaternion); rt = V(1, 0, 0).applyQuaternion(g.quaternion); },
+      update: (t, dt) => { const sig = t < 0.55 ? (Math.sin(t * 38) > 0 ? 1 : 0) : 0; const amber = new THREE.Color("#ffb020"); const brake = t >= 0.55 && t < 0.93 ? 1 : 0; P.lights.forEach((l, i) => { l.userData.animE = amber; l.userData.animEI = i === 1 ? 3.2 * sig : 0.2; }); P.tails.forEach((l, i) => { if (brake) { l.userData.animE = new THREE.Color("#ff2020"); l.userData.animEI = 4; } else { l.userData.animE = amber; l.userData.animEI = i === 1 ? 3.2 * sig : 0.2; } });
+        const m = ss(t / 0.5); const yaw = 0.2 * Math.sin(Math.PI * Math.min(1, t / 0.5)); const sx = 0.8 * m, sf = 0.7 * m * (t < 0.5 ? 1 : 1); g.position.set(g.userData.bx + rt.x * sx + fw.x * sf, g.userData.by, g.userData.bz + rt.z * sx + fw.z * sf); g.rotation.y = g.userData.bry + yaw; const nose = t > 0.5 && t < 0.65 ? Math.sin(Math.PI * (t - 0.5) / 0.15) : 0; g.rotation.x = 0.025 * nose; P.wheels.forEach((w) => (w.rotation.x += dt * 5 * (t < 0.5 ? 1 : 0))); if (t > 0.5 && t < 0.62 && Math.random() < 0.5) spawn(at(g, rnd(1.4), 0.2, 1.3), { color: "#d7dce0", size: 0.05, vel: wdir(g, rnd(0.2), 0.15, 0.2), life: 0.8, opacity: 0.45, grow: 0.12 }); } }; },
     scooter_ride: (c) => A.car_drive({ ...c, P: { ...c.P, lights: c.P.lights } }),
     scooter_lock: ({ g, P }) => ({ update: (t) => { const b = (t < 0.3 && Math.sin(t * 40) > 0) || (t > 0.4 && t < 0.6) ? 1 : 0; P.light.userData.animE = new THREE.Color("#ffb347"); P.light.userData.animEI = 3 * b; g.rotation.y = g.userData.bry + Math.sin(t * 50) * 0.02 * (t < 0.3 ? 1 : 0); sparkles(g, 2, "#fff6c0", 0.9); } }),
     gate_open: ({ g, P }) => ({ update: (t) => { const k = t < 0.12 ? 0 : ss((t - 0.12) / 0.6); P.roll.scale.y = Math.max(0.06, 1 - 0.94 * k); if (t > 0.1 && t < 0.75 && Math.random() < 0.3) spawn(at(g, rnd(5), 2.3, 0.2), { ch: "✦", color: "#d6eaf8", size: 0.12, vel: V(0, 0.3, 0), life: 0.8 }); } }),
+    gate_stuck: ({ g, P }) => ({ dur: 4.2, update: (t) => { const R = P.roll; const up = ss(t / 0.35), back = t > 0.82 ? ss((t - 0.82) / 0.18) : 0; const jam = t > 0.35 && t < 0.82; const sh = jam ? Math.sin(t * 90) * 0.012 + Math.sin(t * 37) * 0.006 : 0; R.scale.y = Math.max(0.06, (1 - 0.5 * up) * (1 - back) + 0.06 * back + sh * 3); R.position.x = jam ? Math.sin(t * 120) * 0.03 : 0; const warn = jam ? (Math.sin(t * 22) > 0 ? 1 : 0.15) : 0; glow(R, "#ff8a1f", 1.8 * warn); if (jam && Math.random() < 0.25) spawn(at(g, rnd(4.6), 1.55, 0.15), { ch: "⚡", color: "#ffd24a", size: 0.16, vel: V(rnd(0.3), -0.3, 0), life: 0.6 }); if (t > 0.4 && t < 0.78 && Math.random() < 0.12) spawn(at(g, rnd(1), 3.0, 0.3), { ch: "⚠", color: "#ff5a3c", size: 0.3, vel: V(0, 0.25, 0), life: 1.0, grow: 0.04 }); } }),
+    gate_remote: ({ g, P }) => ({ dur: 3.8, update: (t) => { const R = P.roll; const pulse = t < 0.3 ? Math.sin(t / 0.3 * Math.PI) : 0; if (t < 0.3 && Math.random() < 0.5) spawn(at(g, rnd(0.4), 1.1 + t * 3, 3.6 - t * 8), { ch: "◉", color: "#7fe8ff", size: 0.14 + 0.1 * t, vel: wdir(g, 0, 0.2, -2.2), life: 0.7, grow: 0.06 }); const k = t < 0.28 ? 0 : ss((t - 0.28) / 0.5); R.scale.y = Math.max(0.06, 1 - 0.94 * k); glow(R, "#7fe8ff", 1.2 * pulse + 0.5 * (k > 0 && k < 1 ? 1 : 0)); if (t > 0.3 && t < 0.8 && Math.random() < 0.3) spawn(at(g, rnd(5), 2.3, 0.2), { ch: "✦", color: "#d6eaf8", size: 0.12, vel: V(0, 0.3, 0), life: 0.8 }); } }),
     gate_close: ({ g, P }) => ({ update: (t) => { P.roll.scale.y = 0.06 + 0.94 * hold(t, 0.45, 0.85); } }),
+    helmet_put_on: (c) => helmetAnim(c, true),
+    helmet_take_off: (c) => helmetAnim(c, false),
     helmet_on: ({ g }) => ({ update: (t) => { const k = hold(t, 0.3, 0.8); g.position.y = g.userData.by + 0.55 * k; g.rotation.y = g.userData.bry + Math.PI * 2 * ss(t / 0.8); sparkles(g, 2, "#fff27a", 0.3); } }),
     tire_pump: ({ g, P }) => ({ update: (t) => { const k = hold(t, 0.5, 0.85); P.top.scale.set(1 + 0.12 * k, 1 + 0.25 * k, 1 + 0.12 * k); if (t < 0.6 && Math.random() < 0.5) spawn(at(g, 0.35, 0.32, 0), { color: "#ffffff", size: 0.02, sx: 3, vel: V(-0.6, 0.1, rnd(0.2)), life: 0.5, opacity: 0.7 }); } }),
     tire_roll: ({ g, P }) => ({ update: (t) => { const k = hold(t, 0.35, 0.75); P.top.position.set(-0.5 * k, 0.31 - 0.07 * k, 0.4 * k); P.top.rotation.x = -Math.PI / 2 * k; P.top.rotation.y = 6 * k; } }),

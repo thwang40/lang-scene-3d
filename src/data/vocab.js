@@ -165,16 +165,21 @@ export const OBJECTS = [
     P(J("歌を歌います。", "うたを うたいます。", "uta o utaimasu."), J("歌を歌う。", "うたを うたう。", "uta o utau."), "Saya menyanyi.", "I sing a song.", "play_guitar")]),
   O("car", "parking", "🚗", "N5", J("車", "くるま", "kuruma"), "mobil", "car", [
     P(J("車に乗ります。", "くるまに のります。", "kuruma ni norimasu."), J("車に乗る。", "くるまに のる。", "kuruma ni noru."), "Saya naik mobil.", "I get in the car.", "car_drive"),
-    P(J("車を止めます。", "くるまを とめます。", "kuruma o tomemasu."), J("車を止める。", "くるまを とめる。", "kuruma o tomeru."), "Saya parkir mobil.", "I park the car.", "car_park")]),
+    P(J("車を止めます。", "くるまを とめます。", "kuruma o tomemasu."), J("車を止める。", "くるまを とめる。", "kuruma o tomeru."), "Saya parkir mobil.", "I park the car.", "car_park"),
+    P(J("車から降ります。", "くるまから おります。", "kuruma kara orimasu."), J("車から降りる。", "くるまから おりる。", "kuruma kara oriru."), "Saya turun dari mobil.", "I get out of the car.", "car_exit"),
+    P(J("車を少しバックします。", "くるまを すこし バックします。", "kuruma o sukoshi bakku shimasu."), J("車を少しバックする。", "くるまを すこし バックする。", "kuruma o sukoshi bakku suru."), "Saya memundurkan mobil sedikit.", "I back the car up a little.", "car_back"),
+    P(J("車を端に寄せて止めます。", "くるまを はしに よせて とめます。", "kuruma o hashi ni yosete tomemasu."), J("車を端に寄せて止める。", "くるまを はしに よせて とめる。", "kuruma o hashi ni yosete tomeru."), "Saya menepikan mobil.", "I pull over to the side.", "car_pull")]),
   O("scooter", "parking", "🛵", "N5+", J("バイク", "バイク", "baiku"), "sepeda motor", "scooter", [
     P(J("バイクに乗ります。", "バイクに のります。", "baiku ni norimasu."), J("バイクに乗る。", "バイクに のる。", "baiku ni noru."), "Saya naik motor.", "I ride my scooter.", "scooter_ride"),
     P(J("バイクのかぎをかけます。", "バイクの かぎを かけます。", "baiku no kagi o kakemasu."), J("バイクのかぎをかける。", "バイクの かぎを かける。", "baiku no kagi o kakeru."), "Saya kunci motor.", "I lock the scooter.", "scooter_lock")]),
   O("garage_gate", "parking", "🚧", "N5+", J("ガレージ", "ガレージ", "gareeji"), "pintu garasi", "garage gate", [
     P(J("ガレージを開けます。", "ガレージを あけます。", "gareeji o akemasu."), J("ガレージを開ける。", "ガレージを あける。", "gareeji o akeru."), "Saya buka pintu garasi.", "I open the garage gate.", "gate_open"),
-    P(J("ガレージを閉めます。", "ガレージを しめます。", "gareeji o shimemasu."), J("ガレージを閉める。", "ガレージを しめる。", "gareeji o shimeru."), "Saya tutup pintu garasi.", "I close the garage gate.", "gate_close")]),
+    P(J("ガレージを閉めます。", "ガレージを しめます。", "gareeji o shimemasu."), J("ガレージを閉める。", "ガレージを しめる。", "gareeji o shimeru."), "Saya tutup pintu garasi.", "I close the garage gate.", "gate_close"),
+    P(J("ガレージが壊れて、途中で止まりました。", "ガレージが こわれて、とちゅうで とまりました。", "gareeji ga kowarete, tochuu de tomarimashita."), J("ガレージが壊れて、途中で止まる。", "ガレージが こわれて、とちゅうで とまる。", "gareeji ga kowarete, tochuu de tomaru."), "Pintu garasi rusak dan macet di tengah.", "The garage door is broken and stuck halfway.", "gate_stuck"),
+    P(J("リモコンでガレージを開けます。", "リモコンで ガレージを あけます。", "rimokon de gareeji o akemasu."), J("リモコンでガレージを開ける。", "リモコンで ガレージを あける。", "rimokon de gareeji o akeru."), "Saya membuka pintu garasi dengan remote.", "I open the garage door with the remote.", "gate_remote")]),
   O("helmet", "parking", "⛑️", "N5+", J("ヘルメット", "ヘルメット", "herumetto"), "helm", "helmet", [
-    P(J("ヘルメットをかぶります。", "ヘルメットを かぶります。", "herumetto o kaburimasu."), J("ヘルメットをかぶる。", "ヘルメットを かぶる。", "herumetto o kaburu."), "Saya pakai helm.", "I put on my helmet.", "helmet_on"),
-    P(J("ヘルメットを脱ぎます。", "ヘルメットを ぬぎます。", "herumetto o nugimasu."), J("ヘルメットを脱ぐ。", "ヘルメットを ぬぐ。", "herumetto o nugu."), "Saya lepas helm.", "I take off my helmet.", "lift")]),
+    P(J("ヘルメットをかぶります。", "ヘルメットを かぶります。", "herumetto o kaburimasu."), J("ヘルメットをかぶる。", "ヘルメットを かぶる。", "herumetto o kaburu."), "Saya pakai helm.", "I put on my helmet.", "helmet_put_on"),
+    P(J("ヘルメットを脱ぎます。", "ヘルメットを ぬぎます。", "herumetto o nugimasu."), J("ヘルメットを脱ぐ。", "ヘルメットを ぬぐ。", "herumetto o nugu."), "Saya lepas helm.", "I take off my helmet.", "helmet_take_off")]),
   O("tire", "parking", "🛞", "N5+", J("タイヤ", "タイヤ", "taiya"), "ban", "tire", [
     P(J("タイヤに空気を入れます。", "タイヤに くうきを いれます。", "taiya ni kuuki o iremasu."), J("タイヤに空気を入れる。", "タイヤに くうきを いれる。", "taiya ni kuuki o ireru."), "Saya isi angin ban.", "I pump up the tire.", "tire_pump"),
     P(J("タイヤを替えます。", "タイヤを かえます。", "taiya o kaemasu."), J("タイヤを替える。", "タイヤを かえる。", "taiya o kaeru."), "Saya ganti ban.", "I change the tire.", "tire_roll")]),
