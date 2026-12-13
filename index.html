@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>3D 語言情境學習｜家裡・日文 N5／印尼文／英文</title>
+<meta name="description" content="在 3D 家裡點物品學單字、聽情境對話、玩找物品測驗：日文 N5、印尼文高頻單字、日常英文。" />
+<link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+<meta name="theme-color" content="#070b14" />
+</head>
+<body>
+<canvas id="scene"></canvas>
+<div id="labels"></div>
+<div id="loading">載入 3D 家裡中…</div>
+<header class="topbar">
+  <div class="brand"><svg width="30" height="30" viewBox="0 0 64 64"><use href="#logo" /></svg><div><h1>3D 語言情境學習</h1><p id="subtitle">點 3D 物品學單字・情境對話・找物品測驗</p></div></div>
+  <label class="cat"><span>大分類</span><select id="cat"></select></label>
+  <div class="langs" id="langs" role="tablist" aria-label="學習語言"></div>
+  <button id="label-btn" class="tool-btn on" title="顯示／隱藏 3D 標籤">🏷️ <span>顯示標籤</span></button>
+</header>
+<nav class="views" id="rooms" aria-label="房間"></nav>
+<aside id="panel">
+  <button id="panel-handle" aria-label="展開／收合學習面板"><span></span></button>
+  <div class="tabs" role="tablist">
+    <button class="tab active" data-tab="vocab">📦 物品單字</button>
+    <button class="tab" data-tab="dialog">💬 情境對話</button>
+    <button class="tab" data-tab="quiz">🎯 找物品測驗</button>
+  </div>
+  <div class="tab-body" id="tab-vocab"></div>
+  <div class="tab-body" id="tab-dialog" hidden></div>
+  <div class="tab-body" id="tab-quiz" hidden></div>
+</aside>
+<div id="tooltip" hidden></div>
+<div id="toast" hidden></div>
+<svg width="0" height="0" style="position:absolute"><defs><symbol id="logo" viewBox="0 0 64 64"><path d="M8 30 32 10l24 20" fill="none" stroke="#ffc35a" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M14 27v27h36V27" fill="none" stroke="#7cc4ff" stroke-width="4" stroke-linejoin="round"/><rect x="27" y="38" width="10" height="16" rx="2" fill="#7cc4ff"/><circle cx="46" cy="18" r="7" fill="#ff6b8a"/><text x="46" y="21.5" font-size="9" text-anchor="middle" fill="#fff" font-family="sans-serif" font-weight="700">あ</text></symbol></defs></svg>
+<script type="module" src="/src/main.js"></script>
+</body>
+</html>
