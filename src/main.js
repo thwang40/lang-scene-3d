@@ -94,7 +94,7 @@ function renderVocab0() {
   if (state.obj) {
     const o = OBJ[state.obj], w = W(o), r = roomOf(o.room);
     el.innerHTML = '<button class="back" data-act="back">← ' + esc(r.zh) + "的所有物品</button>" +
-      '<div class="card"><div class="word-top"><span>' + o.emoji + " " + esc(r.zh) + "</span>" + badge(lvl(o)) + '<button class="bm-btn" data-bm="' + bmKey("obj", o.id) + '"></button></div>' +
+      '<div class="card"><div class="word-top"><span>' + o.emoji + " " + esc(r.zh) + "</span>" + badge(lvl(o)) + '<button class="ph-copy" data-act="copyword" title="複製單字">📋</button><button class="bm-btn" data-bm="' + bmKey("obj", o.id) + '"></button></div>' +
       '<div class="big">' + esc(w.text) + "</div>" + (lg.showReading && w.reading && w.reading !== w.text ? '<div class="reading">' + esc(w.reading) + "</div>" : "") + (lg.showRomaji && w.romaji ? '<div class="romaji">' + esc(w.romaji) + "</div>" : "") +
       '<div class="meaning">' + gloss(o.w.en.text) + "</div>" +
       '<div class="play-row"><button class="btn" data-act="word" data-rate="1">🔊 播放發音・1.0× 正常</button><button class="btn ghost" data-act="word" data-rate="0.75">🐢 0.75× 慢速</button></div></div>' +
@@ -104,7 +104,7 @@ function renderVocab0() {
         let h = '<div class="phrase" data-i="' + i + '"><button class="icon act" data-act="ph" data-i="' + i + '" title="播放＋3D 動作">🎬</button><div class="tx" data-act="ph" data-i="' + i + '">' + (lg.code === "ja" ? '<span class="form">ます形</span>' : "") + '<div class="t1">' + esc(t.text) + "</div>" + readingHtml(t) + "</div>" + '<div class="btns"><button class="icon" data-act="ph" data-i="' + i + '" title="1.0×">🔊</button><button class="icon" data-act="phs" data-i="' + i + '" title="0.75× 慢速">🐢</button></div></div>';
         if (!hid && t.alt) h += t.alt.map((a, k) => '<div class="phrase alt"><span class="icon ghosticon"></span><div class="tx" data-act="alt" data-i="' + i + '" data-a="' + k + '"><span class="form altf">另說</span><div class="t1">' + esc(a.text) + "</div>" + readingHtml({ text: a.text, reading: a.kana, romaji: a.romaji }) + '</div><div class="btns"><button class="icon" data-act="alt" data-i="' + i + '" data-a="' + k + '" title="另說 1.0×">🔊</button><button class="icon" data-act="alts" data-i="' + i + '" data-a="' + k + '" title="另說 0.75×">🐢</button></div></div>').join("");
         if (lg.code === "ja" && t.dictText) h += '<div class="phrase dict"><span class="icon ghosticon"></span><div class="tx" data-act="dict" data-i="' + i + '"><span class="form dictf">辞書形</span><div class="t1">' + esc(t.dictText) + "</div>" + (t.dictReading !== t.dictText ? '<div class="t2">' + esc(t.dictReading) + "</div>" : "") + '<div class="t3">' + esc(t.dictRomaji) + '</div></div><div class="btns"><button class="icon" data-act="dict" data-i="' + i + '" title="辞書形 1.0×">🔊</button><button class="icon" data-act="dicts" data-i="' + i + '" title="辞書形 0.75×">🐢</button></div></div>';
-        return '<div class="ph-block' + (hid ? " hid" : "") + '" data-i="' + i + '">' + h + '<div class="ph-gl">' + gloss(p.en.text) + '<span class="ph-acts">' + gramBtn + '<button class="ph-eye" data-act="pheye" data-i="' + i + '" title="顯示／隱藏這句文字">' + (hid ? "👁" : "🙈") + '</button><button class="bm-btn" data-bm="' + bmKey("ph", o.id, i) + '"></button></span></div>' + extra + "</div>"; }).join("") + "</div>" +
+        return '<div class="ph-block' + (hid ? " hid" : "") + '" data-i="' + i + '">' + h + '<div class="ph-gl">' + gloss(p.en.text) + '<span class="ph-acts">' + gramBtn + (hid ? "" : '<button class="ph-copy" data-act="copyph" data-i="' + i + '" title="複製整段例句">📋</button>') + '<button class="ph-eye" data-act="pheye" data-i="' + i + '" title="顯示／隱藏這句文字">' + (hid ? "👁" : "🙈") + '</button><button class="bm-btn" data-bm="' + bmKey("ph", o.id, i) + '"></button></span></div>' + extra + "</div>"; }).join("") + "</div>" +
       '<h3 class="sec">三語對照小卡（點一下聽發音）</h3><div class="tri">' + LANGUAGES.map((l) => { const x = W(o, l.code); return '<div class="cell' + (l.code === state.lang ? " cur" : "") + '" data-act="tri" data-l="' + l.code + '"><small>' + l.flag + " " + esc(l.label) + " " + esc(lvl(o, l.code)) + "</small><b>" + esc(x.text) + "</b>" + (l.showReading && x.reading && x.reading !== x.text ? "<i>" + esc(x.reading) + "</i>" : l.showRomaji && x.romaji ? "<i>" + esc(x.romaji) + "</i>" : "") + "</div>"; }).join("") + "</div>";
     return;
   }
@@ -128,6 +128,7 @@ function xrefGo(id, i) {
 $("#tab-vocab").addEventListener("click", (e) => {
   if (e.target.closest("[data-bm]")) return;
   const xc = e.target.closest("[data-xref-obj]"); if (xc) return xrefGo(xc.dataset.xrefObj, +xc.dataset.xrefPh);
+  if (window.getSelection && String(window.getSelection())) return;
   const hb = e.target.closest(".ph-block.hid");
   if (hb && !e.target.closest("button.icon, .bm-btn, .ph-eye")) { e.stopPropagation(); state.phOv[state.obj + ":" + hb.dataset.i] = true; return renderVocab(); }
   const b = e.target.closest("[data-act],[data-obj]"); if (!b || b.dataset.act === "peek") return;
@@ -136,6 +137,8 @@ $("#tab-vocab").addEventListener("click", (e) => {
   if (a === "gram") { const k = o.id + "." + i; state.gOpen[k] = !state.gOpen[k]; return renderVocab(); }
   if (a === "xrmore") { const k = b.dataset.xr; state.xrOpen[k] = !state.xrOpen[k]; return renderVocab(); }
   if (a === "alt" || a === "alts") { flashIcon(b); return audio.play(altItem(o, i, +b.dataset.a), a === "alts" ? 0.75 : 1); }
+  if (a === "copyph") { const p = o.ph[i], t = p[state.lang] || {}; const lines = [t.text]; if (state.lang === "ja" && t.dictText) lines.push(t.dictText); (t.alt || []).forEach((x) => lines.push(x.text)); return copyText(lines.filter(Boolean).join("\n"), b, "📋 已複製例句"); }
+  if (a === "copyword") { const w = W(o); const lines = [w.text]; if (state.lang === "ja" && w.reading && w.reading !== w.text) lines.push(w.reading); return copyText(lines.join("\n"), b, "📋 已複製單字"); }
   if (a === "phall") { state.showPhrase = !state.showPhrase; state.phOv = {}; return renderVocab(); }
   if (a === "pheye") { state.phOv[o.id + ":" + i] = !phShown(o.id, i); return renderVocab(); }
   if (a === "back") { state.obj = null; sc.clearSelection(); if (state.room) sc.setView(state.floor, state.room); renderVocab(); }
@@ -144,6 +147,14 @@ $("#tab-vocab").addEventListener("click", (e) => {
   if (a === "dict" || a === "dicts") { flashIcon(b); audio.play(dictItem(o, i), a === "dicts" ? 0.75 : 1); act(o, i); }
   if (a === "tri") audio.play(wordItem(o, b.dataset.l), 1);
 });
+function copyFallback(text) { const ta = document.createElement("textarea"); ta.value = text; ta.setAttribute("readonly", ""); ta.style.cssText = "position:fixed;top:0;left:0;opacity:0"; document.body.appendChild(ta); ta.select(); ta.setSelectionRange(0, text.length); let ok = false; try { ok = document.execCommand("copy"); } catch {} ta.remove(); return ok; }
+async function copyText(text, btn, msg) {
+  let ok = false;
+  try { if (navigator.clipboard && window.isSecureContext) { await navigator.clipboard.writeText(text); ok = true; } } catch {}
+  if (!ok) ok = copyFallback(text);
+  if (btn) { const old = btn.textContent; btn.textContent = ok ? "✅" : "⚠️"; btn.classList.add("copied"); setTimeout(() => { btn.textContent = old; btn.classList.remove("copied"); }, 1400); }
+  bmToast(ok ? msg : "複製失敗，請長按文字手動複製");
+}
 function flashIcon(b) { b.classList.add("playing"); setTimeout(() => b.classList.remove("playing"), 1200); }
 
 // 情境對話
@@ -154,7 +165,7 @@ function renderDialog0() {
     '<div class="' + (state.listenOnly ? "listen-only" : "") + '">' +
     list.map((d) => { const r = roomOf(d.room); return '<div class="card dlg" data-d="' + d.id + '"><div class="dlg-head"><b>' + r.emoji + " " + esc(r.zh) + "｜" + esc(d.title) + '</b><button class="bm-btn" data-bm="' + bmKey("dlg", d.id) + '"></button><button class="btn sm warm" data-act="all">▶ 播放整段對話</button></div>' +
       '<div class="dlg-objs">' + d.objects.map((id) => '<button data-obj="' + id + '">' + OBJ[id].emoji + " " + esc(W(OBJ[id]).text) + "</button>").join("") + "</div>" +
-      d.lines.map((ln, i) => { const t = ln[state.lang] || { text: "—" }; return '<div class="line ' + ln.who + '" data-i="' + i + '"><div class="av">' + ln.who + '</div><div class="bub"><div class="t1">' + esc(t.text) + "</div>" + readingHtml(t) + '<div class="t4">' + gloss(ln.en.text) + '</div></div><button class="icon" data-act="line" data-i="' + i + '">🔊</button></div>'; }).join("") + "</div>"; }).join("") + "</div>" +
+      d.lines.map((ln, i) => { const t = ln[state.lang] || { text: "—" }; return '<div class="line ' + ln.who + '" data-i="' + i + '"><div class="av">' + ln.who + '</div><div class="bub"><div class="t1">' + esc(t.text) + "</div>" + readingHtml(t) + '<div class="t4">' + gloss(ln.en.text) + '</div></div><span class="line-acts"><button class="icon" data-act="line" data-i="' + i + '">🔊</button><button class="icon line-copy" data-act="copyline" data-i="' + i + '" title="複製這句對話">📋</button></span></div>'; }).join("") + "</div>"; }).join("") + "</div>" +
     '<p class="muted">A＝女聲、B＝男聲。點對話卡會在 3D 場景用藍光標出相關物品；「只聽不看」預設開啟，點對話泡泡可單獨顯示該句原文。</p>';
 }
 $("#tab-dialog").addEventListener("click", (e) => {
@@ -166,7 +177,9 @@ $("#tab-dialog").addEventListener("click", (e) => {
   if (!card) return; const d = DIALOGUES.find((x) => x.id === card.dataset.d); const r = roomOf(d.room);
   if (state.room !== d.room) { state.room = d.room; state.floor = r.floor; sc.setView(r.floor, d.room); renderNav(); renderLabels(); }
   sc.mark(d.objects);
-  const bub = e.target.closest(".bub"); if (bub && state.listenOnly) bub.classList.toggle("reveal");
+  if (e.target.closest('[data-act="copyline"]')) { const ln = d.lines[+e.target.closest('[data-act="copyline"]').dataset.i]; const t = ln[state.lang] || {}; return copyText(t.text || "", e.target.closest('[data-act="copyline"]'), "📋 已複製對話"); }
+  if (window.getSelection && String(window.getSelection())) return;
+  const bub = e.target.closest(".bub"); if (bub && state.listenOnly && !bub.classList.contains("reveal")) bub.classList.add("reveal");
   const setNow = (i) => card.querySelectorAll(".line").forEach((x) => x.classList.toggle("now", +x.dataset.i === i));
   if (b?.dataset.act === "all") audio.playSequence(d.lines.map((_, i) => lineItem(d, i)), state.rate, setNow);
   if (b?.dataset.act === "line") { const i = +b.dataset.i; setNow(i); audio.play(lineItem(d, i), state.rate).then(() => setNow(-1)); }

@@ -2711,7 +2711,7 @@
  },
  {
   "file": "id/p_flower_0.mp3",
-  "text": "Saya siram bunga.",
+  "text": "Aku siram bunga.",
   "voice": "id-ID-GadisNeural"
  },
  {
@@ -2726,7 +2726,7 @@
  },
  {
   "file": "id/p_tree_0.mp3",
-  "text": "Saya istirahat di bawah pohon.",
+  "text": "Aku istirahat di bawah pohon.",
   "voice": "id-ID-GadisNeural"
  },
  {
@@ -2741,7 +2741,7 @@
  },
  {
   "file": "id/p_mailbox_0.mp3",
-  "text": "Saya cek kotak surat.",
+  "text": "Aku cek kotak surat.",
   "voice": "id-ID-GadisNeural"
  },
  {
@@ -2756,12 +2756,12 @@
  },
  {
   "file": "id/p_bicycle_0.mp3",
-  "text": "Saya naik sepeda.",
+  "text": "Aku naik sepeda.",
   "voice": "id-ID-GadisNeural"
  },
  {
   "file": "id/p_bicycle_1.mp3",
-  "text": "Saya ke sekolah naik sepeda.",
+  "text": "Aku ke sekolah naik sepeda.",
   "voice": "id-ID-GadisNeural"
  },
  {
@@ -2771,12 +2771,12 @@
  },
  {
   "file": "id/p_watering_can_0.mp3",
-  "text": "Saya isi penyiram dengan air.",
+  "text": "Aku isi penyiram dengan air.",
   "voice": "id-ID-GadisNeural"
  },
  {
   "file": "id/p_watering_can_1.mp3",
-  "text": "Saya siram bunga pakai penyiram.",
+  "text": "Aku siram bunga pakai penyiram.",
   "voice": "id-ID-GadisNeural"
  },
  {
@@ -2786,12 +2786,12 @@
  },
  {
   "file": "id/p_bench_0.mp3",
-  "text": "Saya duduk di bangku.",
+  "text": "Aku duduk di bangku.",
   "voice": "id-ID-GadisNeural"
  },
  {
   "file": "id/p_bench_1.mp3",
-  "text": "Saya baca buku di taman.",
+  "text": "Aku baca buku di taman.",
   "voice": "id-ID-GadisNeural"
  },
  {
@@ -2801,7 +2801,7 @@
  },
  {
   "file": "id/p_door_0.mp3",
-  "text": "Saya buka pintunya.",
+  "text": "Aku buka pintunya.",
   "voice": "id-ID-GadisNeural"
  },
  {
@@ -2816,12 +2816,12 @@
  },
  {
   "file": "id/p_shoes_0.mp3",
-  "text": "Saya lepas sepatu.",
+  "text": "Aku lepas sepatu.",
   "voice": "id-ID-GadisNeural"
  },
  {
   "file": "id/p_shoes_1.mp3",
-  "text": "Saya pakai sepatu.",
+  "text": "Aku pakai sepatu.",
   "voice": "id-ID-GadisNeural"
  },
  {
@@ -2846,12 +2846,12 @@
  },
  {
   "file": "id/p_keys_0.mp3",
-  "text": "Kunci saya di mana?",
+  "text": "Kunci aku di mana?",
   "voice": "id-ID-GadisNeural"
  },
  {
   "file": "id/p_keys_1.mp3",
-  "text": "Saya kunci pintunya.",
+  "text": "Aku kunci pintunya.",
   "voice": "id-ID-GadisNeural"
  },
  {
@@ -2861,7 +2861,7 @@
  },
  {
   "file": "id/p_umbrella_0.mp3",
-  "text": "Saya bawa payung.",
+  "text": "Aku bawa payung.",
   "voice": "id-ID-GadisNeural"
  },
  {
@@ -2876,12 +2876,12 @@
  },
  {
   "file": "id/p_mirror_0.mp3",
-  "text": "Saya bercermin.",
+  "text": "Aku bercermin.",
   "voice": "id-ID-GadisNeural"
  },
  {
   "file": "id/p_mirror_1.mp3",
-  "text": "Saya lap cermin.",
+  "text": "Aku lap cermin.",
   "voice": "id-ID-GadisNeural"
  },
  {
@@ -2906,7 +2906,7 @@
  },
  {
   "file": "id/p_tv_0.mp3",
-  "text": "Saya nonton TV.",
+  "text": "Aku nonton TV.",
   "voice": "id-ID-GadisNeural"
  },
  {
@@ -2936,7 +2936,7 @@
  },
  {
   "file": "id/p_chair_0.mp3",
-  "text": "Saya duduk di kursi.",
+  "text": "Aku duduk di kursi.",
   "voice": "id-ID-GadisNeural"
  },
  {
@@ -2956,7 +2956,7 @@
  },
  {
   "file": "id/p_clock_1.mp3",
-  "text": "Saya gantung jam di dinding.",
+  "text": "Aku gantung jam di dinding.",
   "voice": "id-ID-GadisNeural"
  },
  {
@@ -2966,7 +2966,7 @@
  },
  {
   "file": "id/p_window_0.mp3",
-  "text": "Saya buka jendela.",
+  "text": "Aku buka jendela.",
   "voice": "id-ID-GadisNeural"
  },
  {
@@ -2981,7 +2981,7 @@
  },
  {
   "file": "id/p_lamp_0.mp3",
-  "text": "Saya nyalakan lampu.",
+  "text": "Aku nyalakan lampu.",
   "voice": "id-ID-GadisNeural"
  },
  {
@@ -2996,7 +2996,7 @@
  },
  {
   "file": "id/p_fridge_0.mp3",
-  "text": "Saya buka kulkas.",
+  "text": "Aku buka kulkas.",
   "voice": "id-ID-GadisNeural"
  },
  {
@@ -3011,7 +3011,7 @@
  },
  {
   "file": "id/p_stove_0.mp3",
-  "text": "Saya nyalakan kompor.",
+  "text": "Aku nyalakan kompor.",
   "voice": "id-ID-GadisNeural"
  },
  {
@@ -3026,12 +3026,12 @@
  },
  {
   "file": "id/p_sink_0.mp3",
-  "text": "Saya cuci piring di bak cuci.",
+  "text": "Aku cuci piring di bak cuci.",
   "voice": "id-ID-GadisNeural"
  },
  {
   "file": "id/p_sink_1.mp3",
-  "text": "Saya cuci tangan.",
+  "text": "Aku cuci tangan.",
   "voice": "id-ID-GadisNeural"
  },
  {
@@ -3046,7 +3046,7 @@
  },
  {
   "file": "id/p_cup_1.mp3",
-  "text": "Saya taruh gelas di meja.",
+  "text": "Aku taruh gelas di meja.",
   "voice": "id-ID-GadisNeural"
  },
  {
@@ -3071,7 +3071,7 @@
  },
  {
   "file": "id/p_pot_0.mp3",
-  "text": "Saya masak sup di panci.",
+  "text": "Aku masak sup di panci.",
   "voice": "id-ID-GadisNeural"
  },
  {
@@ -3086,7 +3086,7 @@
  },
  {
   "file": "id/p_apple_0.mp3",
-  "text": "Saya makan apel.",
+  "text": "Aku makan apel.",
   "voice": "id-ID-GadisNeural"
  },
  {
@@ -3106,7 +3106,7 @@
  },
  {
   "file": "id/p_toilet_1.mp3",
-  "text": "Saya ke toilet sebentar.",
+  "text": "Aku ke toilet sebentar.",
   "voice": "id-ID-GadisNeural"
  },
  {
@@ -3116,7 +3116,7 @@
  },
  {
   "file": "id/p_washbasin_0.mp3",
-  "text": "Saya cuci muka.",
+  "text": "Aku cuci muka.",
   "voice": "id-ID-GadisNeural"
  },
  {
@@ -3131,7 +3131,7 @@
  },
  {
   "file": "id/p_shower_0.mp3",
-  "text": "Saya mandi.",
+  "text": "Aku mandi.",
   "voice": "id-ID-GadisNeural"
  },
  {
@@ -3146,7 +3146,7 @@
  },
  {
   "file": "id/p_towel_0.mp3",
-  "text": "Saya lap tangan pakai handuk.",
+  "text": "Aku lap tangan pakai handuk.",
   "voice": "id-ID-GadisNeural"
  },
  {
@@ -3161,12 +3161,12 @@
  },
  {
   "file": "id/p_toothbrush_0.mp3",
-  "text": "Saya sikat gigi.",
+  "text": "Aku sikat gigi.",
   "voice": "id-ID-GadisNeural"
  },
  {
   "file": "id/p_toothbrush_1.mp3",
-  "text": "Sikat gigi saya yang biru.",
+  "text": "Sikat gigi aku yang biru.",
   "voice": "id-ID-GadisNeural"
  },
  {
@@ -3191,12 +3191,12 @@
  },
  {
   "file": "id/p_bed_0.mp3",
-  "text": "Saya tidur di tempat tidur.",
+  "text": "Aku tidur di tempat tidur.",
   "voice": "id-ID-GadisNeural"
  },
  {
   "file": "id/p_bed_1.mp3",
-  "text": "Saya bangun jam tujuh pagi.",
+  "text": "Aku bangun jam tujuh pagi.",
   "voice": "id-ID-GadisNeural"
  },
  {
@@ -3206,7 +3206,7 @@
  },
  {
   "file": "id/p_pillow_0.mp3",
-  "text": "Saya taruh bantal di tempat tidur.",
+  "text": "Aku taruh bantal di tempat tidur.",
   "voice": "id-ID-GadisNeural"
  },
  {
@@ -3221,7 +3221,7 @@
  },
  {
   "file": "id/p_desk_0.mp3",
-  "text": "Saya belajar di meja.",
+  "text": "Aku belajar di meja.",
   "voice": "id-ID-GadisNeural"
  },
  {
@@ -3236,12 +3236,12 @@
  },
  {
   "file": "id/p_computer_0.mp3",
-  "text": "Saya pakai komputer.",
+  "text": "Aku pakai komputer.",
   "voice": "id-ID-GadisNeural"
  },
  {
   "file": "id/p_computer_1.mp3",
-  "text": "Saya nulis email di komputer.",
+  "text": "Aku nulis email di komputer.",
   "voice": "id-ID-GadisNeural"
  },
  {
@@ -3251,7 +3251,7 @@
  },
  {
   "file": "id/p_book_0.mp3",
-  "text": "Saya baca buku.",
+  "text": "Aku baca buku.",
   "voice": "id-ID-GadisNeural"
  },
  {
@@ -3266,12 +3266,12 @@
  },
  {
   "file": "id/p_wardrobe_0.mp3",
-  "text": "Saya gantung baju di lemari.",
+  "text": "Aku gantung baju di lemari.",
   "voice": "id-ID-GadisNeural"
  },
  {
   "file": "id/p_wardrobe_1.mp3",
-  "text": "Saya pakai baju.",
+  "text": "Aku pakai baju.",
   "voice": "id-ID-GadisNeural"
  },
  {
@@ -3281,12 +3281,12 @@
  },
  {
   "file": "id/p_washing_machine_0.mp3",
-  "text": "Saya cuci baju.",
+  "text": "Aku cuci baju.",
   "voice": "id-ID-GadisNeural"
  },
  {
   "file": "id/p_washing_machine_1.mp3",
-  "text": "Saya nyalakan mesin cuci.",
+  "text": "Aku nyalakan mesin cuci.",
   "voice": "id-ID-GadisNeural"
  },
  {
@@ -3296,7 +3296,7 @@
  },
  {
   "file": "id/p_clothesline_0.mp3",
-  "text": "Saya jemur baju.",
+  "text": "Aku jemur baju.",
   "voice": "id-ID-GadisNeural"
  },
  {
@@ -3311,7 +3311,7 @@
  },
  {
   "file": "id/p_clothes_0.mp3",
-  "text": "Saya lipat baju.",
+  "text": "Aku lipat baju.",
   "voice": "id-ID-GadisNeural"
  },
  {
@@ -3326,7 +3326,7 @@
  },
  {
   "file": "id/p_potted_plant_0.mp3",
-  "text": "Saya siram tanaman pot.",
+  "text": "Aku siram tanaman pot.",
   "voice": "id-ID-GadisNeural"
  },
  {
@@ -3341,12 +3341,12 @@
  },
  {
   "file": "id/p_slippers_0.mp3",
-  "text": "Saya pakai sandal.",
+  "text": "Aku pakai sandal.",
   "voice": "id-ID-GadisNeural"
  },
  {
   "file": "id/p_slippers_1.mp3",
-  "text": "Saya lepas sandal di balkon.",
+  "text": "Aku lepas sandal di balkon.",
   "voice": "id-ID-GadisNeural"
  },
  {
@@ -3356,12 +3356,12 @@
  },
  {
   "file": "id/p_balcony_chair_0.mp3",
-  "text": "Saya santai di balkon.",
+  "text": "Aku santai di balkon.",
   "voice": "id-ID-GadisNeural"
  },
  {
   "file": "id/p_balcony_chair_1.mp3",
-  "text": "Saya minum teh di sini.",
+  "text": "Aku minum teh di sini.",
   "voice": "id-ID-GadisNeural"
  },
  {
@@ -3371,12 +3371,12 @@
  },
  {
   "file": "id/p_stairs_0.mp3",
-  "text": "Saya naik tangga.",
+  "text": "Aku naik tangga.",
   "voice": "id-ID-GadisNeural"
  },
  {
   "file": "id/p_stairs_1.mp3",
-  "text": "Saya turun tangga.",
+  "text": "Aku turun tangga.",
   "voice": "id-ID-GadisNeural"
  },
  {
@@ -3386,7 +3386,7 @@
  },
  {
   "file": "id/p_air_conditioner_0.mp3",
-  "text": "Saya nyalakan AC.",
+  "text": "Aku nyalakan AC.",
   "voice": "id-ID-GadisNeural"
  },
  {
@@ -3401,7 +3401,7 @@
  },
  {
   "file": "id/p_fan_0.mp3",
-  "text": "Saya nyalakan kipas angin.",
+  "text": "Aku nyalakan kipas angin.",
   "voice": "id-ID-GadisNeural"
  },
  {
@@ -3416,12 +3416,12 @@
  },
  {
   "file": "id/p_curtain_0.mp3",
-  "text": "Saya buka gorden.",
+  "text": "Aku buka gorden.",
   "voice": "id-ID-GadisNeural"
  },
  {
   "file": "id/p_curtain_1.mp3",
-  "text": "Saya tutup gorden.",
+  "text": "Aku tutup gorden.",
   "voice": "id-ID-GadisNeural"
  },
  {
@@ -3431,12 +3431,12 @@
  },
  {
   "file": "id/p_suitcase_0.mp3",
-  "text": "Saya masukkan baju ke koper.",
+  "text": "Aku masukkan baju ke koper.",
   "voice": "id-ID-GadisNeural"
  },
  {
   "file": "id/p_suitcase_1.mp3",
-  "text": "Besok saya pergi liburan.",
+  "text": "Besok aku pergi liburan.",
   "voice": "id-ID-GadisNeural"
  },
  {
@@ -3446,12 +3446,12 @@
  },
  {
   "file": "id/p_guitar_0.mp3",
-  "text": "Saya main gitar.",
+  "text": "Aku main gitar.",
   "voice": "id-ID-GadisNeural"
  },
  {
   "file": "id/p_guitar_1.mp3",
-  "text": "Saya nyanyi.",
+  "text": "Aku nyanyi.",
   "voice": "id-ID-GadisNeural"
  },
  {
@@ -3461,47 +3461,47 @@
  },
  {
   "file": "id/p_car_0.mp3",
-  "text": "Saya naik mobil.",
+  "text": "Aku naik mobil.",
   "voice": "id-ID-GadisNeural"
  },
  {
   "file": "id/p_car_1.mp3",
-  "text": "Saya parkir mobil.",
+  "text": "Aku parkir mobil.",
   "voice": "id-ID-GadisNeural"
  },
  {
   "file": "id/p_car_2.mp3",
-  "text": "Saya turun dari mobil.",
+  "text": "Aku turun dari mobil.",
   "voice": "id-ID-GadisNeural"
  },
  {
   "file": "id/a_car_3.mp3",
-  "text": "Saya mundurin mobil sedikit.",
+  "text": "Aku mundurin mobil sedikit.",
   "voice": "id-ID-GadisNeural"
  },
  {
   "file": "id/p_car_3.mp3",
-  "text": "Saya mundur sedikit.",
+  "text": "Aku mundur sedikit.",
   "voice": "id-ID-GadisNeural"
  },
  {
   "file": "id/a_car_4.mp3",
-  "text": "Saya minggir dulu.",
+  "text": "Aku minggir dulu.",
   "voice": "id-ID-GadisNeural"
  },
  {
   "file": "id/p_car_4.mp3",
-  "text": "Saya berhenti di pinggir.",
+  "text": "Aku berhenti di pinggir.",
   "voice": "id-ID-GadisNeural"
  },
  {
   "file": "id/a_car_5.mp3",
-  "text": "Saya majuin mobil sedikit.",
+  "text": "Aku majuin mobil sedikit.",
   "voice": "id-ID-GadisNeural"
  },
  {
   "file": "id/p_car_5.mp3",
-  "text": "Saya maju sedikit.",
+  "text": "Aku maju sedikit.",
   "voice": "id-ID-GadisNeural"
  },
  {
@@ -3511,12 +3511,12 @@
  },
  {
   "file": "id/p_scooter_0.mp3",
-  "text": "Saya naik motor.",
+  "text": "Aku naik motor.",
   "voice": "id-ID-GadisNeural"
  },
  {
   "file": "id/p_scooter_1.mp3",
-  "text": "Saya kunci motor.",
+  "text": "Aku kunci motor.",
   "voice": "id-ID-GadisNeural"
  },
  {
@@ -3526,12 +3526,12 @@
  },
  {
   "file": "id/p_garage_gate_0.mp3",
-  "text": "Saya buka pintu garasi.",
+  "text": "Aku buka pintu garasi.",
   "voice": "id-ID-GadisNeural"
  },
  {
   "file": "id/p_garage_gate_1.mp3",
-  "text": "Saya tutup pintu garasi.",
+  "text": "Aku tutup pintu garasi.",
   "voice": "id-ID-GadisNeural"
  },
  {
@@ -3541,7 +3541,7 @@
  },
  {
   "file": "id/p_garage_gate_3.mp3",
-  "text": "Saya buka pintu garasi dengan remote.",
+  "text": "Aku buka pintu garasi dengan remote.",
   "voice": "id-ID-GadisNeural"
  },
  {
@@ -3551,12 +3551,12 @@
  },
  {
   "file": "id/p_helmet_0.mp3",
-  "text": "Saya pakai helm.",
+  "text": "Aku pakai helm.",
   "voice": "id-ID-GadisNeural"
  },
  {
   "file": "id/p_helmet_1.mp3",
-  "text": "Saya lepas helm.",
+  "text": "Aku lepas helm.",
   "voice": "id-ID-GadisNeural"
  },
  {
@@ -3566,12 +3566,12 @@
  },
  {
   "file": "id/p_tire_0.mp3",
-  "text": "Saya isi angin ban.",
+  "text": "Aku isi angin ban.",
   "voice": "id-ID-GadisNeural"
  },
  {
   "file": "id/p_tire_1.mp3",
-  "text": "Saya ganti ban.",
+  "text": "Aku ganti ban.",
   "voice": "id-ID-GadisNeural"
  },
  {
@@ -3581,12 +3581,12 @@
  },
  {
   "file": "id/p_cardboard_box_0.mp3",
-  "text": "Saya buka kardus.",
+  "text": "Aku buka kardus.",
   "voice": "id-ID-GadisNeural"
  },
  {
   "file": "id/p_cardboard_box_1.mp3",
-  "text": "Saya angkat kardus.",
+  "text": "Aku angkat kardus.",
   "voice": "id-ID-GadisNeural"
  },
  {
@@ -3596,12 +3596,12 @@
  },
  {
   "file": "id/p_vacuum_0.mp3",
-  "text": "Saya sedot debu.",
+  "text": "Aku sedot debu.",
   "voice": "id-ID-GadisNeural"
  },
  {
   "file": "id/p_vacuum_1.mp3",
-  "text": "Saya bersihkan kamar.",
+  "text": "Aku bersihkan kamar.",
   "voice": "id-ID-GadisNeural"
  },
  {
@@ -3611,12 +3611,12 @@
  },
  {
   "file": "id/p_toolbox_0.mp3",
-  "text": "Saya ambil kotak perkakas.",
+  "text": "Aku ambil kotak perkakas.",
   "voice": "id-ID-GadisNeural"
  },
  {
   "file": "id/p_toolbox_1.mp3",
-  "text": "Saya perbaiki kursi.",
+  "text": "Aku perbaiki kursi.",
   "voice": "id-ID-GadisNeural"
  },
  {
@@ -3626,12 +3626,12 @@
  },
  {
   "file": "id/p_ladder_0.mp3",
-  "text": "Saya naik tangga lipat.",
+  "text": "Aku naik tangga lipat.",
   "voice": "id-ID-GadisNeural"
  },
  {
   "file": "id/p_ladder_1.mp3",
-  "text": "Saya ganti bohlam.",
+  "text": "Aku ganti bohlam.",
   "voice": "id-ID-GadisNeural"
  },
  {
@@ -3641,12 +3641,12 @@
  },
  {
   "file": "id/p_broom_0.mp3",
-  "text": "Saya menyapu.",
+  "text": "Aku menyapu.",
   "voice": "id-ID-GadisNeural"
  },
  {
   "file": "id/p_broom_1.mp3",
-  "text": "Saya kumpulkan sampah.",
+  "text": "Aku kumpulkan sampah.",
   "voice": "id-ID-GadisNeural"
  },
  {
@@ -3656,12 +3656,12 @@
  },
  {
   "file": "id/p_elevator_car_0.mp3",
-  "text": "Saya naik lift.",
+  "text": "Aku naik lift.",
   "voice": "id-ID-GadisNeural"
  },
  {
   "file": "id/p_elevator_car_1.mp3",
-  "text": "Saya ke lantai tiga.",
+  "text": "Aku ke lantai tiga.",
   "voice": "id-ID-GadisNeural"
  },
  {
@@ -3671,7 +3671,7 @@
  },
  {
   "file": "id/p_elevator_button_0.mp3",
-  "text": "Saya tekan tombol.",
+  "text": "Aku tekan tombol.",
   "voice": "id-ID-GadisNeural"
  },
  {
@@ -3686,12 +3686,12 @@
  },
  {
   "file": "id/p_bunk_bed_0.mp3",
-  "text": "Saya tidur di kasur atas.",
+  "text": "Aku tidur di kasur atas.",
   "voice": "id-ID-GadisNeural"
  },
  {
   "file": "id/p_bunk_bed_1.mp3",
-  "text": "Saya naik lewat tangga.",
+  "text": "Aku naik lewat tangga.",
   "voice": "id-ID-GadisNeural"
  },
  {
@@ -3701,12 +3701,12 @@
  },
  {
   "file": "id/p_toys_0.mp3",
-  "text": "Saya main mainan.",
+  "text": "Aku main mainan.",
   "voice": "id-ID-GadisNeural"
  },
  {
   "file": "id/p_toys_1.mp3",
-  "text": "Saya beresin mainan.",
+  "text": "Aku beresin mainan.",
   "voice": "id-ID-GadisNeural"
  },
  {
@@ -3716,12 +3716,12 @@
  },
  {
   "file": "id/p_plush_toy_0.mp3",
-  "text": "Saya peluk boneka.",
+  "text": "Aku peluk boneka.",
   "voice": "id-ID-GadisNeural"
  },
  {
   "file": "id/p_plush_toy_1.mp3",
-  "text": "Saya suka boneka beruang.",
+  "text": "Aku suka boneka beruang.",
   "voice": "id-ID-GadisNeural"
  },
  {
@@ -3731,12 +3731,12 @@
  },
  {
   "file": "id/p_backpack_0.mp3",
-  "text": "Saya bawa tas.",
+  "text": "Aku bawa tas.",
   "voice": "id-ID-GadisNeural"
  },
  {
   "file": "id/p_backpack_1.mp3",
-  "text": "Saya masukkan buku pelajaran.",
+  "text": "Aku masukkan buku pelajaran.",
   "voice": "id-ID-GadisNeural"
  },
  {
@@ -3746,7 +3746,7 @@
  },
  {
   "file": "id/p_globe_0.mp3",
-  "text": "Saya putar bola dunia.",
+  "text": "Aku putar bola dunia.",
   "voice": "id-ID-GadisNeural"
  },
  {
@@ -3761,12 +3761,12 @@
  },
  {
   "file": "id/p_dryer_0.mp3",
-  "text": "Saya pakai mesin pengering.",
+  "text": "Aku pakai mesin pengering.",
   "voice": "id-ID-GadisNeural"
  },
  {
   "file": "id/p_dryer_1.mp3",
-  "text": "Saya keringkan baju.",
+  "text": "Aku keringkan baju.",
   "voice": "id-ID-GadisNeural"
  },
  {
@@ -3776,12 +3776,12 @@
  },
  {
   "file": "id/p_detergent_0.mp3",
-  "text": "Saya masukkan deterjen.",
+  "text": "Aku masukkan deterjen.",
   "voice": "id-ID-GadisNeural"
  },
  {
   "file": "id/p_detergent_1.mp3",
-  "text": "Saya beli deterjen.",
+  "text": "Aku beli deterjen.",
   "voice": "id-ID-GadisNeural"
  },
  {
@@ -3791,12 +3791,12 @@
  },
  {
   "file": "id/p_laundry_basket_0.mp3",
-  "text": "Saya taruh baju di keranjang.",
+  "text": "Aku taruh baju di keranjang.",
   "voice": "id-ID-GadisNeural"
  },
  {
   "file": "id/p_laundry_basket_1.mp3",
-  "text": "Saya bawa keranjang.",
+  "text": "Aku bawa keranjang.",
   "voice": "id-ID-GadisNeural"
  },
  {
@@ -3806,7 +3806,7 @@
  },
  {
   "file": "id/p_iron_0.mp3",
-  "text": "Saya setrika baju.",
+  "text": "Aku setrika baju.",
   "voice": "id-ID-GadisNeural"
  },
  {
@@ -3821,12 +3821,12 @@
  },
  {
   "file": "id/p_altar_table_0.mp3",
-  "text": "Saya berdoa di depan altar.",
+  "text": "Aku berdoa di depan altar.",
   "voice": "id-ID-GadisNeural"
  },
  {
   "file": "id/p_altar_table_1.mp3",
-  "text": "Saya bersihkan altar.",
+  "text": "Aku bersihkan altar.",
   "voice": "id-ID-GadisNeural"
  },
  {
@@ -3836,7 +3836,7 @@
  },
  {
   "file": "id/p_incense_0.mp3",
-  "text": "Saya nyalakan dupa.",
+  "text": "Aku nyalakan dupa.",
   "voice": "id-ID-GadisNeural"
  },
  {
@@ -3851,12 +3851,12 @@
  },
  {
   "file": "id/p_incense_burner_0.mp3",
-  "text": "Saya pasang dupa di tempat dupa.",
+  "text": "Aku pasang dupa di tempat dupa.",
   "voice": "id-ID-GadisNeural"
  },
  {
   "file": "id/p_incense_burner_1.mp3",
-  "text": "Saya bersihkan abu dupa.",
+  "text": "Aku bersihkan abu dupa.",
   "voice": "id-ID-GadisNeural"
  },
  {
@@ -3866,12 +3866,12 @@
  },
  {
   "file": "id/p_candle_0.mp3",
-  "text": "Saya nyalakan lilin.",
+  "text": "Aku nyalakan lilin.",
   "voice": "id-ID-GadisNeural"
  },
  {
   "file": "id/p_candle_1.mp3",
-  "text": "Saya matikan lilin.",
+  "text": "Aku matikan lilin.",
   "voice": "id-ID-GadisNeural"
  },
  {
@@ -3881,12 +3881,12 @@
  },
  {
   "file": "id/p_offering_fruit_0.mp3",
-  "text": "Saya taruh buah di altar.",
+  "text": "Aku taruh buah di altar.",
   "voice": "id-ID-GadisNeural"
  },
  {
   "file": "id/p_offering_fruit_1.mp3",
-  "text": "Saya makan buah sesajen.",
+  "text": "Aku makan buah sesajen.",
   "voice": "id-ID-GadisNeural"
  },
  {
@@ -3896,7 +3896,7 @@
  },
  {
   "file": "id/p_dehumidifier_0.mp3",
-  "text": "Saya nyalakan alat pengering udara.",
+  "text": "Aku nyalakan alat pengering udara.",
   "voice": "id-ID-GadisNeural"
  },
  {
@@ -3911,12 +3911,12 @@
  },
  {
   "file": "id/p_treadmill_0.mp3",
-  "text": "Saya lari di treadmill.",
+  "text": "Aku lari di treadmill.",
   "voice": "id-ID-GadisNeural"
  },
  {
   "file": "id/p_treadmill_1.mp3",
-  "text": "Saya olahraga setiap hari.",
+  "text": "Aku olahraga setiap hari.",
   "voice": "id-ID-GadisNeural"
  },
  {
@@ -3926,12 +3926,12 @@
  },
  {
   "file": "id/p_projector_0.mp3",
-  "text": "Saya nonton film.",
+  "text": "Aku nonton film.",
   "voice": "id-ID-GadisNeural"
  },
  {
   "file": "id/p_projector_1.mp3",
-  "text": "Saya nyalakan proyektor.",
+  "text": "Aku nyalakan proyektor.",
   "voice": "id-ID-GadisNeural"
  },
  {
@@ -3941,12 +3941,12 @@
  },
  {
   "file": "id/p_freezer_0.mp3",
-  "text": "Saya buka freezer.",
+  "text": "Aku buka freezer.",
   "voice": "id-ID-GadisNeural"
  },
  {
   "file": "id/p_freezer_1.mp3",
-  "text": "Saya ambil es krim.",
+  "text": "Aku ambil es krim.",
   "voice": "id-ID-GadisNeural"
  },
  {
@@ -3956,12 +3956,12 @@
  },
  {
   "file": "id/p_water_heater_0.mp3",
-  "text": "Saya panaskan air.",
+  "text": "Aku panaskan air.",
   "voice": "id-ID-GadisNeural"
  },
  {
   "file": "id/p_water_heater_1.mp3",
-  "text": "Saya nyalakan pemanas air.",
+  "text": "Aku nyalakan pemanas air.",
   "voice": "id-ID-GadisNeural"
  },
  {
@@ -3971,12 +3971,12 @@
  },
  {
   "file": "id/p_flashlight_0.mp3",
-  "text": "Saya nyalakan senter.",
+  "text": "Aku nyalakan senter.",
   "voice": "id-ID-GadisNeural"
  },
  {
   "file": "id/p_flashlight_1.mp3",
-  "text": "Saya sorot tempat gelap.",
+  "text": "Aku sorot tempat gelap.",
   "voice": "id-ID-GadisNeural"
  },
  {
@@ -3986,7 +3986,7 @@
  },
  {
   "file": "id/d_garden_1_1.mp3",
-  "text": "Saya siram setiap pagi.",
+  "text": "Aku siram setiap pagi.",
   "voice": "id-ID-ArdiNeural"
  },
  {
@@ -4306,12 +4306,12 @@
  },
  {
   "file": "id/d_parking_1_1.mp3",
-  "text": "Oke, saya buka sekarang.",
+  "text": "Oke, aku buka sekarang.",
   "voice": "id-ID-ArdiNeural"
  },
  {
   "file": "id/d_parking_1_2.mp3",
-  "text": "Saya parkir mobil di sini, ya.",
+  "text": "Aku parkir mobil di sini, ya.",
   "voice": "id-ID-GadisNeural"
  },
  {
@@ -4356,7 +4356,7 @@
  },
  {
   "file": "id/d_storage_1_3.mp3",
-  "text": "Kalau begitu, saya bawa sapu juga.",
+  "text": "Kalau begitu, aku bawa sapu juga.",
   "voice": "id-ID-ArdiNeural"
  },
  {
@@ -4366,7 +4366,7 @@
  },
  {
   "file": "id/d_storage_2_1.mp3",
-  "text": "Saya ambil tangga lipat, ya.",
+  "text": "Aku ambil tangga lipat, ya.",
   "voice": "id-ID-ArdiNeural"
  },
  {
@@ -4376,7 +4376,7 @@
  },
  {
   "file": "id/d_storage_2_3.mp3",
-  "text": "Oke, saya perbaiki sekarang.",
+  "text": "Oke, aku perbaiki sekarang.",
   "voice": "id-ID-ArdiNeural"
  },
  {
@@ -4396,7 +4396,7 @@
  },
  {
   "file": "id/d_elevator_1_3.mp3",
-  "text": "Oke, sudah saya tekan.",
+  "text": "Oke, sudah aku tekan.",
   "voice": "id-ID-ArdiNeural"
  },
  {
@@ -4456,7 +4456,7 @@
  },
  {
   "file": "id/d_laundry_1_3.mp3",
-  "text": "Semua baju di keranjang saya cuci, ya.",
+  "text": "Semua baju di keranjang aku cuci, ya.",
   "voice": "id-ID-ArdiNeural"
  },
  {
@@ -4471,7 +4471,7 @@
  },
  {
   "file": "id/d_laundry_2_2.mp3",
-  "text": "Kemejanya juga saya setrika.",
+  "text": "Kemejanya juga aku setrika.",
   "voice": "id-ID-GadisNeural"
  },
  {
@@ -4481,7 +4481,7 @@
  },
  {
   "file": "id/d_altar_1_0.mp3",
-  "text": "Setiap pagi saya menyalakan dupa.",
+  "text": "Setiap pagi aku menyalakan dupa.",
   "voice": "id-ID-GadisNeural"
  },
  {
@@ -4501,7 +4501,7 @@
  },
  {
   "file": "id/d_altar_2_0.mp3",
-  "text": "Saya sudah beli buah.",
+  "text": "Aku sudah beli buah.",
   "voice": "id-ID-GadisNeural"
  },
  {
@@ -4541,7 +4541,7 @@
  },
  {
   "file": "id/d_basement_2_0.mp3",
-  "text": "Saya sudah lari tiga puluh menit.",
+  "text": "Aku sudah lari tiga puluh menit.",
   "voice": "id-ID-GadisNeural"
  },
  {

@@ -4,7 +4,7 @@ const L = (who, ja, id, en) => ({ who, ja, id: { text: id }, en: { text: en } })
 export const DIALOGUES = [
   { id: "garden_1", room: "garden", title: "庭院澆花", objects: ["flower", "watering_can", "tree"], lines: [
     L("A", J("きれいな花ですね。", "きれいな はなですね。", "kirei na hana desu ne."), "Bunganya cantik, ya.", "What pretty flowers!"),
-    L("B", J("毎朝水をやります。", "まいあさ みずを やります。", "maiasa mizu o yarimasu."), "Saya siram setiap pagi.", "I water them every morning."),
+    L("B", J("毎朝水をやります。", "まいあさ みずを やります。", "maiasa mizu o yarimasu."), "Aku siram setiap pagi.", "I water them every morning."),
     L("A", J("じょうろはどこですか。", "じょうろは どこですか。", "jouro wa doko desu ka."), "Penyiramnya di mana?", "Where's the watering can?"),
     L("B", J("木の下にありますよ。", "きの したに ありますよ。", "ki no shita ni arimasu yo."), "Ada di bawah pohon.", "It's under the tree.")] },
   { id: "garden_2", room: "garden", title: "騎腳踏車出門", objects: ["bicycle", "mailbox", "bench"], lines: [
@@ -84,8 +84,8 @@ export const DIALOGUES = [
     L("B", J("洗面台の上のコップの中です。", "せんめんだいの うえの コップの なかです。", "senmendai no ue no koppu no naka desu."), "Di dalam gelas di atas wastafel.", "It's in the cup on the washbasin.")] },
   { id: "parking_1", room: "parking", title: "停車入庫", objects: ["car","garage_gate","tire"], lines: [
     L("A", J("ガレージを開けてください。", "ガレージを あけて ください。", "gareeji o akete kudasai."), "Tolong buka garasi.", "Please open the garage gate."),
-    L("B", J("はい、今開けます。", "はい、いま あけます。", "hai, ima akemasu."), "Oke, saya buka sekarang.", "Sure, opening it now."),
-    L("A", J("車をここに止めますね。", "くるまを ここに とめますね。", "kuruma o koko ni tomemasu ne."), "Saya parkir mobil di sini, ya.", "I'll park the car here."),
+    L("B", J("はい、今開けます。", "はい、いま あけます。", "hai, ima akemasu."), "Oke, aku buka sekarang.", "Sure, opening it now."),
+    L("A", J("車をここに止めますね。", "くるまを ここに とめますね。", "kuruma o koko ni tomemasu ne."), "Aku parkir mobil di sini, ya.", "I'll park the car here."),
     L("B", J("タイヤに気をつけてください。", "タイヤに きを つけて ください。", "taiya ni ki o tsukete kudasai."), "Hati-hati dengan bannya.", "Watch the tires.")] },
   { id: "parking_2", room: "parking", title: "騎機車出門", objects: ["scooter","helmet"], lines: [
     L("A", J("バイクで行きますか。", "バイクで いきますか。", "baiku de ikimasu ka."), "Mau naik motor?", "Are you going by scooter?"),
@@ -96,17 +96,17 @@ export const DIALOGUES = [
     L("A", J("今日は大掃除をしましょう。", "きょうは おおそうじを しましょう。", "kyou wa oosouji o shimashou."), "Hari ini kita bersih-bersih besar, yuk.", "Let's do a big cleanup today."),
     L("B", J("掃除機はどこですか。", "そうじきは どこですか。", "soujiki wa doko desu ka."), "Penyedot debunya di mana?", "Where's the vacuum?"),
     L("A", J("物置にありますよ。", "ものおきに ありますよ。", "monooki ni arimasu yo."), "Ada di gudang.", "It's in the storage room."),
-    L("B", J("じゃあ、ほうきも持ってきます。", "じゃあ、ほうきも もって きます。", "jaa, houki mo motte kimasu."), "Kalau begitu, saya bawa sapu juga.", "Then I'll bring the broom too.")] },
+    L("B", J("じゃあ、ほうきも持ってきます。", "じゃあ、ほうきも もって きます。", "jaa, houki mo motte kimasu."), "Kalau begitu, aku bawa sapu juga.", "Then I'll bring the broom too.")] },
   { id: "storage_2", room: "storage", title: "修理電燈", objects: ["toolbox","ladder"], lines: [
     L("A", J("電気がつきません。", "でんきが つきません。", "denki ga tsukimasen."), "Lampunya tidak menyala.", "The light won't turn on."),
-    L("B", J("はしごを持ってきますね。", "はしごを もって きますね。", "hashigo o motte kimasu ne."), "Saya ambil tangga lipat, ya.", "I'll get the ladder."),
+    L("B", J("はしごを持ってきますね。", "はしごを もって きますね。", "hashigo o motte kimasu ne."), "Aku ambil tangga lipat, ya.", "I'll get the ladder."),
     L("A", J("工具箱もお願いします。", "こうぐばこも おねがいします。", "kougubako mo onegai shimasu."), "Kotak perkakasnya juga, ya.", "The toolbox too, please."),
-    L("B", J("はい、すぐ直しますよ。", "はい、すぐ なおしますよ。", "hai, sugu naoshimasu yo."), "Oke, saya perbaiki sekarang.", "Okay, I'll fix it right away.")] },
+    L("B", J("はい、すぐ直しますよ。", "はい、すぐ なおしますよ。", "hai, sugu naoshimasu yo."), "Oke, aku perbaiki sekarang.", "Okay, I'll fix it right away.")] },
   { id: "elevator_1", room: "elevator", title: "搭電梯上三樓", objects: ["elevator_button","elevator_car"], lines: [
     L("A", J("エレベーターで上がりましょう。", "エレベーターで あがりましょう。", "erebeetaa de agarimashou."), "Ayo naik lift.", "Let's take the elevator up."),
     L("B", J("何階ですか。", "なんがいですか。", "nangai desu ka."), "Lantai berapa?", "Which floor?"),
     L("A", J("三階をお願いします。", "さんがいを おねがいします。", "sangai o onegai shimasu."), "Lantai tiga, ya.", "Third floor, please."),
-    L("B", J("はい、ボタンを押しました。", "はい、ボタンを おしました。", "hai, botan o oshimashita."), "Oke, sudah saya tekan.", "Okay, I pressed the button.")] },
+    L("B", J("はい、ボタンを押しました。", "はい、ボタンを おしました。", "hai, botan o oshimashita."), "Oke, sudah aku tekan.", "Okay, I pressed the button.")] },
   { id: "kids_1", room: "kids_room", title: "整理玩具", objects: ["toys","plush_toy","bunk_bed"], lines: [
     L("A", J("おもちゃを片付けてね。", "おもちゃを かたづけてね。", "omocha o katazukete ne."), "Beresin mainannya, ya.", "Put your toys away, okay?"),
     L("B", J("はーい。くまはどこに置きますか。", "はーい。くまは どこに おきますか。", "haai. kuma wa doko ni okimasu ka."), "Iya. Bonekanya taruh di mana?", "Okay! Where should I put the bear?"),
@@ -121,19 +121,19 @@ export const DIALOGUES = [
     L("A", J("洗濯をお願いできますか。", "せんたくを おねがい できますか。", "sentaku o onegai dekimasu ka."), "Bisa tolong cuci baju?", "Could you do the laundry?"),
     L("B", J("いいですよ。洗剤はどこですか。", "いいですよ。せんざいは どこですか。", "ii desu yo. senzai wa doko desu ka."), "Boleh. Deterjennya di mana?", "Sure. Where's the detergent?"),
     L("A", J("洗濯機の上にあります。", "せんたくきの うえに あります。", "sentakuki no ue ni arimasu."), "Ada di atas mesin cuci.", "It's on top of the washing machine."),
-    L("B", J("かごの服を全部洗いますね。", "かごの ふくを ぜんぶ あらいますね。", "kago no fuku o zenbu araimasu ne."), "Semua baju di keranjang saya cuci, ya.", "I'll wash everything in the basket.")] },
+    L("B", J("かごの服を全部洗いますね。", "かごの ふくを ぜんぶ あらいますね。", "kago no fuku o zenbu araimasu ne."), "Semua baju di keranjang aku cuci, ya.", "I'll wash everything in the basket.")] },
   { id: "laundry_2", room: "laundry", title: "烘衣和燙衣", objects: ["dryer","iron"], lines: [
     L("A", J("雨ですね。服が乾きません。", "あめですね。ふくが かわきません。", "ame desu ne. fuku ga kawakimasen."), "Hujan, ya. Bajunya tidak kering.", "It's raining. The clothes won't dry."),
     L("B", J("乾燥機を使いましょう。", "かんそうきを つかいましょう。", "kansouki o tsukaimashou."), "Pakai mesin pengering saja.", "Let's use the dryer."),
-    L("A", J("シャツにアイロンもかけます。", "シャツに アイロンも かけます。", "shatsu ni airon mo kakemasu."), "Kemejanya juga saya setrika.", "I'll iron the shirts too."),
+    L("A", J("シャツにアイロンもかけます。", "シャツに アイロンも かけます。", "shatsu ni airon mo kakemasu."), "Kemejanya juga aku setrika.", "I'll iron the shirts too."),
     L("B", J("熱いから気をつけてね。", "あついから きを つけてね。", "atsui kara ki o tsukete ne."), "Panas, hati-hati, ya.", "It's hot, so be careful.")] },
   { id: "altar_1", room: "altar_room", title: "早上上香", objects: ["incense","incense_burner","altar_table"], lines: [
-    L("A", J("毎朝お線香をあげます。", "まいあさ おせんこうを あげます。", "maiasa osenkou o agemasu."), "Setiap pagi saya menyalakan dupa.", "I offer incense every morning."),
+    L("A", J("毎朝お線香をあげます。", "まいあさ おせんこうを あげます。", "maiasa osenkou o agemasu."), "Setiap pagi aku menyalakan dupa.", "I offer incense every morning."),
     L("B", J("いいにおいですね。", "いい においですね。", "ii nioi desu ne."), "Wanginya enak, ya.", "It smells nice."),
     L("A", J("一緒に手を合わせましょう。", "いっしょに てを あわせましょう。", "issho ni te o awasemashou."), "Ayo berdoa bersama.", "Let's pray together."),
     L("B", J("はい、家族の健康をお願いします。", "はい、かぞくの けんこうを おねがいします。", "hai, kazoku no kenkou o onegai shimasu."), "Iya, semoga keluarga sehat.", "Yes, I'll pray for my family's health.")] },
   { id: "altar_2", room: "altar_room", title: "拜拜供水果", objects: ["offering_fruit","candle"], lines: [
-    L("A", J("果物を買ってきました。", "くだものを かって きました。", "kudamono o katte kimashita."), "Saya sudah beli buah.", "I bought some fruit."),
+    L("A", J("果物を買ってきました。", "くだものを かって きました。", "kudamono o katte kimashita."), "Aku sudah beli buah.", "I bought some fruit."),
     L("B", J("じゃあ、お供えしましょう。", "じゃあ、おそなえ しましょう。", "jaa, osonae shimashou."), "Kalau begitu, kita persembahkan.", "Then let's offer it."),
     L("A", J("ろうそくもつけますか。", "ろうそくも つけますか。", "rousoku mo tsukemasu ka."), "Lilinnya juga dinyalakan?", "Should I light the candles too?"),
     L("B", J("はい、火に気をつけてください。", "はい、ひに きを つけて ください。", "hai, hi ni ki o tsukete kudasai."), "Iya, hati-hati dengan apinya.", "Yes, please be careful with the flame.")] },
@@ -143,7 +143,7 @@ export const DIALOGUES = [
     L("A", J("ちょっと湿気が多いですね。", "ちょっと しっけが おおいですね。", "chotto shikke ga ooi desu ne."), "Agak lembap, ya.", "It's a bit humid."),
     L("B", J("除湿機をつけましょう。", "じょしつきを つけましょう。", "joshitsuki o tsukemashou."), "Ayo nyalakan alat pengering udara.", "Let's turn on the dehumidifier.")] },
   { id: "basement_2", room: "basement", title: "運動完看電影", objects: ["treadmill", "projector", "freezer"], lines: [
-    L("A", J("三十分走りました。", "さんじゅっぷん はしりました。", "sanjuppun hashirimashita."), "Saya sudah lari tiga puluh menit.", "I ran for thirty minutes."),
+    L("A", J("三十分走りました。", "さんじゅっぷん はしりました。", "sanjuppun hashirimashita."), "Aku sudah lari tiga puluh menit.", "I ran for thirty minutes."),
     L("B", J("すごいですね。映画を見ませんか。", "すごいですね。えいがを みませんか。", "sugoi desu ne. eiga o mimasen ka."), "Hebat. Mau nonton film?", "Great job! Want to watch a movie?"),
     L("A", J("いいですね。アイスもありますか。", "いいですね。アイスも ありますか。", "ii desu ne. aisu mo arimasu ka."), "Boleh. Ada es krim juga?", "Sounds good. Is there ice cream too?"),
     L("B", J("冷凍庫にありますよ。", "れいとうこに ありますよ。", "reitouko ni arimasu yo."), "Ada di freezer.", "There's some in the freezer.")] },
