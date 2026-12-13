@@ -13,19 +13,19 @@ const JA_V = [
   ["直す", "直す"], ["集める", "集める"], ["片付ける", "片付ける"], ["買う", "買う"], ["起きる", "起きる"], ["勉強する", "勉強する"], ["運動する", "運動する"],
   ["走る", "走る"], ["磨く", "磨く"], ["拭く", "拭く|ふく"], ["浴びる", "浴びる"], ["回す", "回す"], ["立てる", "立てる"], ["照らす", "照らす"],
   ["沸かす", "沸かす"], ["合わせる", "合わせる"], ["あげる", "あげる"], ["いただく", "いただく"], ["抱く", "抱く"], ["洗濯する", "洗濯をする|洗濯する"],
-  ["書く", "書く"], ["寄せる", "寄せる"], ["壊れる", "壊れる"], ["点検する", "点検する"],
+  ["書く", "書く"], ["さす", "さす"], ["探す", "探す"], ["並べる", "並べる"], ["取る", "取る"], ["入る", "入って|入る"], ["寄せる", "寄せる"], ["壊れる", "壊れる"], ["点検する", "点検する"],
 ];
 const JA_N = ["車", "バイク", "自転車", "ドア", "窓", "水", "お湯", "服", "靴", "靴箱", "スリッパ", "傘", "鍵|かぎ", "鏡", "ソファ", "テレビ", "テーブル", "椅子|いす", "時計", "電気",
   "冷蔵庫", "冷凍庫", "牛乳", "コンロ", "火", "流し", "お皿", "手", "顔", "歯", "歯ブラシ", "タオル", "ベッド", "枕", "机", "パソコン", ["本", "(?<!日)本"], "メール", "洗濯機", "乾燥機", "洗剤",
   "かご", "箱", "工具箱", "掃除機", "ほうき", "はしご", "階段", "部屋", "庭", "ベランダ", "ガレージ", "リモコン", "ヘルメット", "タイヤ", "ボタン", "エレベーター", "おもちゃ",
   "ぬいぐるみ", "かばん", "教科書", "地球儀", "仏壇", "お線香", "香炉", "ろうそく", "果物", "映画", "プロジェクター", "給湯器", "懐中電灯", "ごみ", "スープ", "りんご", "お茶",
   "花", "木", "鉢植え", "カーテン", "スーツケース", "ギター", "歌", "エアコン", "扇風機", "除湿機", "アイス", "新聞", "ペン", "じょうろ", "ポスト", "手紙", "アイロン", "鍋", "コップ",
-  "トイレ", "ベンチ", "葉", "灰", "壁", "雨", "ランニングマシン", "クローゼット", "お供え物", "地下", "旅行", "学校"];
+  "トイレ", "ベンチ", "葉", "灰", "壁", "雨", "ランニングマシン", "クローゼット", "お供え物", "道具", "日本", "湿気", "地下", "旅行", "学校"];
 
 const ID_V = [
   ["buka", "buka|membuka|terbuka"], ["tutup", "tutup|menutup"], ["nyalakan", "nyalakan|menyalakan"], ["matikan", "matikan|mematikan"], ["naik", "naik"], ["turun", "turun"],
   ["masukkan", "masukkan|memasukkan"], ["keluarkan", "keluarkan|mengeluarkan"], ["ambil", "ambil"], ["cuci", "cuci|mencuci"], ["bersihkan", "bersihkan|membersihkan"],
-  ["taruh", "taruh|meletakkan"], ["gantung", "gantung|menggantung"], ["pakai", "(?<=aku )(?:pakai|memakai)"], ["lepas", "lepas|melepas"], ["tekan", "tekan|menekan"],
+  ["taruh", "taruh|meletakkan"], ["gantung", "gantung|menggantung"], ["pakai", "(?<=aku )(?:pakai|memakai)"], ["lepas", "lepas|melepas"], ["tekan", "tekan|menekan|ditekan"], ["gosok", "gosok|menggosok"], ["cari", "cari|mencari"], ["tata", "tata|menata"], ["kurangi", "kurangi|mengurangi"],
   ["duduk", "duduk"], ["tidur", "tidur"], ["baca", "baca|membaca"], ["nonton", "nonton|menonton"], ["lihat", "lihat|melihat"], ["cek", "cek"], ["kunci", "(?<=aku )kunci|mengunci"],
   ["siram", "siram|menyiram"], ["bawa", "bawa|membawa"], ["angkat", "angkat|mengangkat"], ["isi", "isi|mengisi"], ["ganti", "ganti|mengganti"], ["parkir", "parkir"],
   ["main", "main|bermain"], ["nyanyi", "nyanyi|menyanyi"], ["masak", "masak|memasak"], ["makan", "makan"], ["minum", "minum"], ["lap", "lap|mengelap"], ["jemur", "jemur"],
@@ -39,26 +39,26 @@ const ID_N = ["pintu garasi", "pintu", "jendela", "air", "baju", "sepatu", "rak 
   "bak cuci", "piring", "tangan", "muka", "gigi", "sikat gigi", "handuk", "tempat tidur", "kasur", "bantal", "buku", "komputer", "mesin cuci", "mesin pengering", "deterjen", "keranjang", "kardus",
   "kotak perkakas", "tangga lipat", "tangga", "kamar", "taman", "balkon", "garasi", "remote", "helm", "ban", "tombol", "lift", "mainan", "boneka", "tas", "mobil", "motor", "sepeda", "gorden",
   "koper", "gitar", "lilin", "dupa", "sampah", "bunga", "pohon", "teh", "sup", "apel", "film", "email", "penyiram", "panci", "gelas", "toilet", "wastafel", "es krim", "pemanas air", "senter",
-  "proyektor", "setrika", "tanaman pot", "bohlam", "lemari", "dinding", "buah", "abu", "altar", "koran", "pulpen", "surat", "kotak surat", "scooter", "lantai", "treadmill", "bola dunia", "tisu toilet", "tempat dupa", "alat pengering udara", "sekolah", "tempat sampah", "basement"];
+  "proyektor", "setrika", "tanaman pot", "bohlam", "lemari", "dinding", "buah", "abu", "altar", "koran", "pulpen", "surat", "kotak surat", "scooter", "lantai", "treadmill", "bola dunia", "tisu toilet", "tempat dupa", "alat pengering udara", "sekolah", "tempat sampah", "basement", "alat", "Jepang", "kelembapan"];
 
 const EN_V = [
   ["turn on", "turns? on|turned on"], ["turn off", "turns? off"], ["get in", "get in"], ["get out of", "get out of"], ["ride", "ride"], ["park", "park"], ["put on", "put on"],
-  ["take off", "take off"], ["take out", "take out|get (?:the |your |my )?\\w+ out(?! of)"], ["put away", "put away"], ["put", "put(?! on| away)|place"], ["take", "take(?! off| out)"], ["pick up", "pick up"], ["pump up", "pump up"],
-  ["open", "opens?"], ["close", "close"], ["go up", "go up"], ["go down", "go down"], ["go", "go(?:ing)?(?! up| down)"], ["check", "check"], ["watch", "watch"], ["look", "look(?! up)"],
+  ["take off", "take off"], ["take out", "take out|get (?:the |your |my )?\\w+ out(?! of)"], ["put away", "put away"], ["put", "put(?! on| away| up)|place"], ["take", "take(?! off| out)"], ["pick up", "pick up"], ["pump up", "pump up"],
+  ["open", "opens?"], ["close", "close"], ["go up", "go up"], ["go down", "go down"], ["go", "go(?:ing)?(?! up| down)"], ["check", "check"], ["watch", "watch"], ["look", "look(?! up| for)"],
   ["sit", "sit"], ["have a seat", "have a seat"], ["sleep", "sleep"], ["wash", "wash"], ["clean", "(?<=i )clean"], ["wipe", "wipe"], ["dry", "(?<=i )dry|(?<=things )dry|(?<=to )dry"],
   ["hang", "hang"], ["fold", "fold"], ["use", "use"], ["read", "read"], ["write", "write"], ["play", "play"], ["sing", "sing"], ["sweep", "sweep"], ["gather", "gather"],
   ["carry", "carry"], ["fix", "fix"], ["change", "change"], ["fill", "fill"], ["water", "(?<=i )water"], ["heat", "heat"], ["brush", "brush"], ["iron", "(?<=i )iron"],
   ["vacuum", "(?<=i )vacuum"], ["lock", "lock"], ["light up", "light up"], ["light", "(?<=i )light"], ["blow out", "blow out"], ["offer", "offer"], ["pray", "pray"], ["hug", "hug"],
   ["spin", "spin"], ["buy", "buy"], ["add", "add"], ["get up", "get up"], ["get dressed", "get dressed"], ["relax", "relax"], ["rest", "rest"], ["drink", "drink"], ["eat", "eat"],
   ["make", "make"], ["pack", "pack"], ["back up", "back (?:\\w+ )*up"], ["pull over", "pull over"], ["move", "move"], ["have", "have(?! gotten)"], ["study", "study"], ["exercise", "exercise"], ["run", "run"],
-  ["press", "press"], ["climb", "climb"], ["share", "share"], ["love", "love"],
+  ["press", "press"], ["climb down", "climb down"], ["climb", "climb"], ["look for", "look for"], ["arrange", "arrange"], ["remove", "remove"], ["put up", "put up"], ["share", "share"], ["love", "love"],
 ];
 const EN_N = ["car", "garage gate", "garage door", "door", "window", "water heater", "water", "clothes", "shoe rack", "shoe", "slipper", "umbrella", "key", "mirror", "sofa", "TV", "table", "desk", "chair", "clock",
   "light bulb", "light", "fridge", "freezer", "milk", "stove", "sink", "plate", "hand", "face", "tooth|teeth", "toothbrush", "towel", "bed", "pillow", "computer", "book", "email", "washing machine",
   "dryer", "detergent", "basket", "box", "toolbox", "vacuum", "broom", "ladder", "stairs", "room", "garden", "balcony", "remote", "helmet", "tire", "button", "elevator", "toy", "teddy bear",
   "school bag", "textbook", "globe", "altar", "incense", "burner", "candle", "fruit", "movie", "projector", "flashlight", "trash", "soup", "apple", "tea", "flower", "tree", "potted plant",
   "curtain", "suitcase", "guitar", "song", "AC", "fan", "dehumidifier", "ice cream", "newspaper", "pen", "watering can", "mailbox", "letter", "iron", "pot", "cup|glass", "bathroom", "bench",
-  "leaves", "ash", "wall", "scooter", "bike", "treadmill", "floor", "toilet paper", "wardrobe", "bunk", "lamp", "offering fruit", "trip", "shower", "bathroom"];
+  "leaves", "ash", "wall", "scooter", "bike", "treadmill", "floor", "toilet paper", "wardrobe", "bunk", "lamp", "offering fruit", "trip", "shower", "bathroom", "tool", "Japan", "humidity"];
 
 // ---- 比對
 const mk = (arr, flags) => arr.map((a) => { const [k, re] = Array.isArray(a) ? a : [a.split("|")[0], a]; return { k, re }; });

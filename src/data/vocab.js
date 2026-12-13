@@ -16,7 +16,7 @@ export const OBJECTS = [
     P(J("大きい木があります。", "おおきい きが あります。", "ookii ki ga arimasu."), J("大きい木がある。", "おおきい きが ある。", "ookii ki ga aru."), "Ada pohon besar.", "There's a big tree.", "tree_sway")]),
   O("mailbox", "garden", "📮", "N5", J("ポスト", "ポスト", "posuto"), "kotak surat", "mailbox", [
     P(J("ポストを見ます。", "ポストを みます。", "posuto o mimasu."), J("ポストを見る。", "ポストを みる。", "posuto o miru."), "Aku cek kotak surat.", "I check the mailbox.", "open_mailbox"),
-    P(J("手紙が来ました。", "てがみが きました。", "tegami ga kimashita."), J("手紙が来る。", "てがみが くる。", "tegami ga kuru."), "Ada surat datang.", "A letter came.", "open_mailbox")]),
+    P(J("ポストに手紙が入っています。", "ポストに てがみが はいって います。", "posuto ni tegami ga haitte imasu."), J("ポストに手紙が入っている。", "ポストに てがみが はいって いる。", "posuto ni tegami ga haitte iru."), "Ada surat di kotak surat.", "There's a letter in the mailbox.", "open_mailbox")]),
   O("bicycle", "garden", "🚲", "N5", J("自転車", "じてんしゃ", "jitensha"), "sepeda", "bicycle", [
     P(J("自転車に乗ります。", "じてんしゃに のります。", "jitensha ni norimasu."), J("自転車に乗る。", "じてんしゃに のる。", "jitensha ni noru."), "Aku naik sepeda.", "I ride my bike.", "ride_bike"),
     P(J("自転車で学校へ行きます。", "じてんしゃで がっこうへ いきます。", "jitensha de gakkou e ikimasu."), J("自転車で学校へ行く。", "じてんしゃで がっこうへ いく。", "jitensha de gakkou e iku."), "Aku ke sekolah naik sepeda.", "I go to school by bike.", "ride_bike")]),
@@ -25,7 +25,7 @@ export const OBJECTS = [
     P(J("じょうろで花に水をやります。", "じょうろで はなに みずを やります。", "jouro de hana ni mizu o yarimasu."), J("じょうろで花に水をやる。", "じょうろで はなに みずを やる。", "jouro de hana ni mizu o yaru."), "Aku siram bunga pakai penyiram.", "I water the flowers with the watering can.", "water_flowers")]),
   O("bench", "garden", "🪑", "N5+", J("ベンチ", "ベンチ", "benchi"), "bangku", "bench", [
     P(J("ベンチに座ります。", "ベンチに すわります。", "benchi ni suwarimasu."), J("ベンチに座る。", "ベンチに すわる。", "benchi ni suwaru."), "Aku duduk di bangku.", "I sit on the bench.", "sit"),
-    P(J("庭で本を読みます。", "にわで ほんを よみます。", "niwa de hon o yomimasu."), J("庭で本を読む。", "にわで ほんを よむ。", "niwa de hon o yomu."), "Aku baca buku di taman.", "I read a book in the garden.", "sit")]),
+    P(J("ベンチで本を読みます。", "ベンチで ほんを よみます。", "benchi de hon o yomimasu."), J("ベンチで本を読む。", "ベンチで ほんを よむ。", "benchi de hon o yomu."), "Aku baca buku di bangku.", "I read a book on the bench.", "sit")]),
   // ===== 1F 玄關 =====
   O("door", "entrance", "🚪", "N5", J("ドア", "ドア", "doa"), "pintu", "door", [
     P(J("ドアを開けます。", "ドアを あけます。", "doa o akemasu."), J("ドアを開ける。", "ドアを あける。", "doa o akeru."), "Aku buka pintunya.", "I'll open the door.", "open_door"),
@@ -38,10 +38,10 @@ export const OBJECTS = [
     P(J("靴箱にスリッパがあります。", "くつばこに スリッパが あります。", "kutsubako ni surippa ga arimasu."), J("靴箱にスリッパがある。", "くつばこに スリッパが ある。", "kutsubako ni surippa ga aru."), "Ada sandal di rak sepatu.", "There are slippers in the shoe rack.", "open_cabinet")]),
   O("keys", "entrance", "🔑", "N5", J("鍵", "かぎ", "kagi"), "kunci", "keys", [
     P(J("鍵はどこですか。", "かぎは どこですか。", "kagi wa doko desu ka."), J("鍵はどこ？", "かぎは どこ？", "kagi wa doko?"), "Kunci aku di mana?", "Where are my keys?", "keys_jingle"),
-    P(J("鍵をかけます。", "かぎを かけます。", "kagi o kakemasu."), J("鍵をかける。", "かぎを かける。", "kagi o kakeru."), "Aku kunci pintunya.", "I'll lock the door.", "use_keys")]),
+    P(J("鍵をかけます。", "かぎを かけます。", "kagi o kakemasu."), J("鍵をかける。", "かぎを かける。", "kagi o kakeru."), "Aku kunci pintunya.", "I lock the door with my keys.", "use_keys")]),
   O("umbrella", "entrance", "☂️", "N5", J("傘", "かさ", "kasa"), "payung", "umbrella", [
     P(J("傘を持って行きます。", "かさを もって いきます。", "kasa o motte ikimasu."), J("傘を持って行く。", "かさを もって いく。", "kasa o motte iku."), "Aku bawa payung.", "I'll take an umbrella.", "open_umbrella"),
-    P(J("外は雨です。", "そとは あめです。", "soto wa ame desu."), J("外は雨だ。", "そとは あめだ。", "soto wa ame da."), "Di luar hujan.", "It's raining outside.", "open_umbrella")]),
+    P(J("傘をさします。", "かさを さします。", "kasa o sashimasu."), J("傘をさす。", "かさを さす。", "kasa o sasu."), "Aku pakai payung.", "I put up my umbrella.", "open_umbrella")]),
   O("mirror", "entrance", "🪞", "N5+", J("鏡", "かがみ", "kagami"), "cermin", "mirror", [
     P(J("鏡を見ます。", "かがみを みます。", "kagami o mimasu."), J("鏡を見る。", "かがみを みる。", "kagami o miru."), "Aku bercermin.", "I look in the mirror.", "mirror_shimmer"),
     P(J("鏡を拭きます。", "かがみを ふきます。", "kagami o fukimasu."), J("鏡を拭く。", "かがみを ふく。", "kagami o fuku."), "Aku lap cermin.", "I wipe the mirror.", "mirror_shimmer")]),
@@ -59,7 +59,7 @@ export const OBJECTS = [
     P(J("椅子に座ります。", "いすに すわります。", "isu ni suwarimasu."), J("椅子に座る。", "いすに すわる。", "isu ni suwaru."), "Aku duduk di kursi.", "I sit on the chair.", "sit"),
     P(J("この椅子、いいですか。", "この いす、いいですか。", "kono isu, ii desu ka."), J("この椅子、いい？", "この いす、いい？", "kono isu, ii?"), "Kursi ini kosong?", "Is this chair free?", "wiggle")]),
   O("clock", "living", "🕰️", "N5", J("時計", "とけい", "tokei"), "jam dinding", "clock", [
-    P(J("今何時ですか。", "いま なんじですか。", "ima nanji desu ka."), J("今何時？", "いま なんじ？", "ima nanji?"), "Sekarang jam berapa?", "What time is it now?", "clock_tick"),
+    P(J("時計を見ます。", "とけいを みます。", "tokei o mimasu."), J("時計を見る。", "とけいを みる。", "tokei o miru."), "Aku lihat jam.", "I look at the clock.", "clock_tick"),
     P(J("時計を壁に掛けます。", "とけいを かべに かけます。", "tokei o kabe ni kakemasu."), J("時計を壁に掛ける。", "とけいを かべに かける。", "tokei o kabe ni kakeru."), "Aku gantung jam di dinding.", "I hang the clock on the wall.", "clock_tick")]),
   O("window", "living", "🪟", "N5", J("窓", "まど", "mado"), "jendela", "window", [
     P(J("窓を開けます。", "まどを あけます。", "mado o akemasu."), J("窓を開ける。", "まどを あける。", "mado o akeru."), "Aku buka jendela.", "I'll open the window.", "open_window"),
@@ -73,12 +73,12 @@ export const OBJECTS = [
     P(J("冷蔵庫に牛乳があります。", "れいぞうこに ぎゅうにゅうが あります。", "reizouko ni gyuunyuu ga arimasu."), J("冷蔵庫に牛乳がある。", "れいぞうこに ぎゅうにゅうが ある。", "reizouko ni gyuunyuu ga aru."), "Ada susu di kulkas.", "There's milk in the fridge.", "open_fridge")]),
   O("stove", "kitchen", "🔥", "N5+", J("コンロ", "コンロ", "konro"), "kompor", "stove", [
     P(J("コンロの火をつけます。", "コンロの ひを つけます。", "konro no hi o tsukemasu."), J("コンロの火をつける。", "コンロの ひを つける。", "konro no hi o tsukeru."), "Aku nyalakan kompor.", "I turn on the stove.", "stove_on"),
-    P(J("熱いですから、気をつけて。", "あついですから、きを つけて。", "atsui desu kara, ki o tsukete."), J("熱いから、気をつける。", "あついから、きを つける。", "atsui kara, ki o tsukeru."), "Hati-hati, panas.", "Careful, it's hot.", "stove_on")]),
+    P(J("コンロが熱いから、気をつけます。", "コンロが あついから、きを つけます。", "konro ga atsui kara, ki o tsukemasu."), J("コンロが熱いから、気をつける。", "コンロが あついから、きを つける。", "konro ga atsui kara, ki o tsukeru."), "Kompornya panas, hati-hati.", "The stove is hot, so be careful.", "stove_on")]),
   O("sink", "kitchen", "🚰", "N5+", J("流し", "ながし", "nagashi"), "bak cuci piring", "sink", [
     P(J("流しでお皿を洗います。", "ながしで おさらを あらいます。", "nagashi de osara o araimasu."), J("流しでお皿を洗う。", "ながしで おさらを あらう。", "nagashi de osara o arau."), "Aku cuci piring di bak cuci.", "I wash the dishes in the sink.", "water_tap"),
-    P(J("手を洗います。", "てを あらいます。", "te o araimasu."), J("手を洗う。", "てを あらう。", "te o arau."), "Aku cuci tangan.", "I wash my hands.", "water_tap")]),
+    P(J("流しで手を洗います。", "ながしで てを あらいます。", "nagashi de te o araimasu."), J("流しで手を洗う。", "ながしで てを あらう。", "nagashi de te o arau."), "Aku cuci tangan di bak cuci.", "I wash my hands in the sink.", "water_tap")]),
   O("cup", "kitchen", "🥛", "N5", J("コップ", "コップ", "koppu"), "gelas", "cup", [
-    P(J("水を一杯ください。", "みずを いっぱい ください。", "mizu o ippai kudasai."), J("水を一杯もらう。", "みずを いっぱい もらう。", "mizu o ippai morau."), "Minta segelas air.", "A glass of water, please.", "drink"),
+    P(J("コップで水を飲みます。", "コップで みずを のみます。", "koppu de mizu o nomimasu."), J("コップで水を飲む。", "コップで みずを のむ。", "koppu de mizu o nomu."), "Aku minum air pakai gelas.", "I drink water from a cup.", "drink"),
     P(J("コップをテーブルに置きます。", "コップを テーブルに おきます。", "koppu o teeburu ni okimasu."), J("コップをテーブルに置く。", "コップを テーブルに おく。", "koppu o teeburu ni oku."), "Aku taruh gelas di meja.", "I put the cup on the table.", "lift")]),
   O("plate", "kitchen", "🍽️", "N5", J("皿", "さら", "sara"), "piring", "plate", [
     P(J("お皿を出してください。", "おさらを だして ください。", "osara o dashite kudasai."), J("お皿を出す。", "おさらを だす。", "osara o dasu."), "Tolong ambil piringnya.", "Please get the plates out.", "lift"),
@@ -94,16 +94,16 @@ export const OBJECTS = [
     P(J("トイレはどこですか。", "トイレは どこですか。", "toire wa doko desu ka."), J("トイレはどこ？", "トイレは どこ？", "toire wa doko?"), "Toiletnya di mana?", "Where's the bathroom?", "toilet_lid"),
     P(J("ちょっとトイレに行きます。", "ちょっと トイレに いきます。", "chotto toire ni ikimasu."), J("ちょっとトイレに行く。", "ちょっと トイレに いく。", "chotto toire ni iku."), "Aku ke toilet sebentar.", "I'm just going to the bathroom.", "flush")]),
   O("washbasin", "bathroom", "🧼", "N5+", J("洗面台", "せんめんだい", "senmendai"), "wastafel", "washbasin", [
-    P(J("顔を洗います。", "かおを あらいます。", "kao o araimasu."), J("顔を洗う。", "かおを あらう。", "kao o arau."), "Aku cuci muka.", "I wash my face.", "water_tap"),
+    P(J("洗面台で顔を洗います。", "せんめんだいで かおを あらいます。", "senmendai de kao o araimasu."), J("洗面台で顔を洗う。", "せんめんだいで かおを あらう。", "senmendai de kao o arau."), "Aku cuci muka di wastafel.", "I wash my face at the washbasin.", "water_tap"),
     P(J("タオルは洗面台の上です。", "タオルは せんめんだいの うえです。", "taoru wa senmendai no ue desu."), J("タオルは洗面台の上だ。", "タオルは せんめんだいの うえだ。", "taoru wa senmendai no ue da."), "Handuknya di atas wastafel.", "The towel is by the washbasin.", "sparkle")]),
   O("shower", "bathroom", "🚿", "N5", J("シャワー", "シャワー", "shawaa"), "pancuran", "shower", [
     P(J("シャワーを浴びます。", "シャワーを あびます。", "shawaa o abimasu."), J("シャワーを浴びる。", "シャワーを あびる。", "shawaa o abiru."), "Aku mandi.", "I take a shower.", "shower_on"),
-    P(J("お湯が熱いです。", "おゆが あついです。", "oyu ga atsui desu."), J("お湯が熱い。", "おゆが あつい。", "oyu ga atsui."), "Airnya panas.", "The water is hot.", "shower_on")]),
+    P(J("シャワーのお湯が熱いです。", "シャワーの おゆが あついです。", "shawaa no oyu ga atsui desu."), J("シャワーのお湯が熱い。", "シャワーの おゆが あつい。", "shawaa no oyu ga atsui."), "Air showernya panas.", "The shower water is hot.", "shower_on")]),
   O("towel", "bathroom", "🧺", "N5", J("タオル", "タオル", "taoru"), "handuk", "towel", [
     P(J("タオルで手をふきます。", "タオルで てを ふきます。", "taoru de te o fukimasu."), J("タオルで手をふく。", "タオルで てを ふく。", "taoru de te o fuku."), "Aku lap tangan pakai handuk.", "I dry my hands with a towel.", "towel_wave"),
     P(J("タオルをください。", "タオルを ください。", "taoru o kudasai."), J("タオルをもらう。", "タオルを もらう。", "taoru o morau."), "Minta handuk.", "Can I have a towel?", "lift")]),
   O("toothbrush", "bathroom", "🪥", "N5+", J("歯ブラシ", "はブラシ", "haburashi"), "sikat gigi", "toothbrush", [
-    P(J("歯を磨きます。", "はを みがきます。", "ha o migakimasu."), J("歯を磨く。", "はを みがく。", "ha o migaku."), "Aku sikat gigi.", "I brush my teeth.", "brush_teeth"),
+    P(J("歯ブラシで歯を磨きます。", "はブラシで はを みがきます。", "haburashi de ha o migakimasu."), J("歯ブラシで歯を磨く。", "はブラシで はを みがく。", "haburashi de ha o migaku."), "Aku gosok gigi pakai sikat gigi.", "I brush my teeth with a toothbrush.", "brush_teeth"),
     P(J("私の歯ブラシは青いです。", "わたしの はブラシは あおいです。", "watashi no haburashi wa aoi desu."), J("私の歯ブラシは青い。", "わたしの はブラシは あおい。", "watashi no haburashi wa aoi."), "Sikat gigi aku yang biru.", "My toothbrush is the blue one.", "lift")]),
   O("toilet_paper", "bathroom", "🧻", "N5+", J("トイレットペーパー", "トイレットペーパー", "toirettopeepaa"), "tisu toilet", "toilet paper", [
     P(J("トイレットペーパーがありません。", "トイレットペーパーが ありません。", "toirettopeepaa ga arimasen."), J("トイレットペーパーがない。", "トイレットペーパーが ない。", "toirettopeepaa ga nai."), "Tisu toiletnya habis.", "We're out of toilet paper.", "tp_roll"),
@@ -111,7 +111,7 @@ export const OBJECTS = [
   // ===== 2F 房間 =====
   O("bed", "master_bedroom", "🛏️", "N5", J("ベッド", "ベッド", "beddo"), "tempat tidur", "bed", [
     P(J("ベッドで寝ます。", "ベッドで ねます。", "beddo de nemasu."), J("ベッドで寝る。", "ベッドで ねる。", "beddo de neru."), "Aku tidur di tempat tidur.", "I sleep in the bed.", "sleep"),
-    P(J("朝七時に起きます。", "あさ しちじに おきます。", "asa shichiji ni okimasu."), J("朝七時に起きる。", "あさ しちじに おきる。", "asa shichiji ni okiru."), "Aku bangun jam tujuh pagi.", "I get up at seven in the morning.", "wake")]),
+    P(J("朝七時にベッドから起きます。", "あさ しちじに ベッドから おきます。", "asa shichiji ni beddo kara okimasu."), J("朝七時にベッドから起きる。", "あさ しちじに ベッドから おきる。", "asa shichiji ni beddo kara okiru."), "Aku bangun dari tempat tidur jam tujuh pagi.", "I get out of bed at seven in the morning.", "wake")]),
   O("pillow", "master_bedroom", "🛌", "N5+", J("枕", "まくら", "makura"), "bantal", "pillow", [
     P(J("枕をベッドに置きます。", "まくらを ベッドに おきます。", "makura o beddo ni okimasu."), J("枕をベッドに置く。", "まくらを ベッドに おく。", "makura o beddo ni oku."), "Aku taruh bantal di tempat tidur.", "I put the pillow on the bed.", "lift"),
     P(J("枕をもう一つください。", "まくらを もう ひとつ ください。", "makura o mou hitotsu kudasai."), J("枕をもう一つもらう。", "まくらを もう ひとつ もらう。", "makura o mou hitotsu morau."), "Minta satu bantal lagi.", "Can I have one more pillow?", "bounce")]),
@@ -126,45 +126,45 @@ export const OBJECTS = [
     P(J("この本はおもしろいです。", "この ほんは おもしろいです。", "kono hon wa omoshiroi desu."), J("この本はおもしろい。", "この ほんは おもしろい。", "kono hon wa omoshiroi."), "Buku ini menarik.", "This book is interesting.", "read")]),
   O("wardrobe", "master_bedroom", "👕", "N5+", J("クローゼット", "クローゼット", "kuroozetto"), "lemari pakaian", "wardrobe", [
     P(J("服をクローゼットに掛けます。", "ふくを クローゼットに かけます。", "fuku o kuroozetto ni kakemasu."), J("服をクローゼットに掛ける。", "ふくを クローゼットに かける。", "fuku o kuroozetto ni kakeru."), "Aku gantung baju di lemari.", "I hang my clothes in the wardrobe.", "open_cabinet"),
-    P(J("服を着ます。", "ふくを きます。", "fuku o kimasu."), J("服を着る。", "ふくを きる。", "fuku o kiru."), "Aku pakai baju.", "I get dressed.", "open_cabinet")]),
+    P(J("クローゼットから服を出します。", "クローゼットから ふくを だします。", "kuroozetto kara fuku o dashimasu."), J("クローゼットから服を出す。", "クローゼットから ふくを だす。", "kuroozetto kara fuku o dasu."), "Aku ambil baju dari lemari.", "I take clothes out of the wardrobe.", "open_cabinet")]),
   // ===== 2F 陽台 =====
   O("washing_machine", "laundry", "🫧", "N5+", J("洗濯機", "せんたくき", "sentakuki"), "mesin cuci", "washing machine", [
-    P(J("洗濯をします。", "せんたくを します。", "sentaku o shimasu."), J("洗濯をする。", "せんたくを する。", "sentaku o suru."), "Aku cuci baju.", "I do the laundry.", "wash_clothes"),
+    P(J("洗濯機で洗濯をします。", "せんたくきで せんたくを します。", "sentakuki de sentaku o shimasu."), J("洗濯機で洗濯をする。", "せんたくきで せんたくを する。", "sentakuki de sentaku o suru."), "Aku cuci baju pakai mesin cuci.", "I do the laundry in the washing machine.", "wash_clothes"),
     P(J("洗濯機を回します。", "せんたくきを まわします。", "sentakuki o mawashimasu."), J("洗濯機を回す。", "せんたくきを まわす。", "sentakuki o mawasu."), "Aku nyalakan mesin cuci.", "I run the washing machine.", "wash_clothes")]),
   O("clothesline", "balcony", "🧷", "N5+", J("物干し竿", "ものほしざお", "monohoshizao"), "jemuran", "clothesline", [
-    P(J("服を干します。", "ふくを ほします。", "fuku o hoshimasu."), J("服を干す。", "ふくを ほす。", "fuku o hosu."), "Aku jemur baju.", "I hang the clothes out to dry.", "hang_clothes"),
-    P(J("今日はよく乾きます。", "きょうは よく かわきます。", "kyou wa yoku kawakimasu."), J("今日はよく乾く。", "きょうは よく かわく。", "kyou wa yoku kawaku."), "Hari ini cepat kering.", "Things dry fast today.", "dry_clothes")]),
+    P(J("物干し竿に服を干します。", "ものほしざおに ふくを ほします。", "monohoshizao ni fuku o hoshimasu."), J("物干し竿に服を干す。", "ものほしざおに ふくを ほす。", "monohoshizao ni fuku o hosu."), "Aku jemur baju di jemuran.", "I hang clothes on the clothesline.", "hang_clothes"),
+    P(J("物干し竿の服はよく乾きます。", "ものほしざおの ふくは よく かわきます。", "monohoshizao no fuku wa yoku kawakimasu."), J("物干し竿の服はよく乾く。", "ものほしざおの ふくは よく かわく。", "monohoshizao no fuku wa yoku kawaku."), "Baju di jemuran cepat kering.", "Clothes on the clothesline dry fast.", "dry_clothes")]),
   O("clothes", "balcony", "👚", "N5", J("服", "ふく", "fuku"), "baju", "clothes", [
     P(J("服をたたみます。", "ふくを たたみます。", "fuku o tatamimasu."), J("服をたたむ。", "ふくを たたむ。", "fuku o tatamu."), "Aku lipat baju.", "I fold the clothes.", "fold_clothes"),
     P(J("服が乾きました。", "ふくが かわきました。", "fuku ga kawakimashita."), J("服が乾く。", "ふくが かわく。", "fuku ga kawaku."), "Bajunya sudah kering.", "The clothes are dry.", "hang_clothes")]),
   O("potted_plant", "balcony", "🪴", "N5+", J("鉢植え", "はちうえ", "hachiue"), "tanaman pot", "potted plant", [
     P(J("鉢植えに水をやります。", "はちうえに みずを やります。", "hachiue ni mizu o yarimasu."), J("鉢植えに水をやる。", "はちうえに みずを やる。", "hachiue ni mizu o yaru."), "Aku siram tanaman pot.", "I water the potted plant.", "water_plant"),
-    P(J("葉が大きくなりました。", "はが おおきく なりました。", "ha ga ookiku narimashita."), J("葉が大きくなる。", "はが おおきく なる。", "ha ga ookiku naru."), "Daunnya jadi besar.", "The leaves have gotten big.", "plant_grow")]),
+    P(J("鉢植えの葉が大きくなります。", "はちうえの はが おおきく なります。", "hachiue no ha ga ookiku narimasu."), J("鉢植えの葉が大きくなる。", "はちうえの はが おおきく なる。", "hachiue no ha ga ookiku naru."), "Daun tanaman pot jadi besar.", "The potted plant's leaves get big.", "plant_grow")]),
   O("slippers", "balcony", "🩴", "N5", J("スリッパ", "スリッパ", "surippa"), "sandal", "slippers", [
     P(J("スリッパを履きます。", "スリッパを はきます。", "surippa o hakimasu."), J("スリッパを履く。", "スリッパを はく。", "surippa o haku."), "Aku pakai sandal.", "I put on slippers.", "put_on_slippers"),
     P(J("ベランダでスリッパを脱ぎます。", "ベランダで スリッパを ぬぎます。", "beranda de surippa o nugimasu."), J("ベランダでスリッパを脱ぐ。", "ベランダで スリッパを ぬぐ。", "beranda de surippa o nugu."), "Aku lepas sandal di balkon.", "I take off my slippers on the balcony.", "take_off_slippers")]),
   O("balcony_chair", "balcony", "🪑", "N5", J("ベランダの椅子", "ベランダの いす", "beranda no isu"), "kursi balkon", "balcony chair", [
-    P(J("ベランダで休みます。", "ベランダで やすみます。", "beranda de yasumimasu."), J("ベランダで休む。", "ベランダで やすむ。", "beranda de yasumu."), "Aku santai di balkon.", "I relax on the balcony.", "sit"),
-    P(J("ここでお茶を飲みます。", "ここで おちゃを のみます。", "koko de ocha o nomimasu."), J("ここでお茶を飲む。", "ここで おちゃを のむ。", "koko de ocha o nomu."), "Aku minum teh di sini.", "I drink tea here.", "sit")]),
+    P(J("ベランダの椅子で休みます。", "ベランダの いすで やすみます。", "beranda no isu de yasumimasu."), J("ベランダの椅子で休む。", "ベランダの いすで やすむ。", "beranda no isu de yasumu."), "Aku santai di kursi balkon.", "I relax on the balcony chair.", "sit"),
+    P(J("ベランダの椅子でお茶を飲みます。", "ベランダの いすで おちゃを のみます。", "beranda no isu de ocha o nomimasu."), J("ベランダの椅子でお茶を飲む。", "ベランダの いすで おちゃを のむ。", "beranda no isu de ocha o nomu."), "Aku minum teh di kursi balkon.", "I drink tea on the balcony chair.", "sit")]),
   // ===== 3F 書房・休閒室 =====
   O("stairs", "third_floor", "🪜", "N5", J("階段", "かいだん", "kaidan"), "tangga", "stairs", [
     P(J("階段を上ります。", "かいだんを のぼります。", "kaidan o noborimasu."), J("階段を上る。", "かいだんを のぼる。", "kaidan o noboru."), "Aku naik tangga.", "I go up the stairs.", "climb_stairs"),
     P(J("階段を降ります。", "かいだんを おります。", "kaidan o orimasu."), J("階段を降りる。", "かいだんを おりる。", "kaidan o oriru."), "Aku turun tangga.", "I go down the stairs.", "descend_stairs")]),
   O("air_conditioner", "third_floor", "❄️", "N5+", J("エアコン", "エアコン", "eakon"), "AC", "air conditioner", [
     P(J("エアコンをつけます。", "エアコンを つけます。", "eakon o tsukemasu."), J("エアコンをつける。", "エアコンを つける。", "eakon o tsukeru."), "Aku nyalakan AC.", "I turn on the AC.", "ac_on"),
-    P(J("部屋が涼しいです。", "へやが すずしいです。", "heya ga suzushii desu."), J("部屋が涼しい。", "へやが すずしい。", "heya ga suzushii."), "Kamarnya sejuk.", "The room is cool.", "ac_on")]),
+    P(J("エアコンで部屋が涼しいです。", "エアコンで へやが すずしいです。", "eakon de heya ga suzushii desu."), J("エアコンで部屋が涼しい。", "エアコンで へやが すずしい。", "eakon de heya ga suzushii."), "Kamarnya sejuk pakai AC.", "The AC makes the room cool.", "ac_on")]),
   O("fan", "third_floor", "🌀", "N5+", J("扇風機", "せんぷうき", "senpuuki"), "kipas angin", "fan", [
     P(J("扇風機をつけます。", "せんぷうきを つけます。", "senpuuki o tsukemasu."), J("扇風機をつける。", "せんぷうきを つける。", "senpuuki o tsukeru."), "Aku nyalakan kipas angin.", "I turn on the fan.", "fan_on"),
-    P(J("今日は暑いです。", "きょうは あついです。", "kyou wa atsui desu."), J("今日は暑い。", "きょうは あつい。", "kyou wa atsui."), "Hari ini panas.", "It's hot today.", "fan_on")]),
+    P(J("扇風機で涼しいです。", "せんぷうきで すずしいです。", "senpuuki de suzushii desu."), J("扇風機で涼しい。", "せんぷうきで すずしい。", "senpuuki de suzushii."), "Pakai kipas angin jadi sejuk.", "The fan keeps me cool.", "fan_on")]),
   O("curtain", "third_floor", "🎐", "N5+", J("カーテン", "カーテン", "kaaten"), "gorden", "curtain", [
     P(J("カーテンを開けます。", "カーテンを あけます。", "kaaten o akemasu."), J("カーテンを開ける。", "カーテンを あける。", "kaaten o akeru."), "Aku buka gorden.", "I open the curtains.", "open_curtain"),
     P(J("カーテンを閉めます。", "カーテンを しめます。", "kaaten o shimemasu."), J("カーテンを閉める。", "カーテンを しめる。", "kaaten o shimeru."), "Aku tutup gorden.", "I close the curtains.", "close_curtain")]),
   O("suitcase", "third_floor", "🧳", "N5+", J("スーツケース", "スーツケース", "suutsukeesu"), "koper", "suitcase", [
     P(J("スーツケースに服を入れます。", "スーツケースに ふくを いれます。", "suutsukeesu ni fuku o iremasu."), J("スーツケースに服を入れる。", "スーツケースに ふくを いれる。", "suutsukeesu ni fuku o ireru."), "Aku masukkan baju ke koper.", "I pack clothes in my suitcase.", "open_suitcase"),
-    P(J("明日、旅行に行きます。", "あした、りょこうに いきます。", "ashita, ryokou ni ikimasu."), J("明日、旅行に行く。", "あした、りょこうに いく。", "ashita, ryokou ni iku."), "Besok aku pergi liburan.", "I'm going on a trip tomorrow.", "suitcase_roll")]),
+    P(J("スーツケースを持って旅行に行きます。", "スーツケースを もって りょこうに いきます。", "suutsukeesu o motte ryokou ni ikimasu."), J("スーツケースを持って旅行に行く。", "スーツケースを もって りょこうに いく。", "suutsukeesu o motte ryokou ni iku."), "Aku pergi liburan bawa koper.", "I'm going on a trip with my suitcase.", "suitcase_roll")]),
   O("guitar", "third_floor", "🎸", "N5", J("ギター", "ギター", "gitaa"), "gitar", "guitar", [
     P(J("ギターを弾きます。", "ギターを ひきます。", "gitaa o hikimasu."), J("ギターを弾く。", "ギターを ひく。", "gitaa o hiku."), "Aku main gitar.", "I play the guitar.", "play_guitar"),
-    P(J("歌を歌います。", "うたを うたいます。", "uta o utaimasu."), J("歌を歌う。", "うたを うたう。", "uta o utau."), "Aku nyanyi.", "I sing a song.", "play_guitar")]),
+    P(J("ギターを弾きながら歌います。", "ギターを ひきながら うたいます。", "gitaa o hikinagara utaimasu."), J("ギターを弾きながら歌う。", "ギターを ひきながら うたう。", "gitaa o hikinagara utau."), "Aku nyanyi sambil main gitar.", "I sing while playing the guitar.", "play_guitar")]),
   O("car", "parking", "🚗", "N5", J("車", "くるま", "kuruma"), "mobil", "car", [
     P(J("車に乗ります。", "くるまに のります。", "kuruma ni norimasu."), J("車に乗る。", "くるまに のる。", "kuruma ni noru."), "Aku naik mobil.", "I get in the car.", "car_drive"),
     P(J("車を止めます。", "くるまを とめます。", "kuruma o tomemasu."), J("車を止める。", "くるまを とめる。", "kuruma o tomeru."), "Aku parkir mobil.", "I park the car.", "car_park"),
@@ -191,25 +191,25 @@ export const OBJECTS = [
     P(J("箱を運びます。", "はこを はこびます。", "hako o hakobimasu."), J("箱を運ぶ。", "はこを はこぶ。", "hako o hakobu."), "Aku angkat kardus.", "I carry the box.", "heavy_lift")]),
   O("vacuum", "storage", "🧹", "N5+", J("掃除機", "そうじき", "soujiki"), "penyedot debu", "vacuum cleaner", [
     P(J("掃除機をかけます。", "そうじきを かけます。", "soujiki o kakemasu."), J("掃除機をかける。", "そうじきを かける。", "soujiki o kakeru."), "Aku sedot debu.", "I vacuum the floor.", "vacuum_run"),
-    P(J("部屋を掃除します。", "へやを そうじします。", "heya o souji shimasu."), J("部屋を掃除する。", "へやを そうじする。", "heya o souji suru."), "Aku bersihkan kamar.", "I clean the room.", "vacuum_run")]),
+    P(J("掃除機で部屋を掃除します。", "そうじきで へやを そうじします。", "soujiki de heya o souji shimasu."), J("掃除機で部屋を掃除する。", "そうじきで へやを そうじする。", "soujiki de heya o souji suru."), "Aku bersihkan kamar pakai penyedot debu.", "I clean the room with the vacuum.", "vacuum_run")]),
   O("toolbox", "storage", "🧰", "N5+", J("工具箱", "こうぐばこ", "kougubako"), "kotak perkakas", "toolbox", [
     P(J("工具箱を出します。", "こうぐばこを だします。", "kougubako o dashimasu."), J("工具箱を出す。", "こうぐばこを だす。", "kougubako o dasu."), "Aku ambil kotak perkakas.", "I take out the toolbox.", "toolbox_open"),
-    P(J("いすを直します。", "いすを なおします。", "isu o naoshimasu."), J("いすを直す。", "いすを なおす。", "isu o naosu."), "Aku perbaiki kursi.", "I fix the chair.", "hammer")]),
+    P(J("工具箱の道具でいすを直します。", "こうぐばこの どうぐで いすを なおします。", "kougubako no dougu de isu o naoshimasu."), J("工具箱の道具でいすを直す。", "こうぐばこの どうぐで いすを なおす。", "kougubako no dougu de isu o naosu."), "Aku perbaiki kursi pakai alat dari kotak perkakas.", "I fix the chair with tools from the toolbox.", "hammer")]),
   O("ladder", "storage", "🪜", "N5+", J("はしご", "はしご", "hashigo"), "tangga lipat", "step ladder", [
     P(J("はしごに上ります。", "はしごに のぼります。", "hashigo ni noborimasu."), J("はしごに上る。", "はしごに のぼる。", "hashigo ni noboru."), "Aku naik tangga lipat.", "I climb the ladder.", "ladder_climb"),
-    P(J("電球を替えます。", "でんきゅうを かえます。", "denkyuu o kaemasu."), J("電球を替える。", "でんきゅうを かえる。", "denkyuu o kaeru."), "Aku ganti bohlam.", "I change the light bulb.", "ladder_climb")]),
+    P(J("はしごを降ります。", "はしごを おります。", "hashigo o orimasu."), J("はしごを降りる。", "はしごを おりる。", "hashigo o oriru."), "Aku turun dari tangga.", "I climb down the ladder.", "ladder_down")]),
   O("broom", "storage", "🧹", "N5+", J("ほうき", "ほうき", "houki"), "sapu", "broom", [
     P(J("ほうきで掃きます。", "ほうきで はきます。", "houki de hakimasu."), J("ほうきで掃く。", "ほうきで はく。", "houki de haku."), "Aku menyapu.", "I sweep with a broom.", "sweep"),
-    P(J("ごみを集めます。", "ごみを あつめます。", "gomi o atsumemasu."), J("ごみを集める。", "ごみを あつめる。", "gomi o atsumeru."), "Aku kumpulkan sampah.", "I gather the trash.", "sweep")]),
+    P(J("ほうきでごみを集めます。", "ほうきで ごみを あつめます。", "houki de gomi o atsumemasu."), J("ほうきでごみを集める。", "ほうきで ごみを あつめる。", "houki de gomi o atsumeru."), "Aku kumpulkan sampah pakai sapu.", "I gather the trash with a broom.", "sweep")]),
   O("elevator_car", "elevator", "🛗", "N5", J("エレベーター", "エレベーター", "erebeetaa"), "lift", "elevator", [
     P(J("エレベーターに乗ります。", "エレベーターに のります。", "erebeetaa ni norimasu."), J("エレベーターに乗る。", "エレベーターに のる。", "erebeetaa ni noru."), "Aku naik lift.", "I take the elevator.", "elevator_ride"),
-    P(J("三階へ行きます。", "さんがいへ いきます。", "sangai e ikimasu."), J("三階へ行く。", "さんがいへ いく。", "sangai e iku."), "Aku ke lantai tiga.", "I go up to the third floor.", "elevator_ride")]),
+    P(J("エレベーターで三階へ行きます。", "エレベーターで さんがいへ いきます。", "erebeetaa de sangai e ikimasu."), J("エレベーターで三階へ行く。", "エレベーターで さんがいへ いく。", "erebeetaa de sangai e iku."), "Aku ke lantai tiga naik lift.", "I go up to the third floor by elevator.", "elevator_ride")]),
   O("elevator_button", "elevator", "🔘", "N5+", J("ボタン", "ボタン", "botan"), "tombol lift", "elevator button", [
     P(J("ボタンを押します。", "ボタンを おします。", "botan o oshimasu."), J("ボタンを押す。", "ボタンを おす。", "botan o osu."), "Aku tekan tombol.", "I press the button.", "elevator_call"),
-    P(J("ドアが開きます。", "ドアが あきます。", "doa ga akimasu."), J("ドアが開く。", "ドアが あく。", "doa ga aku."), "Pintunya terbuka.", "The doors open.", "elevator_call")]),
+    P(J("ボタンを押すと、ドアが開きます。", "ボタンを おすと、ドアが あきます。", "botan o osu to, doa ga akimasu."), J("ボタンを押すと、ドアが開く。", "ボタンを おすと、ドアが あく。", "botan o osu to, doa ga aku."), "Kalau tombol ditekan, pintunya terbuka.", "When I press the button, the doors open.", "elevator_call")]),
   O("bunk_bed", "kids_room", "🛏️", "N5+", J("二段ベッド", "にだんベッド", "nidan beddo"), "tempat tidur tingkat", "bunk bed", [
-    P(J("上のベッドで寝ます。", "うえの ベッドで ねます。", "ue no beddo de nemasu."), J("上のベッドで寝る。", "うえの ベッドで ねる。", "ue no beddo de neru."), "Aku tidur di kasur atas.", "I sleep on the top bunk.", "sleep"),
-    P(J("はしごで上ります。", "はしごで のぼります。", "hashigo de noborimasu."), J("はしごで上る。", "はしごで のぼる。", "hashigo de noboru."), "Aku naik lewat tangga.", "I climb up the ladder.", "bunk_climb")]),
+    P(J("二段ベッドの上で寝ます。", "にだんベッドの うえで ねます。", "nidan beddo no ue de nemasu."), J("二段ベッドの上で寝る。", "にだんベッドの うえで ねる。", "nidan beddo no ue de neru."), "Aku tidur di atas tempat tidur tingkat.", "I sleep on top of the bunk bed.", "sleep"),
+    P(J("二段ベッドのはしごで上ります。", "にだんベッドの はしごで のぼります。", "nidan beddo no hashigo de noborimasu."), J("二段ベッドのはしごで上る。", "にだんベッドの はしごで のぼる。", "nidan beddo no hashigo de noboru."), "Aku naik tempat tidur tingkat lewat tangga.", "I climb the bunk bed ladder.", "bunk_climb")]),
   O("toys", "kids_room", "🧸", "N5+", J("おもちゃ", "おもちゃ", "omocha"), "mainan", "toys", [
     P(J("おもちゃで遊びます。", "おもちゃで あそびます。", "omocha de asobimasu."), J("おもちゃで遊ぶ。", "おもちゃで あそぶ。", "omocha de asobu."), "Aku main mainan.", "I play with toys.", "toys_hop"),
     P(J("おもちゃを片付けます。", "おもちゃを かたづけます。", "omocha o katazukemasu."), J("おもちゃを片付ける。", "おもちゃを かたづける。", "omocha o katazukeru."), "Aku beresin mainan.", "I put the toys away.", "toys_tidy")]),
@@ -218,13 +218,13 @@ export const OBJECTS = [
     P(J("くまのぬいぐるみが好きです。", "くまの ぬいぐるみが すきです。", "kuma no nuigurumi ga suki desu."), J("くまのぬいぐるみが好きだ。", "くまの ぬいぐるみが すきだ。", "kuma no nuigurumi ga suki da."), "Aku suka boneka beruang.", "I love my teddy bear.", "plush_wave")]),
   O("backpack", "kids_room", "🎒", "N5", J("かばん", "かばん", "kaban"), "tas sekolah", "school bag", [
     P(J("かばんを持ちます。", "かばんを もちます。", "kaban o mochimasu."), J("かばんを持つ。", "かばんを もつ。", "kaban o motsu."), "Aku bawa tas.", "I pick up my school bag.", "lift"),
-    P(J("教科書を入れます。", "きょうかしょを いれます。", "kyoukasho o iremasu."), J("教科書を入れる。", "きょうかしょを いれる。", "kyoukasho o ireru."), "Aku masukkan buku pelajaran.", "I put my textbooks in.", "backpack_pack")]),
+    P(J("かばんに教科書を入れます。", "かばんに きょうかしょを いれます。", "kaban ni kyoukasho o iremasu."), J("かばんに教科書を入れる。", "かばんに きょうかしょを いれる。", "kaban ni kyoukasho o ireru."), "Aku masukkan buku pelajaran ke tas sekolah.", "I put my textbooks in my school bag.", "backpack_pack")]),
   O("globe", "kids_room", "🌍", "N5+", J("地球儀", "ちきゅうぎ", "chikyuugi"), "bola dunia", "globe", [
     P(J("地球儀を回します。", "ちきゅうぎを まわします。", "chikyuugi o mawashimasu."), J("地球儀を回す。", "ちきゅうぎを まわす。", "chikyuugi o mawasu."), "Aku putar bola dunia.", "I spin the globe.", "globe_spin"),
-    P(J("日本はどこにありますか。", "にほんは どこに ありますか。", "nihon wa doko ni arimasu ka."), J("日本はどこにある？", "にほんは どこに ある？", "nihon wa doko ni aru?"), "Jepang di mana?", "Where is Japan?", "globe_spin")]),
+    P(J("地球儀で日本を探します。", "ちきゅうぎで にほんを さがします。", "chikyuugi de nihon o sagashimasu."), J("地球儀で日本を探す。", "ちきゅうぎで にほんを さがす。", "chikyuugi de nihon o sagasu."), "Aku cari Jepang di bola dunia.", "I look for Japan on the globe.", "globe_spin")]),
   O("dryer", "laundry", "🌀", "N5+", J("乾燥機", "かんそうき", "kansouki"), "mesin pengering", "dryer", [
     P(J("乾燥機を使います。", "かんそうきを つかいます。", "kansouki o tsukaimasu."), J("乾燥機を使う。", "かんそうきを つかう。", "kansouki o tsukau."), "Aku pakai mesin pengering.", "I use the dryer.", "dryer_spin"),
-    P(J("服を乾かします。", "ふくを かわかします。", "fuku o kawakashimasu."), J("服を乾かす。", "ふくを かわかす。", "fuku o kawakasu."), "Aku keringkan baju.", "I dry the clothes.", "dryer_spin")]),
+    P(J("乾燥機で服を乾かします。", "かんそうきで ふくを かわかします。", "kansouki de fuku o kawakashimasu."), J("乾燥機で服を乾かす。", "かんそうきで ふくを かわかす。", "kansouki de fuku o kawakasu."), "Aku keringkan baju pakai mesin pengering.", "I dry the clothes in the dryer.", "dryer_spin")]),
   O("detergent", "laundry", "🧴", "N5+", J("洗剤", "せんざい", "senzai"), "deterjen", "detergent", [
     P(J("洗剤を入れます。", "せんざいを いれます。", "senzai o iremasu."), J("洗剤を入れる。", "せんざいを いれる。", "senzai o ireru."), "Aku masukkan deterjen.", "I add the detergent.", "pour_detergent"),
     P(J("洗剤を買います。", "せんざいを かいます。", "senzai o kaimasu."), J("洗剤を買う。", "せんざいを かう。", "senzai o kau."), "Aku beli deterjen.", "I buy detergent.", "bounce")]),
@@ -239,7 +239,7 @@ export const OBJECTS = [
     P(J("仏壇をきれいにします。", "ぶつだんを きれいに します。", "butsudan o kirei ni shimasu."), J("仏壇をきれいにする。", "ぶつだんを きれいに する。", "butsudan o kirei ni suru."), "Aku bersihkan altar.", "I clean the altar.", "sparkle")]),
   O("incense", "altar_room", "🥢", "N5+", J("お線香", "おせんこう", "osenkou"), "dupa", "incense", [
     P(J("お線香をあげます。", "おせんこうを あげます。", "osenkou o agemasu."), J("お線香をあげる。", "おせんこうを あげる。", "osenkou o ageru."), "Aku nyalakan dupa.", "I offer incense.", "incense_smoke"),
-    P(J("いいにおいがします。", "いい においが します。", "ii nioi ga shimasu."), J("いいにおいがする。", "いい においが する。", "ii nioi ga suru."), "Wanginya enak.", "It smells nice.", "incense_smoke")]),
+    P(J("お線香のいいにおいがします。", "おせんこうの いい においが します。", "osenkou no ii nioi ga shimasu."), J("お線香のいいにおいがする。", "おせんこうの いい においが する。", "osenkou no ii nioi ga suru."), "Dupanya wangi.", "The incense smells nice.", "incense_smoke")]),
   O("incense_burner", "altar_room", "🏺", "N5+", J("香炉", "こうろ", "kouro"), "tempat dupa", "incense burner", [
     P(J("香炉にお線香を立てます。", "こうろに おせんこうを たてます。", "kouro ni osenkou o tatemasu."), J("香炉にお線香を立てる。", "こうろに おせんこうを たてる。", "kouro ni osenkou o tateru."), "Aku pasang dupa di tempat dupa.", "I place incense in the burner.", "incense_smoke"),
     P(J("香炉の灰を片付けます。", "こうろの はいを かたづけます。", "kouro no hai o katazukemasu."), J("香炉の灰を片付ける。", "こうろの はいを かたづける。", "kouro no hai o katazukeru."), "Aku bersihkan abu dupa.", "I clear the ash from the burner.", "sparkle")]),
@@ -247,25 +247,25 @@ export const OBJECTS = [
     P(J("ろうそくに火をつけます。", "ろうそくに ひを つけます。", "rousoku ni hi o tsukemasu."), J("ろうそくに火をつける。", "ろうそくに ひを つける。", "rousoku ni hi o tsukeru."), "Aku nyalakan lilin.", "I light the candles.", "candle_flicker"),
     P(J("ろうそくの火を消します。", "ろうそくの ひを けします。", "rousoku no hi o keshimasu."), J("ろうそくの火を消す。", "ろうそくの ひを けす。", "rousoku no hi o kesu."), "Aku matikan lilin.", "I blow out the candles.", "candle_out")]),
   O("offering_fruit", "altar_room", "🍊", "N5+", J("お供え物", "おそなえもの", "osonaemono"), "buah sesajen", "fruit offering", [
-    P(J("果物をお供えします。", "くだものを おそなえします。", "kudamono o osonae shimasu."), J("果物をお供えする。", "くだものを おそなえする。", "kudamono o osonae suru."), "Aku taruh buah di altar.", "I offer fruit.", "fruit_offer"),
+    P(J("お供え物を並べます。", "おそなえものを ならべます。", "osonaemono o narabemasu."), J("お供え物を並べる。", "おそなえものを ならべる。", "osonaemono o naraberu."), "Aku tata buah sesajen.", "I arrange the fruit offering.", "fruit_offer"),
     P(J("お供え物をいただきます。", "おそなえものを いただきます。", "osonaemono o itadakimasu."), J("お供え物をいただく。", "おそなえものを いただく。", "osonaemono o itadaku."), "Aku makan buah sesajen.", "We share the offering fruit.", "eat")]),
   O("dehumidifier", "basement", "💧", "N5+", J("除湿機", "じょしつき", "joshitsuki"), "alat pengering udara", "dehumidifier", [
     P(J("除湿機をつけます。", "じょしつきを つけます。", "joshitsuki o tsukemasu."), J("除湿機をつける。", "じょしつきを つける。", "joshitsuki o tsukeru."), "Aku nyalakan alat pengering udara.", "I turn on the dehumidifier.", "dehumid_on"),
-    P(J("地下は湿気が多いです。", "ちかは しっけが おおいです。", "chika wa shikke ga ooi desu."), J("地下は湿気が多い。", "ちかは しっけが おおい。", "chika wa shikke ga ooi."), "Di basement lembap.", "It's humid down in the basement.", "dehumid_on")]),
+    P(J("除湿機で湿気を取ります。", "じょしつきで しっけを とります。", "joshitsuki de shikke o torimasu."), J("除湿機で湿気を取る。", "じょしつきで しっけを とる。", "joshitsuki de shikke o toru."), "Aku kurangi kelembapan pakai alat pengering udara.", "I remove the humidity with the dehumidifier.", "dehumid_on")]),
   O("treadmill", "basement", "🏃", "N5+", J("ランニングマシン", "ランニングマシン", "ranningu mashin"), "treadmill", "treadmill", [
     P(J("ランニングマシンで走ります。", "ランニングマシンで はしります。", "ranningu mashin de hashirimasu."), J("ランニングマシンで走る。", "ランニングマシンで はしる。", "ranningu mashin de hashiru."), "Aku lari di treadmill.", "I run on the treadmill.", "treadmill_run"),
-    P(J("毎日運動します。", "まいにち うんどうします。", "mainichi undou shimasu."), J("毎日運動する。", "まいにち うんどうする。", "mainichi undou suru."), "Aku olahraga setiap hari.", "I exercise every day.", "treadmill_run")]),
+    P(J("ランニングマシンで運動します。", "ランニングマシンで うんどうします。", "ranningu mashin de undou shimasu."), J("ランニングマシンで運動する。", "ランニングマシンで うんどうする。", "ranningu mashin de undou suru."), "Aku olahraga di treadmill.", "I exercise on the treadmill.", "treadmill_run")]),
   O("projector", "basement", "📽️", "N5+", J("プロジェクター", "プロジェクター", "purojekutaa"), "proyektor", "projector", [
-    P(J("映画を見ます。", "えいがを みます。", "eiga o mimasu."), J("映画を見る。", "えいがを みる。", "eiga o miru."), "Aku nonton film.", "I watch a movie.", "projector_on"),
+    P(J("プロジェクターで映画を見ます。", "プロジェクターで えいがを みます。", "purojekutaa de eiga o mimasu."), J("プロジェクターで映画を見る。", "プロジェクターで えいがを みる。", "purojekutaa de eiga o miru."), "Aku nonton film pakai proyektor.", "I watch a movie with the projector.", "projector_on"),
     P(J("プロジェクターをつけます。", "プロジェクターを つけます。", "purojekutaa o tsukemasu."), J("プロジェクターをつける。", "プロジェクターを つける。", "purojekutaa o tsukeru."), "Aku nyalakan proyektor.", "I turn on the projector.", "projector_on")]),
   O("freezer", "basement", "🧊", "N5+", J("冷凍庫", "れいとうこ", "reitouko"), "lemari es beku", "freezer", [
     P(J("冷凍庫を開けます。", "れいとうこを あけます。", "reitouko o akemasu."), J("冷凍庫を開ける。", "れいとうこを あける。", "reitouko o akeru."), "Aku buka freezer.", "I open the freezer.", "freezer_open"),
-    P(J("アイスを出します。", "アイスを だします。", "aisu o dashimasu."), J("アイスを出す。", "アイスを だす。", "aisu o dasu."), "Aku ambil es krim.", "I take out some ice cream.", "freezer_open")]),
+    P(J("冷凍庫からアイスを出します。", "れいとうこから アイスを だします。", "reitouko kara aisu o dashimasu."), J("冷凍庫からアイスを出す。", "れいとうこから アイスを だす。", "reitouko kara aisu o dasu."), "Aku ambil es krim dari freezer.", "I take ice cream out of the freezer.", "freezer_open")]),
   O("water_heater", "basement", "🔥", "N5+", J("給湯器", "きゅうとうき", "kyuutouki"), "pemanas air", "water heater", [
-    P(J("お湯を沸かします。", "おゆを わかします。", "oyu o wakashimasu."), J("お湯を沸かす。", "おゆを わかす。", "oyu o wakasu."), "Aku panaskan air.", "I heat the water.", "heater_on"),
+    P(J("給湯器でお湯を沸かします。", "きゅうとうきで おゆを わかします。", "kyuutouki de oyu o wakashimasu."), J("給湯器でお湯を沸かす。", "きゅうとうきで おゆを わかす。", "kyuutouki de oyu o wakasu."), "Aku panaskan air pakai pemanas air.", "I heat water with the water heater.", "heater_on"),
     P(J("給湯器をつけます。", "きゅうとうきを つけます。", "kyuutouki o tsukemasu."), J("給湯器をつける。", "きゅうとうきを つける。", "kyuutouki o tsukeru."), "Aku nyalakan pemanas air.", "I turn on the water heater.", "heater_on")]),
   O("flashlight", "basement", "🔦", "N5+", J("懐中電灯", "かいちゅうでんとう", "kaichuu dentou"), "senter", "flashlight", [
     P(J("懐中電灯をつけます。", "かいちゅうでんとうを つけます。", "kaichuu dentou o tsukemasu."), J("懐中電灯をつける。", "かいちゅうでんとうを つける。", "kaichuu dentou o tsukeru."), "Aku nyalakan senter.", "I turn on the flashlight.", "flashlight_on"),
-    P(J("暗いところを照らします。", "くらい ところを てらします。", "kurai tokoro o terashimasu."), J("暗いところを照らす。", "くらい ところを てらす。", "kurai tokoro o terasu."), "Aku sorot tempat gelap.", "I light up the dark corner.", "flashlight_on")]),
+    P(J("懐中電灯で暗いところを照らします。", "かいちゅうでんとうで くらい ところを てらします。", "kaichuu dentou de kurai tokoro o terashimasu."), J("懐中電灯で暗いところを照らす。", "かいちゅうでんとうで くらい ところを てらす。", "kaichuu dentou de kurai tokoro o terasu."), "Aku sorot tempat gelap pakai senter.", "I light up the dark corner with the flashlight.", "flashlight_on")]),
 ];
 export const OBJ = Object.fromEntries(OBJECTS.map((o) => [o.id, o]));
