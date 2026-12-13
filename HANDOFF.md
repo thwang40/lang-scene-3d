@@ -1,0 +1,507 @@
+# 3D 語言情境學習（lang-scene-3d）交接手冊
+
+> 給 **OpenAI Codex**（以及之後接回的 Grok Bot）閱讀。只看這個 repo 就能延續製作，不遺漏任何慣例。
+> 基準：commit `8da975a`（v6.3，2026-12-13 22:52 台北時間）。本手冊所有數字、路徑、欄位都是對照該 commit 的實際程式碼驗證過的（見第 11 節的驗證方式）。
+> 程式識別字、指令、路徑一律英文；說明用繁體中文（zh-TW）。使用者是 **綜漢 王**，介面與溝通用繁體中文。
+
+---
+
+## 0. 先讀這裡（10 分鐘上手）
+
+1. 專案 = 一個純前端（Vite + Three.js）的 **3D 空間情境語言學習網站**：在 3D 的「家」裡點物品／聽對話學 **日文（JLPT N5/N5+）、印尼文（最高頻生活單字）、英文（日常口語）**。
+2. 所有學習內容都在 `src/data/`（資料驅動），3D 模型在 `src/models/home.js`，動作動畫在 `src/animations.js`，音檔是預先用 **edge-tts** 產生的 MP3（`public/audio/`，共 1427 個，約 18 MB）。
+3. 每次改內容之後的固定三步：`node scripts/stats.mjs`（檢查數字＋守則）→ 重新產生「有變動的」MP3 → `npm run build` + 驗證。**tts.py 遇到已存在的檔案會跳過**，所以改過的句子要先刪舊檔（用 `scripts/audio-diff.mjs --delete`）。
+4. **絕對不要**：學習內容出現中文、印尼文用 Saya/Anda、把「選取」做成地板黃圈、把新句子插在舊句子中間（會讓音檔檔名與使用者的時間註記對錯位）、碰 Firestore 的 `users/{uid}` 或 `apps/ha3d`。完整守則見第 7 節。
+5. 做完請在第 13 節 CHANGELOG 補一筆、跑「commit 前檢查清單」，再交還。
+
+---
+
+## 1. 專案概述
+
+| 項目 | 內容 |
+|---|---|
+| 目的 | 3D 空間語言學習：在 3D 家裡點物品聽單字、短句（含 3D 動作演出）、情境對話、找物品測驗 |
+| 學習語言 | 🇯🇵 日文（N5 / N5+，含平假名＋羅馬拼音、ます形＋辞書形）、🇮🇩 印尼文（高頻、口語）、🇺🇸 英文（日常口語） |
+| 介面語言 | 繁體中文（UI chrome）；學習內容**不放中文** |
+| 正式網址 | https://thwang40.github.io/lang-scene-3d/ |
+| GitHub repo | https://github.com/thwang40/lang-scene-3d（public，預設分支 `main`） |
+| 入口網站 | 已加入使用者的個人入口網站 repo `thwang40/portal`（連結存在其加密的 `apps.enc.json`，**本手冊作者未能解密驗證**；依專案記憶記載已加入） |
+| 技術 | Vite `^6.0.0`（devDependency）、three `^0.170.0`（dependency）、原生 ES modules（`"type": "module"`）、無框架；Firebase JS SDK 12.4.0 以 CDN 動態載入（`src/sync.js`，非 npm 依賴） |
+| 部署 | GitHub Actions `.github/workflows/deploy.yml`（名稱 "Deploy GitHub Pages"）：push 到 `main` 或手動 `workflow_dispatch` → Node 22 → `npm ci` → `npm run build`（環境變數 `VITE_BASE=/lang-scene-3d/`）→ 上傳 `dist` → `actions/deploy-pages@v4` |
+| Vite 設定 | `vite.config.js`：`base: process.env.VITE_BASE || "/lang-scene-3d/"`、`build.target "es2022"`、`chunkSizeWarningLimit 1200` |
+| 授權／機密 | 無後端、無私密金鑰。Firebase web config（`src/firebase_config.js`）是公開的用戶端設定，安全性靠 Authorized domains + Firestore rules |
+
+### 1.1 版本歷史（皆為 2026-12-13，時間為台北）
+
+| 版本 | commit | 時間 | 內容 |
+|---|---|---|---|
+| v1 | `9a5eae4` | 17:33 | 首版：家（5 房間、32 物品）、日／印／英、對話、找物品測驗、408 MP3 |
+| v1.x | `3794e5b` `43d0e86` | 17:38 / 17:41 | 時間式房間淡化、點擊後隱藏 hover 提示；預覽截圖 |
+| v2 | `ba7c27e`（+ `3ad0b12` 截圖、`c09a61b` 修 3F Z-fighting） | 18:07 / 18:10 / 18:17 | 辞書形、英文提示預設隱藏（去中文）、3 層樓＋陽台＋前院、短句 3D 動作動畫 |
+| v3 | `fb07354`、`a080ba9` | 18:33 / 18:40 | 只看單層、停車場／儲藏室／電梯／主臥／兒童房／洗衣間／佛廳、B1 地下室；15 空間、82 物品、29 對話 |
+| v4 / v4.1 | `08d9265` | 19:30 | 🏷 時間註記＋Firebase 跨裝置同步；短句與對話預設模糊（聽力優先）；車 +3、車庫 +2 句與動畫；安全帽穿／脫動畫分開 |
+| v5 | `92ee85b` | 21:13 | 跨情境動詞／名詞連結（crossref）、日文文法拆解（grammar）、車／車庫另說（alt）、印尼文更口語、動詞統一（重產 29+ MP3） |
+| v6 | `8f2bf3c` | 21:39 | 📋 複製按鈕＋可選取文字；印尼文 Saya→Aku、Anda→Kamu |
+| v7（commit 標題寫 v7，內容是 v6.1） | `7e5f3a8` | 22:20 | 跨情境跳轉後的 `↩ 回到原本的句子`（多層堆疊） |
+| v6.2 | `1d070a9` | 22:37 | 移除地板黃圈→物件本體暖色發光；全站稽核「每句要用到自己物品的單字」，修 42 句（含 `ladder.1` = はしごを降ります）、新增 `ladder_down` 動畫、重產 165 MP3 |
+| v6.3 | `8da975a` | 22:52 | 13 張「空間名稱」單字卡（`isRoomWord`，含 駐車場）、27 句、147 MP3；收合按鈕改 `🙈 收合` |
+
+> 版號命名有點亂（v7 的 commit 早於 v6.2）。之後請沿用「vX.Y: 說明」格式，並在第 13 節紀錄。
+
+---
+
+## 2. 環境與指令
+
+需要：Node（目前 v24；CI 用 22）、npm、Python 3 + `edge-tts`（目前 7.3.1）、`ffmpeg`（目前 7.1）、（驗證用）Chrome/Chromium + `playwright-core`。
+
+```bash
+npm ci                         # 安裝（package-lock.json 已鎖定）
+npm run dev                    # 本機開發（Vite）
+npm run build                  # 產生 dist/（dist 已在 .gitignore）
+npx vite preview --port 4317 --strictPort   # 預覽 build，網址 http://localhost:4317/lang-scene-3d/
+node scripts/stats.mjs         # 目前統計 + 學習內容守則自動檢查（見 §10）
+node scripts/audit-own-word.mjs   # 稽核：每句是否含該物品自己的單字（有 24 個已知的同義詞誤報，見 §7）
+node scripts/xref-audit.mjs [ja|id|en] [per]  # 跨情境連結稽核；加 per 會逐句列出詞條
+node scripts/manifest.mjs      # 由資料檔產生 scripts/audio-manifest.json
+node scripts/audio-diff.mjs [--delete]  # 對照 git HEAD，列出新增／改過的 MP3；--delete 刪掉改過的舊檔
+python3 scripts/tts.py         # 產生缺少的 MP3（已存在且 >1000 bytes 的會跳過）
+npm i --no-save playwright-core && node scripts/verify/live-check.mjs <url> [輸出資料夾] [--mp3 a.mp3,b.mp3]
+```
+
+> `.gitignore` 內容：`node_modules`、`dist`、`assets-src`。在 Grok Bot 的箱子裡，`dist`／`build`／`out`／`coverage`／`target` 資料夾與 `.cache` 類目錄在機器被替換時會消失；**重要檔案不要放在這些名稱的資料夾**。
+
+---
+
+## 3. Repo 結構
+
+```
+lang-scene-3d/
+├─ index.html                  # 殼：#scene(canvas) #labels #nav(#floors #rooms) #panel(3 個 tab) #toast #tooltip #sync-pop #bm-modal
+├─ vite.config.js  package.json  package-lock.json  .gitignore
+├─ .github/workflows/deploy.yml
+├─ README.md                   # ⚠ 內容已過時（還寫 32 物品／408 MP3），以本手冊為準
+├─ HANDOFF.md                  # 本手冊
+├─ public/
+│  ├─ favicon.svg
+│  └─ audio/{ja,id,en}/*.mp3   # 1427 個（ja 608、id 411、en 408），命名規則見 §5
+├─ scripts/
+│  ├─ manifest.mjs             # 資料 → scripts/audio-manifest.json（檔名／文字／聲音）
+│  ├─ audio-manifest.json      # 1427 筆；進版控
+│  ├─ tts.py                   # edge-tts → ffmpeg 轉 24kHz 單聲道 32kbps；跳過已存在
+│  ├─ audio-diff.mjs           # 新增：比對 HEAD 找出新增／改過的 MP3
+│  ├─ stats.mjs                # 新增：統計＋守則檢查
+│  ├─ audit-own-word.mjs       # 稽核：句子要含物品自己的單字
+│  ├─ xref-audit.mjs           # 稽核：跨情境連結統計
+│  ├─ verify/live-check.mjs    # 新增：Playwright 桌面＋手機驗證腳本
+│  ├─ apply-audit-fixes.mjs + audit-fixes.tsv   # v6.2 一次性：套用 42 句修正（勿重跑）
+│  └─ add-room-words.mjs + room-words.txt       # v6.3 一次性：新增 13 張空間卡（勿重跑，已加防呆）
+└─ src/
+   ├─ main.js        (365 行) UI 全部：狀態、三個分頁、導覽列、單字卡、對話、測驗、🏷 註記、同步 UI、複製、crossref 跳轉
+   ├─ scene.js       (103 行) Three.js 場景：渲染、樓層可見度、鏡頭飛行、房間淡化、選取發光、點選、HTML 標籤
+   ├─ animations.js  (243 行) 3D 動作動畫引擎（約 110 個 key，含 bounce 備援）
+   ├─ audio.js       (32 行)  MP3 播放（playbackRate 0.75×）＋瀏覽器語音備援＋檔名規則
+   ├─ bookmarks.js   (30 行)  🏷 時間註記資料模型（localStorage）
+   ├─ sync.js / sync_merge.js / firebase_config.js   Firebase 同步與合併
+   ├─ style.css      (≈217 行) 全部樣式，依版本分段；RWD 斷點 1500／1100／860／680 px
+   ├─ data/
+   │  ├─ languages.js   語言登錄表（code/label/badge/ttsVoice/showReading/showRomaji）
+   │  ├─ categories.js  大分類→樓層→空間（rooms 的 bounds 與三語名稱）
+   │  ├─ vocab.js       所有物品＋短句（O/P/ALT/R/T 輔助函式）；匯出 OBJECTS、OBJ
+   │  ├─ dialogues.js   情境對話（29 段）
+   │  ├─ grammar.js     日文文法拆解（key = "物品id.句序"）
+   │  └─ crossref.js    跨情境動詞／名詞詞庫＋比對（xrefFor、xrefAudit）
+   └─ models/
+      ├─ kit.js         Three.js 小工具：mat/box/rbox/cyl/sph/tor/cone/halfSphere/hit、canvasTex/woodTex/tileTex/shade
+      └─ home.js        (724 行) buildHome：樓層、牆、地板、deco 家具、PLACE 物品位置、各物品建構器 B[id]
+```
+
+另外：repo 根目錄有 `preview-*.png`／`verify-*.png` 截圖（8 張已進版控、10 張未追蹤），見 §11。
+
+---
+
+## 4. 資料模型（皆為真實程式碼）
+
+### 4.1 語言 `src/data/languages.js`
+
+```js
+{ code: "ja", label: "日文", nativeLabel: "日本語", flag: "🇯🇵", badge: "N5", levelName: "JLPT N5", speechLang: "ja-JP",
+  ttsVoice: { A: "ja-JP-NanamiNeural", B: "ja-JP-KeitaNeural" }, showReading: true, showRomaji: true },
+// id: Gadis(A)/Ardi(B)，badge "高頻"；en: Jenny(A)/Guy(B)，badge "日常"。DEFAULT_LANG = "ja"
+```
+新增語言：在這裡加一筆，並在 `vocab.js`／`dialogues.js` 每個項目加同一個 code 的內容，再重產音檔。
+
+### 4.2 空間 `src/data/categories.js`（rooms，共 15 個；floors：G、B1、1F、2F、3F）
+
+```js
+{ id: "parking", floor: "G", zh: "停車場", emoji: "🚗", bounds: [7.6, 3.6, 13.6, 10.4],   // bounds = [x0, z0, x1, z1]
+  name: { ja: J("駐車場", "ちゅうしゃじょう", "chuushajou"), id: { text: "Tempat Parkir" }, en: { text: "Parking" } } }
+```
+floors：`{ id: "B1", zh: "B1", emoji: "⬇️", level: -1 }`（level × 3.2 = Y 高度，`FLOOR_H = 3.2`）。
+15 個 room id：`garden parking basement entrance living kitchen bathroom storage elevator master_bedroom kids_room laundry balcony altar_room third_floor`。
+**注意**：底部導覽列顯示的是 `zh`（中文，屬 UI chrome）與 `name[lang].text`；廚房的日文名是 `台所`（不是キッチン）、`third_floor` 的日文名是 `三階`（不是書斎）。
+
+### 4.3 物品與短句 `src/data/vocab.js`
+
+輔助函式（檔案開頭）：
+```js
+const J = (text, reading, romaji) => ({ text, reading, romaji });
+const P = (ja, d, id, en, anim) => ({ anim, ja: { ...ja, dictText: d.text, dictReading: d.reading, dictRomaji: d.romaji }, id: { text: id }, en: { text: en } });
+const ALT = (ph, alt, lang = "ja") => { ph[lang].alt = alt; return ph; };          // 「另說」
+const O = (id, room, emoji, jaLevel, ja, idw, en, ph) => ({ id, room, emoji, level: { ja: jaLevel, id: "高頻", en: "日常" }, w: { ja, id: { text: idw }, en: { text: en } }, ph });
+const R = (id, room, emoji, ja, idw, en, ph) => ({ ...O(id, room, emoji, "N5+", ja, idw, en, ph), isRoomWord: true });   // 空間單字
+const T = (ph, on) => { ph.animOn = on; return ph; };                               // 指定這句要在「哪個 3D 物品」上播動畫
+```
+
+**一般物品**（`jaLevel` 只能是 `"N5"` 或 `"N5+"`；N5+ = 居家必備但不在 N5 字表，句型仍是 N5）：
+```js
+O("shoes", "entrance", "👟", "N5", J("靴", "くつ", "kutsu"), "sepatu", "shoes", [
+  P(J("靴を脱ぎます。", "くつを ぬぎます。", "kutsu o nugimasu."), J("靴を脱ぐ。", "くつを ぬぐ。", "kutsu o nugu."), "Aku lepas sepatu.", "I take off my shoes.", "take_off_shoes"),
+  P(J("靴を履きます。", "くつを はきます。", "kutsu o hakimasu."), J("靴を履く。", "くつを はく。", "kutsu o haku."), "Aku pakai sepatu.", "I put on my shoes.", "put_on_shoes")])
+```
+欄位：`ja.text/reading/romaji` = ます形；`ja.dictText/dictReading/dictRomaji` = 辞書形；`id.text`；`en.text`；`anim` = 動畫 key（必須存在於 `animations.js` 的 `A`，否則退回 `bounce`）。
+
+**另說（alt）**（只有 car、garage_gate 用到；ja 3 筆、id 3 筆、en 0）：
+```js
+ALT(P(J("車を降ります。", ...), J("車を降りる。", ...), "Aku turun dari mobil.", "I get out of the car.", "car_exit"),
+    [{ text: "車から降ります。", kana: "くるまから おります。", romaji: "kuruma kara orimasu.", audio: "a_car_2" }])          // ja：text/kana/romaji/audio
+ALT(P(...), [{ text: "Aku mundurin mobil sedikit.", audio: "a_car_3" }], "id")                                              // id：text/audio
+```
+`audio` 是 MP3 檔名（不含 .mp3），慣例 `a_<物品>_<句序>[a|b]`。
+
+**空間單字卡**（`R(...)`，13 張，`isRoomWord: true`，id 一律 `room_<room id>`）：
+```js
+R("room_parking", "parking", "🅿️", J("駐車場", "ちゅうしゃじょう", "chuushajou"), "tempat parkir", "parking lot", [
+  T(P(J("駐車場に車を止めます。", ...), J("駐車場に車を止める。", ...), "Aku parkir mobil di tempat parkir.", "I park the car in the parking lot.", "car_park"), "car"),
+  T(P(J("駐車場から車を出します。", ...), J("駐車場から車を出す。", ...), "Aku keluarin mobil dari tempat parkir.", "I pull the car out of the parking lot.", "car_drive"), "car"),
+  P(J("駐車場が空いています。", ...), J("駐車場が空いている。", ...), "Tempat parkirnya kosong.", "The parking lot has open spots.", null)])
+```
+空間卡沒有對應 3D 物品：`anim` 可為 `null`；有 `animOn` 時在該物品上演出，沒有時只重新聚焦房間。
+
+### 4.4 對話 `src/data/dialogues.js`（29 段、116 句；每房 2 段，電梯 1 段；每段 4 句，A＝女聲、B＝男聲）
+
+```js
+const L = (who, ja, id, en) => ({ who, ja, id: { text: id }, en: { text: en } });
+{ id: "garden_1", room: "garden", title: "庭院澆花", objects: ["flower", "watering_can", "tree"], lines: [
+  L("A", J("きれいな花ですね。", "きれいな はなですね。", "kirei na hana desu ne."), "Bunganya cantik, ya.", "What pretty flowers!"), /* …共 4 句 */ ] }
+```
+`title` 是中文（UI chrome，顯示在對話卡標題與 🏷 清單）；`objects` 必須是真正的 3D 物品 id（不可放 `room_*`）。對話 MP3：`<lang>/d_<對話id>_<句序>.mp3`，A/B 用不同聲音。
+
+### 4.5 日文文法 `src/data/grammar.js`（key = `"物品id.句序"`，197 筆，**每個短句都要有**）
+
+```js
+"ladder.1": "はしご (ladder) + を [route you move along] · 降ります (go down / get off)",
+"flower.0": "花 (flower) + に [target] · 水 (water) + を [object] · やります (give; the verb for watering plants and feeding pets)",
+```
+格式：用 ` · ` 分段；詞彙後括號放英文意思；助詞功能放 `[...]`；te-form 寫「te-form」。**純英文，不放中文**。畫面會在最後自動補「→ “英文句子”」。只在日文模式顯示（`📖 文法` 按鈕，展開後才出現）。
+
+### 4.6 跨情境連結 `src/data/crossref.js`
+
+純「人工詞庫＋正規表達式」比對（不是斷詞，不過濾停用詞）：`JA_V/JA_N/ID_V/ID_N/EN_V/EN_N`。
+```js
+const JA_V = [ ["乗る", "乗る"], ["降りる", "降りる"], ["開ける", "開ける|開く"], ["つける", "(?<!気を)つける"], ["空く", "空いて|空く"], ["出る", "出る"], ... ];   // [詞條, 比對式]；先寫的先比對並「吃掉」範圍
+const JA_N = ["車", "ドア", "水", "鍵|かぎ", ["本", "(?<!日)本"], "駐車場", "子ども部屋", "洗濯室", ...];                                      // 字串 或 [詞條, 比對式]
+const ID_V = [..., ["pakai", "(?<=aku )(?:pakai|memakai)"], ["keluarkan", "keluarkan|mengeluarkan|keluarin"], ["masuk", "masuk"], ...];
+const EN_V = [["turn on", "turns? on|turned on"], ["climb down", "climb down"], ["climb", "climb"], ["pull out", "pull (?:\\w+ ){0,3}?out"], ...];
+```
+- 日文用 `dictText`（辞書形）比對；名詞詞庫 `sort` 長詞優先（「子ども部屋」先於「部屋」）。
+- `xrefFor(lang, objId, i)` → `{ verbs:[{key, links:[{o, i, room}]}], nouns:[...] }`；links 排除自己這個物品、以物品去重；物品名稱本身也算名詞出處（i = -1）。
+- 實例（ladder.1 日文）：動詞 `降りる` → `stairs.1`、`car.2`；名詞 `はしご` → `bunk_bed.1`。
+- **新句子用到新動詞／名詞時，必須把它加進詞庫**，不然不會出現 chip。加完跑 `node scripts/xref-audit.mjs ja per | grep <物品id>` 確認。
+
+### 4.7 🏷 時間註記 `src/bookmarks.js`
+
+```
+localStorage 鍵 "langscene.marks" = { items: { [key]: { ...data, t: 註記時間, u: 更新時間 } }, tomb: { [key]: 刪除時間 } }
+key：<lang>:obj:<物品id>  |  <lang>:ph:<物品id>:<句序>  |  <lang>:dlg:<對話id>      例：ja:ph:shoes:0、id:obj:room_parking
+顯示格式 MM/DD HH:mm:ss（Asia/Taipei）
+```
+其他 localStorage：`langscene.v2`（lang、labels、best 連勝）、`langscene.syncAt`（上次同步時間）。
+**因此「句序」不能變**：既有物品的短句順序一旦上線就不能重排或在中間插入——只能 **附加在最後**（v5 的車第 6 句就是這樣加的）。
+
+---
+
+## 5. 音檔規則（`public/audio/<lang>/`）
+
+| 前綴 | 意義 | 檔名 | 文字來源（manifest） | 聲音 |
+|---|---|---|---|---|
+| `w_` | 單字 | `w_<物品id>.mp3` | ja 用 **reading（假名）**，id/en 用 text | A（女） |
+| `p_` | 短句（日文＝ます形） | `p_<物品id>_<句序>.mp3` | `ph[lang].text` | A |
+| `x_` | 日文辞書形（只有 ja） | `x_<物品id>_<句序>.mp3` | `ja.dictText` | A |
+| `a_` | 另說（alt） | `a_car_2.mp3` 等（alt.audio） | `alt.text` | A |
+| `d_` | 對話句 | `d_<對話id>_<句序>.mp3` | `lines[i][lang].text` | `who` 對應 A/B |
+
+- 空間卡的 id 是 `room_<room>`，所以檔名例如 `ja/w_room_parking.mp3`、`en/p_room_parking_0.mp3`。
+- 目前數量（由 manifest 統計）：ja = w95 + p197 + x197 + a3 + d116 = 608；id = w95 + p197 + a3 + d116 = 411；en = w95 + p197 + d116 = 408；合計 **1427**。
+- 播放：`src/audio.js` 只有一個 `<audio>`；**1.0× 與 0.75× 共用同一個 MP3**，用 `el.playbackRate = 0.75` + `preservesPitch` 達成；MP3 載入失敗才 fallback 到瀏覽器 `speechSynthesis`。
+- tts 參數（`scripts/tts.py`）：`edge_tts.Communicate(text, voice, rate="-5%")`、並行 8、失敗重試 5 次，再用 `ffmpeg -ac 1 -ar 24000 -b:a 32k` 轉檔；< 1000 bytes 視為失敗；已存在且 > 1000 bytes 的檔案**直接跳過**。
+
+---
+
+## 6. 工作流程（逐步）
+
+> 通用前置：`git pull` → 改資料／程式 → 下列對應流程 → §6.9 驗證與發佈。
+
+### 6.1 新增一個 3D 物品（含 3D 模型、單字、短句、動畫、crossref、文法、音檔）
+
+1. **3D 模型**：`src/models/home.js`
+   - 在 `const B = { ... }` 加建構器 `newobj(g) { ... }`：本地座標「地面 y=0、正面朝 +z」；用 `kit.js` 的 `box/rbox/cyl/sph/...`；小物件加 `hit(g, w, h, d, x, y, z)` 隱形點擊盒；動畫要動的零件放 `g.userData.parts = { door, steps, ... }`。
+   - 在 `const PLACE = [ ... ]` 加一列 `["newobj", "<room id>", x, y, z, rotY]`（y 是擺在桌面上時的高度）。
+   - 物品 id 必須與 `vocab.js` 的 id 相同；系統會自動設定 `userData.objId / room`、加入房間群組、建立 HTML 標籤 pin。
+2. **單字＋短句**：`src/data/vocab.js` 加 `O("newobj", "<room>", "🔧", "N5"|"N5+", J(漢字, かな, romaji), "<id 單字>", "<en 單字>", [P(...), P(...)])`（至少 2 句；每句都要含**該物品自己的單字**，見 §7）。要有 `anim` key。
+3. **動畫**：重用既有 key，或照 §6.5 新增。
+4. **文法**：`src/data/grammar.js` 為每句加 `"newobj.0"`、`"newobj.1"`（純英文）。
+5. **跨情境詞庫**：`src/data/crossref.js` 把新句用到、但詞庫還沒有的動詞／名詞加進去（日文用辞書形）。
+6. **（選用）對話**：`dialogues.js` 的某段 `objects` 加上這個 id。
+7. **檢查**：`node scripts/stats.mjs && node scripts/audit-own-word.mjs && node scripts/xref-audit.mjs ja per | grep newobj`
+8. **音檔**：見 §6.6。
+9. 驗證發佈：見 §6.9。
+
+### 6.2 新增／修改短句（含該重產哪些 MP3）
+
+- **新增**：在該物品 `ph` 陣列**最後**附加一個 `P(...)`（不可插在中間／重排：音檔檔名與使用者的 🏷 註記都以句序為準）。同步加 `grammar.js` 的 `"obj.<新句序>"`、必要的 crossref 詞條。需要產生：`ja/p_ ja/x_ id/p_ en/p_` 各 1 個（共 4 個）；有 alt 再加 `a_`。
+- **修改既有句子**：改 `vocab.js` 與 `grammar.js` → `node scripts/manifest.mjs && node scripts/audio-diff.mjs --delete`（刪掉文字有變的舊 MP3）→ `python3 scripts/tts.py`。通常每個被改的句子影響 4 個檔（ja p_/x_、id p_、en p_）；只改英文則只有 `en/p_`。
+- 改了動詞／名詞要檢查 crossref；改了日文句型要同步 grammar。
+- 改完跑 `node scripts/audit-own-word.mjs`：被標出的句子要逐一判斷（同義詞／縮寫是合理的，如 bike/bicycle、AC、TV、kloset/toilet；真的漏了本體單字就要改）。
+
+### 6.3 新增空間（房間）與空間單字卡
+
+1. `src/data/categories.js` 的 `rooms` 加：`{ id, floor, zh, emoji, bounds:[x0,z0,x1,z1], name:{ ja:J(..), id:{text}, en:{text} } }`。
+2. `src/models/home.js`：
+   - `floorMat` 加該房間的地板材質（沒有就不會鋪地板，也就沒有空間卡的地板發光）；
+   - `W` 陣列加牆 `[floor, x0,z0,x1,z1, 高度, roomId|null]`；
+   - `deco("<room>", (g) => {...})` 放不可點的家具／地毯；
+   - 新建的房間群組會自動依 `categories` 建立（`rooms[r.id]`），物品放進 `PLACE`。
+3. `src/scene.js` 的 `roomView` 用 `bounds` 算房間總覽鏡頭（`third_floor` 有特例 ×0.75）；一般不需改。
+4. **空間單字卡**：在 `vocab.js` 的 `OBJECTS` 陣列尾端（`];` 之前）加 `R("room_<id>", "<room id>", emoji, J(...), "<id>", "<en>", [P(...), P(...)])`。每句必須含該空間名稱（JA/ID/EN 都要），可用 `T(P(...), "<物品id>")` 指定演出動畫的物品。**名稱要和底部導覽列顯示的 `name` 一致**。（`scripts/add-room-words.mjs` 是 v6.3 一次性腳本，已有防呆，不要重跑。）
+5. 同樣要補 grammar（`"room_<id>.0"`…）、crossref 名詞（日文空間名、ID、EN）、音檔。
+6. 已存在同名物品卡的房間**不要**再加空間卡（トイレ／エレベーター 就是這樣跳過的）。
+
+### 6.4 新增情境對話
+
+在 `src/data/dialogues.js` 的 `DIALOGUES` 加 `{ id:"<room>_<n>", room, title:"中文標題", objects:[3D 物品 id…], lines:[L("A", J(...), "id", "en"), L("B", ...), 共 4 句] }`。日文自然口語（です・ます）、印尼文用 aku/kamu、英文口語。然後 `node scripts/manifest.mjs` → `python3 scripts/tts.py`（對話檔 `d_` 會自動納入 manifest；A=女聲、B=男聲）。
+
+### 6.5 新增 3D 動作動畫
+
+`src/animations.js` 的 `A` 物件加 key：
+```js
+mything: ({ g, P, id, objects }) => ({            // g = 物品群組；P = g.userData.parts；objects = 全部物品（可操作別的物品，如電梯）
+  dur: 3.2,                                       // 動畫長度（秒），預設 2.8
+  touch: [extraGroup],                            // 需要在結束時還原的額外物件（會 snap/restore）
+  start: () => {}, end: () => {},                 // 選用
+  update: (t, dt) => { /* t = 0→1 進度；用 hold(t, 0.3, 0.82)、ss()、lerp() */ } })
+```
+工具：`snap/restore` 自動還原位置／旋轉／縮放／可見性（play 時已處理）；`glow(target,color,ei)/unglow` 用 `mesh.userData.animE/animEI` 暫時發光（scene 的每幀迴圈會讀）；`spawn(pos, {ch|box, color, size, vel, life, gravity, grow})` 噴粒子；`at(g,x,y,z)` 本地→世界；`sparkles`。然後把 key 填進對應 `P(..., "mything")`。注意：要「動畫結束後復原」；不要用會留下殘留狀態的做法。例：`ladder_down` 是 `ladder_climb` 的反向版本。
+
+### 6.6 用 edge-tts 產生音檔（只產生新增／改過的）
+
+```bash
+node scripts/manifest.mjs            # 1) 依資料檔重建 scripts/audio-manifest.json
+node scripts/audio-diff.mjs --delete # 2) 對照 git HEAD：列出新增／改過的檔；--delete 刪掉「文字改過」的舊 MP3
+python3 scripts/tts.py               # 3) 只會產生缺的檔（長時間工作請用 setsid nohup ... > log 背景執行並輪詢）
+node scripts/stats.mjs               # 4) 確認 "MP3 missing/empty 0"
+```
+- audio-diff 會把新增＋改過的清單寫到 `/tmp/new-mp3.txt`，可直接給 `live-check.mjs --mp3`（用逗號分隔）。
+- 預期數量：每個新增一般短句 = 4 檔（ja p_、ja x_、id p_、en p_）；每個新單字 = 3 檔（ja/id/en w_）；每句新對話 = 3 檔。
+- manifest 的聲音取自 `languages.js` 的 `ttsVoice`；文字內容以 `manifest.mjs` 為準，不要手改 manifest。
+- 需要 edge-tts（網路）與 ffmpeg。沒有網路就無法產生，請回報而不要用空檔案或瀏覽器語音頂替。
+
+### 6.7 本機開發、建置
+
+`npm run dev`（熱更新）或 `npm run build && npx vite preview --port 4317 --strictPort`。隱藏的除錯 hook：`window.__lang = { state, sc, audio, OBJECTS, DIALOGUES, setFloor, setRoom }`（Playwright 驗證用）。
+
+### 6.8 Commit / Push / 確認部署
+
+```bash
+git add src scripts public HANDOFF.md        # 不要用 git add -A（根目錄有未追蹤的截圖）
+git commit -m "vX.Y: <一行說明>（MP3 數量等）"
+git push origin main                        # 先確認使用者允許推送
+gh run list --limit 3                       # 等 "Deploy GitHub Pages" completed/success（約 30 秒）
+```
+
+### 6.9 上線驗證（每次發佈都做）
+
+1. `node scripts/stats.mjs`：0 缺檔、0 中文、0 Saya/Anda。
+2. 本機預覽驗證：`node scripts/verify/live-check.mjs http://localhost:4317/lang-scene-3d/ /tmp/shots`（桌面 1440×900 ＋手機 375/390/428 寬；檢查 0 console/page error、頂列不重疊、無橫向捲動、停車場空間卡、🙈 收合）。
+3. 部署成功後對正式站跑一次，並對新增的 MP3 做 HTTP 200 檢查：
+   `node scripts/verify/live-check.mjs https://thwang40.github.io/lang-scene-3d/ /tmp/shots --mp3 "$(cat /tmp/new-mp3.txt)"`
+   （新增很多檔時再用 `xargs -P8 curl -s -o /dev/null -w "%{http_code}\n"` 全部抽查）。
+4. 目視看截圖（桌面與手機）：頂列不遮擋、面板不蓋住 3D 重點、選取物件是物件本體發光（沒有地板黃圈）。
+5. 若改了互動，再用 Playwright 實際點一次：選物品→顯示短句→展開 📖 文法→crossref chip→↩ 回到原本→🙈 收合→🏷 時間註記。
+- headless 環境用 `--use-angle=swiftshader --enable-unsafe-swiftshader --no-sandbox` 才有 WebGL；手機版面板的黏性分頁列會擋住 Playwright 座標點擊，請用 DOM `.click()`（live-check.mjs 已處理）。
+
+---
+
+## 7. 內容守則（使用者的常駐要求，**不可違反**）
+
+### 7.1 日文
+- 每個日文動作短句都同時有 **ます形**（`p_`）與 **辞書形**（`x_`），各有**平假名讀音、羅馬拼音、獨立 MP3**；兩者都有 🔊 1.0× 與 🐢 0.75×（0.75× 用 `playbackRate`，不另做檔）。
+- 自然、日常口語的標準說法，不要教科書／書面式（對話用です・ます的日常體）。
+- 日文單字卡的 `ja.reading` 用於單字語音（w_ 檔）。
+
+### 7.2 零中文（學習內容）
+- **0 個中文字**出現在：單字意思、翻譯、3D 標籤、hover 提示、crossref chip、📖 文法 說明、ID/EN 內容。英文提示（EN）**預設模糊**，用頂列「👁 顯示英文提示」全域開關，或點每個 `EN` pill 偷看；學英文時不重複顯示 EN。
+- 中文只允許用在 **UI chrome**：房間 `zh`、樓層名、按鈕文字、對話 `title`、等級徽章 `"高頻"/"日常"`、crossref 的 `動詞/名詞` 標籤。
+- `node scripts/stats.mjs` 會檢查 ID/EN 學習文字是否含漢字（應為 0）。
+
+### 7.3 聽力優先（預設模糊）
+- 「常用生活短句・動作例句」預設**模糊**（`state.showPhrase=false`），標題右側按鈕可全部顯示／隱藏；點模糊的句子或每句的 👁 可單獨顯示；🎬／🔊／🐢／🏷 在模糊時也可用。
+- 🎬 演出時的 toast 在句子模糊時**不顯示句子文字**。
+- crossref chip、另說、📖 文法、📋 複製 **只有展開後才出現**；展開後點句子不會再收合（避免誤觸）；收合用按鈕 `🙈 收合`。
+- 情境對話「只聽不看」預設 **ON**：所有文字（原文、讀音、EN）模糊，點單句氣泡可單獨顯示，上方 chip 可整體切換。
+
+### 7.4 印尼文
+- 口語：代名詞一律 **aku / kamu**，**絕不用 Saya / Anda**（stats.mjs 會檢查）；用日常說法，避免僵硬書面動詞：例如 `mundur sedikit`、`maju sedikit`、`berhenti di pinggir`、`minggir dulu`，而不是 menepikan / memundurkan / memajukan。口語動詞可用 `-in`（keluarin、mundurin、beresin）。
+
+### 7.5 每句都要用到「自己物品的單字」
+- はしご 事件：`ladder.1` 原本是「電球を替えます」，第二句沒有用到はしご。v6.2 全站稽核後修了 42 句。**規則：物品卡的每一句，JA／ID／EN 都要包含該物品自己的單字**（同義詞、縮寫可：bike/bicycle、AC、TV、toilet/bathroom；日文 `洗濯かご` 用 `かご` 也可）。
+- 空間卡的每一句要含該空間名稱（JA/ID/EN）。
+- `node scripts/audit-own-word.mjs`：目前 24 筆提示都是已確認可接受的同義詞／縮寫誤報（bicycle×2、mirror.0、tv×2、toilet×2、shower.0/1、air_conditioner×2、car×3、garage_gate×2、vacuum×2、broom.0、laundry_basket×2、altar_table×2、freezer.0）。新增內容後若出現**新的**提示就要判斷。
+
+### 7.6 動詞重複使用與跨情境
+- 盡量在不同房間、不同情境重複使用高頻動詞（止める、出す、入る／入れる、掃除する、休む、片付ける、遊ぶ、干す、洗う、見る、つける、開ける、行く、上る／降りる、手を合わせる …），並在句子中也重複使用名詞。展開後的句子要顯示可點的 **動詞／名詞 chip**，連到其他出現同詞的物品／情境（每列先顯示 5 個、其餘 `+N` 展開；依房間輪流挑選）。
+- 點 chip 跳到另一張卡後出現 `↩ 回到原本的句子`（多層堆疊 `xrefStack`），可連續回到原點；其他導覽動作會清空堆疊。
+
+### 7.7 3D 互動
+- 點短句（🎬／🔊／🐢／句子）**同時**播放語音與對應 3D 動畫。
+- **選取物件 = 物件本體每個 mesh 的暖色（`#ffb347`）呼吸發光**（`scene.js` 迴圈中的 `cSel`，强度 0.34 + 0.34·pulse），搭配橘色選取標籤（CSS `.pin.sel`；多選提示用 `.pin.mark`）。**絕對不要再做地板黃圈／平躺圓環**（使用者明確說「用黃圈顯示怪怪的」）。每個 mesh 的材質是 clone 過的，且每幀依 `userData.base/baseE/baseEI` 還原，因此共享材質不會讓別的物品跟著亮。
+- 樓層列：**全棟總覽／戶外(G)／B1／1F／2F／3F**，加上 `🔲 只看單層` / `🧱 疊層顯示` 切換；**預設只看單層**（`state.isolate=true`）。
+- 房間被選時其他房間淡化（`dimT`/`dimCur`），並以一條**細線框** `outline`（`THREE.LineLoop`，貼地的房間邊界）標出範圍；這不是地板圓環，可保留。
+
+### 7.8 空間單字卡
+- `isRoomWord: true`：在該房間物品清單**最頂端**（`objsIn` 以排序保證），卡片與清單 chip 旁有 `空間` pill（`.badge.space`／`.space-pill`）。
+- **不進入「找物品測驗」**（`nextQuestion` 過濾 `!o.isRoomWord`），題目永遠指向可點的 3D 物品。
+- 選取空間卡 = 鏡頭飛到該房間總覽 ＋ 地板薄片柔和暖色脈動（`highlightRoom(rid)`，只作用在 `userData.flat` 的無物品薄 mesh）；播放短句時有 `animOn` 就演出，沒有就只重新聚焦房間。**不要在 3D 場景為每個房間放浮動標籤**。
+
+### 7.9 其他
+- 📋 複製：展開後的短句（含辞書形與另說）、單字卡、已展開的對話句都有；文字可自由反白，模糊中的文字不可選。
+- 🏷 時間註記：每個物品卡、每個短句、每段對話都有 🏷；頂列 🏷（含數量）開全部清單、依語言篩選、點一筆直接跳過去（自動切語言＋只看該樓層）。
+- **手機版（寬度 375–428）頂列不可重疊**：RWD 斷點在 `style.css`：1500／1100／860／680 px（680 以下隱藏 brand、縮小語言按鈕）。每次改 UI 都要用 `live-check.mjs` 與截圖確認。
+
+---
+
+## 8. 介面行為速查（程式位置，皆在 `src/main.js`）
+
+| 行為 | 函式／狀態 |
+|---|---|
+| 狀態 | `state { lang, floor, room, obj, tab, labels, showEn, showPhrase, phOv, gOpen, xrOpen, isolate, listenOnly, rate, quiz }` |
+| 選物品／空間卡 | `selectObject(id, fly, quiet)`（空間卡走 `sc.setView + sc.highlightRoom`） |
+| 樓層／房間 | `setFloor(f)`、`setRoom(id)`、`renderNav()` |
+| 單字卡渲染 | `renderVocab0()`（短句、辞書形、另說、文法、crossref、📋、🙈 收合、🏷 都在這裡拼 HTML） |
+| 播放動畫 | `act(o, i)`（用 `ph.animOn || o.id`） |
+| 跨情境 | `xrefHtml / xrefGo / xrefBack`（`xrefStack`） |
+| 對話 | `renderDialog0()`（`state.listenOnly` 控制模糊） |
+| 測驗 | `renderQuiz / nextQuestion / answerQuiz`（範圍 room/all、模式 see/listen） |
+| 時間註記／同步 | `bmSet/bmDel…`、`bmGo`、`renderSync`、`syncNow` |
+| 3D | `scene.js`：`setView / focusObject / highlightRoom / clearSelection / mark / flash / setLabels`；動畫 `sc.anim.play(id, key)` |
+
+---
+
+## 9. Firebase 時間註記同步
+
+- Firebase 專案：**`nh-study-sync`**（與「撿角日語」同專案）；Google 登入（`GoogleAuthProvider`，popup，失敗改 redirect）。設定檔：**`src/firebase_config.js`**（公開 web config：authDomain/projectId/storageBucket/appId… 屬於用戶端公開值；本手冊不重複貼出，也不要把任何私密金鑰或服務帳戶放進 repo）。Firebase app 名稱 `"lang-scene-3d"`（避免與其他 app 衝突）。
+- **文件路徑只有這一個：`users/{uid}/apps/lang-scene-3d`**，內容 `{ marks, app: "lang-scene-3d", updatedAt }`。**絕對不可讀寫 `users/{uid}`（nh-study 本體）或 `users/{uid}/apps/ha3d`（人體結構）**。（程式只用 `m.doc(db, "users", user.uid, "apps", "lang-scene-3d")`。）
+- 合併（`src/sync_merge.js`，與撿角日語相同邏輯）：每個 key 取 `updatedAt` 較新者；刪除用 **tombstone**（`{ deleted: true, updatedAt }`）一起同步；同一毫秒時刪除勝出。本機模型 `{ items, tomb }` ↔ 雲端 `marks` 用 `packMarks / applyMarks / mergeMarks / marksSig` 轉換。
+- 同步流程（`src/sync.js`）：離線優先（localStorage 為主）；登入後 `runTransaction` 讀雲端→合併→寫回；`onSnapshot` 即時拉取其他裝置的變更；本機變更 debounce 1200 ms（`notifyLocalChange`）；回到前景／上線會重新同步。Firebase SDK 用 gstatic CDN（`12.4.0`）動態 import，載入失敗時註記仍留在本機。
+- 未能在本 repo 驗證的：Firestore security rules 與 Authorized domains 設定在 Firebase Console（不在 repo 內）；請勿更動。若需要改規則，先問使用者。
+
+---
+
+## 10. 目前統計（2026-12-13，`node scripts/stats.mjs` 實測）
+
+| 項目 | 數量 |
+|---|---|
+| 空間（rooms）／樓層 | 15 ／ G、B1、1F、2F、3F |
+| 物品卡 | 95 = 3D 物品 82 + 空間卡 13 |
+| 短句 | 197 = 3D 物品 170 + 空間卡 27（每句三語；日文每句都有 `dictText`） |
+| 另說（alt） | ja 3、id 3、en 0 |
+| 日文等級 | N5 34、N5+ 61（物品卡） |
+| 對話 | 29 段／116 句（電梯 1 段，其餘每房 2 段） |
+| 文法 | 197 筆（缺 0、孤兒 0） |
+| 3D 動畫 key | 定義約 110 個（含 `bounce` 備援）；短句實際使用 109 個 |
+| MP3 | manifest 1427＝實體 1427（ja 608／id 411／en 408），缺或空 0；約 18 MB |
+| crossref（有連結的短句／動詞／名詞，linked／total） | ja：165/197、動詞 40/67、名詞 29/117；id：154/197、37/71、27/100；en：142/197、36/83、24/120 |
+| 學習文字含漢字（ID/EN） | 0；Saya/Anda：0；3D 物品短句缺 anim：0 |
+
+---
+
+## 11. 已知限制／待辦／注意事項
+
+1. **README.md 過時**（仍寫 32 物品、408 MP3、簡版說明）。以本手冊為準，之後請更新 README。
+2. 已展開的**對話氣泡沒有收合機制**（點一下只會展開；整體要用上方「只聽不看」切換）。短句有 `🙈 收合`。可考慮替對話加同樣的收合鈕。
+3. 根目錄有大量 **preview／verify 截圖**：8 張已追蹤（`preview-dialogue-ja.png` `preview-kitchen-id.png` `preview-overview-ja.png` `preview-v2-*.png` `preview-v4-sync-*.png`），**10 張未追蹤**（`preview-v21-3f-fixed.png` `preview-v3-*.png` `preview-v5-*.png` `preview-v6-xref-back.png` `verify-no-yellow-ring.png` `verify-parking-word.png`）。建議整理到 `docs/screenshots/` 或加入 `.gitignore`；**驗證截圖不要進版控**。
+4. **沒有自動化測試套件**；驗證靠 `scripts/stats.mjs`、`audit-own-word.mjs`、`xref-audit.mjs`、`scripts/verify/live-check.mjs` 與人工看截圖。
+5. `scripts/apply-audit-fixes.mjs`、`scripts/add-room-words.mjs` 是一次性遷移腳本，只作為紀錄；勿重跑。
+6. 版號與 commit 標題不完全一致（見 §1.1）。
+7. crossref 名詞「有連結」的比例偏低（ja 名詞 29/117）是因為許多名詞只出現在單一物品；這不是 bug，但新增句子時多用已存在的名詞能增加連結。
+8. 空間卡 `三階` 對應 `third_floor（三樓・書房）`；若使用者希望改成 `書斎`，需同步改 `categories.js` 的 name、空間卡文字與所有音檔。
+9. 空間卡 `駐車場が空いています` 的英文刻意寫 `The parking lot has open spots.`（避免被誤讀成營業中）。
+10. Firestore rules／Authorized domains 不在 repo；入口網站（thwang40/portal）的連結存在加密檔，未驗證（見 §1）。
+11. 本手冊的 `scripts/verify/live-check.mjs` 需要本機 Chrome（`CHROME_PATH`，預設 `/usr/bin/google-chrome`）與 `playwright-core`；在 Codex 環境若路徑不同請自行調整。
+
+---
+
+## 12. 交接給 Codex 時的注意
+
+- 先 `git log --oneline -5` 確認基準是 `8da975a`（或之後的 commit）；再跑 `node scripts/stats.mjs` 與 `npm run build` 確認一切正常。
+- 只動被要求的範圍；每次先看第 7 節守則。
+- 長時間的 TTS 請放背景，並檢查 `failed []`。
+- 所有對外動作（push、發信、改 Firebase 規則）先取得使用者明確同意。
+- 使用者看到的語言是繁體中文；回報請簡潔、附 commit 與驗證結果。
+
+---
+
+## 13. 交還（Handback）
+
+### 13.1 Codex 交還時要記錄
+
+1. 在下面 **CHANGELOG** 新增一筆：日期、做了什麼、commit 清單、新增／修改的檔案、**新規則或慣例**（若有）、最新統計（`node scripts/stats.mjs` 輸出）。
+2. 新增的 MP3 數量與 HTTP 200 驗證結果；live 驗證狀態與截圖位置。
+3. 未完成的事、遇到的問題、需要使用者決定的事。
+4. 更新本手冊中受影響的段落（統計、版本表、守則）。
+
+### 13.2 commit 前檢查清單
+
+- [ ] `node scripts/stats.mjs`：MP3 缺／空 0、grammar 缺 0／孤兒 0、ID/EN 漢字 0、Saya/Anda 0、3D 短句缺 anim 0
+- [ ] `node scripts/audit-own-word.mjs`：沒有「新的」漏本體單字提示
+- [ ] 新句子：ます形＋辞書形＋讀音＋羅馬拼音齊全；grammar 純英文；crossref 詞庫已補
+- [ ] 既有物品只在短句**尾端**附加，沒有重排
+- [ ] `node scripts/manifest.mjs` 後 `audio-diff.mjs --delete` → `tts.py`；新檔都 > 1000 bytes
+- [ ] `npm run build` 無錯誤；本機 `live-check.mjs` 全 PASS（桌面＋手機 375/390/428）
+- [ ] 選取是物件本體發光，沒有地板圓環；手機頂列不重疊
+- [ ] 沒有碰 Firestore `users/{uid}`、`apps/ha3d`；沒有放入任何私密金鑰
+- [ ] `git add` 只加 `src scripts public HANDOFF.md` 等有意的檔案；驗證截圖不進版控
+- [ ] commit 訊息 `vX.Y: …`；push 前確認使用者同意；push 後等 Actions success，再對正式站驗證（新 MP3 都回 200）
+- [ ] CHANGELOG 已更新
+
+### 13.3 CHANGELOG
+
+| 日期 | 作者 | 內容 | commit |
+|---|---|---|---|
+| 2026-12-13 | Grok Bot | v1 → v6.3：見 §1.1 版本歷史 | `9a5eae4` … `8da975a` |
+| 2026-12-14 | Grok Bot | 撰寫本交接手冊；新增 `scripts/stats.mjs`、`scripts/audio-diff.mjs`、`scripts/verify/live-check.mjs`（**尚未 commit，待使用者審閱**） | （未 commit） |
+|  | Codex | （在此新增） |  |
+
+---
+
+## 附錄 A：常見坑（過去踩過的）
+
+- `tts.py` 不覆蓋既有檔 → 改過的句子要先刪舊檔（`audio-diff.mjs --delete`）。
+- 音檔與 🏷 註記都以「物品 id + 句序」為鍵 → **只附加、不重排**。
+- `crossref` 是詞庫比對：新動詞／名詞沒加進詞庫就不會有 chip；日文比對用辞書形；ID 的 `pakai` 用 `(?<=aku )` 後視，改代名詞時要連動。
+- 印尼文代名詞改動要同步檢查 `crossref.js` 的後視條件（曾因 Saya→Aku 改過）。
+- `home.js` 的物品建構器座標：地面 y=0、正面朝 +z；放在桌上用 PLACE 的 y。小物件一定要加 `hit()`，不然很難點到。
+- CSS `filter: blur` 的 transition 在 swiftshader 下會卡住（已移除模糊規則的 transition）。
+- 手機版面板有黏性分頁列，Playwright 座標點擊可能被擋 → 用 DOM click。
+- 3F 地板曾有 Z-fighting（`c09a61b` 修過）；新增貼地物件要抬高一點點（0.01～0.03）。
+- 長時間指令請 `setsid nohup … > log &` 並輪詢，避免工具逾時。
+
+## 附錄 B：驗證指令範例
+
+```bash
+node scripts/stats.mjs
+node scripts/xref-audit.mjs ja per | grep "^ladder"
+npx vite preview --port 4317 --strictPort &
+node scripts/verify/live-check.mjs http://localhost:4317/lang-scene-3d/ /tmp/shots
+gh run list --limit 3
+curl -s -o /dev/null -w "%{http_code}\n" https://thwang40.github.io/lang-scene-3d/audio/ja/w_room_parking.mp3
+```

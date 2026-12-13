@@ -1,0 +1,29 @@
+// 上線／本機預覽驗證（headless Chromium + playwright-core）。
+// 準備：npm i --no-save playwright-core   （需要本機有 Chrome／Chromium，路徑用環境變數 CHROME_PATH，預設 /usr/bin/google-chrome）
+// 用法：node scripts/verify/live-check.mjs <網址> [輸出資料夾] [--mp3 ja/w_room_parking.mp3,id/p_ladder_1.mp3]
+//   本機：npx vite preview --port 4317 --strictPort  →  node scripts/verify/live-check.mjs http://localhost:4317/lang-scene-3d/ /tmp/shots
+//   上線：node scripts/verify/live-check.mjs https://thwang40.github.io/lang-scene-3d/ /tmp/shots --mp3 <新增的 MP3 清單>
+// 檢查：0 console error / 0 page error、桌面 1440x900 + 手機 375/390/428 寬（頂列不重疊、無橫向捲動）、停車場空間卡、🙈 收合、MP3 HTTP 200，並存截圖。
+import { chromium } from "playwright-core";
+import fs from "node:fs";
+const [url, out = "/tmp/lang-shots"] = process.argv.slice(2).filter((a) => !a.startsWith("--mp3")); const mi = process.argv.indexOf("--mp3"); const mp3s = mi > 0 ? process.argv[mi + 1].split(",") : [];
+fs.mkdirSync(out, { recursive: true });
+const b = await chromium.launch({ executablePath: process.env.CHROME_PATH || "/usr/bin/google-chrome", args: ["--use-angle=swiftshader", "--enable-unsafe-swiftshader", "--no-sandbox"] });
+let fail = 0; const ok = (c, m) => { console.log((c ? "PASS " : "FAIL ") + m); if (!c) fail++; };
+for (const [name, w, h] of [["desktop", 1440, 900], ["m375", 375, 667], ["m390", 390, 844], ["m428", 428, 926]]) {
+  const p = await (await b.newContext({ viewport: { width: w, height: h } })).newPage(); const errs = [];
+  p.on("console", (m) => m.type() === "error" && errs.push(m.text())); p.on("pageerror", (e) => errs.push(e.message));
+  await p.goto(url, { waitUntil: "networkidle" }); await p.waitForFunction(() => window.__lang);
+  await p.click('.floor-btn[data-floor="G"]'); await p.waitForTimeout(500); await p.click('.view-btn[data-room="parking"]'); await p.waitForTimeout(1000);
+  const first = await p.evaluate(() => document.querySelector(".obj-chip")?.dataset.obj); ok(first === "room_parking", name + ": 駐車場 space card is first in 停車場 (" + first + ")");
+  await p.$eval('.obj-chip[data-obj="room_parking"]', (e) => e.click()); await p.waitForTimeout(1800); // DOM click：手機版面板的黏性分頁列會擋住 Playwright 的座標點擊
+  ok(await p.evaluate(() => !!document.querySelector(".badge.space")), name + ": 空間 pill shown");
+  await p.$eval("#ph-toggle", (e) => e.click()); await p.waitForTimeout(300);
+  ok(await p.evaluate(() => /收合/.test(document.querySelector(".ph-eye")?.innerText || "")), name + ": revealed phrase has 🙈 收合");
+  const geo = await p.evaluate(() => { const kids = [...document.querySelectorAll(".topbar > *")].filter((e) => e.offsetParent && e.getBoundingClientRect().width > 0).map((e) => e.getBoundingClientRect()); let ov = 0; for (let i = 0; i < kids.length; i++) for (let j = i + 1; j < kids.length; j++) { const a = kids[i], c = kids[j]; if (a.left < c.right - 1 && c.left < a.right - 1 && a.top < c.bottom - 1 && c.top < a.bottom - 1) ov++; } return { ov, sw: document.documentElement.scrollWidth, iw: innerWidth }; });
+  ok(geo.ov === 0, name + ": no overlapping topbar items"); ok(geo.sw <= geo.iw + 1, name + ": no horizontal overflow (" + geo.sw + "/" + geo.iw + ")");
+  if (mp3s.length && name === "desktop") { const base = url.replace(/\/?$/, "/") + "audio/"; const res = await Promise.all(mp3s.map(async (f) => [f, (await fetch(base + f, { method: "HEAD" })).status])); const bad = res.filter(([, c]) => c !== 200); ok(!bad.length, "MP3 HTTP 200: " + (res.length - bad.length) + "/" + res.length + (bad.length ? " bad: " + bad.map((x) => x.join("=")).join(" ") : "")); }
+  await p.screenshot({ path: out + "/" + name + ".png" }); ok(errs.length === 0, name + ": 0 console/page errors" + (errs.length ? " -> " + errs.slice(0, 3).join(" | ") : ""));
+  await p.close();
+}
+await b.close(); console.log(fail ? "FAILED " + fail : "ALL PASS", "- screenshots in", out); process.exit(fail ? 1 : 0);
