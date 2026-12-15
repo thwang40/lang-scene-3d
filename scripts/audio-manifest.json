@@ -150,6 +150,16 @@
   "voice": "ja-JP-NanamiNeural"
  },
  {
+  "file": "ja/p_bench_2.mp3",
+  "text": "あそこに長いベンチがあります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_bench_2.mp3",
+  "text": "あそこに長いベンチがある。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
   "file": "ja/w_door.mp3",
   "text": "ドア",
   "voice": "ja-JP-NanamiNeural"
@@ -3130,6 +3140,11 @@
   "voice": "id-ID-GadisNeural"
  },
  {
+  "file": "id/p_bench_2.mp3",
+  "text": "Ada bangku panjang di sana.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
   "file": "id/w_door.mp3",
   "text": "pintu",
   "voice": "id-ID-GadisNeural"
@@ -5182,6 +5197,11 @@
  {
   "file": "en/p_bench_1.mp3",
   "text": "I read a book on the bench.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_bench_2.mp3",
+  "text": "There is a long bench over there.",
   "voice": "en-US-JennyNeural"
  },
  {

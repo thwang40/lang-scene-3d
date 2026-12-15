@@ -28,7 +28,8 @@ export const OBJECTS = [
     P(J("じょうろで花に水をやります。", "じょうろで はなに みずを やります。", "jouro de hana ni mizu o yarimasu."), J("じょうろで花に水をやる。", "じょうろで はなに みずを やる。", "jouro de hana ni mizu o yaru."), "Aku siram bunga pakai penyiram.", "I water the flowers with the watering can.", "water_flowers")]),
   O("bench", "garden", "🪑", "N5+", J("ベンチ", "ベンチ", "benchi"), "bangku", "bench", [
     P(J("ベンチに座ります。", "ベンチに すわります。", "benchi ni suwarimasu."), J("ベンチに座る。", "ベンチに すわる。", "benchi ni suwaru."), "Aku duduk di bangku.", "I sit on the bench.", "sit"),
-    P(J("ベンチで本を読みます。", "ベンチで ほんを よみます。", "benchi de hon o yomimasu."), J("ベンチで本を読む。", "ベンチで ほんを よむ。", "benchi de hon o yomu."), "Aku baca buku di bangku.", "I read a book on the bench.", "sit")]),
+    P(J("ベンチで本を読みます。", "ベンチで ほんを よみます。", "benchi de hon o yomimasu."), J("ベンチで本を読む。", "ベンチで ほんを よむ。", "benchi de hon o yomu."), "Aku baca buku di bangku.", "I read a book on the bench.", "sit"),
+    P(J("あそこに長いベンチがあります。", "あそこに ながい ベンチが あります。", "asoko ni nagai benchi ga arimasu."), J("あそこに長いベンチがある。", "あそこに ながい ベンチが ある。", "asoko ni nagai benchi ga aru."), "Ada bangku panjang di sana.", "There is a long bench over there.", "sparkle")]),
   // ===== 1F 玄關 =====
   O("door", "entrance", "🚪", "N5", J("ドア", "ドア", "doa"), "pintu", "door", [
     P(J("ドアを開けます。", "ドアを あけます。", "doa o akemasu."), J("ドアを開ける。", "ドアを あける。", "doa o akeru."), "Aku buka pintunya.", "I'll open the door.", "open_door"),

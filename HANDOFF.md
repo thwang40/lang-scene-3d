@@ -9,7 +9,7 @@
 ## 0. 先讀這裡（10 分鐘上手）
 
 1. 專案 = 一個純前端（Vite + Three.js）的 **3D 空間情境語言學習網站**：在 3D 的「家」裡點物品／聽對話學 **日文（JLPT N5/N5+）、印尼文（最高頻生活單字）、英文（日常口語）**。
-2. 所有學習內容都在 `src/data/`（資料驅動），3D 模型在 `src/models/home.js`，動作動畫在 `src/animations.js`，音檔是預先用 **edge-tts** 產生的 MP3（`public/audio/`，共 1427 個，約 18 MB）。
+2. 所有學習內容都在 `src/data/`（資料驅動），3D 模型在 `src/models/home.js`，動作動畫在 `src/animations.js`，音檔是預先用 **edge-tts** 產生的 MP3（`public/audio/`，共 1431 個，約 18 MB）。
 3. 每次改內容之後的固定三步：`node scripts/stats.mjs`（檢查數字＋守則）→ 重新產生「有變動的」MP3 → `npm run build` + 驗證。**tts.py 遇到已存在的檔案會跳過**，所以改過的句子要先刪舊檔（用 `scripts/audio-diff.mjs --delete`）。
 4. **絕對不要**：學習內容出現中文、印尼文用 Saya/Anda、把「選取」做成地板黃圈、把新句子插在舊句子中間（會讓音檔檔名與使用者的時間註記對錯位）、碰 Firestore 的 `users/{uid}` 或 `apps/ha3d`。完整守則見第 7 節。
 5. 做完請在第 13 節 CHANGELOG 補一筆、跑「commit 前檢查清單」，再交還。
@@ -83,10 +83,10 @@ lang-scene-3d/
 ├─ HANDOFF.md                  # 本手冊
 ├─ public/
 │  ├─ favicon.svg
-│  └─ audio/{ja,id,en}/*.mp3   # 1427 個（ja 608、id 411、en 408），命名規則見 §5
+│  └─ audio/{ja,id,en}/*.mp3   # 1431 個（ja 610、id 412、en 409），命名規則見 §5
 ├─ scripts/
 │  ├─ manifest.mjs             # 資料 → scripts/audio-manifest.json（檔名／文字／聲音）
-│  ├─ audio-manifest.json      # 1427 筆；進版控
+│  ├─ audio-manifest.json      # 1431 筆；進版控
 │  ├─ tts.py                   # edge-tts → ffmpeg 轉 24kHz 單聲道 32kbps；跳過已存在
 │  ├─ audio-diff.mjs           # 新增：比對 HEAD 找出新增／改過的 MP3
 │  ├─ stats.mjs                # 新增：統計＋守則檢查
@@ -186,7 +186,7 @@ const L = (who, ja, id, en) => ({ who, ja, id: { text: id }, en: { text: en } })
 ```
 `title` 是中文（UI chrome，顯示在對話卡標題與 🏷 清單）；`objects` 必須是真正的 3D 物品 id（不可放 `room_*`）。對話 MP3：`<lang>/d_<對話id>_<句序>.mp3`，A/B 用不同聲音。
 
-### 4.5 日文文法 `src/data/grammar.js`（key = `"物品id.句序"`，197 筆，**每個短句都要有**）
+### 4.5 日文文法 `src/data/grammar.js`（key = `"物品id.句序"`，198 筆，**每個短句都要有**）
 
 ```js
 "ladder.1": "はしご (ladder) + を [route you move along] · 降ります (go down / get off)",
@@ -231,7 +231,7 @@ key：<lang>:obj:<物品id>  |  <lang>:ph:<物品id>:<句序>  |  <lang>:dlg:<�
 | `d_` | 對話句 | `d_<對話id>_<句序>.mp3` | `lines[i][lang].text` | `who` 對應 A/B |
 
 - 空間卡的 id 是 `room_<room>`，所以檔名例如 `ja/w_room_parking.mp3`、`en/p_room_parking_0.mp3`。
-- 目前數量（由 manifest 統計）：ja = w95 + p197 + x197 + a3 + d116 = 608；id = w95 + p197 + a3 + d116 = 411；en = w95 + p197 + d116 = 408；合計 **1427**。
+- 目前數量（由 manifest 統計）：ja = w95 + p198 + x198 + a3 + d116 = 610；id = w95 + p198 + a3 + d116 = 412；en = w95 + p198 + d116 = 409；合計 **1431**。
 - 播放：`src/audio.js` 只有一個 `<audio>`；**1.0× 與 0.75× 共用同一個 MP3**，用 `el.playbackRate = 0.75` + `preservesPitch` 達成；MP3 載入失敗才 fallback 到瀏覽器 `speechSynthesis`。
 - tts 參數（`scripts/tts.py`）：`edge_tts.Communicate(text, voice, rate="-5%")`、並行 8、失敗重試 5 次，再用 `ffmpeg -ac 1 -ar 24000 -b:a 32k` 轉檔；< 1000 bytes 視為失敗；已存在且 > 1000 bytes 的檔案**直接跳過**。
 
@@ -349,6 +349,8 @@ gh run list --limit 3                       # 等 "Deploy GitHub Pages" complete
 - crossref chip、另說、📖 文法、📋 複製 **只有展開後才出現**；展開後點句子不會再收合（避免誤觸）；收合用按鈕 `🙈 收合`。
 - 情境對話「只聽不看」預設 **ON**：所有文字（原文、讀音、EN）模糊，點單句氣泡可單獨顯示，上方 chip 可整體切換。
 
+- **三語對照小卡的單字預設模糊**（2026-12-15 新增）：物品詳情面板底部「三語對照小卡（點一下聽發音）」的三張卡，單字與讀音／羅馬拼音**預設模糊**（`.tri.tri-hid .cell b/i`，blur(7px)，與短句相同樣式），語言標籤（🇯🇵 日文 N5+ 等）保持顯示。點卡片仍然只播放該語言的單字發音，**不會**因此顯示文字；標題右側的 `👁 顯示單字` / `🙈 收合` 按鈕（`data-act="tri-toggle"`，`state.triShow`）負責顯示與收合。切換到另一個物品時自動回到模糊（`selectObject` 內 `state.obj !== id` 時重設）。
+
 ### 7.4 印尼文
 - 口語：代名詞一律 **aku / kamu**，**絕不用 Saya / Anda**（stats.mjs 會檢查）；用日常說法，避免僵硬書面動詞：例如 `mundur sedikit`、`maju sedikit`、`berhenti di pinggir`、`minggir dulu`，而不是 menepikan / memundurkan / memajukan。口語動詞可用 `-in`（keluarin、mundurin、beresin）。
 
@@ -406,20 +408,20 @@ gh run list --limit 3                       # 等 "Deploy GitHub Pages" complete
 
 ---
 
-## 10. 目前統計（2026-12-13，`node scripts/stats.mjs` 實測）
+## 10. 目前統計（2026-12-15，`node scripts/stats.mjs` 實測）
 
 | 項目 | 數量 |
 |---|---|
 | 空間（rooms）／樓層 | 15 ／ G、B1、1F、2F、3F |
 | 物品卡 | 95 = 3D 物品 82 + 空間卡 13 |
-| 短句 | 197 = 3D 物品 170 + 空間卡 27（每句三語；日文每句都有 `dictText`） |
+| 短句 | 198 = 3D 物品 171 + 空間卡 27（每句三語；日文每句都有 `dictText`） |
 | 另說（alt） | ja 3、id 3、en 0 |
 | 日文等級 | N5 34、N5+ 61（物品卡） |
 | 對話 | 29 段／116 句（電梯 1 段，其餘每房 2 段） |
-| 文法 | 197 筆（缺 0、孤兒 0） |
+| 文法 | 198 筆（缺 0、孤兒 0） |
 | 3D 動畫 key | 定義約 110 個（含 `bounce` 備援）；短句實際使用 109 個 |
-| MP3 | manifest 1427＝實體 1427（ja 608／id 411／en 408），缺或空 0；約 18 MB |
-| crossref（有連結的短句／動詞／名詞，linked／total） | ja：165/197、動詞 40/67、名詞 29/117；id：154/197、37/71、27/100；en：142/197、36/83、24/120 |
+| MP3 | manifest 1431＝實體 1431（ja 610／id 412／en 409），缺或空 0；約 18 MB |
+| crossref（有連結的短句／動詞／名詞，linked／total） | ja：165/198、動詞 40/67、名詞 29/117；id：154/198、37/71、27/100；en：142/198、36/83、24/120 |
 | 學習文字含漢字（ID/EN） | 0；Saya/Anda：0；3D 物品短句缺 anim：0 |
 
 ---
@@ -479,6 +481,7 @@ gh run list --limit 3                       # 等 "Deploy GitHub Pages" complete
 |---|---|---|---|
 | 2026-12-13 | Grok Bot | v1 → v6.3：見 §1.1 版本歷史 | `9a5eae4` … `8da975a` |
 | 2026-12-14 | Grok Bot | 撰寫本交接手冊；新增 `scripts/stats.mjs`、`scripts/audio-diff.mjs`、`scripts/verify/live-check.mjs`（**尚未 commit，待使用者審閱**） | （未 commit） |
+| 2026-12-15 | Grok Bot | 三語對照小卡（JP／ID／EN）的單字預設模糊，新增 `👁 顯示單字`／`🙈 收合` 按鈕，點卡片仍只播放發音，切換物品後回到模糊；ベンチ 新增第 3 句 `あそこに長いベンチがあります。`／`あそこに長いベンチがある。`／`Ada bangku panjang di sana.`／`There is a long bench over there.`（動畫 `sparkle`，位置為清單第 3 句 = index 2），新增 4 個 MP3（`ja/p_bench_2`、`ja/x_bench_2`、`id/p_bench_2`、`en/p_bench_2`）。統計：短句 198、文法 198、MP3 1431 | 見 git log（本次 commit） |
 |  | Codex | （在此新增） |  |
 
 ---

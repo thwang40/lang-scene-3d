@@ -13,6 +13,7 @@ export const GRAMMAR = {
   "watering_can.1": "じょうろ + で [using] · 花 (flowers) + に [target] · 水 + を [object] · やります (give water)",
   "bench.0": "ベンチ (bench) + に [where you end up sitting] · 座ります (sit down)",
   "bench.1": "ベンチ (bench) + で [where] · 本 (book) + を [object] · 読みます (read)",
+  "bench.2": "あそこ (over there) + に [location] · 長い (long) · ベンチ (bench) + が [subject] · あります (there is / exists)",
   "door.0": "ドア (door) + を [object] · 開けます (open; 開ける = you open it. ドアが開く = it opens by itself)",
   "door.1": "ドア + を [object] · 閉めます (close; 閉める = you close it)",
   "shoes.0": "靴 (shoes) + を [object] · 脱ぎます (take off; shoes, clothes, hats)",
