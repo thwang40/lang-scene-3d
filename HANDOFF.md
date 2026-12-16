@@ -87,7 +87,12 @@ lang-scene-3d/
 ├─ scripts/
 │  ├─ manifest.mjs             # 資料 → scripts/audio-manifest.json（檔名／文字／聲音）
 │  ├─ audio-manifest.json      # 1431 筆；進版控
-│  ├─ tts.py                   # edge-tts → ffmpeg 轉 24kHz 單聲道 32kbps；跳過已存在
+│  ├─ tts.py                   # 音檔總入口：ja/en 用 edge-tts（32kbps）；id 轉交 Pocket TTS（48kbps）；跳過已存在
+│  ├─ id-voice-map.mjs + id-voice-map.json   # 印尼語 Pocket TTS 音色分配（只追加、不重排），輸出 pt-id-jobs.json
+│  ├─ pt-id-jobs.json          # Pocket TTS 工作清單 {out, segs, voice}
+│  ├─ pt_id_tts.py             # Pocket TTS Indonesian 產生器（worker k / N / stage_dir）
+│  ├─ id_norm.py               # 印尼語數字／單位轉成文字（合成前）
+│  ├─ voices/*.wav             # 4 個 CC0 Common Voice 印尼語參考音色（約 1.8 MB）
 │  ├─ audio-diff.mjs           # 新增：比對 HEAD 找出新增／改過的 MP3
 │  ├─ stats.mjs                # 新增：統計＋守則檢查
 │  ├─ audit-own-word.mjs       # 稽核：句子要含物品自己的單字
@@ -99,7 +104,7 @@ lang-scene-3d/
    ├─ main.js        (365 行) UI 全部：狀態、三個分頁、導覽列、單字卡、對話、測驗、🏷 註記、同步 UI、複製、crossref 跳轉
    ├─ scene.js       (103 行) Three.js 場景：渲染、樓層可見度、鏡頭飛行、房間淡化、選取發光、點選、HTML 標籤
    ├─ animations.js  (243 行) 3D 動作動畫引擎（約 110 個 key，含 bounce 備援）
-   ├─ audio.js       (32 行)  MP3 播放（playbackRate 0.75×）＋瀏覽器語音備援＋檔名規則
+   ├─ audio.js       (32 行)  MP3 播放（全域語速 0.7×／0.85×／1×、🐢 固定 0.7×）＋瀏覽器語音備援＋檔名規則
    ├─ bookmarks.js   (30 行)  🏷 時間註記資料模型（localStorage）
    ├─ sync.js / sync_merge.js / firebase_config.js   Firebase 同步與合併
    ├─ style.css      (≈217 行) 全部樣式，依版本分段；RWD 斷點 1500／1100／860／680 px
@@ -232,7 +237,13 @@ key：<lang>:obj:<物品id>  |  <lang>:ph:<物品id>:<句序>  |  <lang>:dlg:<�
 
 - 空間卡的 id 是 `room_<room>`，所以檔名例如 `ja/w_room_parking.mp3`、`en/p_room_parking_0.mp3`。
 - 目前數量（由 manifest 統計）：ja = w95 + p198 + x198 + a3 + d116 = 610；id = w95 + p198 + a3 + d116 = 412；en = w95 + p198 + d116 = 409；合計 **1431**。
-- 播放：`src/audio.js` 只有一個 `<audio>`；**1.0× 與 0.75× 共用同一個 MP3**，用 `el.playbackRate = 0.75` + `preservesPitch` 達成；MP3 載入失敗才 fallback 到瀏覽器 `speechSynthesis`。
+- 播放：`src/audio.js` 只有一個 `<audio>`；**正常播放與 🐢 慢速共用同一個 MP3**，用 `el.playbackRate` + `preservesPitch` 達成；MP3 載入失敗才 fallback 到瀏覽器 `speechSynthesis`。
+- **語速控制（2026-12-16 起）**：右側面板三個分頁列下方有全域分段控制「🔉 語速 0.7×｜0.85×｜1×」（`#speed-bar` / `#speed-seg`，樣式在 `src/style.css` 最後）。
+  - 適用**所有語言**的正常 🔊 播放：單字「🔊 播放發音」、選物品時自動播放、短句 🎬／🔊／點句子、另說、辞書形、三語對照小卡、對話逐句與連續播放、對話中的物品 chip、測驗出題與「🔊 再聽一次」。
+  - 所有 🐢 按鈕（單字卡「🐢 0.7× 慢速」、短句／另說／辞書形的 🐢、測驗「🐢 0.7× 慢速」）固定 **0.7×**，不受全域設定影響。原本對話頁的「🐢 慢速 0.75×」切換已移除，改用全域語速。
+  - 實作：`audio.js` 的 `getSpeed()` / `setSpeed(v)`；每次播放同時設 `defaultPlaybackRate` 與 `playbackRate`，並設 `preservesPitch`、`mozPreservesPitch`、`webkitPreservesPitch` 為 true；正在播放時切換語速會立即套用。`play(item)` / `playSequence(items)` 不給 rate 時就用全域語速。
+  - 選擇存在 `localStorage["langscene.speed"]`（值 0.7 / 0.85 / 1），重新整理後保留；預設 1。目前選的那顆加 `.on` 高亮並設 `aria-pressed`。換音檔或下一段沿用目前語速。
+- **印尼語音檔（2026-12-16 起）= Pocket TTS Indonesian**，4 個音色輪流；ja / en 仍是 edge-tts。見 §6.6。
 - tts 參數（`scripts/tts.py`）：`edge_tts.Communicate(text, voice, rate="-5%")`、並行 8、失敗重試 5 次，再用 `ffmpeg -ac 1 -ar 24000 -b:a 32k` 轉檔；< 1000 bytes 視為失敗；已存在且 > 1000 bytes 的檔案**直接跳過**。
 
 ---
@@ -292,7 +303,7 @@ mything: ({ g, P, id, objects }) => ({            // g = 物品群組；P = g.us
 ```
 工具：`snap/restore` 自動還原位置／旋轉／縮放／可見性（play 時已處理）；`glow(target,color,ei)/unglow` 用 `mesh.userData.animE/animEI` 暫時發光（scene 的每幀迴圈會讀）；`spawn(pos, {ch|box, color, size, vel, life, gravity, grow})` 噴粒子；`at(g,x,y,z)` 本地→世界；`sparkles`。然後把 key 填進對應 `P(..., "mything")`。注意：要「動畫結束後復原」；不要用會留下殘留狀態的做法。例：`ladder_down` 是 `ladder_climb` 的反向版本。
 
-### 6.6 用 edge-tts 產生音檔（只產生新增／改過的）
+### 6.6 產生音檔（只產生新增／改過的；ja/en＝edge-tts，id＝Pocket TTS）
 
 ```bash
 node scripts/manifest.mjs            # 1) 依資料檔重建 scripts/audio-manifest.json
@@ -304,6 +315,21 @@ node scripts/stats.mjs               # 4) 確認 "MP3 missing/empty 0"
 - 預期數量：每個新增一般短句 = 4 檔（ja p_、ja x_、id p_、en p_）；每個新單字 = 3 檔（ja/id/en w_）；每句新對話 = 3 檔。
 - manifest 的聲音取自 `languages.js` 的 `ttsVoice`；文字內容以 `manifest.mjs` 為準，不要手改 manifest。
 - 需要 edge-tts（網路）與 ffmpeg。沒有網路就無法產生，請回報而不要用空檔案或瀏覽器語音頂替。
+
+**印尼語 Pocket TTS（`tts.py` 會自動處理 id，不必另外下指令）：**
+
+- `tts.py` 流程：先用 edge-tts 補 ja/en 缺檔 → 執行 `node scripts/id-voice-map.mjs`（更新音色表與 `scripts/pt-id-jobs.json`）→ 對缺的 id 檔啟動 `PT_WORKERS`（預設 3）個 `scripts/pt_id_tts.py` worker，直接寫入 `public/audio/id/`。
+- 選項：`python3 scripts/tts.py --id-force`（或 `TTS_ID_FORCE=1`）重新產生**全部** id 檔；`TTS_LANGS=id` 或 `TTS_LANGS=ja,en` 只處理部分語言。
+- Pocket TTS 環境：預設 python 是 `/workspace/id-tts-samples/pt-venv/bin/python`（pocket_tts + torch CPU + scipy），可用 `POCKET_PYTHON` 指定。模型 `hf://anak10thn/pocket-tts-indonesian/indonesian_6l.yaml@17257664e384561c957b02ac92edd1a24807f0e5`（`eos_threshold=-6.0`），第一次會下載。
+- 輸出：24kHz 單聲道 48kbps MP3；每段前後留白（前 0.20 s、尾 0.30 s），響度正規化到 −19 dBFS。`pt_id_tts.py` 另外在輸出旁寫 `<檔名>.json`（長度、重試次數；`retries` 含 99 代表長度檢查失敗需重做）；直接寫 `public/audio` 時可刪掉這些 .json，不必進版控。
+- **音色（4 個，CC0 Common Voice 參考音，放在 `scripts/voices/`）**：0＝音色1 `common_voice_id_19961910`、1＝音色2 `common_voice_id_20954552`、2＝音色3 `common_voice_id_20954811`、3＝音色4 `common_voice_id_22918082`。音色性別未對應對話的 A/B。
+- **分配規則（記錄在 `scripts/id-voice-map.json`，只追加、不重排）**：
+  - 已記錄的檔案：音色不變。
+  - 新的 `w_`／`p_`／`a_`：依 manifest 順序接續輪流，`voice = nextNonDialogue ` 4`。
+  - 新的對話：對話第一次出現時取得序號 `dialogueIndex`；偶數序號 A＝音色1、B＝音色2；奇數序號 A＝音色3、B＝音色4。同一段對話中每位說話者固定同一音色，A 與 B 不同。
+  - 目前 412 檔：音色1 104、音色2 104、音色3 102、音色4 102；29 段對話已編號。
+- **新增印尼語音檔**：照上面 1)～4) 做即可。`id-voice-map.mjs` 只會替新檔分配音色，舊檔不變；`tts.py` 只產生缺少的 id 檔。若改了某句印尼文，`--delete` 會刪掉舊 MP3，再跑 `tts.py` 會用**原本記錄的音色**重做。
+- 若要整批重做印尼語（例如換模型）：`rm public/audio/id/*.mp3 && TTS_LANGS=id python3 scripts/tts.py`（不要刪 `id-voice-map.json`，才會保留原本音色）。
 
 ### 6.7 本機開發、建置
 
@@ -385,7 +411,8 @@ gh run list --limit 3                       # 等 "Deploy GitHub Pages" complete
 
 | 行為 | 函式／狀態 |
 |---|---|
-| 狀態 | `state { lang, floor, room, obj, tab, labels, showEn, showPhrase, phOv, gOpen, xrOpen, isolate, listenOnly, rate, quiz }` |
+| 狀態 | `state { lang, floor, room, obj, tab, labels, showEn, showPhrase, phOv, gOpen, xrOpen, isolate, listenOnly, rate, quiz }`（`rate` 已不再使用；語速改由 `audio.getSpeed()` 決定，見 §5） |
+| 全域語速 | 檔尾 `paintSpeed()` + `#speed-seg` click；`audio.js` `getSpeed / setSpeed` |
 | 選物品／空間卡 | `selectObject(id, fly, quiet)`（空間卡走 `sc.setView + sc.highlightRoom`） |
 | 樓層／房間 | `setFloor(f)`、`setRoom(id)`、`renderNav()` |
 | 單字卡渲染 | `renderVocab0()`（短句、辞書形、另說、文法、crossref、📋、🙈 收合、🏷 都在這裡拼 HTML） |
@@ -408,7 +435,7 @@ gh run list --limit 3                       # 等 "Deploy GitHub Pages" complete
 
 ---
 
-## 10. 目前統計（2026-12-15，`node scripts/stats.mjs` 實測）
+## 10. 目前統計（2026-12-16，`node scripts/stats.mjs` 實測）
 
 | 項目 | 數量 |
 |---|---|
@@ -420,7 +447,7 @@ gh run list --limit 3                       # 等 "Deploy GitHub Pages" complete
 | 對話 | 29 段／116 句（電梯 1 段，其餘每房 2 段） |
 | 文法 | 198 筆（缺 0、孤兒 0） |
 | 3D 動畫 key | 定義約 110 個（含 `bounce` 備援）；短句實際使用 109 個 |
-| MP3 | manifest 1431＝實體 1431（ja 610／id 412／en 409），缺或空 0；約 18 MB |
+| MP3 | manifest 1431＝實體 1431（ja 610／id 412／en 409），缺或空 0；約 18 MB。id 412 檔（w95＋p198＋a3＋d116）已全部改為 Pocket TTS，ja／en 未變 |
 | crossref（有連結的短句／動詞／名詞，linked／total） | ja：165/198、動詞 40/67、名詞 29/117；id：154/198、37/71、27/100；en：142/198、36/83、24/120 |
 | 學習文字含漢字（ID/EN） | 0；Saya/Anda：0；3D 物品短句缺 anim：0 |
 
@@ -482,6 +509,7 @@ gh run list --limit 3                       # 等 "Deploy GitHub Pages" complete
 | 2026-12-13 | Grok Bot | v1 → v6.3：見 §1.1 版本歷史 | `9a5eae4` … `8da975a` |
 | 2026-12-14 | Grok Bot | 撰寫本交接手冊；新增 `scripts/stats.mjs`、`scripts/audio-diff.mjs`、`scripts/verify/live-check.mjs`（**尚未 commit，待使用者審閱**） | （未 commit） |
 | 2026-12-15 | Grok Bot | 三語對照小卡（JP／ID／EN）的單字預設模糊，新增 `👁 顯示單字`／`🙈 收合` 按鈕，點卡片仍只播放發音，切換物品後回到模糊；ベンチ 新增第 3 句 `あそこに長いベンチがあります。`／`あそこに長いベンチがある。`／`Ada bangku panjang di sana.`／`There is a long bench over there.`（動畫 `sparkle`，位置為清單第 3 句 = index 2），新增 4 個 MP3（`ja/p_bench_2`、`ja/x_bench_2`、`id/p_bench_2`、`en/p_bench_2`）。統計：短句 198、文法 198、MP3 1431 | 見 git log（本次 commit） |
+| 2026-12-16 | Grok Bot | 印尼語 412 個 MP3 全部由 edge-tts 改為 Pocket TTS Indonesian（4 個音色輪流：單字／短句／另說依 manifest 順序輪流，對話每位說話者固定音色、A≠B，偶數序號對話用音色1/2、奇數用音色3/4）；新增 `scripts/id-voice-map.mjs`、`id-voice-map.json`、`pt-id-jobs.json`、`pt_id_tts.py`、`id_norm.py`、`scripts/voices/`，`tts.py` 改為 id 轉交 Pocket TTS。新增全域語速 0.7×／0.85×／1×（面板分頁列下方，所有語言、所有正常 🔊 播放，存 localStorage）；🐢 慢速改為固定 0.7×，移除對話頁 0.75× 切換。統計：MP3 1431、缺或空 0 | 見 git log（本次 commit） |
 |  | Codex | （在此新增） |  |
 
 ---
