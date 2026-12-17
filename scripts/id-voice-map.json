@@ -5,7 +5,7 @@
   "common_voice_id_20954811",
   "common_voice_id_22918082"
  ],
- "nextNonDialogue": 296,
+ "nextNonDialogue": 297,
  "dialogueIndex": {
   "garden_1": 0,
   "garden_2": 1,
@@ -449,6 +449,7 @@
   "id/d_basement_2_0.mp3": 0,
   "id/d_basement_2_1.mp3": 1,
   "id/d_basement_2_2.mp3": 0,
-  "id/d_basement_2_3.mp3": 1
+  "id/d_basement_2_3.mp3": 1,
+  "id/p_umbrella_2.mp3": 0
  }
 }

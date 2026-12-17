@@ -238,6 +238,13 @@
   "voice": 1
  },
  {
+  "out": "id/p_umbrella_2",
+  "segs": [
+   "Tolong tutup payungnya."
+  ],
+  "voice": 0
+ },
+ {
   "out": "id/w_mirror",
   "segs": [
    "cermin"

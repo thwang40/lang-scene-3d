@@ -44,8 +44,9 @@ export const OBJECTS = [
     P(J("鍵はどこですか。", "かぎは どこですか。", "kagi wa doko desu ka."), J("鍵はどこ？", "かぎは どこ？", "kagi wa doko?"), "Kunci aku di mana?", "Where are my keys?", "keys_jingle"),
     P(J("鍵をかけます。", "かぎを かけます。", "kagi o kakemasu."), J("鍵をかける。", "かぎを かける。", "kagi o kakeru."), "Aku kunci pintunya.", "I lock the door with my keys.", "use_keys")]),
   O("umbrella", "entrance", "☂️", "N5", J("傘", "かさ", "kasa"), "payung", "umbrella", [
-    P(J("傘を持って行きます。", "かさを もって いきます。", "kasa o motte ikimasu."), J("傘を持って行く。", "かさを もって いく。", "kasa o motte iku."), "Aku bawa payung.", "I'll take an umbrella.", "open_umbrella"),
-    P(J("傘をさします。", "かさを さします。", "kasa o sashimasu."), J("傘をさす。", "かさを さす。", "kasa o sasu."), "Aku pakai payung.", "I put up my umbrella.", "open_umbrella")]),
+    P(J("傘を持って行きます。", "かさを もって いきます。", "kasa o motte ikimasu."), J("傘を持って行く。", "かさを もって いく。", "kasa o motte iku."), "Aku bawa payung.", "I'll take an umbrella.", "take_umbrella"),
+    P(J("傘をさします。", "かさを さします。", "kasa o sashimasu."), J("傘をさす。", "かさを さす。", "kasa o sasu."), "Aku pakai payung.", "I put up my umbrella.", "open_umbrella"),
+    P(J("傘を閉じてください。", "かさを とじて ください。", "kasa o tojite kudasai."), J("傘を閉じる。", "かさを とじる。", "kasa o tojiru."), "Tolong tutup payungnya.", "Please close your umbrella.", "close_umbrella")]),
   O("mirror", "entrance", "🪞", "N5+", J("鏡", "かがみ", "kagami"), "cermin", "mirror", [
     P(J("鏡を見ます。", "かがみを みます。", "kagami o mimasu."), J("鏡を見る。", "かがみを みる。", "kagami o miru."), "Aku bercermin.", "I look in the mirror.", "mirror_shimmer"),
     P(J("鏡を拭きます。", "かがみを ふきます。", "kagami o fukimasu."), J("鏡を拭く。", "かがみを ふく。", "kagami o fuku."), "Aku lap cermin.", "I wipe the mirror.", "mirror_shimmer")]),

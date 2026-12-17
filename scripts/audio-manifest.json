@@ -285,6 +285,16 @@
   "voice": "ja-JP-NanamiNeural"
  },
  {
+  "file": "ja/p_umbrella_2.mp3",
+  "text": "傘を閉じてください。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_umbrella_2.mp3",
+  "text": "傘を閉じる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
   "file": "ja/w_mirror.mp3",
   "text": "かがみ",
   "voice": "ja-JP-NanamiNeural"
@@ -3220,6 +3230,11 @@
   "voice": "id-ID-GadisNeural"
  },
  {
+  "file": "id/p_umbrella_2.mp3",
+  "text": "Tolong tutup payungnya.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
   "file": "id/w_mirror.mp3",
   "text": "cermin",
   "voice": "id-ID-GadisNeural"
@@ -5277,6 +5292,11 @@
  {
   "file": "en/p_umbrella_1.mp3",
   "text": "I put up my umbrella.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_umbrella_2.mp3",
+  "text": "Please close your umbrella.",
   "voice": "en-US-JennyNeural"
  },
  {

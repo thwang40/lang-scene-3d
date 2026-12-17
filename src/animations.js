@@ -1,6 +1,7 @@
 // 3D 動作動畫引擎：點短句時在對應物品上演出動作（約 2.8 秒後自動復原）。
 // 每個短句在 vocab.js 有 anim 鍵；物品零件來自 models/home.js 的 userData.parts。
 import * as THREE from "three";
+import { createActor } from "./models/actor.js";
 const V = (x = 0, y = 0, z = 0) => new THREE.Vector3(x, y, z);
 const ss = (x) => { x = Math.min(1, Math.max(0, x)); return x * x * (3 - 2 * x); };
 const hold = (t, a = 0.3, b = 0.82) => (t < a ? ss(t / a) : t < b ? 1 : 1 - ss((t - b) / (1 - b)));
@@ -109,8 +110,144 @@ export function createAnimator(scene, objects) {
     shower_on: ({ g }) => ({ update: (t) => { if (t > 0.08 && t < 0.88) for (let i = 0; i < 4; i++) spawn(at(g, 0.06 + rnd(0.16), 1.92, -0.3 + rnd(0.16)), { color: "#7fd3ff", size: 0.012, sy: 2.2, vel: wdir(g, rnd(0.3), -1.2, 0.35 + rnd(0.3)), gravity: 5, life: 0.65, opacity: 0.85 }); if (Math.random() < 0.3) spawn(at(g, rnd(0.6), 0.5 + Math.random(), rnd(0.6)), { color: "#ffffff", size: 0.06, vel: V(0, 0.25, 0), life: 1.5, opacity: 0.25, grow: 0.15 }); } }),
     toilet_lid: ({ P }) => ({ update: (t) => { P.lid.rotation.x = -1.35 * (1 - hold(t, 0.3, 0.75)); } }),
     flush: ({ g }) => ({ update: (t) => { if (t > 0.1 && t < 0.8) for (let i = 0; i < 2; i++) { const a0 = Math.random() * 6.28; spawn(at(g, 0, 0.36, 0.08), { color: i ? "#4fb3ff" : "#bfe9ff", size: 0.02, life: 0.9, opacity: 0.9, fn: (p) => { const a = a0 + p.age * 9, r = 0.13 * (1 - p.age / 0.9); p.m.position.copy(at(g, Math.cos(a) * r, 0.37 - p.age * 0.12, 0.08 + Math.sin(a) * r * 1.25)); } }); } } }),
-    open_umbrella: ({ g, P }) => ({ update: (t) => { const k = hold(t, 0.3, 0.82), o = ss((t - 0.25) / 0.25) * (t < 0.82 ? 1 : 1 - ss((t - 0.82) / 0.18)); P.u.position.y = (P.u.userData.y0 ?? (P.u.userData.y0 = P.u.position.y)) + 0.8 * k; P.u.position.z = 0.03 + 0.35 * k; P.u.rotation.z = P.u.userData.rz0 ?? (P.u.userData.rz0 = P.u.rotation.z); P.u.rotation.z *= 1 - k;
-      P.c.scale.set(1 + 6.5 * o, 1 - 0.6 * o, 1 + 6.5 * o); P.c.position.y = 0.62 + 0.25 * o; if (o > 0.5) for (let i = 0; i < 2; i++) spawn(at(g, rnd(1.4), 2.6, 0.35 + rnd(1.4)), { color: "#8fd0ff", size: 0.01, sy: 3, vel: V(0, -3, 0), life: 0.8, opacity: 0.7 }); }, end: () => { delete P.u.userData.y0; delete P.u.userData.rz0; } }),
+    take_umbrella: ({ g, P }) => {
+      const actor = createActor(), pivot = new THREE.Group();
+      actor.rightHand.add(pivot);
+      let held = false;
+      const pin = (a) => { P.u.rotation.set(0, 0, a); P.u.position.set(-0.04 * Math.cos(a) + 0.96 * Math.sin(a), -0.04 * Math.sin(a) - 0.96 * Math.cos(a), 0); };
+      return {
+        dur: 3.6,
+        start: () => { scene.add(actor.group); actor.group.position.copy(at(g, -0.95, 0, -1.05)); actor.group.rotation.y = 0.65; },
+        update: (t) => {
+          actor.resetPose();
+          if (t < 0.28) {
+            const k = ss(t / 0.28);
+            actor.group.position.copy(at(g, lerp(-0.95, -0.42, k), 0, lerp(-1.05, -0.32, k)));
+            actor.group.rotation.y = lerp(0.65, 0.95, k);
+            actor.setWalk(t * 24, 1 - ss((t - 0.22) / 0.06));
+          } else if (t < 0.52) {
+            actor.group.position.copy(at(g, -0.42, 0, -0.32));
+            actor.group.rotation.y = 0.95;
+            const reach = t < 0.40 ? ss((t - 0.28) / 0.12) : 1 - ss((t - 0.40) / 0.12);
+            actor.torso.rotation.x = 0.12 * reach;
+            actor.rightArm.rotation.x = lerp(-0.35, -1.15, reach);
+            actor.rightElbow.rotation.x = lerp(-0.55, -0.25, reach);
+            if (t >= 0.39 && !held) { held = true; pivot.add(P.u); pin(0); }
+            if (held) {
+              const lift = ss((t - 0.39) / 0.13);
+              pivot.rotation.set(-(actor.torso.rotation.x + actor.rightArm.rotation.x + actor.rightElbow.rotation.x) + 0.25 * lift, 0, 0);
+            }
+          } else {
+            const k = ss((t - 0.52) / 0.40);
+            actor.group.position.copy(at(g, lerp(-0.42, -1.02, k), 0, lerp(-0.32, -0.18, k)));
+            const turn = ss((t - 0.52) / 0.16);
+            actor.group.rotation.y = lerp(0.95, -1.05, turn);
+            actor.setWalk((t - 0.52) * 26, t < 0.90 ? 1 : 1 - ss((t - 0.90) / 0.10), { lockRightArm: true });
+            actor.rightArm.rotation.x = -0.52 + Math.sin((t - 0.52) * 14) * 0.06;
+            actor.rightArm.rotation.z = 0.12;
+            actor.rightElbow.rotation.x = -0.68;
+            if (!held) { held = true; pivot.add(P.u); pin(0); }
+            pivot.rotation.set(-(actor.torso.rotation.x + actor.rightArm.rotation.x + actor.rightElbow.rotation.x) + 0.32, 0, -0.12);
+          }
+        },
+        end: () => { if (P.u.parent !== g) g.add(P.u); actor.dispose(); },
+      };
+    },
+    open_umbrella: ({ g, P }) => {
+      const actor = createActor(), pivot = new THREE.Group();
+      actor.rightHand.add(pivot);
+      const pin = (a) => { P.u.rotation.set(0, 0, a); P.u.position.set(-0.04 * Math.cos(a) + 0.82 * Math.sin(a), -0.04 * Math.sin(a) - 0.82 * Math.cos(a), 0); };
+      return {
+        dur: 3.6,
+        start: () => {
+          scene.add(actor.group);
+          actor.group.position.copy(at(g, -0.62, 0, 0.02));
+          actor.group.rotation.y = 0.35;
+          pivot.add(P.u);
+          pin(Math.PI);
+        },
+        update: (t) => {
+          actor.resetPose();
+          const raise = ss(t / 0.26);
+          const open = ss((t - 0.24) / 0.24);
+          const pushL = t < 0.52 ? ss((t - 0.12) / 0.14) * (1 - ss((t - 0.38) / 0.14)) : 0;
+          actor.rightArm.rotation.x = lerp(-0.35, -0.92, raise);
+          actor.rightArm.rotation.z = lerp(0, -0.22, raise);
+          actor.rightElbow.rotation.x = lerp(-0.35, -0.65, raise);
+          actor.leftArm.rotation.x = -0.95 * pushL;
+          actor.leftArm.rotation.z = 0.26 * pushL;
+          actor.leftElbow.rotation.x = -0.75 * pushL;
+          actor.head.rotation.x = -0.08 * open;
+          actor.body.position.y = Math.sin(t * Math.PI * 3) * 0.01 * open;
+          pivot.rotation.set(-(actor.rightArm.rotation.x + actor.rightElbow.rotation.x), 0, -actor.rightArm.rotation.z);
+          P.c.scale.set(1 + 7.5 * open, 1 - 0.56 * open, 1 + 7.5 * open);
+          P.c.position.y = 0.62 - 0.38 * open;
+          if (open > 0.38 && t < 0.94) {
+            for (let i = 0; i < 5; i++) spawn(at(g, -0.62 + rnd(1.5), 2.15, 0.02 + rnd(1.4)), { color: "#6ec5ff", size: 0.014, sy: 3.6, vel: V(0, -3.0, 0), life: 0.75, opacity: 0.88 });
+          }
+        },
+        end: () => { if (P.u.parent !== g) g.add(P.u); actor.dispose(); },
+      };
+    },
+    close_umbrella: ({ g, P }) => {
+      const actor = createActor(), pivot = new THREE.Group();
+      actor.rightHand.add(pivot);
+      let docked = false;
+      const pin = (a) => { P.u.rotation.set(0, 0, a); P.u.position.set(-0.04 * Math.cos(a) + 0.92 * Math.sin(a), -0.04 * Math.sin(a) - 0.92 * Math.cos(a), 0); };
+      return {
+        dur: 3.6,
+        start: () => {
+          scene.add(actor.group);
+          actor.group.position.copy(at(g, -0.62, 0, -0.18));
+          actor.group.rotation.y = 0.36;
+          pivot.add(P.u);
+          pin(Math.PI);
+        },
+        update: (t) => {
+          actor.resetPose();
+          const open = 1 - ss((t - 0.16) / 0.28);
+          P.c.scale.set(1 + 7.5 * open, 1 - 0.58 * open, 1 + 7.5 * open);
+          P.c.position.y = 0.62 - 0.38 * open;
+          if (t < 0.22) {
+            for (let i = 0; i < 3; i++) spawn(at(g, -0.62 + rnd(1.4), 2.15, -0.18 + rnd(1.4)), { color: "#6ec5ff", size: 0.013, sy: 3.2, vel: V(0, -3.2, 0), life: 0.65, opacity: 0.75 });
+          }
+          if (t < 0.48) {
+            actor.group.position.copy(at(g, -0.62, 0, -0.18));
+            actor.group.rotation.y = 0.36;
+            const lower = ss((t - 0.28) / 0.20);
+            const pullL = ss((t - 0.12) / 0.10) * (1 - ss((t - 0.34) / 0.12));
+            actor.rightArm.rotation.x = lerp(-1.20, -0.72, lower);
+            actor.rightArm.rotation.z = lerp(-0.22, 0, lower);
+            actor.rightElbow.rotation.x = lerp(-0.78, -0.45, lower);
+            actor.leftArm.rotation.x = -1.15 * pullL;
+            actor.leftArm.rotation.z = 0.26 * pullL;
+            actor.leftElbow.rotation.x = -0.82 * pullL;
+            pin(lerp(Math.PI, 0, lower));
+            pivot.rotation.set(-(actor.rightArm.rotation.x + actor.rightElbow.rotation.x), 0, -actor.rightArm.rotation.z);
+          } else {
+            const step = ss((t - 0.48) / 0.26);
+            actor.group.position.copy(at(g, lerp(-0.62, -0.40, step), 0, lerp(-0.18, -0.30, step)));
+            actor.group.rotation.y = lerp(0.36, 0.92, step);
+            actor.setWalk((t - 0.48) * 20, step * (1 - step) * 3.2, { lockRightArm: true });
+            const place = t < 0.78 ? ss((t - 0.56) / 0.22) : 1 - ss((t - 0.78) / 0.18);
+            actor.torso.rotation.x = 0.12 * place;
+            actor.rightArm.rotation.x = lerp(-0.40, -1.08, place);
+            actor.rightElbow.rotation.x = lerp(-0.42, -0.22, place);
+            if (t >= 0.78 && !docked) {
+              docked = true;
+              g.add(P.u);
+              P.u.position.set(0.05, 0.05, 0.03);
+              P.u.rotation.set(0, 0, -0.1);
+            }
+            if (!docked) {
+              pin(0);
+              pivot.rotation.set(-(actor.torso.rotation.x + actor.rightArm.rotation.x + actor.rightElbow.rotation.x), 0, 0);
+            }
+          }
+        },
+        end: () => { if (P.u.parent !== g) g.add(P.u); actor.dispose(); },
+      };
+    },
     wash_clothes: ({ g, P }) => ({ update: (t, dt) => { const k = hold(t, 0.15, 0.85); P.drum.rotation.z += dt * 18 * k; g.position.x = g.userData.bx + Math.sin(t * 140) * 0.006 * k; g.position.z = g.userData.bz + Math.cos(t * 120) * 0.005 * k; if (Math.random() < 0.6 * k) spawn(at(g, rnd(0.3), 0.4 + rnd(0.3), 0.35), { color: "#ffffff", size: 0.03 + Math.random() * 0.03, vel: wdir(g, rnd(0.2), 0.5, 0.2), life: 1.3, opacity: 0.6 }); } }),
     hang_clothes: ({ g, P, id }) => { if (id === "clothes") { return { update: (t) => { const k = hold(t, 0.35, 0.82); P.shirt.position.y = 0.41 + 1.1 * k; P.shirt.rotation.x = -1.45 * k; P.shirt.rotation.z = Math.sin(t * 9) * 0.15 * k; } }; }
       return { update: (t) => { P.hang.forEach((h, i) => { const d = ss((t - i * 0.08) / 0.35); h.position.y = 1.85 - 0.9 * (1 - d) * (t < 0.82 ? 1 : 0); h.rotation.x = Math.sin(t * 8 + i) * 0.2 * d; }); } }; },

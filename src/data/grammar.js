@@ -24,6 +24,7 @@ export const GRAMMAR = {
   "keys.1": "鍵 (key) + を [object] · かけます (lock; 鍵をかける is the set phrase for locking)",
   "umbrella.0": "傘 (umbrella) + を [object] · 持って (te-form of 持つ = hold, and...) + 行きます (go) → carry it along with you",
   "umbrella.1": "傘 (umbrella) + を [object] · さします (hold up / open over your head)",
+  "umbrella.2": "傘 (umbrella) + を [object] · 閉じて (te-form of 閉じる = close/fold shut) + ください (please)",
   "mirror.0": "鏡 (mirror) + を [object] · 見ます (look at)",
   "mirror.1": "鏡 (mirror) + を [object] · 拭きます (wipe)",
   "sofa.0": "ソファ (sofa) + に [where you end up sitting] · 座ります (sit down)",

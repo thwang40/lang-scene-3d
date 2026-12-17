@@ -117,6 +117,7 @@ lang-scene-3d/
    │  └─ crossref.js    跨情境動詞／名詞詞庫＋比對（xrefFor、xrefAudit）
    └─ models/
       ├─ kit.js         Three.js 小工具：mat/box/rbox/cyl/sph/tor/cone/halfSphere/hit、canvasTex/woodTex/tileTex/shade
+      ├─ actor.js       可重用低面數 3D 小人角色（頭／軀幹／四肢關節＋rightHand/leftHand 持物掛點、setWalk、dispose）
       └─ home.js        (724 行) buildHome：樓層、牆、地板、deco 家具、PLACE 物品位置、各物品建構器 B[id]
 ```
 
@@ -303,6 +304,11 @@ mything: ({ g, P, id, objects }) => ({            // g = 物品群組；P = g.us
 ```
 工具：`snap/restore` 自動還原位置／旋轉／縮放／可見性（play 時已處理）；`glow(target,color,ei)/unglow` 用 `mesh.userData.animE/animEI` 暫時發光（scene 的每幀迴圈會讀）；`spawn(pos, {ch|box, color, size, vel, life, gravity, grow})` 噴粒子；`at(g,x,y,z)` 本地→世界；`sparkles`。然後把 key 填進對應 `P(..., "mything")`。注意：要「動畫結束後復原」；不要用會留下殘留狀態的做法。例：`ladder_down` 是 `ladder_climb` 的反向版本。
 
+**3D 小人角色慣例（`src/models/actor.js`，2026-12-18 起）**：
+- 需要人演出的情境動畫（目前：`take_umbrella`、`open_umbrella`、`close_umbrella`）呼叫 `createActor({ scale, shirt, pants, ... })`（預設 `scale = 0.88`，約 1.40m，正面朝 `+z`，腳底踩在 `y = 0`）。
+- 在 `start()` 把 `actor.group` 加到 `scene`（**不要**加到 `rooms`，以免影響 `meshRoom` 射線點選與選取高亮）；在 `end()` 呼叫 `actor.dispose()` 移除並釋放幾何與材質。
+- 若動畫把物品零件（例如 `P.u`）暫時 reparent 到 `actor.rightHand`，`end()` 必須在 `restore(L.s)` 前先把零件 `g.add(P.u)` 接回原群組（`finish()` 會先跑 `end()` 再跑 `restore()`），避免中斷時零件消失。
+
 ### 6.6 產生音檔（只產生新增／改過的；ja/en＝edge-tts，id＝Pocket TTS）
 
 ```bash
@@ -435,20 +441,20 @@ gh run list --limit 3                       # 等 "Deploy GitHub Pages" complete
 
 ---
 
-## 10. 目前統計（2026-12-16，`node scripts/stats.mjs` 實測）
+## 10. 目前統計（2026-12-18，`node scripts/stats.mjs` 實測）
 
 | 項目 | 數量 |
 |---|---|
 | 空間（rooms）／樓層 | 15 ／ G、B1、1F、2F、3F |
 | 物品卡 | 95 = 3D 物品 82 + 空間卡 13 |
-| 短句 | 198 = 3D 物品 171 + 空間卡 27（每句三語；日文每句都有 `dictText`） |
+| 短句 | 199 = 3D 物品 172 + 空間卡 27（每句三語；日文每句都有 `dictText`） |
 | 另說（alt） | ja 3、id 3、en 0 |
 | 日文等級 | N5 34、N5+ 61（物品卡） |
 | 對話 | 29 段／116 句（電梯 1 段，其餘每房 2 段） |
-| 文法 | 198 筆（缺 0、孤兒 0） |
-| 3D 動畫 key | 定義約 110 個（含 `bounce` 備援）；短句實際使用 109 個 |
-| MP3 | manifest 1431＝實體 1431（ja 610／id 412／en 409），缺或空 0；約 18 MB。id 412 檔（w95＋p198＋a3＋d116）已全部改為 Pocket TTS，ja／en 未變 |
-| crossref（有連結的短句／動詞／名詞，linked／total） | ja：165/198、動詞 40/67、名詞 29/117；id：154/198、37/71、27/100；en：142/198、36/83、24/120 |
+| 文法 | 199 筆（缺 0、孤兒 0） |
+| 3D 動畫 key | 定義約 112 個（含 `bounce` 備援；含 `take_umbrella`、`open_umbrella`、`close_umbrella`）；短句實際使用 111 個 |
+| MP3 | manifest 1435＝實體 1435（ja 612／id 413／en 410），缺或空 0；約 18 MB。id 413 檔（w95＋p199＋a3＋d116）皆為 Pocket TTS，ja／en 為 edge-tts |
+| crossref（有連結的短句／動詞／名詞，linked／total） | ja：165/199、動詞 40/68、名詞 29/117；id：155/199、37/71、27/100；en：143/199、36/83、24/120 |
 | 學習文字含漢字（ID/EN） | 0；Saya/Anda：0；3D 物品短句缺 anim：0 |
 
 ---
@@ -510,6 +516,7 @@ gh run list --limit 3                       # 等 "Deploy GitHub Pages" complete
 | 2026-12-14 | Grok Bot | 撰寫本交接手冊；新增 `scripts/stats.mjs`、`scripts/audio-diff.mjs`、`scripts/verify/live-check.mjs`（**尚未 commit，待使用者審閱**） | （未 commit） |
 | 2026-12-15 | Grok Bot | 三語對照小卡（JP／ID／EN）的單字預設模糊，新增 `👁 顯示單字`／`🙈 收合` 按鈕，點卡片仍只播放發音，切換物品後回到模糊；ベンチ 新增第 3 句 `あそこに長いベンチがあります。`／`あそこに長いベンチがある。`／`Ada bangku panjang di sana.`／`There is a long bench over there.`（動畫 `sparkle`，位置為清單第 3 句 = index 2），新增 4 個 MP3（`ja/p_bench_2`、`ja/x_bench_2`、`id/p_bench_2`、`en/p_bench_2`）。統計：短句 198、文法 198、MP3 1431 | 見 git log（本次 commit） |
 | 2026-12-16 | Grok Bot | 印尼語 412 個 MP3 全部由 edge-tts 改為 Pocket TTS Indonesian（4 個音色輪流：單字／短句／另說依 manifest 順序輪流，對話每位說話者固定音色、A≠B，偶數序號對話用音色1/2、奇數用音色3/4）；新增 `scripts/id-voice-map.mjs`、`id-voice-map.json`、`pt-id-jobs.json`、`pt_id_tts.py`、`id_norm.py`、`scripts/voices/`，`tts.py` 改為 id 轉交 Pocket TTS。新增全域語速 0.7×／0.85×／1×（面板分頁列下方，所有語言、所有正常 🔊 播放，存 localStorage）；🐢 慢速改為固定 0.7×，移除對話頁 0.75× 切換。統計：MP3 1431、缺或空 0 | 見 git log（本次 commit） |
+| 2026-12-18 | Grok Bot | 雨傘（`umbrella`）新增第 3 句（index 2）：`傘を閉じてください。`／`傘を閉じる。`／`Tolong tutup payungnya.`／`Please close your umbrella.`（含文法 `umbrella.2`、`crossref.js` 補動詞 `閉じる`、4 個新 MP3：`ja/p_umbrella_2`、`ja/x_umbrella_2`、`id/p_umbrella_2`、`en/p_umbrella_2`）。新增可重用低面數 3D 小人角色 `src/models/actor.js` 並實作三段雨傘真實情境動畫：`take_umbrella`（走去傘筒抽收合的傘拿著走）、`open_umbrella`（舉起撐開＋下雨）、`close_umbrella`（收傘放回傘筒）。統計：短句 199、文法 199、MP3 1435（缺或空 0） | 見 git log（本次 commit） |
 |  | Codex | （在此新增） |  |
 
 ---
