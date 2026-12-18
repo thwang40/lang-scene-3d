@@ -105,7 +105,7 @@ export function createAnimator(scene, objects) {
     close_window: ({ P }) => ({ update: (t) => { P.sash.position.x = t < 0.2 ? -0.6 * ss(t / 0.2) : -0.6 * (1 - ss((t - 0.25) / 0.35)); } }),
     stove_on: ({ g, P }) => { const pot = objects.pot; return { touch: pot ? [pot] : [], update: (t) => { const on = t > 0.1 && t < 0.88; P.flames.forEach((f, i) => { f.visible = on; f.scale.setScalar(1 + 0.15 * Math.sin(t * 70 + i)); }); if (on && Math.random() < 0.6) spawn(at(g, 0.19 + rnd(0.1), 0.95, 0.02 + rnd(0.1)), { color: "#4aa8ff", size: 0.02, vel: V(0, 0.4, 0), life: 0.35, opacity: 0.8 });
       if (pot && t > 0.3 && Math.random() < 0.5) spawn(at(pot, rnd(0.15), 0.26, rnd(0.15)), { color: "#ffffff", size: 0.05, vel: V(rnd(0.1), 0.45, rnd(0.1)), life: 1.6, opacity: 0.45, grow: 0.12 }); } }; },
-    cook: ({ g }) => { const st = objects.stove; const inner = st ? A.stove_on({ g: st, P: st.userData.parts }) : null; return { touch: st ? [st] : [], update: (t, dt) => { inner?.update(t, dt); g.children.forEach((c, i) => { if (i >= 2 && i <= 2) c.position.y = (c.userData.y0 ?? (c.userData.y0 = c.position.y)) + (t > 0.4 ? Math.abs(Math.sin(t * 40)) * 0.015 : 0); }); if (Math.random() < 0.5) spawn(at(g, rnd(0.15), 0.26, rnd(0.15)), { color: "#ffffff", size: 0.05, vel: V(rnd(0.1), 0.5, rnd(0.1)), life: 1.6, opacity: 0.5, grow: 0.12 }); }, end: () => g.children.forEach((c) => delete c.userData.y0) }; },
+    cook: ({ g }) => { const st = objects.stove; const inner = st ? RAW.stove_on({ g: st, P: st.userData.parts }) : null; return { touch: st ? [st] : [], update: (t, dt) => { inner?.update(t, dt); g.children.forEach((c, i) => { if (i >= 2 && i <= 2) c.position.y = (c.userData.y0 ?? (c.userData.y0 = c.position.y)) + (t > 0.4 ? Math.abs(Math.sin(t * 40)) * 0.015 : 0); }); if (Math.random() < 0.5) spawn(at(g, rnd(0.15), 0.26, rnd(0.15)), { color: "#ffffff", size: 0.05, vel: V(rnd(0.1), 0.5, rnd(0.1)), life: 1.6, opacity: 0.5, grow: 0.12 }); }, end: () => g.children.forEach((c) => delete c.userData.y0) }; },
     water_tap: ({ g, id }) => { const sp = SPOUT[id] || V(0, 1.0, 0); return { update: (t) => { if (t > 0.1 && t < 0.85) for (let i = 0; i < 2; i++) spawn(at(g, sp.x + rnd(0.02), sp.y, sp.z + rnd(0.02)), { color: "#6cc7ff", size: 0.014, sy: 1.8, vel: V(rnd(0.1), -0.6, rnd(0.1)), gravity: 4, life: 0.4, opacity: 0.9 }); if (t > 0.2 && Math.random() < 0.15) sparkles(g, 3, "#bfefff", 0.95); } }; },
     shower_on: ({ g }) => ({ update: (t) => { if (t > 0.08 && t < 0.88) for (let i = 0; i < 4; i++) spawn(at(g, 0.06 + rnd(0.16), 1.92, -0.3 + rnd(0.16)), { color: "#7fd3ff", size: 0.012, sy: 2.2, vel: wdir(g, rnd(0.3), -1.2, 0.35 + rnd(0.3)), gravity: 5, life: 0.65, opacity: 0.85 }); if (Math.random() < 0.3) spawn(at(g, rnd(0.6), 0.5 + Math.random(), rnd(0.6)), { color: "#ffffff", size: 0.06, vel: V(0, 0.25, 0), life: 1.5, opacity: 0.25, grow: 0.15 }); } }),
     toilet_lid: ({ P }) => ({ update: (t) => { P.lid.rotation.x = -1.35 * (1 - hold(t, 0.3, 0.75)); } }),
@@ -288,7 +288,7 @@ export function createAnimator(scene, objects) {
     water_plant: ({ g, P }) => ({ update: (t) => { if (t > 0.1 && t < 0.7) for (let i = 0; i < 2; i++) spawn(at(g, rnd(0.3), 1.2, rnd(0.3)), { color: "#6cc7ff", size: 0.013, sy: 1.8, vel: V(0, -1, 0), gravity: 3, life: 0.45 }); P.leaves.scale.y = 1 + 0.15 * ss((t - 0.5) / 0.2) * (1 - ss((t - 0.85) / 0.15)); } }),
     plant_grow: ({ g, P }) => ({ update: (t) => { const k = hold(t, 0.45, 0.82); P.leaves.scale.setScalar(1 + 0.45 * k); sparkles(g, 3, "#b9f6ca", 0.8); } }),
     climb_stairs: ({ g, P }) => ({ update: (t) => { P.steps.forEach((s, i) => { const d = Math.abs(t * 1.2 - i / P.steps.length); s.userData.animE = new THREE.Color("#ffc35a"); s.userData.animEI = Math.max(0, 1 - d * 8) * 1.4; }); const i = Math.min(P.steps.length - 1, Math.floor(t * P.steps.length)); if (Math.random() < 0.25) spawn(P.steps[i].getWorldPosition(V()).add(V(0, 0.15, rnd(0.4))), { ch: "👣", color: "#fff", size: 0.16, vel: V(0, 0.3, 0), life: 0.8 }); } }),
-    descend_stairs: (c) => { const a = A.climb_stairs(c); return { update: (t, dt) => a.update(1 - t, dt) }; },
+    descend_stairs: (c) => { const a = RAW.climb_stairs(c); return { update: (t, dt) => a.update(1 - t, dt) }; },
     ac_on: ({ g, P }) => ({ update: (t) => { P.flap.rotation.x = 0.8 * hold(t, 0.2, 0.85); if (t > 0.2 && t < 0.88) for (let i = 0; i < 2; i++) spawn(at(g, rnd(0.8), 2.1, 0.32), { color: "#7ff7ff", size: 0.02, sx: 4, sy: 0.4, vel: wdir(g, rnd(0.1), -0.7, 0.9), life: 1.4, opacity: 0.55, fn: (p) => (p.m.position.x += Math.sin(p.age * 9) * 0.003) }); if (Math.random() < 0.06) spawn(at(g, rnd(0.8), 1.7, 0.7), { ch: "❄", color: "#c8f6ff", size: 0.14, vel: wdir(g, 0, -0.4, 0.6), life: 1.4 }); } }),
     fan_on: ({ g, P }) => ({ update: (t, dt) => { const k = hold(t, 0.12, 0.88); P.blades.rotation.z += dt * 30 * k; P.head.rotation.y = Math.sin(t * 7) * 0.7 * k; if (Math.random() < 0.35 * k) spawn(at(g, rnd(0.3), 1.08 + rnd(0.3), 0.3), { color: "#ffffff", size: 0.02, sx: 0.4, sy: 0.4, sz: 5, vel: wdir(g, Math.sin(t * 7) * 0.8, 0, 1.4), life: 1.1, opacity: 0.45 }); } }),
     open_curtain: ({ P }) => ({ update: (t) => { const c = 0.55 * (1 - hold(t, 0.12, 0.88)) * (t < 0.12 ? 1 : 1) ; const o = t < 0.15 ? 0.55 : 0.55 * (1 - ss((t - 0.15) / 0.35)); const v = t > 0.88 ? 0 : o; P.L.position.x = -0.98 + v; P.R.position.x = 0.98 - v; P.L.scale.x = P.R.scale.x = 1 + v; } }),
@@ -306,7 +306,7 @@ export function createAnimator(scene, objects) {
     car_pull: ({ g, P }) => { let fw, rt; return { dur: 3.8, start: () => { fw = V(0, 0, 1).applyQuaternion(g.quaternion); rt = V(1, 0, 0).applyQuaternion(g.quaternion); },
       update: (t, dt) => { const sig = t < 0.55 ? (Math.sin(t * 38) > 0 ? 1 : 0) : 0; const amber = new THREE.Color("#ffb020"); const brake = t >= 0.55 && t < 0.93 ? 1 : 0; P.lights.forEach((l, i) => { l.userData.animE = amber; l.userData.animEI = i === 1 ? 3.2 * sig : 0.2; }); P.tails.forEach((l, i) => { if (brake) { l.userData.animE = new THREE.Color("#ff2020"); l.userData.animEI = 4; } else { l.userData.animE = amber; l.userData.animEI = i === 1 ? 3.2 * sig : 0.2; } });
         const m = ss(t / 0.5); const yaw = 0.2 * Math.sin(Math.PI * Math.min(1, t / 0.5)); const sx = 0.8 * m, sf = 0.7 * m * (t < 0.5 ? 1 : 1); g.position.set(g.userData.bx + rt.x * sx + fw.x * sf, g.userData.by, g.userData.bz + rt.z * sx + fw.z * sf); g.rotation.y = g.userData.bry + yaw; const nose = t > 0.5 && t < 0.65 ? Math.sin(Math.PI * (t - 0.5) / 0.15) : 0; g.rotation.x = 0.025 * nose; P.wheels.forEach((w) => (w.rotation.x += dt * 5 * (t < 0.5 ? 1 : 0))); if (t > 0.5 && t < 0.62 && Math.random() < 0.5) spawn(at(g, rnd(1.4), 0.2, 1.3), { color: "#d7dce0", size: 0.05, vel: wdir(g, rnd(0.2), 0.15, 0.2), life: 0.8, opacity: 0.45, grow: 0.12 }); } }; },
-    scooter_ride: (c) => A.car_drive({ ...c, P: { ...c.P, lights: c.P.lights } }),
+    scooter_ride: (c) => RAW.car_drive({ ...c, P: { ...c.P, lights: c.P.lights } }),
     scooter_lock: ({ g, P }) => ({ update: (t) => { const b = (t < 0.3 && Math.sin(t * 40) > 0) || (t > 0.4 && t < 0.6) ? 1 : 0; P.light.userData.animE = new THREE.Color("#ffb347"); P.light.userData.animEI = 3 * b; g.rotation.y = g.userData.bry + Math.sin(t * 50) * 0.02 * (t < 0.3 ? 1 : 0); sparkles(g, 2, "#fff6c0", 0.9); } }),
     gate_open: ({ g, P }) => ({ update: (t) => { const k = t < 0.12 ? 0 : ss((t - 0.12) / 0.6); P.roll.scale.y = Math.max(0.06, 1 - 0.94 * k); if (t > 0.1 && t < 0.75 && Math.random() < 0.3) spawn(at(g, rnd(5), 2.3, 0.2), { ch: "✦", color: "#d6eaf8", size: 0.12, vel: V(0, 0.3, 0), life: 0.8 }); } }),
     gate_stuck: ({ g, P }) => ({ dur: 4.2, update: (t) => { const R = P.roll; const up = ss(t / 0.35), back = t > 0.82 ? ss((t - 0.82) / 0.18) : 0; const jam = t > 0.35 && t < 0.82; const sh = jam ? Math.sin(t * 90) * 0.012 + Math.sin(t * 37) * 0.006 : 0; R.scale.y = Math.max(0.06, (1 - 0.5 * up) * (1 - back) + 0.06 * back + sh * 3); R.position.x = jam ? Math.sin(t * 120) * 0.03 : 0; const warn = jam ? (Math.sin(t * 22) > 0 ? 1 : 0.15) : 0; glow(R, "#ff8a1f", 1.8 * warn); if (jam && Math.random() < 0.25) spawn(at(g, rnd(4.6), 1.55, 0.15), { ch: "⚡", color: "#ffd24a", size: 0.16, vel: V(rnd(0.3), -0.3, 0), life: 0.6 }); if (t > 0.4 && t < 0.78 && Math.random() < 0.12) spawn(at(g, rnd(1), 3.0, 0.3), { ch: "⚠", color: "#ff5a3c", size: 0.3, vel: V(0, 0.25, 0), life: 1.0, grow: 0.04 }); } }),
@@ -359,6 +359,262 @@ export function createAnimator(scene, objects) {
       update: (t) => { const k = t < 0.1 ? 0 : hold(t, 0.15, 0.88); beam.material.opacity = 0.3 * k; P.lens.userData.animE = new THREE.Color("#fff6c0"); P.lens.userData.animEI = 4 * k; g.rotation.y = g.userData.bry + Math.sin(t * 6) * 0.35 * k; }, end: () => { g.remove(beam); beam.geometry.dispose(); } }; },
   };
 
+
+  // ---------- 全站 3D 小人角色演出層（floorAt 自動對齊各樓層地板，end() 保證 dispose 不殘留） ----------
+  function floorAt(g, dx = 0, dz = 0, dy = 0, follow = false) {
+    const bx = follow ? g.position.x : g.userData.bx;
+    const bz = follow ? g.position.z : g.userData.bz;
+    const ry = follow ? g.rotation.y : g.userData.bry;
+    const c = Math.cos(ry), s = Math.sin(ry);
+    const local = V(bx + dx * c + dz * s, dy, bz - dx * s + dz * c);
+    return g.parent ? g.parent.localToWorld(local) : local;
+  }
+
+  function wrapActor(baseFn, specFn) {
+    return (ctx) => {
+      const base = baseFn(ctx) || {};
+      const sp = specFn(ctx) || {};
+      const actor = createActor({ scale: sp.scale ?? 0.88, ...(sp.opts || {}) });
+      actor.group.userData.isActor = true;
+      const place = (dx = 0, dz = 0.7, yaw = Math.PI, dy = 0, follow = false) => {
+        actor.group.position.copy(floorAt(ctx.g, dx, dz, dy, follow));
+        actor.group.rotation.y = (follow ? ctx.g.rotation.y : ctx.g.userData.bry) + yaw;
+      };
+      return {
+        dur: sp.dur ?? base.dur ?? 3.0,
+        touch: base.touch,
+        start: () => {
+          base.start?.();
+          scene.add(actor.group);
+          place(sp.dx ?? 0, sp.dz ?? 0.7, sp.yaw ?? Math.PI, sp.dy ?? 0, sp.follow);
+          sp.start?.(actor, place);
+        },
+        update: (t, dt) => {
+          base.update?.(t, dt);
+          actor.resetPose();
+          if (sp.follow) place(sp.dx ?? 0, sp.dz ?? 0.7, sp.yaw ?? Math.PI, sp.dy ?? 0, true);
+          sp.update?.(actor, t, dt, place);
+        },
+        end: () => {
+          try { sp.end?.(actor); } catch {}
+          try { base.end?.(); } catch {}
+          actor.dispose();
+        },
+      };
+    };
+  }
+
+  // 新增：清理佛壇／香爐灰
+  A.clean_altar = ({ g }) => ({
+    update: (t) => { if (t > 0.15 && t < 0.88) sparkles(g, 5, "#fff4b8", 1.05); },
+  });
+
+  // 取代舊版半透明浮腳（shoes/slippers）與半透明剪影（helmet）為真實 3D 小人
+  const shoeActor = (on) => ({ g, P, id }) => {
+    const isSlip = id === "slippers";
+    const actor = createActor(); actor.group.userData.isActor = true;
+    const dx = 0, dz = isSlip ? 0.52 : -0.45, yaw = isSlip ? Math.PI : 0;
+    const pair = P.pairs && P.pairs[0];
+    return {
+      dur: 3.0,
+      start: () => { scene.add(actor.group); actor.group.position.copy(floorAt(g, dx, dz, 0)); actor.group.rotation.y = g.userData.bry + yaw; },
+      update: (t) => {
+        actor.resetPose();
+        const k = hold(t, 0.25, 0.8);
+        const step = on ? ss(t / 0.45) : 1 - ss((t - 0.35) / 0.4);
+        actor.group.position.copy(floorAt(g, dx, lerp(dz, isSlip ? 0.1 : -0.1, step * 0.75), 0));
+        actor.setCrouch(0.55 * k);
+        actor.setBothReach(1.25 * k, 0.35 * k, 0.15);
+        actor.rightLeg.rotation.x -= Math.sin(t * Math.PI * 2) * 0.35;
+        if (pair) pair.position.z = (pair.userData.z0 ?? (pair.userData.z0 = pair.position.z)) + (on ? 0.08 : -0.08) * k;
+      },
+      end: () => { if (pair) delete pair.userData.z0; actor.dispose(); },
+    };
+  };
+  A.put_on_shoes = shoeActor(true);
+  A.take_off_shoes = shoeActor(false);
+  A.put_on_slippers = shoeActor(true);
+  A.take_off_slippers = shoeActor(false);
+
+  const helmetActor = (on) => ({ g }) => {
+    const actor = createActor(); actor.group.userData.isActor = true;
+    return {
+      dur: 3.4,
+      start: () => { scene.add(actor.group); actor.group.position.copy(floorAt(g, -0.58, -0.12, 0)); actor.group.rotation.y = g.userData.bry + 0.35; },
+      update: (t) => {
+        actor.resetPose();
+        const p = on ? hold(t, 0.45, 0.82) : (t < 0.22 ? 1 : 1 - ss((t - 0.22) / 0.45));
+        const reach = hold(t, 0.2, 0.82);
+        actor.setBothReach(1.75 * reach, 0.85 * reach, 0.32);
+        actor.head.rotation.x = -0.1 * reach;
+        const headW = floorAt(g, -0.58, -0.12, 1.32);
+        const startW = floorAt(g, 0, 0, g.userData.by);
+        const cur = startW.clone().lerp(headW, p);
+        cur.y += Math.sin(Math.PI * p) * 0.22;
+        if (g.parent) g.position.copy(g.parent.worldToLocal(cur));
+      },
+      end: () => { actor.dispose(); },
+    };
+  };
+  A.helmet_put_on = helmetActor(true);
+  A.helmet_take_off = helmetActor(false);
+
+  // 為其餘所有「人會做的動作」加上 3D 小人演出（保留原本所有物品動畫與粒子效果）
+  const ACTOR_SPECS = {
+    // 1F 玄關
+    open_door: () => ({ dx: 0.12, dz: -0.78, yaw: 0, update: (a, t, _, pl) => { const k = hold(t, 0.3, 0.8); pl(0.12, lerp(-0.85, -0.58, k), 0); a.setReach("R", 1.15 * k, 0.35 * k); a.torso.rotation.x = 0.08 * k; } }),
+    close_door: () => ({ dx: 0.12, dz: -0.78, yaw: 0, update: (a, t) => { const k = hold(t, 0.25, 0.78); a.setReach("R", 1.15 * k, 0.35 * k); a.torso.rotation.x = 0.1 * k; } }),
+    open_cabinet: () => ({ dx: 0, dz: 0.72, yaw: Math.PI, update: (a, t) => { const k = hold(t, 0.25, 0.82); a.setBothReach(1.1 * k, 0.35 * k, 0.22 * k); a.torso.rotation.x = 0.1 * k; } }),
+    keys_jingle: () => ({ dx: 0, dz: 0.68, yaw: Math.PI, update: (a, t) => { const k = hold(t, 0.2, 0.82); a.setReach("R", 1.15 * k, 0.45 * k); a.head.rotation.y = Math.sin(t * 10) * 0.35 * k; } }),
+    use_keys: () => ({ dx: 0, dz: 0.68, yaw: Math.PI, update: (a, t) => { const k = hold(t, 0.22, 0.82); a.setReach("R", 1.2 * k, 0.35 * k); a.rightHand.rotation.z = Math.sin(t * 14) * 0.4 * k; } }),
+    mirror_shimmer: () => ({ dx: 0, dz: 0.72, yaw: Math.PI, update: (a, t) => { const k = hold(t, 0.15, 0.88); a.setScrub(t * 16, "R", k); a.head.rotation.y = Math.sin(t * 5) * 0.15 * k; } }),
+
+    // 1F 客廳
+    sit: ({ id }) => ({
+      dx: 0, dz: id === "sofa" ? 0.08 : 0.04, dy: id === "sofa" ? 0.14 : 0.04, yaw: 0,
+      update: (a, t) => { const k = hold(t, 0.18, 0.88); a.setSit(k, 0.06 * k); a.head.rotation.x = Math.sin(t * 5) * 0.06 * k; },
+    }),
+    tv_on: () => ({ dx: 0, dz: 1.25, yaw: Math.PI, update: (a, t) => { const k = hold(t, 0.15, 0.85); a.setReach("R", 1.1 * k, 0.5 * k); a.head.rotation.x = -0.05 * k; } }),
+    lamp_on: () => ({ dx: 0.52, dz: 0.32, yaw: -Math.PI / 2, update: (a, t) => { const k = hold(t, 0.15, 0.82); a.setReach("R", 1.35 * k, 0.3 * k); } }),
+    lamp_off: () => ({ dx: 0.52, dz: 0.32, yaw: -Math.PI / 2, update: (a, t) => { const k = hold(t, 0.15, 0.82); a.setReach("R", 1.35 * k, 0.3 * k); } }),
+    open_window: () => ({ dx: 0, dz: 0.65, yaw: Math.PI, update: (a, t) => { const k = hold(t, 0.25, 0.85); a.setBothReach(1.35 * k, 0.35 * k, 0.25 * k); } }),
+    close_window: () => ({ dx: 0, dz: 0.65, yaw: Math.PI, update: (a, t) => { const k = hold(t, 0.22, 0.82); a.setBothReach(1.35 * k, 0.35 * k, -0.15 * k); } }),
+    put_down: () => ({ dx: 0, dz: 0.78, yaw: Math.PI, update: (a, t) => { const k = hold(t, 0.25, 0.78); a.torso.rotation.x = 0.22 * k; a.setBothReach(1.0 * k, 0.35 * k, 0.12); } }),
+
+    // 1F 廚房
+    open_fridge: () => ({ dx: 0.12, dz: 0.84, yaw: Math.PI, update: (a, t) => { const k = hold(t, 0.25, 0.82); a.setReach("R", 1.15 * k, 0.35 * k, -0.25 * k); a.torso.rotation.x = 0.1 * k; } }),
+    stove_on: () => ({ dx: 0, dz: 0.75, yaw: Math.PI, update: (a, t) => { const k = hold(t, 0.18, 0.85); a.setReach("R", 1.05 * k, 0.4 * k); } }),
+    cook: () => ({ dx: 0, dz: 0.75, yaw: Math.PI, update: (a, t) => { const k = hold(t, 0.12, 0.88); a.setScrub(t * 14, "R", k); a.setReach("L", 0.9 * k, 0.45 * k, 0.15); } }),
+    water_tap: () => ({ dx: 0, dz: 0.68, yaw: Math.PI, update: (a, t) => { const k = hold(t, 0.15, 0.88); a.torso.rotation.x = 0.16 * k; a.setScrub(t * 16, "R", k); a.setScrub(t * 16 + 1.5, "L", k); } }),
+    drink: () => ({ dx: 0, dz: 0.62, yaw: Math.PI, update: (a, t) => { const k = hold(t, 0.25, 0.82); a.setReach("R", 1.65 * k, 1.1 * k, -0.2); a.head.rotation.x = -0.22 * k; } }),
+    eat: () => ({ dx: 0, dz: 0.62, yaw: Math.PI, update: (a, t) => { const k = hold(t, 0.22, 0.82); a.setReach("R", 1.55 * k, 1.05 * k, -0.2); a.head.rotation.x = Math.sin(t * 18) * 0.08 * k; } }),
+    lift: ({ id }) => {
+      const back = id === "backpack";
+      const dz = back ? -0.62 : id === "pillow" ? 0.85 : 0.62;
+      const yaw = back ? 0 : Math.PI;
+      return { dx: 0, dz, yaw, update: (a, t) => { const k = hold(t, 0.25, 0.82); a.setBothReach(1.15 * k, 0.4 * k, 0.14); a.torso.rotation.x = 0.12 * k; } };
+    },
+    heavy_lift: () => ({ dx: 0, dz: 0.68, yaw: Math.PI, update: (a, t) => { const k = hold(t, 0.3, 0.78); a.setCrouch(0.45 * (1 - k * 0.5)); a.setBothReach(1.05 * k + 0.4, 0.55 * k, 0.16); } }),
+
+    // 1F 浴室
+    shower_on: () => ({ dx: 0.05, dz: -0.12, yaw: -Math.PI / 2, update: (a, t) => { const k = hold(t, 0.12, 0.88); a.setScrub(t * 14, "R", k); a.setScrub(t * 14 + 2, "L", k); a.rightArm.rotation.x -= 0.55 * k; a.leftArm.rotation.x -= 0.55 * k; a.head.rotation.x = -0.12 * k; } }),
+    flush: () => ({ dx: 0, dz: 0.65, yaw: Math.PI, update: (a, t) => { const k = hold(t, 0.18, 0.78); a.setReach("R", 1.05 * k, 0.35 * k); a.torso.rotation.x = 0.1 * k; } }),
+    brush_teeth: () => ({ dx: 0, dz: 0.65, yaw: Math.PI, update: (a, t) => { const k = hold(t, 0.15, 0.88); a.setReach("R", 1.55 * k, 1.25 * k, -0.22); a.rightArm.rotation.z += Math.sin(t * 28) * 0.14 * k; } }),
+    towel_wave: () => ({ dx: 0, dz: 0.65, yaw: Math.PI, update: (a, t) => { const k = hold(t, 0.18, 0.85); a.setScrub(t * 18, "R", k); a.setScrub(t * 18 + 3, "L", k); } }),
+
+    // 2F 主臥／兒童房
+    sleep: ({ id }) => id === "bunk_bed"
+      ? { dx: 0.62, dz: 0, dy: 1.44, yaw: Math.PI / 2, update: (a, t) => a.setLie(Math.sin(t * 6)) }
+      : { dx: 0, dz: 0.62, dy: 0.58, yaw: 0, update: (a, t) => a.setLie(Math.sin(t * 6)) },
+    wake: () => ({
+      dx: 0, dz: 0.55, dy: 0.58, yaw: 0,
+      update: (a, t) => {
+        const up = ss(t / 0.45);
+        if (up < 0.5) { a.setLie(0); a.body.rotation.x = lerp(-Math.PI / 2, 0, up * 2); }
+        else { const st = ss((t - 0.35) / 0.4); a.setSit(0.85, 0); a.setBothReach(2.4 * st, 0.2 * st, -0.35 * st); a.head.rotation.x = -0.18 * st; }
+      },
+    }),
+    study: () => ({ dx: 0, dz: 0.62, yaw: Math.PI, update: (a, t) => { a.setSit(0.88, 0.16); a.setScrub(t * 14, "R", 0.7); } }),
+    type: () => ({ dx: 0, dz: 0.62, yaw: Math.PI, update: (a, t) => { a.setSit(0.88, 0.12); a.setReach("L", 0.95 + Math.sin(t * 24) * 0.08, 0.75, 0.12); a.setReach("R", 0.95 - Math.sin(t * 24) * 0.08, 0.75, 0.12); } }),
+    read: () => ({ dx: 0, dz: 0.62, yaw: Math.PI, update: (a, t) => { a.setSit(0.88, 0.14); a.setBothReach(1.05, 0.75, 0.2); a.head.rotation.x = 0.22; } }),
+    bunk_climb: () => ({ dx: 0.65, dz: 0.62, yaw: Math.PI, update: (a, t, _, pl) => { const k = hold(t, 0.4, 0.8); pl(0.65, 0.62, Math.PI, 0.85 * k); a.setClimb(t * 18, 1); } }),
+    toys_hop: () => ({ dx: 0, dz: 0.58, yaw: Math.PI, update: (a, t) => { a.setCrouch(0.85); a.setScrub(t * 14, "R", 0.85); a.setScrub(t * 14 + 2, "L", 0.85); } }),
+    toys_tidy: () => ({ dx: 0, dz: 0.58, yaw: Math.PI, update: (a, t) => { const k = hold(t, 0.2, 0.85); a.setCrouch(0.85 * k); a.setBothReach(1.15 * k, 0.4 * k, 0.18); } }),
+    plush_hug: () => ({ dx: 0, dz: 0.56, yaw: Math.PI, update: (a, t) => { const k = hold(t, 0.2, 0.85); a.setCrouch(0.65 * k); a.setBothReach(1.15 * k, 0.85 * k, 0.35 * k); } }),
+    plush_wave: () => ({ dx: 0, dz: 0.58, yaw: Math.PI, update: (a, t) => { const k = hold(t, 0.15, 0.88); a.setReach("R", 2.2 * k, 0.35 * k, -0.35 + Math.sin(t * 18) * 0.25 * k); } }),
+    backpack_pack: () => ({ dx: 0, dz: -0.62, yaw: 0, update: (a, t) => { const k = hold(t, 0.2, 0.85); a.setCrouch(0.75 * k); a.setBothReach(1.1 * k, 0.45 * k, 0.15); } }),
+    globe_spin: () => ({ dx: 0, dz: 0.62, yaw: Math.PI, update: (a, t) => { const k = hold(t, 0.15, 0.85); a.setReach("R", 1.15 * k, 0.4 * k, Math.sin(t * 12) * 0.18 * k); a.head.rotation.x = 0.12 * k; } }),
+
+    // 2F 陽台／洗衣間
+    hang_clothes: ({ id }) => ({
+      dx: 0, dz: id === "clothesline" ? -0.65 : 0.62, yaw: id === "clothesline" ? 0 : Math.PI,
+      update: (a, t) => { const k = hold(t, 0.25, 0.85); a.setBothReach(2.15 * k, 0.3 * k, 0.12); a.head.rotation.x = -0.15 * k; },
+    }),
+    fold_clothes: () => ({ dx: 0, dz: 0.62, yaw: Math.PI, update: (a, t) => { const k = hold(t, 0.2, 0.85); a.torso.rotation.x = 0.24 * k; a.setBothReach(1.05 * k, 0.55 * k, 0.22 * Math.sin(t * 12)); } }),
+    water_plant: () => ({ dx: -0.62, dz: -0.15, yaw: Math.PI / 2, update: (a, t) => { const k = hold(t, 0.18, 0.82); a.torso.rotation.x = 0.16 * k; a.setReach("R", 1.2 * k, 0.35 * k); } }),
+    wash_clothes: () => ({ dx: 0, dz: 0.72, yaw: Math.PI, update: (a, t) => { const k = hold(t, 0.18, 0.85); a.setBothReach(1.05 * k, 0.35 * k, 0.15); a.torso.rotation.x = 0.12 * k; } }),
+    dryer_spin: () => ({ dx: 0, dz: 0.72, yaw: Math.PI, update: (a, t) => { const k = hold(t, 0.18, 0.85); a.setReach("R", 1.1 * k, 0.35 * k); } }),
+    pour_detergent: () => ({ dx: 0, dz: 0.68, yaw: Math.PI, update: (a, t) => { const k = hold(t, 0.25, 0.82); a.setReach("R", 1.35 * k, 0.45 * k, -0.18); } }),
+    basket_fill: () => ({ dx: 0, dz: 0.62, yaw: Math.PI, update: (a, t) => { const k = hold(t, 0.2, 0.82); a.torso.rotation.x = 0.22 * k; a.setBothReach(1.05 * k + Math.sin(t * 14) * 0.2 * k, 0.45 * k, 0.15); } }),
+    iron_glide: () => ({ dx: 0, dz: 0.65, yaw: Math.PI, update: (a, t) => { const k = hold(t, 0.12, 0.88); a.torso.rotation.x = 0.14 * k; a.setScrub(t * 14, "R", k); } }),
+
+    // G 花園／停車場
+    water_flowers: () => ({ dx: 0.62, dz: 0.35, yaw: -Math.PI / 2, update: (a, t) => { const k = hold(t, 0.18, 0.85); a.torso.rotation.x = 0.18 * k; a.setReach("R", 1.15 * k, 0.3 * k); } }),
+    fill_can: () => ({ dx: 0.58, dz: 0.25, yaw: -Math.PI / 2, update: (a, t) => { const k = hold(t, 0.15, 0.82); a.setCrouch(0.5 * k); a.setBothReach(1.05 * k, 0.35 * k, 0.14); } }),
+    open_mailbox: () => ({ dx: -0.58, dz: -0.15, yaw: Math.PI / 2, update: (a, t) => { const k = hold(t, 0.25, 0.85); a.setReach("R", 1.25 * k, 0.35 * k); } }),
+    ride_bike: () => ({
+      dx: 0, dz: -0.10, dy: 0.34, yaw: 0, follow: true,
+      update: (a, t) => { const k = hold(t, 0.15, 0.88); a.setSit(0.95, 0.22); a.setBothReach(1.15, 0.25, -0.05); a.leftLeg.rotation.x += Math.sin(t * 22) * 0.45 * k; a.rightLeg.rotation.x -= Math.sin(t * 22) * 0.45 * k; },
+    }),
+    scooter_ride: () => ({
+      dx: 0, dz: -0.18, dy: 0.38, yaw: 0, follow: true,
+      update: (a) => { a.setSit(1, 0.12); a.setBothReach(1.18, 0.3, -0.08); },
+    }),
+    scooter_lock: () => ({ dx: -0.58, dz: 0.15, yaw: Math.PI / 2, update: (a, t) => { const k = hold(t, 0.18, 0.82); a.setReach("R", 1.15 * k, 0.35 * k); } }),
+    car_drive: () => ({ dx: 0.35, dz: -0.15, dy: 0.32, yaw: 0, follow: true, update: (a) => { a.setSit(1, 0.08); a.setBothReach(1.1, 0.45, 0.08); } }),
+    car_park: () => ({ dx: 0.35, dz: -0.15, dy: 0.32, yaw: 0, follow: true, update: (a) => { a.setSit(1, 0.08); a.setBothReach(1.1, 0.45, 0.08); } }),
+    car_forward: () => ({ dx: 0.35, dz: -0.15, dy: 0.32, yaw: 0, follow: true, update: (a) => { a.setSit(1, 0.08); a.setBothReach(1.1, 0.45, 0.08); } }),
+    car_back: () => ({ dx: 0.35, dz: -0.15, dy: 0.32, yaw: 0, follow: true, update: (a) => { a.setSit(1, 0.08); a.setBothReach(1.1, 0.45, 0.08); a.head.rotation.y = 0.45; } }),
+    car_pull: () => ({ dx: 0.35, dz: -0.15, dy: 0.32, yaw: 0, follow: true, update: (a) => { a.setSit(1, 0.08); a.setBothReach(1.1, 0.45, 0.08); } }),
+    car_exit: () => ({
+      dx: 1.0, dz: 0.1, yaw: Math.PI / 2,
+      update: (a, t, _, pl) => { const k = ss((t - 0.18) / 0.65); pl(lerp(0.85, 1.55, k), lerp(0.1, 0.45, k), Math.PI / 2); a.setWalk(t * 22, t > 0.18 && t < 0.85 ? 1 : 0); },
+    }),
+    gate_open: () => ({ dx: -0.65, dz: -0.95, yaw: 0, update: (a, t) => { const k = hold(t, 0.15, 0.82); a.setReach("R", 1.25 * k, 0.4 * k); } }),
+    gate_close: () => ({ dx: -0.65, dz: -0.95, yaw: 0, update: (a, t) => { const k = hold(t, 0.15, 0.82); a.setReach("R", 1.25 * k, 0.4 * k); } }),
+    gate_remote: () => ({ dx: -0.65, dz: -0.95, yaw: 0, update: (a, t) => { const k = hold(t, 0.12, 0.85); a.setReach("R", 1.35 * k, 0.35 * k); } }),
+    tire_pump: () => ({ dx: -0.65, dz: 0.15, yaw: Math.PI / 2, update: (a, t) => { const p = Math.sin(t * Math.PI * 8); a.torso.rotation.x = 0.25 + p * 0.12; a.setBothReach(1.0 + p * 0.3, 0.45, 0.15); } }),
+    tire_roll: () => ({ dx: -0.65, dz: 0.15, yaw: Math.PI / 2, update: (a, t) => { const k = hold(t, 0.2, 0.8); a.setCrouch(0.55 * k); a.setBothReach(1.1 * k, 0.35 * k, 0.15); } }),
+
+    // 1F 儲藏室／電梯
+    box_open: () => ({ dx: 0, dz: 0.65, yaw: Math.PI, update: (a, t) => { const k = hold(t, 0.2, 0.82); a.setCrouch(0.65 * k); a.setBothReach(1.1 * k, 0.35 * k, 0.22 * k); } }),
+    vacuum_run: () => ({ dx: 0, dz: -0.58, yaw: 0, follow: true, update: (a, t) => { const k = hold(t, 0.1, 0.9); a.setWalk(t * 16, 0.6 * k, { lockRightArm: true }); a.setReach("R", 1.05 * k, 0.35 * k); a.torso.rotation.x = 0.12 * k; } }),
+    toolbox_open: () => ({ dx: 0, dz: -0.65, yaw: 0, update: (a, t) => { const k = hold(t, 0.2, 0.82); a.setCrouch(0.75 * k); a.setBothReach(1.1 * k, 0.35 * k, 0.18); } }),
+    hammer: () => ({ dx: 0, dz: -0.65, yaw: 0, update: (a, t) => { a.setCrouch(0.55); a.setReach("R", 1.35 + Math.sin(t * 24) * 0.55, 0.55); } }),
+    ladder_climb: () => ({ dx: 0, dz: 0.40, yaw: Math.PI, update: (a, t, _, pl) => { const k = hold(t, 0.4, 0.82); pl(0, 0.40, Math.PI, 0.72 * k); a.setClimb(t * 18, 1); } }),
+    ladder_down: () => ({ dx: 0, dz: 0.40, yaw: Math.PI, update: (a, t, _, pl) => { const k = 1 - ss(t / 0.82); pl(0, 0.40, Math.PI, 0.72 * k); a.setClimb((1 - t) * 18, 1); } }),
+    sweep: () => ({ dx: 0, dz: 0.55, yaw: Math.PI, update: (a, t) => { a.setSweep(t * Math.PI * 7, hold(t, 0.1, 0.9)); } }),
+    elevator_call: () => ({ dx: 0, dz: 0.48, yaw: Math.PI, update: (a, t) => { const k = hold(t, 0.15, 0.75); a.setReach("R", 1.25 * k, 0.25 * k); } }),
+    elevator_ride: ({ P }) => ({
+      dx: 0, dz: 0.95, yaw: Math.PI,
+      update: (a, t, _, pl) => {
+        const cabY = P.cab ? P.cab.position.y : 0;
+        const enter = ss(t / 0.22);
+        pl(0, lerp(0.95, 0, enter), enter < 0.9 ? Math.PI : 0, cabY + 0.06);
+        a.setWalk(t * 22, enter < 0.95 ? 1 - enter * 0.5 : 0);
+      },
+    }),
+
+    // B1 地下室
+    treadmill_run: () => ({ dx: 0, dz: -0.05, dy: 0.19, yaw: 0, update: (a, t) => { a.setRun(t * 28, hold(t, 0.08, 0.92)); } }),
+    dehumid_on: () => ({ dx: 0, dz: 0.68, yaw: Math.PI, update: (a, t) => { const k = hold(t, 0.15, 0.82); a.setReach("R", 1.0 * k, 0.35 * k); a.torso.rotation.x = 0.15 * k; } }),
+    heater_on: () => ({ dx: 0, dz: 0.68, yaw: Math.PI, update: (a, t) => { const k = hold(t, 0.15, 0.82); a.setReach("R", 1.2 * k, 0.3 * k); } }),
+    projector_on: () => ({ dx: -0.62, dz: 0.10, yaw: Math.PI / 2, update: (a, t) => { const k = hold(t, 0.15, 0.85); a.setReach("R", 1.05 * k, 0.35 * k); } }),
+    freezer_open: () => ({ dx: 0.10, dz: 0.80, yaw: Math.PI, update: (a, t) => { const k = hold(t, 0.25, 0.82); a.setReach("R", 1.15 * k, 0.35 * k, -0.25 * k); a.torso.rotation.x = 0.1 * k; } }),
+    flashlight_on: () => ({ dx: 0, dz: 0.62, yaw: Math.PI, update: (a, t) => { const k = hold(t, 0.15, 0.88); a.setReach("R", 1.2 * k, 0.35 * k, Math.sin(t * 6) * 0.25 * k); } }),
+
+    // 3F 書房／佛廳
+    climb_stairs: () => ({ dx: -0.25, dz: 0, dy: -3.0, yaw: -Math.PI / 2, update: (a, t, _, pl) => { const k = ss(t / 0.92); pl(lerp(-0.25, -4.65, k), 0, -Math.PI / 2, lerp(-3.0, 0, k)); a.setWalk(t * 28, 1); } }),
+    descend_stairs: () => ({ dx: -4.65, dz: 0, dy: 0, yaw: Math.PI / 2, update: (a, t, _, pl) => { const k = ss(t / 0.92); pl(lerp(-4.65, -0.25, k), 0, Math.PI / 2, lerp(0, -3.0, k)); a.setWalk(t * 28, 1); } }),
+    ac_on: () => ({ dx: 0, dz: 0.95, yaw: Math.PI, update: (a, t) => { const k = hold(t, 0.18, 0.85); a.setReach("R", 1.65 * k, 0.3 * k); a.head.rotation.x = -0.22 * k; } }),
+    fan_on: () => ({ dx: 0, dz: 0.78, yaw: Math.PI, update: (a, t) => { const k = hold(t, 0.15, 0.82); a.setReach("R", 1.1 * k, 0.35 * k); } }),
+    open_curtain: () => ({ dx: 0, dz: 0.68, yaw: Math.PI, update: (a, t) => { const k = hold(t, 0.18, 0.85); a.setBothReach(1.35 * k, 0.3 * k, -0.35 * k); } }),
+    close_curtain: () => ({ dx: 0, dz: 0.68, yaw: Math.PI, update: (a, t) => { const k = hold(t, 0.25, 0.85); a.setBothReach(1.35 * k, 0.3 * k, 0.28 * k); } }),
+    open_suitcase: () => ({ dx: 0, dz: 0.68, yaw: Math.PI, update: (a, t) => { const k = hold(t, 0.2, 0.82); a.setCrouch(0.7 * k); a.setBothReach(1.1 * k, 0.4 * k, 0.16); } }),
+    suitcase_roll: () => ({ dx: 0.42, dz: 0.12, yaw: 0, follow: true, update: (a, t) => { const k = hold(t, 0.18, 0.85); a.setWalk(t * 20, k, { lockRightArm: true }); a.setReach("R", -0.35 * k, 0.25 * k, 0.15); } }),
+    play_guitar: () => ({ dx: 0, dz: 0.45, yaw: 0, update: (a, t) => { const k = hold(t, 0.12, 0.88); a.setReach("L", 1.05 * k, 0.75 * k, 0.2); a.setScrub(t * 20, "R", k); a.head.rotation.z = Math.sin(t * 8) * 0.1 * k; } }),
+    pray: () => ({ dx: 0, dz: 1.18, yaw: Math.PI, update: (a, t) => { a.setPray(hold(t, 0.22, 0.82)); } }),
+    clean_altar: () => ({ dx: 0, dz: 1.18, yaw: Math.PI, update: (a, t) => { a.setScrub(t * 15, "R", hold(t, 0.15, 0.88)); } }),
+    incense_smoke: () => ({ dx: 0, dz: 1.18, yaw: Math.PI, update: (a, t) => { a.setPray(hold(t, 0.2, 0.85)); } }),
+    candle_flicker: () => ({ dx: 0, dz: 1.18, yaw: Math.PI, update: (a, t) => { const k = hold(t, 0.18, 0.82); a.setReach("R", 1.25 * k, 0.35 * k); a.torso.rotation.x = 0.12 * k; } }),
+    candle_out: () => ({ dx: 0, dz: 1.18, yaw: Math.PI, update: (a, t) => { const k = hold(t, 0.2, 0.8); a.torso.rotation.x = 0.24 * k; a.head.rotation.x = 0.1 * k; } }),
+    fruit_offer: () => ({ dx: 0, dz: 1.18, yaw: Math.PI, update: (a, t) => { const k = hold(t, 0.22, 0.82); a.setBothReach(1.18 * k, 0.4 * k, 0.16); a.torso.rotation.x = 0.14 * k; } }),
+  };
+  const RAW = { ...A };
+  for (const [k, spec] of Object.entries(ACTOR_SPECS)) {
+    if (A[k]) A[k] = wrapActor(A[k], spec);
+  }
+
   function play(id, key) {
     const g = objects[id]; if (!g) return 0; stop(id);
     const fn = A[key] || A.bounce; const ud = g.userData; ud.bx = g.position.x; ud.by = g.position.y; ud.bz = g.position.z; ud.bry = g.rotation.y;
@@ -376,5 +632,5 @@ export function createAnimator(scene, objects) {
       p.vel.y -= p.g * dt; p.m.position.addScaledVector(p.vel, dt); p.fn?.(p); const k = p.age / p.life; p.m.material.opacity = p.op * (k > 0.65 ? 1 - (k - 0.65) / 0.35 : 1); if (p.grow) p.m.scale.multiplyScalar(1 + p.grow * dt * 10); }
   }
   const isPlaying = (id) => (id ? live.has(id) : live.size > 0);
-  return { play, stop, update, isPlaying, keys: Object.keys(A), get particleCount() { return parts.length; } };
+  return { play, stop, update, isPlaying, keys: Object.keys(A), get particleCount() { return parts.length; }, get actorCount() { return scene.children.filter((c) => c.userData.isActor).length; } };
 }

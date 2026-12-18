@@ -117,7 +117,7 @@ lang-scene-3d/
    │  └─ crossref.js    跨情境動詞／名詞詞庫＋比對（xrefFor、xrefAudit）
    └─ models/
       ├─ kit.js         Three.js 小工具：mat/box/rbox/cyl/sph/tor/cone/halfSphere/hit、canvasTex/woodTex/tileTex/shade
-      ├─ actor.js       可重用低面數 3D 小人角色（頭／軀幹／四肢關節＋rightHand/leftHand 持物掛點、setWalk、dispose）
+      ├─ actor.js       可重用低面數 3D 小人角色（頭／軀幹／四肢關節＋rightHand/leftHand 掛點、setWalk/setRun/setSit/setLie/setReach/setBothReach/setScrub/setSweep/setPray/setCrouch/setClimb、dispose）
       └─ home.js        (724 行) buildHome：樓層、牆、地板、deco 家具、PLACE 物品位置、各物品建構器 B[id]
 ```
 
@@ -305,7 +305,7 @@ mything: ({ g, P, id, objects }) => ({            // g = 物品群組；P = g.us
 工具：`snap/restore` 自動還原位置／旋轉／縮放／可見性（play 時已處理）；`glow(target,color,ei)/unglow` 用 `mesh.userData.animE/animEI` 暫時發光（scene 的每幀迴圈會讀）；`spawn(pos, {ch|box, color, size, vel, life, gravity, grow})` 噴粒子；`at(g,x,y,z)` 本地→世界；`sparkles`。然後把 key 填進對應 `P(..., "mything")`。注意：要「動畫結束後復原」；不要用會留下殘留狀態的做法。例：`ladder_down` 是 `ladder_climb` 的反向版本。
 
 **3D 小人角色慣例（`src/models/actor.js`，2026-12-18 起）**：
-- 需要人演出的情境動畫（目前：`take_umbrella`、`open_umbrella`、`close_umbrella`）呼叫 `createActor({ scale, shirt, pants, ... })`（預設 `scale = 0.88`，約 1.40m，正面朝 `+z`，腳底踩在 `y = 0`）。
+- 需要人演出的情境動畫（全站共 101 個動畫，透過 `floorAt(g, dx, dz, dy, follow)` 與 `wrapActor(baseFn, specFn)` 搭配 `ACTOR_SPECS` 掛載，另有 11 個純物件／存在描述動畫保留無角色）呼叫 `createActor({ scale, shirt, pants, ... })`（預設 `scale = 0.88`，約 1.40m，正面朝 `+z`，腳底踩在 `y = 0`），並自動標記 `group.userData.isActor = true`（`anim.actorCount` 可供檢查零殘留）。
 - 在 `start()` 把 `actor.group` 加到 `scene`（**不要**加到 `rooms`，以免影響 `meshRoom` 射線點選與選取高亮）；在 `end()` 呼叫 `actor.dispose()` 移除並釋放幾何與材質。
 - 若動畫把物品零件（例如 `P.u`）暫時 reparent 到 `actor.rightHand`，`end()` 必須在 `restore(L.s)` 前先把零件 `g.add(P.u)` 接回原群組（`finish()` 會先跑 `end()` 再跑 `restore()`），避免中斷時零件消失。
 
@@ -452,7 +452,7 @@ gh run list --limit 3                       # 等 "Deploy GitHub Pages" complete
 | 日文等級 | N5 34、N5+ 61（物品卡） |
 | 對話 | 29 段／116 句（電梯 1 段，其餘每房 2 段） |
 | 文法 | 199 筆（缺 0、孤兒 0） |
-| 3D 動畫 key | 定義約 112 個（含 `bounce` 備援；含 `take_umbrella`、`open_umbrella`、`close_umbrella`）；短句實際使用 111 個 |
+| 3D 動畫 key | 定義約 113 個（含 `bounce` 備援）；短句實際使用 112 個（101 個 3D 小人角色演出＋11 個純物件／存在描述） |
 | MP3 | manifest 1435＝實體 1435（ja 612／id 413／en 410），缺或空 0；約 18 MB。id 413 檔（w95＋p199＋a3＋d116）皆為 Pocket TTS，ja／en 為 edge-tts |
 | crossref（有連結的短句／動詞／名詞，linked／total） | ja：165/199、動詞 40/68、名詞 29/117；id：155/199、37/71、27/100；en：143/199、36/83、24/120 |
 | 學習文字含漢字（ID/EN） | 0；Saya/Anda：0；3D 物品短句缺 anim：0 |
@@ -517,6 +517,7 @@ gh run list --limit 3                       # 等 "Deploy GitHub Pages" complete
 | 2026-12-15 | Grok Bot | 三語對照小卡（JP／ID／EN）的單字預設模糊，新增 `👁 顯示單字`／`🙈 收合` 按鈕，點卡片仍只播放發音，切換物品後回到模糊；ベンチ 新增第 3 句 `あそこに長いベンチがあります。`／`あそこに長いベンチがある。`／`Ada bangku panjang di sana.`／`There is a long bench over there.`（動畫 `sparkle`，位置為清單第 3 句 = index 2），新增 4 個 MP3（`ja/p_bench_2`、`ja/x_bench_2`、`id/p_bench_2`、`en/p_bench_2`）。統計：短句 198、文法 198、MP3 1431 | 見 git log（本次 commit） |
 | 2026-12-16 | Grok Bot | 印尼語 412 個 MP3 全部由 edge-tts 改為 Pocket TTS Indonesian（4 個音色輪流：單字／短句／另說依 manifest 順序輪流，對話每位說話者固定音色、A≠B，偶數序號對話用音色1/2、奇數用音色3/4）；新增 `scripts/id-voice-map.mjs`、`id-voice-map.json`、`pt-id-jobs.json`、`pt_id_tts.py`、`id_norm.py`、`scripts/voices/`，`tts.py` 改為 id 轉交 Pocket TTS。新增全域語速 0.7×／0.85×／1×（面板分頁列下方，所有語言、所有正常 🔊 播放，存 localStorage）；🐢 慢速改為固定 0.7×，移除對話頁 0.75× 切換。統計：MP3 1431、缺或空 0 | 見 git log（本次 commit） |
 | 2026-12-18 | Grok Bot | 雨傘（`umbrella`）新增第 3 句（index 2）：`傘を閉じてください。`／`傘を閉じる。`／`Tolong tutup payungnya.`／`Please close your umbrella.`（含文法 `umbrella.2`、`crossref.js` 補動詞 `閉じる`、4 個新 MP3：`ja/p_umbrella_2`、`ja/x_umbrella_2`、`id/p_umbrella_2`、`en/p_umbrella_2`）。新增可重用低面數 3D 小人角色 `src/models/actor.js` 並實作三段雨傘真實情境動畫：`take_umbrella`（走去傘筒抽收合的傘拿著走）、`open_umbrella`（舉起撐開＋下雨）、`close_umbrella`（收傘放回傘筒）。統計：短句 199、文法 199、MP3 1435（缺或空 0） | 見 git log（本次 commit） |
+| 2026-12-18 | Grok Bot | 全站 3D 小人角色升級：擴充 `src/models/actor.js`（新增 `setRun`、`setSit`、`setLie`、`setReach`、`setBothReach`、`setScrub`、`setSweep`、`setPray`、`setCrouch`、`setClimb` 與 `isActor` 標記），並在 `src/animations.js` 加入 `floorAt`／`wrapActor`／`ACTOR_SPECS` 與 `clean_altar`（將 `altar_table.1`、`incense_burner.1` 從 `sparkle` 改為 `clean_altar`，不動任何文字與 MP3）。全站共 101 個「人會做的動作」動畫全面改由 3D 小人演出（含取代舊版浮腳與安全帽半透明剪影），保留 11 個純物件／存在動畫（`sparkle`、`bounce`、`wiggle`、`clock_tick`、`flower_bloom`、`tree_sway`、`plant_grow`、`dry_clothes`、`gate_stuck`、`tp_roll`、`toilet_lid`）。82 物品／172 短句全自動壓力測試 0 errors、8 張跨樓層截圖驗證通過 | 見 git log（本次 commit） |
 |  | Codex | （在此新增） |  |
 
 ---

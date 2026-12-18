@@ -241,13 +241,13 @@ export const OBJECTS = [
     P(J("アイロンは熱いです。", "アイロンは あついです。", "airon wa atsui desu."), J("アイロンは熱い。", "アイロンは あつい。", "airon wa atsui."), "Setrikanya panas.", "The iron is hot.", "iron_glide")]),
   O("altar_table", "altar_room", "🪷", "N5+", J("仏壇", "ぶつだん", "butsudan"), "altar", "altar table", [
     P(J("仏壇に手を合わせます。", "ぶつだんに てを あわせます。", "butsudan ni te o awasemasu."), J("仏壇に手を合わせる。", "ぶつだんに てを あわせる。", "butsudan ni te o awaseru."), "Aku berdoa di depan altar.", "I pray at the altar.", "pray"),
-    P(J("仏壇をきれいにします。", "ぶつだんを きれいに します。", "butsudan o kirei ni shimasu."), J("仏壇をきれいにする。", "ぶつだんを きれいに する。", "butsudan o kirei ni suru."), "Aku bersihkan altar.", "I clean the altar.", "sparkle")]),
+    P(J("仏壇をきれいにします。", "ぶつだんを きれいに します。", "butsudan o kirei ni shimasu."), J("仏壇をきれいにする。", "ぶつだんを きれいに する。", "butsudan o kirei ni suru."), "Aku bersihkan altar.", "I clean the altar.", "clean_altar")]),
   O("incense", "altar_room", "🥢", "N5+", J("お線香", "おせんこう", "osenkou"), "dupa", "incense", [
     P(J("お線香をあげます。", "おせんこうを あげます。", "osenkou o agemasu."), J("お線香をあげる。", "おせんこうを あげる。", "osenkou o ageru."), "Aku nyalakan dupa.", "I offer incense.", "incense_smoke"),
     P(J("お線香のいいにおいがします。", "おせんこうの いい においが します。", "osenkou no ii nioi ga shimasu."), J("お線香のいいにおいがする。", "おせんこうの いい においが する。", "osenkou no ii nioi ga suru."), "Dupanya wangi.", "The incense smells nice.", "incense_smoke")]),
   O("incense_burner", "altar_room", "🏺", "N5+", J("香炉", "こうろ", "kouro"), "tempat dupa", "incense burner", [
     P(J("香炉にお線香を立てます。", "こうろに おせんこうを たてます。", "kouro ni osenkou o tatemasu."), J("香炉にお線香を立てる。", "こうろに おせんこうを たてる。", "kouro ni osenkou o tateru."), "Aku pasang dupa di tempat dupa.", "I place incense in the burner.", "incense_smoke"),
-    P(J("香炉の灰を片付けます。", "こうろの はいを かたづけます。", "kouro no hai o katazukemasu."), J("香炉の灰を片付ける。", "こうろの はいを かたづける。", "kouro no hai o katazukeru."), "Aku bersihkan abu dupa.", "I clear the ash from the burner.", "sparkle")]),
+    P(J("香炉の灰を片付けます。", "こうろの はいを かたづけます。", "kouro no hai o katazukemasu."), J("香炉の灰を片付ける。", "こうろの はいを かたづける。", "kouro no hai o katazukeru."), "Aku bersihkan abu dupa.", "I clear the ash from the burner.", "clean_altar")]),
   O("candle", "altar_room", "🕯️", "N5+", J("ろうそく", "ろうそく", "rousoku"), "lilin", "candle", [
     P(J("ろうそくに火をつけます。", "ろうそくに ひを つけます。", "rousoku ni hi o tsukemasu."), J("ろうそくに火をつける。", "ろうそくに ひを つける。", "rousoku ni hi o tsukeru."), "Aku nyalakan lilin.", "I light the candles.", "candle_flicker"),
     P(J("ろうそくの火を消します。", "ろうそくの ひを けします。", "rousoku no hi o keshimasu."), J("ろうそくの火を消す。", "ろうそくの ひを けす。", "rousoku no hi o kesu."), "Aku matikan lilin.", "I blow out the candles.", "candle_out")]),
