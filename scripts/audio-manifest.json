@@ -3725,6 +3725,1086 @@
   "voice": "ja-JP-NanamiNeural"
  },
  {
+  "file": "ja/w_microwave.mp3",
+  "text": "でんしレンジ",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_microwave_0.mp3",
+  "text": "電子レンジを開けます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_microwave_0.mp3",
+  "text": "電子レンジを開ける。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_microwave_1.mp3",
+  "text": "電子レンジで温めます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_microwave_1.mp3",
+  "text": "電子レンジで温める。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_microwave_2.mp3",
+  "text": "電子レンジから料理を出します。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_microwave_2.mp3",
+  "text": "電子レンジから料理を出す。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_microwave_3.mp3",
+  "text": "電子レンジの中を拭きます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_microwave_3.mp3",
+  "text": "電子レンジの中を拭く。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_rice_cooker.mp3",
+  "text": "すいはんき",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_rice_cooker_0.mp3",
+  "text": "炊飯器にお米を入れます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_rice_cooker_0.mp3",
+  "text": "炊飯器にお米を入れる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_rice_cooker_1.mp3",
+  "text": "炊飯器でご飯を炊きます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_rice_cooker_1.mp3",
+  "text": "炊飯器でご飯を炊く。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_rice_cooker_2.mp3",
+  "text": "炊飯器のふたを開けます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_rice_cooker_2.mp3",
+  "text": "炊飯器のふたを開ける。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_rice_cooker_3.mp3",
+  "text": "炊飯器のスイッチを切ります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_rice_cooker_3.mp3",
+  "text": "炊飯器のスイッチを切る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_kettle.mp3",
+  "text": "やかん",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_kettle_0.mp3",
+  "text": "やかんに水を入れます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_kettle_0.mp3",
+  "text": "やかんに水を入れる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_kettle_1.mp3",
+  "text": "やかんでお湯を沸かします。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_kettle_1.mp3",
+  "text": "やかんでお湯を沸かす。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_kettle_2.mp3",
+  "text": "やかんからお湯を注ぎます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_kettle_2.mp3",
+  "text": "やかんからお湯を注ぐ。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_kettle_3.mp3",
+  "text": "やかんを元の場所に置きます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_kettle_3.mp3",
+  "text": "やかんを元の場所に置く。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_bowl.mp3",
+  "text": "ちゃわん",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_bowl_0.mp3",
+  "text": "棚から茶碗を出します。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_bowl_0.mp3",
+  "text": "棚から茶碗を出す。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_bowl_1.mp3",
+  "text": "茶碗にご飯をよそいます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_bowl_1.mp3",
+  "text": "茶碗にご飯をよそう。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_bowl_2.mp3",
+  "text": "茶碗を持って食べます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_bowl_2.mp3",
+  "text": "茶碗を持って食べる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_bowl_3.mp3",
+  "text": "食べた後で茶碗を洗います。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_bowl_3.mp3",
+  "text": "食べた後で茶碗を洗う。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_chopsticks.mp3",
+  "text": "はし",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_chopsticks_0.mp3",
+  "text": "テーブルに箸を並べます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_chopsticks_0.mp3",
+  "text": "テーブルに箸を並べる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_chopsticks_1.mp3",
+  "text": "箸でご飯を食べます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_chopsticks_1.mp3",
+  "text": "箸でご飯を食べる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_chopsticks_2.mp3",
+  "text": "食後に箸を洗います。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_chopsticks_2.mp3",
+  "text": "食後に箸を洗う。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_chopsticks_3.mp3",
+  "text": "乾いた箸を片付けます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_chopsticks_3.mp3",
+  "text": "乾いた箸を片付ける。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_knife.mp3",
+  "text": "ほうちょう",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_knife_0.mp3",
+  "text": "料理の前に包丁を出します。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_knife_0.mp3",
+  "text": "料理の前に包丁を出す。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_knife_1.mp3",
+  "text": "包丁で野菜を切ります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_knife_1.mp3",
+  "text": "包丁で野菜を切る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_knife_2.mp3",
+  "text": "使った包丁を洗います。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_knife_2.mp3",
+  "text": "使った包丁を洗う。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_knife_3.mp3",
+  "text": "包丁を安全な場所にしまいます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_knife_3.mp3",
+  "text": "包丁を安全な場所にしまう。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_cutting_board.mp3",
+  "text": "まないた",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_cutting_board_0.mp3",
+  "text": "キッチンにまな板を置きます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_cutting_board_0.mp3",
+  "text": "キッチンにまな板を置く。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_cutting_board_1.mp3",
+  "text": "まな板の上で肉を切ります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_cutting_board_1.mp3",
+  "text": "まな板の上で肉を切る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_cutting_board_2.mp3",
+  "text": "まな板を洗剤で洗います。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_cutting_board_2.mp3",
+  "text": "まな板を洗剤で洗う。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_cutting_board_3.mp3",
+  "text": "まな板を立てて乾かします。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_cutting_board_3.mp3",
+  "text": "まな板を立てて乾かす。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_remote.mp3",
+  "text": "リモコン",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_remote_0.mp3",
+  "text": "テーブルからリモコンを取ります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_remote_0.mp3",
+  "text": "テーブルからリモコンを取る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_remote_1.mp3",
+  "text": "リモコンでテレビをつけます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_remote_1.mp3",
+  "text": "リモコンでテレビをつける。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_remote_2.mp3",
+  "text": "リモコンで音量を下げます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_remote_2.mp3",
+  "text": "リモコンで音量を下げる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_remote_3.mp3",
+  "text": "使い終わったらリモコンを戻します。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_remote_3.mp3",
+  "text": "使い終わったらリモコンを戻す。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_trash_can.mp3",
+  "text": "ごみばこ",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_trash_can_0.mp3",
+  "text": "ゴミ箱のふたを開けます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_trash_can_0.mp3",
+  "text": "ゴミ箱のふたを開ける。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_trash_can_1.mp3",
+  "text": "ゴミ箱にゴミを捨てます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_trash_can_1.mp3",
+  "text": "ゴミ箱にゴミを捨てる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_trash_can_2.mp3",
+  "text": "ゴミ箱がいっぱいになったら袋を替えます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_trash_can_2.mp3",
+  "text": "ゴミ箱がいっぱいになったら袋を替える。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_trash_can_3.mp3",
+  "text": "ゴミ箱をきれいに拭きます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_trash_can_3.mp3",
+  "text": "ゴミ箱をきれいに拭く。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_tissue_box.mp3",
+  "text": "ティッシュ",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_tissue_box_0.mp3",
+  "text": "箱からティッシュを一枚取ります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_tissue_box_0.mp3",
+  "text": "箱からティッシュを一枚取る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_tissue_box_1.mp3",
+  "text": "ティッシュでテーブルを拭きます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_tissue_box_1.mp3",
+  "text": "ティッシュでテーブルを拭く。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_tissue_box_2.mp3",
+  "text": "使ったティッシュを捨てます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_tissue_box_2.mp3",
+  "text": "使ったティッシュを捨てる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_tissue_box_3.mp3",
+  "text": "新しいティッシュを出します。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_tissue_box_3.mp3",
+  "text": "新しいティッシュを出す。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_rug.mp3",
+  "text": "カーペット",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_rug_0.mp3",
+  "text": "リビングにカーペットを敷きます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_rug_0.mp3",
+  "text": "リビングにカーペットを敷く。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_rug_1.mp3",
+  "text": "カーペットの上に座ります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_rug_1.mp3",
+  "text": "カーペットの上に座る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_rug_2.mp3",
+  "text": "カーペットに掃除機をかけます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_rug_2.mp3",
+  "text": "カーペットに掃除機をかける。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_rug_3.mp3",
+  "text": "カーペットのゴミを取ります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_rug_3.mp3",
+  "text": "カーペットのゴミを取る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_outlet.mp3",
+  "text": "コンセント",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_outlet_0.mp3",
+  "text": "壁のコンセントを探します。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_outlet_0.mp3",
+  "text": "壁のコンセントを探す。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_outlet_1.mp3",
+  "text": "コンセントに充電器を差します。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_outlet_1.mp3",
+  "text": "コンセントに充電器を差す。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_outlet_2.mp3",
+  "text": "充電が終わったらコンセントを抜きます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_outlet_2.mp3",
+  "text": "充電が終わったらコンセントを抜く。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_outlet_3.mp3",
+  "text": "出かける前にコンセントを確認します。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_outlet_3.mp3",
+  "text": "出かける前にコンセントを確認する。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_hair_dryer.mp3",
+  "text": "ドライヤー",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_hair_dryer_0.mp3",
+  "text": "ドライヤーのスイッチを入れます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_hair_dryer_0.mp3",
+  "text": "ドライヤーのスイッチを入れる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_hair_dryer_1.mp3",
+  "text": "ドライヤーで髪を乾かします。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_hair_dryer_1.mp3",
+  "text": "ドライヤーで髪を乾かす。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_hair_dryer_2.mp3",
+  "text": "ドライヤーを消します。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_hair_dryer_2.mp3",
+  "text": "ドライヤーを消す。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_hair_dryer_3.mp3",
+  "text": "ドライヤーを元の場所に片付けます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_hair_dryer_3.mp3",
+  "text": "ドライヤーを元の場所に片付ける。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_shampoo.mp3",
+  "text": "シャンプー",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_shampoo_0.mp3",
+  "text": "シャンプーを手に取ります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_shampoo_0.mp3",
+  "text": "シャンプーを手に取る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_shampoo_1.mp3",
+  "text": "シャンプーで頭を洗います。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_shampoo_1.mp3",
+  "text": "シャンプーで頭を洗う。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_shampoo_2.mp3",
+  "text": "シャワーでシャンプーを流します。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_shampoo_2.mp3",
+  "text": "シャワーでシャンプーを流す。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_shampoo_3.mp3",
+  "text": "シャンプーを棚に戻します。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_shampoo_3.mp3",
+  "text": "シャンプーを棚に戻す。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_soap.mp3",
+  "text": "せっけん",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_soap_0.mp3",
+  "text": "石鹸を手に取ります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_soap_0.mp3",
+  "text": "石鹸を手に取る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_soap_1.mp3",
+  "text": "石鹸で手をよく洗います。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_soap_1.mp3",
+  "text": "石鹸で手をよく洗う。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_soap_2.mp3",
+  "text": "水で石鹸の泡を流します。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_soap_2.mp3",
+  "text": "水で石鹸の泡を流す。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_soap_3.mp3",
+  "text": "石鹸を元の皿に置きます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_soap_3.mp3",
+  "text": "石鹸を元の皿に置く。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_scale.mp3",
+  "text": "たいじゅうけい",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_scale_0.mp3",
+  "text": "朝、体重計を出します。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_scale_0.mp3",
+  "text": "朝、体重計を出す。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_scale_1.mp3",
+  "text": "体重計に乗ります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_scale_1.mp3",
+  "text": "体重計に乗る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_scale_2.mp3",
+  "text": "体重計の数字を見ます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_scale_2.mp3",
+  "text": "体重計の数字を見る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_scale_3.mp3",
+  "text": "測ったら体重計を片付けます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_scale_3.mp3",
+  "text": "測ったら体重計を片付ける。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_blanket.mp3",
+  "text": "ふとん",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_blanket_0.mp3",
+  "text": "寝る前に布団を広げます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_blanket_0.mp3",
+  "text": "寝る前に布団を広げる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_blanket_1.mp3",
+  "text": "寒いので布団をかけます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_blanket_1.mp3",
+  "text": "寒いので布団をかける。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_blanket_2.mp3",
+  "text": "朝起きたら布団をたたみます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_blanket_2.mp3",
+  "text": "朝起きたら布団をたたむ。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_blanket_3.mp3",
+  "text": "晴れた日に布団を干します。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_blanket_3.mp3",
+  "text": "晴れた日に布団を干す。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_alarm_clock.mp3",
+  "text": "めざましどけい",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_alarm_clock_0.mp3",
+  "text": "寝る前に目覚まし時計をセットします。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_alarm_clock_0.mp3",
+  "text": "寝る前に目覚まし時計をセットする。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_alarm_clock_1.mp3",
+  "text": "朝六時に目覚まし時計が鳴ります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_alarm_clock_1.mp3",
+  "text": "朝六時に目覚まし時計が鳴る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_alarm_clock_2.mp3",
+  "text": "手を伸ばして目覚まし時計を止めます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_alarm_clock_2.mp3",
+  "text": "手を伸ばして目覚まし時計を止める。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_alarm_clock_3.mp3",
+  "text": "目覚まし時計で時間を確認します。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_alarm_clock_3.mp3",
+  "text": "目覚まし時計で時間を確認する。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_smartphone.mp3",
+  "text": "スマホ",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_smartphone_0.mp3",
+  "text": "朝、スマホを手に取ります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_smartphone_0.mp3",
+  "text": "朝、スマホを手に取る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_smartphone_1.mp3",
+  "text": "スマホでメッセージを確認します。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_smartphone_1.mp3",
+  "text": "スマホでメッセージを確認する。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_smartphone_2.mp3",
+  "text": "夜、スマホを充電します。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_smartphone_2.mp3",
+  "text": "夜、スマホを充電する。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_smartphone_3.mp3",
+  "text": "寝る前にスマホを枕元に置きます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_smartphone_3.mp3",
+  "text": "寝る前にスマホを枕元に置く。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_glasses.mp3",
+  "text": "めがね",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_glasses_0.mp3",
+  "text": "朝起きたら眼鏡をかけます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_glasses_0.mp3",
+  "text": "朝起きたら眼鏡をかける。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_glasses_1.mp3",
+  "text": "眼鏡をかけて本を読みます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_glasses_1.mp3",
+  "text": "眼鏡をかけて本を読む。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_glasses_2.mp3",
+  "text": "寝る前に眼鏡を外します。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_glasses_2.mp3",
+  "text": "寝る前に眼鏡を外す。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_glasses_3.mp3",
+  "text": "眼鏡を拭いて机に置きます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_glasses_3.mp3",
+  "text": "眼鏡を拭いて机に置く。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_mop.mp3",
+  "text": "モップ",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_mop_0.mp3",
+  "text": "物置からモップを出します。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_mop_0.mp3",
+  "text": "物置からモップを出す。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_mop_1.mp3",
+  "text": "モップを水で濡らします。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_mop_1.mp3",
+  "text": "モップを水で濡らす。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_mop_2.mp3",
+  "text": "モップで床を拭きます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_mop_2.mp3",
+  "text": "モップで床を拭く。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_mop_3.mp3",
+  "text": "使い終わったらモップを洗って乾かします。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_mop_3.mp3",
+  "text": "使い終わったらモップを洗って乾かす。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_rag.mp3",
+  "text": "ぞうきん",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_rag_0.mp3",
+  "text": "雑巾を水で濡らして絞ります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_rag_0.mp3",
+  "text": "雑巾を水で濡らして絞る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_rag_1.mp3",
+  "text": "雑巾で棚を拭きます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_rag_1.mp3",
+  "text": "雑巾で棚を拭く。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_rag_2.mp3",
+  "text": "汚れた雑巾を洗います。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_rag_2.mp3",
+  "text": "汚れた雑巾を洗う。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_rag_3.mp3",
+  "text": "雑巾を干して乾かします。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_rag_3.mp3",
+  "text": "雑巾を干して乾かす。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_scissors.mp3",
+  "text": "はさみ",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_scissors_0.mp3",
+  "text": "棚からはさみを取ります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_scissors_0.mp3",
+  "text": "棚からはさみを取る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_scissors_1.mp3",
+  "text": "はさみで紙を切ります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_scissors_1.mp3",
+  "text": "はさみで紙を切る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_scissors_2.mp3",
+  "text": "はさみで箱のテープを切ります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_scissors_2.mp3",
+  "text": "はさみで箱のテープを切る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_scissors_3.mp3",
+  "text": "使い終わったらはさみを元の場所に戻します。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_scissors_3.mp3",
+  "text": "使い終わったらはさみを元の場所に戻す。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_doorbell.mp3",
+  "text": "インターホン",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_doorbell_0.mp3",
+  "text": "玄関のインターホンが鳴ります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_doorbell_0.mp3",
+  "text": "玄関のインターホンが鳴る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_doorbell_1.mp3",
+  "text": "インターホンの画面を確認します。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_doorbell_1.mp3",
+  "text": "インターホンの画面を確認する。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_doorbell_2.mp3",
+  "text": "インターホンに出ます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_doorbell_2.mp3",
+  "text": "インターホンに出る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_doorbell_3.mp3",
+  "text": "インターホンで話してからドアを開けます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_doorbell_3.mp3",
+  "text": "インターホンで話してからドアを開ける。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
   "file": "ja/w_room_parking.mp3",
   "text": "ちゅうしゃじょう",
   "voice": "ja-JP-NanamiNeural"
@@ -6965,6 +8045,606 @@
   "voice": "id-ID-GadisNeural"
  },
  {
+  "file": "id/w_microwave.mp3",
+  "text": "microwave",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_microwave_0.mp3",
+  "text": "Aku buka microwave.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_microwave_1.mp3",
+  "text": "Aku panaskan makanan di microwave.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_microwave_2.mp3",
+  "text": "Aku keluarkan makanan dari microwave.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_microwave_3.mp3",
+  "text": "Aku lap bagian dalam microwave.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_rice_cooker.mp3",
+  "text": "penanak nasi",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_rice_cooker_0.mp3",
+  "text": "Aku masukkan beras ke penanak nasi.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_rice_cooker_1.mp3",
+  "text": "Aku masak nasi dengan penanak nasi.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_rice_cooker_2.mp3",
+  "text": "Aku buka tutup penanak nasi.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_rice_cooker_3.mp3",
+  "text": "Aku matikan sakelar penanak nasi.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_kettle.mp3",
+  "text": "ketel",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_kettle_0.mp3",
+  "text": "Aku isi ketel dengan air.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_kettle_1.mp3",
+  "text": "Aku rebus air pakai ketel.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_kettle_2.mp3",
+  "text": "Aku tuang air panas dari ketel.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_kettle_3.mp3",
+  "text": "Aku taruh ketel kembali ke tempatnya.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_bowl.mp3",
+  "text": "mangkuk",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_bowl_0.mp3",
+  "text": "Aku ambil mangkuk dari rak.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_bowl_1.mp3",
+  "text": "Aku isi mangkuk dengan nasi.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_bowl_2.mp3",
+  "text": "Aku makan sambil pegang mangkuk.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_bowl_3.mp3",
+  "text": "Setelah makan aku cuci mangkuk.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_chopsticks.mp3",
+  "text": "sumpit",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_chopsticks_0.mp3",
+  "text": "Aku susun sumpit di atas meja.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_chopsticks_1.mp3",
+  "text": "Aku makan nasi pakai sumpit.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_chopsticks_2.mp3",
+  "text": "Setelah makan aku cuci sumpit.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_chopsticks_3.mp3",
+  "text": "Aku simpan sumpit yang sudah kering.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_knife.mp3",
+  "text": "pisau",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_knife_0.mp3",
+  "text": "Sebelum masak aku ambil pisau.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_knife_1.mp3",
+  "text": "Aku potong sayur pakai pisau.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_knife_2.mp3",
+  "text": "Aku cuci pisau yang sudah dipakai.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_knife_3.mp3",
+  "text": "Aku simpan pisau di tempat aman.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_cutting_board.mp3",
+  "text": "talenan",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_cutting_board_0.mp3",
+  "text": "Aku taruh talenan di dapur.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_cutting_board_1.mp3",
+  "text": "Aku potong daging di atas talenan.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_cutting_board_2.mp3",
+  "text": "Aku cuci talenan pakai sabun cuci.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_cutting_board_3.mp3",
+  "text": "Aku berdirikan talenan biar kering.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_remote.mp3",
+  "text": "remot",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_remote_0.mp3",
+  "text": "Aku ambil remot dari meja.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_remote_1.mp3",
+  "text": "Aku nyalakan TV pakai remot.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_remote_2.mp3",
+  "text": "Aku kecilkan suara pakai remot.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_remote_3.mp3",
+  "text": "Setelah selesai aku kembalikan remot.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_trash_can.mp3",
+  "text": "tempat sampah",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_trash_can_0.mp3",
+  "text": "Aku buka tutup tempat sampah.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_trash_can_1.mp3",
+  "text": "Aku buang sampah ke tempat sampah.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_trash_can_2.mp3",
+  "text": "Kalau tempat sampah penuh aku ganti kantongnya.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_trash_can_3.mp3",
+  "text": "Aku lap tempat sampah sampai bersih.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_tissue_box.mp3",
+  "text": "tisu",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_tissue_box_0.mp3",
+  "text": "Aku ambil selembar tisu dari kotak.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_tissue_box_1.mp3",
+  "text": "Aku lap meja pakai tisu.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_tissue_box_2.mp3",
+  "text": "Aku buang tisu yang sudah dipakai.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_tissue_box_3.mp3",
+  "text": "Aku keluarkan kotak tisu baru.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_rug.mp3",
+  "text": "karpet",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_rug_0.mp3",
+  "text": "Aku gelar karpet di ruang tamu.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_rug_1.mp3",
+  "text": "Aku duduk di atas karpet.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_rug_2.mp3",
+  "text": "Aku bersihkan karpet pakai penyedot debu.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_rug_3.mp3",
+  "text": "Aku bersihkan kotoran di karpet.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_outlet.mp3",
+  "text": "stopkontak",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_outlet_0.mp3",
+  "text": "Aku cari stopkontak di dinding.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_outlet_1.mp3",
+  "text": "Aku colokkan pengisi daya ke stopkontak.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_outlet_2.mp3",
+  "text": "Setelah penuh aku cabut dari stopkontak.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_outlet_3.mp3",
+  "text": "Sebelum pergi aku cek stopkontak.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_hair_dryer.mp3",
+  "text": "pengering rambut",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_hair_dryer_0.mp3",
+  "text": "Aku nyalakan pengering rambut.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_hair_dryer_1.mp3",
+  "text": "Aku keringkan rambut pakai pengering rambut.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_hair_dryer_2.mp3",
+  "text": "Aku matikan pengering rambut.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_hair_dryer_3.mp3",
+  "text": "Aku simpan pengering rambut ke tempatnya.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_shampoo.mp3",
+  "text": "sampo",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_shampoo_0.mp3",
+  "text": "Aku tuang sampo ke tangan.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_shampoo_1.mp3",
+  "text": "Aku keramas pakai sampo.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_shampoo_2.mp3",
+  "text": "Aku bilas sampo pakai shower.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_shampoo_3.mp3",
+  "text": "Aku taruh sampo kembali ke rak.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_soap.mp3",
+  "text": "sabun",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_soap_0.mp3",
+  "text": "Aku ambil sabun di tangan.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_soap_1.mp3",
+  "text": "Aku cuci tangan bersih pakai sabun.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_soap_2.mp3",
+  "text": "Aku bilas busa sabun dengan air.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_soap_3.mp3",
+  "text": "Aku taruh sabun kembali ke tempatnya.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_scale.mp3",
+  "text": "timbangan",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_scale_0.mp3",
+  "text": "Pagi-pagi aku keluarkan timbangan.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_scale_1.mp3",
+  "text": "Aku naik ke atas timbangan.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_scale_2.mp3",
+  "text": "Aku lihat angka di timbangan.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_scale_3.mp3",
+  "text": "Setelah menimbang aku simpan timbangan.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_blanket.mp3",
+  "text": "selimut",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_blanket_0.mp3",
+  "text": "Sebelum tidur aku bentangkan selimut.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_blanket_1.mp3",
+  "text": "Karena dingin aku pakai selimut.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_blanket_2.mp3",
+  "text": "Bangun pagi aku lipat selimut.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_blanket_3.mp3",
+  "text": "Saat hari cerah aku jemur selimut.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_alarm_clock.mp3",
+  "text": "jam weker",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_alarm_clock_0.mp3",
+  "text": "Sebelum tidur aku setel jam weker.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_alarm_clock_1.mp3",
+  "text": "Jam enam pagi jam weker berbunyi.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_alarm_clock_2.mp3",
+  "text": "Aku ulurkan tangan untuk matikan jam weker.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_alarm_clock_3.mp3",
+  "text": "Aku cek jam di jam weker.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_smartphone.mp3",
+  "text": "ponsel",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_smartphone_0.mp3",
+  "text": "Pagi-pagi aku ambil ponsel.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_smartphone_1.mp3",
+  "text": "Aku cek pesan di ponsel.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_smartphone_2.mp3",
+  "text": "Malam hari aku isi daya ponsel.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_smartphone_3.mp3",
+  "text": "Sebelum tidur aku taruh ponsel di samping tempat tidur.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_glasses.mp3",
+  "text": "kacamata",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_glasses_0.mp3",
+  "text": "Bangun pagi aku pakai kacamata.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_glasses_1.mp3",
+  "text": "Aku baca buku sambil pakai kacamata.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_glasses_2.mp3",
+  "text": "Sebelum tidur aku lepas kacamata.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_glasses_3.mp3",
+  "text": "Aku lap kacamata lalu taruh di meja.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_mop.mp3",
+  "text": "pel",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_mop_0.mp3",
+  "text": "Aku ambil pel dari gudang.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_mop_1.mp3",
+  "text": "Aku basahi pel dengan air.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_mop_2.mp3",
+  "text": "Aku pel lantai pakai pel.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_mop_3.mp3",
+  "text": "Setelah selesai aku cuci dan jemur pel.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_rag.mp3",
+  "text": "lap",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_rag_0.mp3",
+  "text": "Aku basahi dan peras lap dengan air.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_rag_1.mp3",
+  "text": "Aku lap rak pakai lap.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_rag_2.mp3",
+  "text": "Aku cuci lap yang kotor.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_rag_3.mp3",
+  "text": "Aku jemur lap sampai kering.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_scissors.mp3",
+  "text": "gunting",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_scissors_0.mp3",
+  "text": "Aku ambil gunting dari rak.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_scissors_1.mp3",
+  "text": "Aku potong kertas pakai gunting.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_scissors_2.mp3",
+  "text": "Aku potong selotip kotak pakai gunting.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_scissors_3.mp3",
+  "text": "Setelah selesai aku kembalikan gunting ke tempatnya.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_doorbell.mp3",
+  "text": "bel pintu",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_doorbell_0.mp3",
+  "text": "Bel pintu di pintu masuk berbunyi.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_doorbell_1.mp3",
+  "text": "Aku cek layar bel pintu.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_doorbell_2.mp3",
+  "text": "Aku jawab bel pintu.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_doorbell_3.mp3",
+  "text": "Setelah bicara lewat bel pintu aku buka pintu.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
   "file": "id/w_room_parking.mp3",
   "text": "tempat parkir",
   "voice": "id-ID-GadisNeural"
@@ -9927,6 +11607,606 @@
  {
   "file": "en/p_flashlight_3.mp3",
   "text": "I turn off the flashlight and put it back.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_microwave.mp3",
+  "text": "microwave",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_microwave_0.mp3",
+  "text": "I open the microwave.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_microwave_1.mp3",
+  "text": "I heat food in the microwave.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_microwave_2.mp3",
+  "text": "I take the food out of the microwave.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_microwave_3.mp3",
+  "text": "I wipe the inside of the microwave.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_rice_cooker.mp3",
+  "text": "rice cooker",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_rice_cooker_0.mp3",
+  "text": "I put rice into the rice cooker.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_rice_cooker_1.mp3",
+  "text": "I cook rice in the rice cooker.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_rice_cooker_2.mp3",
+  "text": "I open the lid of the rice cooker.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_rice_cooker_3.mp3",
+  "text": "I turn off the rice cooker.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_kettle.mp3",
+  "text": "kettle",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_kettle_0.mp3",
+  "text": "I fill the kettle with water.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_kettle_1.mp3",
+  "text": "I boil water in the kettle.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_kettle_2.mp3",
+  "text": "I pour hot water from the kettle.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_kettle_3.mp3",
+  "text": "I put the kettle back in its place.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_bowl.mp3",
+  "text": "bowl",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_bowl_0.mp3",
+  "text": "I take a bowl out of the cabinet.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_bowl_1.mp3",
+  "text": "I scoop rice into the bowl.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_bowl_2.mp3",
+  "text": "I hold the bowl and eat.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_bowl_3.mp3",
+  "text": "I wash the bowl after eating.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_chopsticks.mp3",
+  "text": "chopsticks",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_chopsticks_0.mp3",
+  "text": "I set the chopsticks on the table.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_chopsticks_1.mp3",
+  "text": "I eat rice with chopsticks.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_chopsticks_2.mp3",
+  "text": "I wash the chopsticks after the meal.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_chopsticks_3.mp3",
+  "text": "I put away the dry chopsticks.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_knife.mp3",
+  "text": "kitchen knife",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_knife_0.mp3",
+  "text": "I take out the kitchen knife before cooking.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_knife_1.mp3",
+  "text": "I cut vegetables with the kitchen knife.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_knife_2.mp3",
+  "text": "I wash the used kitchen knife.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_knife_3.mp3",
+  "text": "I put the kitchen knife away safely.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_cutting_board.mp3",
+  "text": "cutting board",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_cutting_board_0.mp3",
+  "text": "I place the cutting board in the kitchen.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_cutting_board_1.mp3",
+  "text": "I cut meat on the cutting board.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_cutting_board_2.mp3",
+  "text": "I wash the cutting board with soap.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_cutting_board_3.mp3",
+  "text": "I stand the cutting board up to dry.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_remote.mp3",
+  "text": "remote control",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_remote_0.mp3",
+  "text": "I pick up the remote control from the table.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_remote_1.mp3",
+  "text": "I turn on the TV with the remote control.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_remote_2.mp3",
+  "text": "I lower the volume with the remote control.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_remote_3.mp3",
+  "text": "I put the remote control back when done.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_trash_can.mp3",
+  "text": "trash can",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_trash_can_0.mp3",
+  "text": "I open the lid of the trash can.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_trash_can_1.mp3",
+  "text": "I throw trash into the trash can.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_trash_can_2.mp3",
+  "text": "I change the bag when the trash can is full.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_trash_can_3.mp3",
+  "text": "I wipe the trash can clean.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_tissue_box.mp3",
+  "text": "tissues",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_tissue_box_0.mp3",
+  "text": "I pull a sheet of tissues from the box.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_tissue_box_1.mp3",
+  "text": "I wipe the table with tissues.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_tissue_box_2.mp3",
+  "text": "I throw away the used tissues.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_tissue_box_3.mp3",
+  "text": "I put out a new box of tissues.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_rug.mp3",
+  "text": "rug",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_rug_0.mp3",
+  "text": "I lay the rug in the living room.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_rug_1.mp3",
+  "text": "I sit on the rug.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_rug_2.mp3",
+  "text": "I vacuum the rug.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_rug_3.mp3",
+  "text": "I pick dust off the rug.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_outlet.mp3",
+  "text": "power outlet",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_outlet_0.mp3",
+  "text": "I look for a power outlet on the wall.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_outlet_1.mp3",
+  "text": "I plug the charger into the power outlet.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_outlet_2.mp3",
+  "text": "I unplug it from the power outlet when charged.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_outlet_3.mp3",
+  "text": "I check the power outlet before going out.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_hair_dryer.mp3",
+  "text": "hair dryer",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_hair_dryer_0.mp3",
+  "text": "I turn on the hair dryer.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_hair_dryer_1.mp3",
+  "text": "I dry my hair with the hair dryer.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_hair_dryer_2.mp3",
+  "text": "I turn off the hair dryer.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_hair_dryer_3.mp3",
+  "text": "I put the hair dryer back in its place.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_shampoo.mp3",
+  "text": "shampoo",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_shampoo_0.mp3",
+  "text": "I pump shampoo into my hand.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_shampoo_1.mp3",
+  "text": "I wash my hair with shampoo.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_shampoo_2.mp3",
+  "text": "I rinse out the shampoo in the shower.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_shampoo_3.mp3",
+  "text": "I put the shampoo back on the shelf.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_soap.mp3",
+  "text": "soap",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_soap_0.mp3",
+  "text": "I pick up the soap.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_soap_1.mp3",
+  "text": "I wash my hands thoroughly with soap.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_soap_2.mp3",
+  "text": "I rinse the soap lather off with water.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_soap_3.mp3",
+  "text": "I put the soap back on the dish.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_scale.mp3",
+  "text": "scale",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_scale_0.mp3",
+  "text": "I take out the scale in the morning.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_scale_1.mp3",
+  "text": "I step on the scale.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_scale_2.mp3",
+  "text": "I check the number on the scale.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_scale_3.mp3",
+  "text": "I put the scale away after weighing.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_blanket.mp3",
+  "text": "blanket",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_blanket_0.mp3",
+  "text": "I spread out the blanket before bed.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_blanket_1.mp3",
+  "text": "I pull the blanket over me because it's cold.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_blanket_2.mp3",
+  "text": "I fold the blanket when I wake up.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_blanket_3.mp3",
+  "text": "I air out the blanket on sunny days.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_alarm_clock.mp3",
+  "text": "alarm clock",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_alarm_clock_0.mp3",
+  "text": "I set the alarm clock before bed.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_alarm_clock_1.mp3",
+  "text": "The alarm clock rings at six in the morning.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_alarm_clock_2.mp3",
+  "text": "I reach out and stop the alarm clock.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_alarm_clock_3.mp3",
+  "text": "I check the time on the alarm clock.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_smartphone.mp3",
+  "text": "smartphone",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_smartphone_0.mp3",
+  "text": "I pick up my smartphone in the morning.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_smartphone_1.mp3",
+  "text": "I check messages on my smartphone.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_smartphone_2.mp3",
+  "text": "I charge my smartphone at night.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_smartphone_3.mp3",
+  "text": "I put my smartphone by the bed before sleeping.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_glasses.mp3",
+  "text": "glasses",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_glasses_0.mp3",
+  "text": "I put on my glasses when I wake up.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_glasses_1.mp3",
+  "text": "I wear my glasses to read a book.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_glasses_2.mp3",
+  "text": "I take off my glasses before bed.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_glasses_3.mp3",
+  "text": "I wipe my glasses and set them on the desk.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_mop.mp3",
+  "text": "mop",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_mop_0.mp3",
+  "text": "I take the mop out of the storage room.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_mop_1.mp3",
+  "text": "I wet the mop with water.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_mop_2.mp3",
+  "text": "I mop the floor with the mop.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_mop_3.mp3",
+  "text": "I rinse and dry the mop when finished.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_rag.mp3",
+  "text": "cleaning cloth",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_rag_0.mp3",
+  "text": "I wet and wring out the cleaning cloth.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_rag_1.mp3",
+  "text": "I wipe the shelf with the cleaning cloth.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_rag_2.mp3",
+  "text": "I wash the dirty cleaning cloth.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_rag_3.mp3",
+  "text": "I hang the cleaning cloth to dry.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_scissors.mp3",
+  "text": "scissors",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_scissors_0.mp3",
+  "text": "I take the scissors from the shelf.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_scissors_1.mp3",
+  "text": "I cut paper with the scissors.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_scissors_2.mp3",
+  "text": "I cut the box tape with the scissors.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_scissors_3.mp3",
+  "text": "I put the scissors back when I'm done.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_doorbell.mp3",
+  "text": "doorbell",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_doorbell_0.mp3",
+  "text": "The doorbell rings at the entrance.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_doorbell_1.mp3",
+  "text": "I check the doorbell screen.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_doorbell_2.mp3",
+  "text": "I answer the doorbell.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_doorbell_3.mp3",
+  "text": "I speak on the doorbell and then open the door.",
   "voice": "en-US-JennyNeural"
  },
  {

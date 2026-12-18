@@ -581,6 +581,178 @@ Object.assign(B, {
     const b = cyl(g, 0.03, 0.03, 0.22, mat("#f1c40f", { r: 0.4 }), 0, 0.035, 0, 16); b.rotation.z = PI / 2; const h = cyl(g, 0.05, 0.035, 0.07, mat("#2c3e50"), 0.14, 0.05, 0, 16); h.rotation.z = PI / 2;
     const lens = cyl(g, 0.045, 0.045, 0.01, mat("#fffbe6", { e: "#fff3c4", ei: 0.2 }), 0.18, 0.05, 0, 16); lens.rotation.z = PI / 2; g.userData.parts = { lens };
   },
+  // ---------- v4 新物品：24 個高頻家裡生活物品 ----------
+  microwave(g) {
+    rbox(g, 0.46, 0.28, 0.32, 0.02, mat("#f5f5f5", { r: 0.3 }), 0, 0.14, 0);
+    const pv = new THREE.Group(); pv.position.set(-0.21, 0.14, 0.16);
+    box(pv, 0.32, 0.22, 0.02, mat("#2c3e50", { r: 0.25 }), 0.16, 0, 0);
+    box(pv, 0.24, 0.15, 0.024, mat("#1b2631", { r: 0.1, e: "#ffd27d", ei: 0.05 }), 0.15, 0, 0.002);
+    box(pv, 0.018, 0.14, 0.022, STEEL("#d0d5da"), 0.29, 0, 0.018);
+    g.add(pv);
+    const panel = box(g, 0.09, 0.22, 0.015, mat("#2c3e50"), 0.17, 0.14, 0.16);
+    const disp = box(g, 0.065, 0.04, 0.018, mat("#111", { e: "#4dff88", ei: 0.35 }), 0.17, 0.20, 0.164);
+    for (let i = 0; i < 3; i++) box(g, 0.018, 0.018, 0.018, mat("#d5dbdb"), 0.15 + i * 0.022, 0.13, 0.164);
+    const light = box(g, 0.26, 0.16, 0.22, mat("#ffe599", { e: "#ffb74d", ei: 0 }), -0.04, 0.14, 0.02);
+    g.userData.parts = { door: pv, disp, light, panel };
+  },
+  rice_cooker(g) {
+    cyl(g, 0.135, 0.145, 0.19, mat("#f7f9fa", { r: 0.3 }), 0, 0.095, 0, 24);
+    cyl(g, 0.138, 0.138, 0.025, STEEL("#c8d0d8"), 0, 0.185, 0, 24);
+    const lid = new THREE.Group(); lid.position.set(0, 0.195, -0.12);
+    cyl(lid, 0.13, 0.138, 0.035, mat("#eef2f5", { r: 0.25 }), 0, 0.018, 0.12, 24);
+    cyl(lid, 0.025, 0.025, 0.018, mat("#566573"), 0, 0.04, 0.10, 12);
+    g.add(lid);
+    box(g, 0.09, 0.05, 0.02, mat("#2c3e50"), 0, 0.09, 0.138);
+    const led = cyl(g, 0.01, 0.01, 0.01, mat("#e74c3c", { e: "#ff5252", ei: 0.6 }), 0.02, 0.09, 0.149, 10);
+    led.rotation.x = PI / 2;
+    g.userData.parts = { lid, led };
+  },
+  kettle(g) {
+    cyl(g, 0.08, 0.105, 0.20, STEEL("#dfe6ec"), 0, 0.10, 0, 20);
+    cyl(g, 0.085, 0.085, 0.02, mat("#2c3e50"), 0, 0.01, 0, 20);
+    cyl(g, 0.075, 0.08, 0.025, mat("#34495e"), 0, 0.21, 0, 20);
+    box(g, 0.025, 0.14, 0.06, mat("#2c3e50"), -0.105, 0.11, 0);
+    const spout = box(g, 0.05, 0.035, 0.03, STEEL("#cfd8df"), 0.095, 0.165, 0); spout.rotation.z = 0.45;
+    g.userData.parts = { body: g };
+  },
+  bowl(g) {
+    const b = halfSphere(g, 0.095, mat("#f8f9fa", { r: 0.2, side: THREE.DoubleSide }), 0, 0.088, 0); b.rotation.x = PI;
+    cyl(g, 0.045, 0.05, 0.016, mat("#dce4ec"), 0, 0.008, 0, 16);
+    cyl(g, 0.082, 0.082, 0.022, mat("#fffdf5", { r: 0.95 }), 0, 0.072, 0, 16);
+    g.userData.parts = { bowl: b };
+  },
+  chopsticks(g) {
+    box(g, 0.035, 0.012, 0.014, mat("#5dade2", { r: 0.3 }), 0.06, 0.006, 0);
+    for (const dz of [-0.012, 0.012]) {
+      const c = cyl(g, 0.003, 0.005, 0.22, mat("#8b5a2b", WOOD), 0, 0.015, dz, 8);
+      c.rotation.z = PI / 2;
+    }
+    g.userData.parts = { body: g };
+  },
+  knife(g) {
+    box(g, 0.18, 0.008, 0.048, STEEL("#dde4ea"), 0.05, 0.008, 0);
+    rbox(g, 0.10, 0.018, 0.026, 0.005, mat("#2c3e50", WOOD), -0.09, 0.012, 0);
+    g.userData.parts = { body: g };
+  },
+  cutting_board(g) {
+    rbox(g, 0.36, 0.022, 0.24, 0.006, mat("#d4a373", WOOD), 0, 0.011, 0);
+    cyl(g, 0.014, 0.014, 0.024, mat("#8d6e63"), -0.145, 0.011, -0.08, 12);
+    for (const x of [-0.03, 0.03]) cyl(g, 0.022, 0.022, 0.012, mat("#e67e22"), x, 0.028, 0.01, 12);
+    g.userData.parts = { board: g };
+  },
+  remote(g) {
+    rbox(g, 0.055, 0.018, 0.19, 0.005, mat("#222831", { r: 0.4 }), 0, 0.009, 0);
+    cyl(g, 0.008, 0.008, 0.006, mat("#e74c3c", { e: "#e74c3c", ei: 0.4 }), -0.014, 0.019, -0.068, 10);
+    for (let r = 0; r < 4; r++) for (let c = -1; c <= 1; c++) box(g, 0.01, 0.005, 0.01, mat("#95a5a6"), c * 0.014, 0.019, -0.03 + r * 0.024);
+    g.userData.parts = { body: g };
+  },
+  trash_can(g) {
+    cyl(g, 0.16, 0.13, 0.38, mat("#5d6d7e", { r: 0.5 }), 0, 0.19, 0, 20);
+    const lid = new THREE.Group(); lid.position.set(0, 0.38, -0.15);
+    cyl(lid, 0.165, 0.165, 0.025, mat("#34495e", { r: 0.45 }), 0, 0.012, 0.15, 20);
+    g.add(lid);
+    g.userData.parts = { lid };
+  },
+  tissue_box(g) {
+    rbox(g, 0.22, 0.095, 0.12, 0.01, mat("#f7dc6f", { r: 0.7 }), 0, 0.048, 0);
+    box(g, 0.09, 0.004, 0.028, mat("#566573"), 0, 0.096, 0);
+    const t = box(g, 0.075, 0.065, 0.012, mat("#ffffff", { r: 0.95 }), 0, 0.125, 0); t.rotation.z = 0.15;
+    g.userData.parts = { tissue: t };
+  },
+  rug(g) {
+    rbox(g, 3.0, 0.02, 2.2, 0.01, mat("#c8553d", { r: 1 }), 0, 0.016, 0);
+    rbox(g, 2.6, 0.022, 1.8, 0.01, mat("#e8c07d", { r: 1 }), 0, 0.022, 0);
+    g.userData.parts = { body: g };
+  },
+  outlet(g) {
+    rbox(g, 0.12, 0.18, 0.022, 0.004, mat("#f8f9fa", { r: 0.3 }), 0, 0, 0.011);
+    for (const dy of [-0.04, 0.04]) {
+      box(g, 0.055, 0.042, 0.008, mat("#e5e8e8"), 0, dy, 0.022);
+      for (const dx of [-0.012, 0.012]) box(g, 0.006, 0.018, 0.01, mat("#222"), dx, dy, 0.024);
+    }
+    g.userData.parts = { body: g };
+  },
+  hair_dryer(g) {
+    const barrel = cyl(g, 0.036, 0.042, 0.17, mat("#f1948a", { r: 0.3 }), 0, 0.045, 0, 16); barrel.rotation.z = PI / 2;
+    const nozzle = cyl(g, 0.034, 0.036, 0.03, mat("#2c3e50"), 0.095, 0.045, 0, 16); nozzle.rotation.z = PI / 2;
+    const handle = cyl(g, 0.018, 0.022, 0.12, mat("#f5b7b1", { r: 0.35 }), -0.04, 0.025, 0.05, 12); handle.rotation.x = PI / 2;
+    g.userData.parts = { barrel, nozzle, handle };
+  },
+  shampoo(g) {
+    box(g, 0.24, 0.02, 0.12, STEEL("#cfd8df"), 0, 0, 0.06);
+    cyl(g, 0.036, 0.04, 0.17, mat("#3498db", { r: 0.3 }), 0, 0.095, 0.06, 16);
+    cyl(g, 0.012, 0.014, 0.04, mat("#ffffff"), 0, 0.195, 0.06, 12);
+    box(g, 0.045, 0.012, 0.014, mat("#ffffff"), 0.018, 0.212, 0.06);
+    g.userData.parts = { body: g };
+  },
+  soap(g) {
+    rbox(g, 0.11, 0.014, 0.08, 0.004, mat("#d6eaf8", { r: 0.25 }), 0, 0.007, 0);
+    rbox(g, 0.082, 0.026, 0.055, 0.01, mat("#fadbd8", { r: 0.45 }), 0, 0.024, 0);
+    g.userData.parts = { body: g };
+  },
+  scale(g) {
+    rbox(g, 0.34, 0.032, 0.34, 0.01, mat("#f8f9fa", { r: 0.2 }), 0, 0.016, 0);
+    const disp = box(g, 0.12, 0.006, 0.055, mat("#1b2631", { e: "#5dade2", ei: 0.45 }), 0, 0.033, -0.095);
+    g.userData.parts = { disp };
+  },
+  blanket(g) {
+    rbox(g, 1.36, 0.14, 0.65, 0.05, mat("#f5cba7", { r: 0.95 }), 0, 0.07, 0);
+    rbox(g, 1.36, 0.04, 0.12, 0.02, mat("#e59866", { r: 0.95 }), 0, 0.13, -0.24);
+    g.userData.parts = { body: g };
+  },
+  alarm_clock(g) {
+    const body = cyl(g, 0.062, 0.062, 0.045, mat("#e74c3c", { r: 0.35 }), 0, 0.075, 0, 20); body.rotation.x = PI / 2;
+    const face = cyl(g, 0.052, 0.052, 0.008, mat("#ffffff"), 0, 0.075, 0.023, 20); face.rotation.x = PI / 2;
+    for (const s of [-1, 1]) {
+      sph(g, 0.024, STEEL("#f1c40f"), s * 0.048, 0.138, 0);
+      cyl(g, 0.008, 0.01, 0.024, STEEL("#f1c40f"), s * 0.035, 0.012, 0, 8);
+    }
+    g.userData.parts = { body: g };
+  },
+  smartphone(g) {
+    rbox(g, 0.078, 0.01, 0.155, 0.004, mat("#1c2833", { r: 0.2 }), 0, 0.005, 0);
+    const scr = box(g, 0.068, 0.004, 0.135, mat("#2e86c1", { e: "#5dade2", ei: 0.55 }), 0, 0.011, 0);
+    g.userData.parts = { screen: scr };
+  },
+  glasses(g) {
+    const fr = mat("#2c3e50", { r: 0.3 });
+    for (const s of [-1, 1]) {
+      box(g, 0.052, 0.032, 0.008, fr, s * 0.036, 0.016, 0.04);
+      box(g, 0.042, 0.022, 0.004, mat("#d6eaf8", { t: 0.45, r: 0.05 }), s * 0.036, 0.016, 0.04);
+      box(g, 0.006, 0.006, 0.12, fr, s * 0.062, 0.022, -0.02);
+    }
+    box(g, 0.022, 0.006, 0.008, fr, 0, 0.02, 0.04);
+    g.userData.parts = { body: g };
+  },
+  mop(g) {
+    cyl(g, 0.014, 0.014, 1.32, mat("#5dade2", { r: 0.4 }), 0, 0.72, 0, 10);
+    rbox(g, 0.28, 0.04, 0.11, 0.015, mat("#ecf0f1", { r: 0.95 }), 0, 0.03, 0);
+    cyl(g, 0.14, 0.11, 0.24, mat("#3498db", { r: 0.4 }), 0.26, 0.12, 0.06, 16);
+    cyl(g, 0.125, 0.125, 0.01, mat("#85c1e9", { t: 0.7 }), 0.26, 0.20, 0.06, 16);
+    g.userData.parts = { body: g };
+  },
+  rag(g) {
+    rbox(g, 0.22, 0.025, 0.18, 0.008, mat("#f4d03f", { r: 0.95 }), 0, 0.013, 0);
+    rbox(g, 0.20, 0.02, 0.16, 0.006, mat("#f7dc6f", { r: 0.95 }), 0, 0.032, 0);
+    g.userData.parts = { body: g };
+  },
+  scissors(g) {
+    const bl = STEEL("#d5dbdb");
+    const b1 = box(g, 0.12, 0.005, 0.014, bl, 0.04, 0.006, -0.006); b1.rotation.y = 0.12;
+    const b2 = box(g, 0.12, 0.005, 0.014, bl, 0.04, 0.008, 0.006); b2.rotation.y = -0.12;
+    for (const s of [-1, 1]) {
+      const h = new THREE.Mesh(new THREE.TorusGeometry(0.022, 0.006, 8, 16), mat("#e74c3c", { r: 0.4 }));
+      h.rotation.x = PI / 2; h.position.set(-0.045, 0.008, s * 0.024); g.add(h);
+    }
+    g.userData.parts = { b1, b2 };
+  },
+  doorbell(g) {
+    rbox(g, 0.10, 0.16, 0.028, 0.006, mat("#2c3e50", { r: 0.3 }), 0, 0, 0.014);
+    box(g, 0.072, 0.055, 0.01, mat("#1b2631", { e: "#5dade2", ei: 0.35 }), 0, 0.032, 0.028);
+    const btn = cyl(g, 0.016, 0.016, 0.012, mat("#f1c40f", { e: "#f1c40f", ei: 0.4 }), 0, -0.038, 0.03, 14);
+    btn.rotation.x = PI / 2;
+    g.userData.parts = { btn };
+  },
 });
 
 const PLACE = [
@@ -599,6 +771,14 @@ const PLACE = [
   ["washing_machine", "laundry", 6.6, 0, 0.25, -PI / 2], ["dryer", "laundry", 6.6, 0, 1.0, -PI / 2], ["detergent", "laundry", 6.6, 0.86, 0.25, -PI / 2], ["laundry_basket", "laundry", 5.6, 0, 0.5, 0], ["iron", "laundry", 4.8, 0.87, 3.2, PI / 2],
   ["dehumidifier", "basement", -6.3, 0, -4.4, 0], ["treadmill", "basement", -4.2, 0, -3.4, 0], ["projector", "basement", 1.5, 0.47, -0.5, PI], ["freezer", "basement", 5.6, 0, -4.5, 0], ["water_heater", "basement", 6.55, 0, -1.6, -PI / 2], ["flashlight", "basement", -1.5, 0.82, -4.5, 0.3],
   ["altar_table", "altar_room", 5.0, 0, -4.55, 0], ["incense_burner", "altar_room", 5.0, 1.0, -4.35, 0], ["incense", "altar_room", 5.0, 1.1, -4.35, 0], ["candle", "altar_room", 5.0, 1.0, -4.45, 0], ["offering_fruit", "altar_room", 4.6, 1.0, -4.3, 0],
+  // v4：24 個高頻家裡生活物品
+  ["microwave", "kitchen", 5.82, 0.90, -4.64, 0], ["rice_cooker", "kitchen", 6.42, 0.90, -4.58, 0], ["kettle", "kitchen", 3.72, 0.90, -4.72, 0.35],
+  ["cutting_board", "kitchen", 4.08, 0.90, -4.48, 0], ["knife", "kitchen", 4.35, 0.90, -4.50, -0.25], ["bowl", "kitchen", 3.92, 0.76, -1.48, 0], ["chopsticks", "kitchen", 3.74, 0.76, -1.42, 0.25],
+  ["remote", "living", -2.62, 0.45, -2.35, -0.3], ["tissue_box", "living", -3.42, 0.45, -2.55, 0.15], ["rug", "living", -3.1, 0, -2.3, 0], ["trash_can", "living", -1.55, 0, -4.45, 0], ["outlet", "living", -1.85, 0.42, -4.93, 0],
+  ["soap", "bathroom", 3.96, 0.83, 1.46, 0.2], ["hair_dryer", "bathroom", 4.64, 0.83, 1.48, -0.5], ["shampoo", "bathroom", 6.68, 0.95, 4.10, -PI / 2], ["scale", "bathroom", 3.55, 0, 2.55, 0.15],
+  ["blanket", "master_bedroom", -5.25, 0.56, -2.0, PI / 2], ["alarm_clock", "master_bedroom", -6.72, 0.512, -3.38, 0.45], ["smartphone", "master_bedroom", -6.62, 0.512, -3.18, 0.25], ["glasses", "master_bedroom", -0.58, 0.76, -3.45, -0.5],
+  ["mop", "storage", -4.35, 0, 1.95, -0.15], ["rag", "storage", -6.55, 0.79, 2.45, 0.15], ["scissors", "storage", -6.55, 1.24, 1.78, 0.3],
+  ["doorbell", "entrance", 2.92, 1.05, 4.28, -PI / 2],
 ];
 
 function flight(p, H, mat2) { const n = 16, run = 5.0 / n, rise = H / n; for (let i = 0; i < n; i++) { box(p, run + 0.02, 0.06, 0.8, mat("#b98555", WOOD), -1.4 - i * run, (i + 1) * rise - 0.03, 4.5); box(p, run, rise, 0.8, mat("#e9e2d6"), -1.4 - i * run, (i + 0.5) * rise - 0.03, 4.5); }
@@ -670,7 +850,7 @@ export function buildHome(root, category) {
   box(BA, 0.03, 2.2, 2.9, mat("#cfe8f7", { t: 0.3, r: 0.05 }), 7.0, 1.1, -1.0); box(BA, 0.03, 2.2, 2.9, mat("#cfe8f7", { t: 0.3, r: 0.05 }), 7.05, 1.1, 1.6);
   // 場景家具（不可點）
   const deco = (rid, fn) => { const g = new THREE.Group(); fn(g); rooms[rid].add(g); return g; };
-  deco("living", (g) => { rbox(g, 3.0, 0.02, 2.2, 0.01, mat("#c8553d", { r: 1 }), -3.1, 0.016, -2.3); rbox(g, 2.6, 0.022, 1.8, 0.01, mat("#e8c07d", { r: 1 }), -3.1, 0.022, -2.3);
+  deco("living", (g) => {
     cyl(g, 0.18, 0.14, 0.38, mat("#f2efe9"), -0.5, 0.19, -0.5); for (let i = 0; i < 7; i++) sph(g, 0.16, mat(i % 2 ? "#3f8f4f" : "#2f7a42", { r: 0.9 }), -0.5 + Math.sin(i) * 0.12, 0.55 + (i % 3) * 0.14, -0.5 + Math.cos(i * 1.7) * 0.12); });
   deco("kitchen", (g) => { const top = mat("#d9d4cc", { r: 0.35 });
     box(g, 0.85, 0.86, 0.6, mat("#f3efe7", WOOD), 4.05, 0.43, -4.6); box(g, 0.87, 0.04, 0.63, top, 4.05, 0.88, -4.6); box(g, 1.2, 0.86, 0.6, mat("#f3efe7", WOOD), 6.1, 0.43, -4.6); box(g, 1.22, 0.04, 0.63, top, 6.1, 0.88, -4.6);
