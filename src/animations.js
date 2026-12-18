@@ -404,7 +404,35 @@ export function createAnimator(scene, objects) {
     };
   }
 
-  // 新增：清理佛壇／香爐灰
+  // 新增：連貫四步動作所需的關門／關機／收好／擦拭／整理等動畫
+  A.close_fridge = ({ P }) => ({ update: (t) => { if (P.door) P.door.rotation.y = 1.7 * (1 - ss(t / 0.65)); } });
+  A.fridge_take = ({ g, P }) => ({ update: (t) => { if (P.door) P.door.rotation.y = 1.7 * hold(t, 0.25, 0.82); if (t > 0.25 && t < 0.8) sparkles(g, 2, "#bfefff", 1.1); } });
+  A.tv_off = ({ P }) => ({ update: (t) => { if (P.screen) { P.screen.userData.animE = new THREE.Color("#111"); P.screen.userData.animEI = 0; } } });
+  A.stove_off = ({ g }) => ({ update: (t) => { if (t < 0.35) spawn(at(g, 0, 1.0, 0), { color: "#dcdcdc", size: 0.04, vel: V(0, 0.4, 0), life: 0.7, opacity: 0.45 }); } });
+  A.ac_off = ({ P }) => ({ update: (t) => { if (P.flap) P.flap.rotation.x = 0.8 * (1 - ss(t / 0.65)); } });
+  A.fan_off = ({ P }) => ({ update: (t, dt) => { if (P.blades) P.blades.rotation.z += dt * 16 * Math.max(0, 1 - t * 1.4); } });
+  A.projector_off = ({ P }) => ({ update: () => { if (P.screen) { P.screen.userData.animE = new THREE.Color("#222"); P.screen.userData.animEI = 0; } } });
+  A.freezer_close = ({ P }) => ({ update: (t) => { if (P.door) P.door.rotation.y = 1.7 * (1 - ss(t / 0.65)); } });
+  A.flashlight_off = ({ P }) => ({ update: () => { if (P.lens) { P.lens.userData.animE = new THREE.Color("#111"); P.lens.userData.animEI = 0; } } });
+  A.dryer_off = ({ P }) => ({ update: (t, dt) => { if (P.drum) P.drum.rotation.z += dt * 10 * Math.max(0, 1 - t * 1.4); } });
+  A.dehumid_off = ({ P }) => ({ update: () => { if (P.display) { P.display.userData.animE = new THREE.Color("#103040"); P.display.userData.animEI = 0; } } });
+  A.heater_off = ({ P }) => ({ update: () => { if (P.display) { P.display.userData.animE = new THREE.Color("#103040"); P.display.userData.animEI = 0; } } });
+  A.make_bed = ({ g }) => ({ update: (t) => { if (t > 0.2 && t < 0.88) sparkles(g, 3, "#fff4b8", 0.7); } });
+  A.sit_stand = () => ({ update: () => {} });
+  A.wipe_clean = ({ g }) => ({ update: (t) => { if (t > 0.15 && t < 0.88) sparkles(g, 4, "#bfefff", 0.75); } });
+  A.put_away = ({ g }) => ({ update: (t) => { const k = hold(t, 0.25, 0.8); g.position.y = g.userData.by + 0.08 * Math.sin(k * Math.PI); } });
+  A.dry_umbrella = ({ g }) => ({ update: (t) => { if (t > 0.2 && t < 0.85) sparkles(g, 2, "#8fd0ff", 0.85); } });
+  A.turn_off_tap = () => ({ update: () => {} });
+  A.check_look = () => ({ update: () => {} });
+  A.close_cabinet = ({ P }) => ({ update: (t) => { (P.doors || []).forEach(({ pv, sgn }) => (pv.rotation.y = sgn * 1.45 * (1 - ss(t / 0.65)))); } });
+  A.close_box = ({ P }) => ({ update: (t) => { (P.flaps || []).forEach((f) => (f.rotation.x = -f.userData.dir * 1.8 * (1 - ss(t / 0.65)))); } });
+  A.close_suitcase = ({ P }) => ({ update: (t) => { if (P.lid) P.lid.rotation.x = -1.75 * (1 - ss(t / 0.65)); } });
+  A.close_toolbox = ({ P }) => ({ update: (t) => { if (P.lid) P.lid.rotation.x = -1.7 * (1 - ss(t / 0.65)); } });
+  A.close_mailbox = ({ P }) => ({ update: (t) => { if (P.door) P.door.rotation.x = 1.45 * (1 - ss(t / 0.65)); } });
+  A.park_bike = () => ({ update: () => {} });
+  A.lock_door = () => ({ update: () => {} });
+
+    // 新增：清理佛壇／香爐灰
   A.clean_altar = ({ g }) => ({
     update: (t) => { if (t > 0.15 && t < 0.88) sparkles(g, 5, "#fff4b8", 1.05); },
   });
@@ -609,6 +637,55 @@ export function createAnimator(scene, objects) {
     candle_flicker: () => ({ dx: 0, dz: 1.18, yaw: Math.PI, update: (a, t) => { const k = hold(t, 0.18, 0.82); a.setReach("R", 1.25 * k, 0.35 * k); a.torso.rotation.x = 0.12 * k; } }),
     candle_out: () => ({ dx: 0, dz: 1.18, yaw: Math.PI, update: (a, t) => { const k = hold(t, 0.2, 0.8); a.torso.rotation.x = 0.24 * k; a.head.rotation.x = 0.1 * k; } }),
     fruit_offer: () => ({ dx: 0, dz: 1.18, yaw: Math.PI, update: (a, t) => { const k = hold(t, 0.22, 0.82); a.setBothReach(1.18 * k, 0.4 * k, 0.16); a.torso.rotation.x = 0.14 * k; } }),
+    // 新增 26 個連貫動作的小人演出
+    close_fridge: () => ({ dx: 0.25, dz: 0.98, yaw: Math.PI, update: (a, t) => { const k = hold(t, 0.2, 0.78); a.setReach("R", 1.15 * k, 0.35 * k, 0.2 * k); } }),
+    fridge_take: () => ({ dx: 0.25, dz: 0.98, yaw: Math.PI, update: (a, t) => { const k = hold(t, 0.25, 0.82); a.setBothReach(1.15 * k, 0.45 * k, 0.15); a.torso.rotation.x = 0.12 * k; } }),
+    tv_off: () => ({ dx: 0, dz: 1.25, yaw: Math.PI, update: (a, t) => { const k = hold(t, 0.15, 0.78); a.setReach("R", 1.1 * k, 0.45 * k); } }),
+    stove_off: () => ({ dx: 0, dz: 0.75, yaw: Math.PI, update: (a, t) => { const k = hold(t, 0.18, 0.78); a.setReach("R", 1.05 * k, 0.35 * k); } }),
+    ac_off: () => ({ dx: 0, dz: 0.95, yaw: Math.PI, update: (a, t) => { const k = hold(t, 0.18, 0.78); a.setReach("R", 1.6 * k, 0.3 * k); a.head.rotation.x = -0.2 * k; } }),
+    fan_off: () => ({ dx: 0, dz: 0.78, yaw: Math.PI, update: (a, t) => { const k = hold(t, 0.15, 0.78); a.setReach("R", 1.1 * k, 0.35 * k); } }),
+    projector_off: () => ({ dx: -0.62, dz: 0.10, yaw: Math.PI / 2, update: (a, t) => { const k = hold(t, 0.15, 0.78); a.setReach("R", 1.05 * k, 0.35 * k); } }),
+    freezer_close: () => ({ dx: 0.10, dz: 0.80, yaw: Math.PI, update: (a, t) => { const k = hold(t, 0.2, 0.78); a.setReach("R", 1.15 * k, 0.35 * k, 0.2 * k); } }),
+    flashlight_off: () => ({ dx: 0, dz: 0.62, yaw: Math.PI, update: (a, t) => { const k = hold(t, 0.18, 0.78); a.setReach("R", 1.1 * k, 0.35 * k); } }),
+    dryer_off: () => ({ dx: 0, dz: 0.72, yaw: Math.PI, update: (a, t) => { const k = hold(t, 0.18, 0.78); a.setBothReach(1.1 * k, 0.4 * k, 0.15); } }),
+    dehumid_off: () => ({ dx: 0, dz: 0.68, yaw: Math.PI, update: (a, t) => { const k = hold(t, 0.15, 0.78); a.setReach("R", 1.0 * k, 0.35 * k); } }),
+    heater_off: () => ({ dx: 0, dz: 0.68, yaw: Math.PI, update: (a, t) => { const k = hold(t, 0.15, 0.78); a.setReach("R", 1.2 * k, 0.3 * k); } }),
+    make_bed: () => ({ dx: 0, dz: 1.05, yaw: Math.PI, update: (a, t) => { const k = hold(t, 0.15, 0.88); a.torso.rotation.x = 0.25 * k; a.setScrub(t * 12, "R", k); a.setScrub(t * 12 + 2, "L", k); } }),
+    sit_stand: ({ id }) => ({
+      dx: 0, dz: id === "treadmill" ? -0.55 : id === "sofa" ? 0.18 : 0.15, dy: id === "sofa" ? 0.12 : 0.02, yaw: 0,
+      update: (a, t, _, pl) => { const k = ss(t / 0.65); a.setSit(1 - k, 0.08 * (1 - k)); pl(0, lerp(id === "treadmill" ? -0.05 : 0.12, 0.68, k), 0, lerp(id === "sofa" ? 0.12 : 0.02, 0, k)); if (k > 0.6) a.setWalk(t * 18, (k - 0.6) * 2); },
+    }),
+    wipe_clean: ({ id }) => {
+      const safe = id === "potted_plant" ? { dx: -0.62, dz: -0.15, yaw: Math.PI / 2 }
+        : id === "clothesline" ? { dx: 0, dz: -0.65, yaw: 0 }
+        : id === "shoes" ? { dx: 0, dz: -0.48, yaw: 0 }
+        : id === "tire" || id === "scooter" ? { dx: -0.62, dz: 0.15, yaw: Math.PI / 2 }
+        : { dx: 0, dz: 0.68, yaw: Math.PI };
+      return { ...safe, update: (a, t) => { const k = hold(t, 0.15, 0.88); a.torso.rotation.x = 0.14 * k; a.setScrub(t * 16, "R", k); } };
+    },
+    put_away: ({ id }) => {
+      const safe = id === "backpack" || id === "toolbox" ? { dx: 0, dz: -0.62, yaw: 0 }
+        : id === "shoes" ? { dx: 0, dz: -0.48, yaw: 0 }
+        : id === "potted_plant" ? { dx: -0.62, dz: -0.15, yaw: Math.PI / 2 }
+        : id === "helmet" ? { dx: -0.58, dz: -0.12, yaw: Math.PI / 2 }
+        : { dx: 0, dz: 0.68, yaw: Math.PI };
+      return { ...safe, update: (a, t) => { const k = hold(t, 0.22, 0.82); a.torso.rotation.x = 0.18 * k; a.setBothReach(1.12 * k, 0.4 * k, 0.16); } };
+    },
+    dry_umbrella: () => ({ dx: -0.52, dz: -0.30, yaw: 0.95, update: (a, t) => { const k = hold(t, 0.2, 0.82); a.setReach("R", 1.15 * k, 0.35 * k); a.torso.rotation.x = 0.12 * k; } }),
+    turn_off_tap: ({ id }) => ({ dx: id === "shower" ? 0.05 : 0, dz: id === "shower" ? -0.15 : 0.68, yaw: id === "shower" ? -Math.PI / 2 : Math.PI, update: (a, t) => { const k = hold(t, 0.18, 0.78); a.setReach("R", 1.15 * k, 0.35 * k); } }),
+    check_look: ({ id }) => {
+      const safe = id === "tire" ? { dx: -0.65, dz: 0.15, yaw: Math.PI / 2 }
+        : id === "candle" ? { dx: 0, dz: 1.18, yaw: Math.PI }
+        : { dx: 0, dz: 0.72, yaw: Math.PI };
+      return { ...safe, update: (a, t) => { const k = hold(t, 0.15, 0.85); a.torso.rotation.x = 0.15 * k; a.head.rotation.y = Math.sin(t * 9) * 0.28 * k; a.setReach("R", 0.55 * k, 0.45 * k); } };
+    },
+    close_cabinet: () => ({ dx: 0, dz: 0.72, yaw: Math.PI, update: (a, t) => { const k = hold(t, 0.2, 0.78); a.setBothReach(1.1 * k, 0.35 * k, -0.15 * k); } }),
+    close_box: () => ({ dx: 0, dz: 0.65, yaw: Math.PI, update: (a, t) => { const k = hold(t, 0.2, 0.78); a.setCrouch(0.6 * k); a.setBothReach(1.1 * k, 0.35 * k, 0.15); } }),
+    close_suitcase: () => ({ dx: 0, dz: 0.68, yaw: Math.PI, update: (a, t) => { const k = hold(t, 0.2, 0.78); a.setCrouch(0.65 * k); a.setBothReach(1.1 * k, 0.35 * k, 0.15); } }),
+    close_toolbox: () => ({ dx: 0, dz: -0.65, yaw: 0, update: (a, t) => { const k = hold(t, 0.2, 0.78); a.setCrouch(0.7 * k); a.setBothReach(1.1 * k, 0.35 * k, 0.15); } }),
+    close_mailbox: () => ({ dx: -0.58, dz: -0.15, yaw: Math.PI / 2, update: (a, t) => { const k = hold(t, 0.2, 0.78); a.setReach("R", 1.2 * k, 0.35 * k); } }),
+    park_bike: () => ({ dx: -0.58, dz: 0.15, yaw: Math.PI / 2, update: (a, t) => { const k = hold(t, 0.2, 0.82); a.setBothReach(1.05 * k, 0.35 * k, 0.15); } }),
+    lock_door: () => ({ dx: 0.12, dz: -0.78, yaw: 0, update: (a, t) => { const k = hold(t, 0.2, 0.82); a.setReach("R", 1.18 * k, 0.35 * k); } }),
   };
   const RAW = { ...A };
   for (const [k, spec] of Object.entries(ACTOR_SPECS)) {
