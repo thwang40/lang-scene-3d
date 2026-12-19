@@ -835,13 +835,70 @@ Object.assign(B, {
     g.userData.parts = { doorL, doorR };
   },
   intersection(g) {
-    // 十字路口標線箭頭＋路名方向指示牌
-    for (const [x, z, ry] of [[-1.6, -1.4, 0], [1.6, 1.4, PI], [1.4, -1.6, PI / 2]]) {
-      const a = box(g, 1.1, 0.02, 0.22, mat("#f8f9fa", { r: 0.85 }), x, 0.015, z); a.rotation.y = ry;
+    // v6 完整十字路口（中心 = 主幹道 × 南北支道 x[16,21]）：四面斑馬線＋停止線＋車道箭頭＋號誌＋行人號誌＋路名牌
+    const W = mat("#f8f9fa", { r: 0.85 }), Y = mat("#f4c430", { r: 0.8 }), TAC = mat("#f2c230", { r: 0.9 });
+    const pole = STEEL("#4f5b66"), caseM = mat("#2c3e50", { r: 0.4 });
+    const box0 = (w, hh, d, m, x, y, z, ry = 0) => { const b = box(g, w, hh, d, m, x, y, z); b.rotation.y = ry; return b; };
+    // 四面斑馬線：東西兩側跨越主幹道（直條沿 z）、南北兩側跨越支道（直條沿 x）
+    for (const x of [-5.7, 5.7]) for (let i = -3; i <= 3; i++) box(g, 2.4, 0.025, 0.5, W, x, 0.012, i * 1.05);
+    for (const z of [-5.0, 5.0]) for (let i = -2; i <= 2; i++) box(g, 0.46, 0.025, 2.2, W, i * 0.92, 0.012, z);
+    // 停止線（各入口車道，斑馬線外側）
+    box(g, 0.3, 0.022, 3.6, W, -7.35, 0.011, 1.9); box(g, 0.3, 0.022, 3.6, W, 7.35, 0.011, -1.9);
+    box(g, 2.3, 0.022, 0.3, W, -1.15, 0.011, -6.55); box(g, 2.3, 0.022, 0.3, W, 1.15, 0.011, 6.55);
+    // 中央黃線延伸到停止線
+    box(g, 3.0, 0.02, 0.12, Y, -9.2, 0.01, 0); box(g, 3.0, 0.02, 0.12, Y, 9.2, 0.01, 0);
+    box(g, 0.12, 0.02, 3.0, Y, 0, 0.01, -8.4); box(g, 0.12, 0.02, 0.1 + 3.0, Y, 0, 0.01, 8.4);
+    // 車道箭頭：直行＋右轉／左轉（shaft + 三角形箭頭 + 轉彎分支）
+    // 車道箭頭：直行＋轉彎，合併成單一平面造型（shaft 沿 +v 前進方向，turn 分支往側邊）
+    const arrowGeo = (turn) => {
+      if (!turn) return [[-0.11, -0.95], [0.11, -0.95], [0.11, 0.25], [0.38, 0.25], [0, 0.9], [-0.38, 0.25], [-0.11, 0.25]];
+      const P = [[-0.11, -0.95], [0.11, -0.95], [0.11, -0.32], [0.5, -0.32], [0.5, -0.55], [0.95, -0.2], [0.5, 0.15], [0.5, -0.08],
+        [0.11, -0.08], [0.11, 0.25], [0.38, 0.25], [0, 0.9], [-0.38, 0.25], [-0.11, 0.25]];
+      return turn > 0 ? P : P.map(([u, v]) => [-u, v]).reverse();
+    };
+    const arrow = (x, z, dir, turn) => {
+      const s = new THREE.Shape(); arrowGeo(turn).forEach(([u, v], i) => (i ? s.lineTo(u, v) : s.moveTo(u, v))); s.closePath();
+      const gg = new THREE.ShapeGeometry(s); gg.rotateX(PI / 2);
+      const m = new THREE.Mesh(gg, mat("#f8f9fa", { r: 0.85, side: THREE.DoubleSide })); m.position.set(x, 0.013, z); m.rotation.y = dir; g.add(m);
+    };
+    arrow(-9.4, 1.9, -PI / 2, 1);   // 由東往西車道（主幹道南側）
+    arrow(9.4, -1.9, PI / 2, 1);    // 由西往東車道（主幹道北側）
+    arrow(-1.15, -8.4, 0, -1);      // 由北往南
+    arrow(1.15, 8.4, PI, -1);       // 由南往北
+    // 路口四角黃色導盲磚
+    for (const [x, z, ry] of [[-2.95, -4.45, 0], [2.95, -4.45, 0], [-2.95, 4.45, 0], [2.95, 4.45, 0]]) {
+      for (let i = -2; i <= 2; i++) box(g, 0.16, 0.03, 0.55, TAC, x + i * 0.22, 0.012, z);
     }
-    cyl(g, 0.06, 0.07, 3.1, STEEL("#566573"), 2.9, 1.55, -2.9, 12);
-    box(g, 0.95, 0.26, 0.06, mat("#2e86c1"), 3.25, 2.85, -2.9);
-    box(g, 0.06, 0.26, 0.95, mat("#27ae60"), 2.9, 2.55, -2.55);
+    for (const [x, z] of [[-3.05, -4.5], [3.05, -4.5], [-3.05, 4.5], [3.05, 4.5]]) for (let i = -2; i <= 2; i++) box(g, 0.5, 0.03, 0.16, TAC, x, 0.013, z + i * 0.22);
+    // 號誌：車輛號誌（橫桿）＋行人號誌
+    const veh = (x, z, armDx, face) => {
+      cyl(g, 0.07, 0.09, 4.4, pole, x, 2.2, z, 12);
+      box(g, Math.abs(armDx) + 0.1, 0.09, 0.09, pole, x + armDx / 2, 4.25, z);
+      const hx = x + armDx; const hg = rbox(g, 1.0, 0.36, 0.26, 0.04, caseM, hx, 4.05, z);
+      const cols = face > 0 ? [["#e74c3c", "#ff3b30", 0.25], ["#f1c40f", "#ffd60a", 0.2], ["#2ecc71", "#34c759", 1.4]] : [["#2ecc71", "#34c759", 1.4], ["#f1c40f", "#ffd60a", 0.2], ["#e74c3c", "#ff3b30", 0.25]];
+      cols.forEach(([c, e, ei], i) => sph(g, 0.11, mat(c, { e, ei }), hx - 0.32 + i * 0.32, 4.05, z + face * 0.13));
+      return hg;
+    };
+    const ped = (x, z, face) => { // face: +1 朝 +z, -1 朝 -z（行人號誌面向斑馬線）
+      box(g, 0.3, 0.62, 0.2, caseM, x, 2.75, z);
+      box(g, 0.2, 0.22, 0.02, mat("#e74c3c", { e: "#ff4d4f", ei: face > 0 ? 0.2 : 1.3 }), x, 2.9, z + face * 0.105);
+      box(g, 0.2, 0.22, 0.02, mat("#2ecc71", { e: "#34c759", ei: face > 0 ? 1.4 : 0.2 }), x, 2.6, z + face * 0.105);
+    };
+    veh(-3.3, -4.6, 2.6, 1);   // 西北角：橫桿伸向東，號誌面朝南（給由北來？）→ 面朝 +z
+    veh(3.3, 4.6, -2.6, -1);   // 東南角：面朝 -z
+    ped(-3.3, -4.45, 1);
+    ped(3.3, 4.45, -1);
+    // 行人號誌改為面向東西向斑馬線：另立兩支朝 ±x
+    for (const [x, z, f] of [[-3.05, 4.6, -1], [3.05, -4.6, 1]]) {
+      box(g, 0.2, 0.62, 0.3, caseM, x, 2.75, z);
+      box(g, 0.02, 0.22, 0.2, mat("#2ecc71", { e: "#34c759", ei: 1.4 }), x + f * 0.105, 2.6, z);
+      box(g, 0.02, 0.22, 0.2, mat("#e74c3c", { e: "#ff4d4f", ei: 0.2 }), x + f * 0.105, 2.9, z);
+    }
+    // 西南角：路名方向指示牌（藍／綠）
+    cyl(g, 0.06, 0.07, 3.3, pole, -3.4, 1.65, 4.7, 12);
+    const nm = (txt, bg) => canvasTex(256, 64, (c, w, hh) => { c.fillStyle = bg; c.fillRect(0, 0, w, hh); c.strokeStyle = "#fff"; c.lineWidth = 4; c.strokeRect(4, 4, w - 8, hh - 8); c.fillStyle = "#fff"; c.font = "bold 38px sans-serif"; c.textAlign = "center"; c.textBaseline = "middle"; c.fillText(txt, w / 2, hh / 2 + 1); });
+    box(g, 1.5, 0.36, 0.06, mat("#fff", { map: nm("さくら通り", "#2e86c1") }), -3.4, 3.05, 4.7);
+    const s2 = box(g, 0.06, 0.36, 1.3, mat("#fff", { map: nm("みどり通り", "#27ae60") }), -3.4, 2.62, 4.7);
     g.userData.parts = { body: g };
   },
   left_neighbor(g) {
@@ -946,7 +1003,7 @@ const PLACE = [
   ["bus_stop", "street", -11.0, 0, 11.8, 0], ["traffic_light", "street", 14.8, 0, 12.2, 0], ["crosswalk", "street", 12.8, 0, 16.6, 0],
   ["intersection", "street", 18.5, 0, 16.6, 0], ["garbage_truck", "street", -4.0, 0, 14.8, PI / 2], ["delivery_van", "street", 5.5, 0, 18.4, -PI / 2],
   ["convenience_store", "street", 10.2, 0, 26.8, PI],
-  ["left_neighbor", "neighbors", -13.2, 0, 1.5, 0], ["right_neighbor", "neighbors", 18.8, 0, 1.5, 0], ["across_neighbor", "neighbors", -1.0, 0, 27.0, PI],
+  ["left_neighbor", "neighbors", -13.2, 0, 1.5, 0], ["right_neighbor", "neighbors", 27.6, 0, 1.5, 0], ["across_neighbor", "neighbors", -1.0, 0, 27.0, PI],
   ["neighbor_dog", "neighbors", -9.9, 0, 8.6, 0.35], ["trash_station", "neighbors", -8.6, 0, 11.35, 0], ["street_parking", "neighbors", -12.5, 0, 19.3, 0],
 ];
 
@@ -1057,19 +1114,30 @@ export function buildHome(root, category) {
   // v5 社區道路與人行道網路（無縫接軌前院與停車場）
   { const ST = rooms.street;
     const roadM = mat("#3d434a", { r: 0.92 }), walkM = mat("#cdc8be", { r: 0.88 }), curbM = mat("#e5e2dc", { r: 0.85 }), yellowM = mat("#f4c430", { r: 0.8 });
-    // 主幹道（東西向 z[12.6, 20.6]）＋ 十字路口支道（南北向 x[15.5, 21.5]）
-    const mainRd = box(ST, 52, 0.24, 8.0, roadM, 3.0, -0.14, 16.6); mainRd.receiveShadow = true;
-    const crossRd = box(ST, 6.0, 0.24, 21.0, roadM, 18.5, -0.14, 20.9); crossRd.receiveShadow = true;
-    // 前側人行道 z[10.4, 12.6] 與 對面人行道 z[20.6, 22.8]
-    box(ST, 46, 0.28, 2.2, walkM, 0.0, -0.14, 11.5);
-    box(ST, 34, 0.28, 2.2, walkM, -1.5, -0.14, 21.7);
-    box(ST, 7.5, 0.28, 2.2, walkM, 25.25, -0.14, 21.7);
+    // 主幹道（東西向 z[12.6, 20.6]）＋ v6 完整十字路口：南北向支道 x[16.0, 21.0] 貫穿主幹道，北至 z=-8、南至 z=34
+    const mainRd = box(ST, 56, 0.24, 8.0, roadM, 3.0, -0.14, 16.6); mainRd.receiveShadow = true;
+    const crossRd = box(ST, 5.0, 0.24, 42.0, roadM, 18.5, -0.14, 13.0); crossRd.receiveShadow = true;
+    // 前側人行道 z[10.4, 12.6]（在南北支道處斷開）與 對面人行道 z[20.6, 22.8]
+    box(ST, 39.0, 0.28, 2.2, walkM, -3.5, -0.14, 11.5);
+    box(ST, 10.0, 0.28, 2.2, walkM, 26.0, -0.14, 11.5);
+    box(ST, 34.5, 0.28, 2.2, walkM, -1.25, -0.14, 21.7);
+    box(ST, 10.0, 0.28, 2.2, walkM, 26.0, -0.14, 21.7);
+    // 南北支道兩側人行道 x[13.8, 16.0] / x[21.0, 23.2]（路口四角另外做圓角人行道）
+    for (const x of [14.9, 22.1]) { box(ST, 2.2, 0.28, 20.6, walkM, x, -0.14, 0.1); box(ST, 2.2, 0.28, 11.2, walkM, x, -0.14, 28.4); }
+    // 路口四角的圓角人行道（四分之一圓）
+    for (const [cx, cz, a0] of [[16.0, 12.6, PI], [21.0, 12.6, -PI / 2], [16.0, 20.6, PI / 2], [21.0, 20.6, 0]]) {
+      const q = new THREE.Mesh(new THREE.CylinderGeometry(2.2, 2.2, 0.28, 20, 1, false, a0, PI / 2), walkM); q.position.set(cx, -0.14, cz); q.receiveShadow = true; ST.add(q);
+    }
     // 路緣石
-    box(ST, 46, 0.08, 0.14, curbM, 0.0, 0.01, 12.55);
-    box(ST, 34, 0.08, 0.14, curbM, -1.5, 0.01, 20.65);
+    box(ST, 39.0, 0.08, 0.14, curbM, -3.5, 0.01, 12.55);
+    box(ST, 10.0, 0.08, 0.14, curbM, 26.0, 0.01, 12.55);
+    box(ST, 34.5, 0.08, 0.14, curbM, -1.25, 0.01, 20.65);
     // 雙線道中央黃色虛線
     for (let x = -20; x <= 11; x += 2.6) box(ST, 1.4, 0.02, 0.12, yellowM, x, -0.01, 16.6);
-    for (let x = 22.5; x <= 27.5; x += 2.6) box(ST, 1.4, 0.02, 0.12, yellowM, x, -0.01, 16.6);
+    for (let x = 26.2; x <= 29.5; x += 2.6) box(ST, 1.4, 0.02, 0.12, yellowM, x, -0.01, 16.6);
+    // 南北支道中央黃色虛線（北側 z[-8, 7.4]、南側 z[25.8, 34]；路口前停止線之後不畫）
+    for (let z = -7.2; z <= 6.8; z += 2.6) box(ST, 0.12, 0.02, 1.4, yellowM, 18.5, -0.01, z);
+    for (let z = 26.4; z <= 33.4; z += 2.6) box(ST, 0.12, 0.02, 1.4, yellowM, 18.5, -0.01, z);
     // 對面超商前空地＋社區草坪延伸
     box(ST, 10.0, 0.22, 8.6, walkM, 10.2, -0.13, 27.0);
   }

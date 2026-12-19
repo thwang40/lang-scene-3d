@@ -15,8 +15,8 @@ export const CATEGORIES = [
     rooms: [
       { id: "garden", floor: "G", zh: "前院・花園", emoji: "🌷", bounds: [-7, 5, 7, 10], name: { ja: J("庭", "にわ", "niwa"), id: { text: "Halaman Depan" }, en: { text: "Front Yard" } } },
       { id: "parking", floor: "G", zh: "停車場", emoji: "🚗", bounds: [7.6, 3.6, 13.6, 10.4], name: { ja: J("駐車場", "ちゅうしゃじょう", "chuushajou"), id: { text: "Tempat Parkir" }, en: { text: "Parking" } } },
-      { id: "street", floor: "G", zh: "路上", emoji: "🚦", bounds: [-16, 10.4, 24, 30.5], name: { ja: J("通り", "とおり", "toori"), id: { text: "Jalan" }, en: { text: "Street" } } },
-      { id: "neighbors", floor: "G", zh: "鄰居", emoji: "🏘️", bounds: [-18, -3, 23.5, 31], name: { ja: J("近所", "きんじょ", "kinjo"), id: { text: "Lingkungan Sekitar" }, en: { text: "Neighborhood" } } },
+      { id: "street", floor: "G", zh: "路上", emoji: "🚦", bounds: [-16, -6, 31.5, 31], name: { ja: J("通り", "とおり", "toori"), id: { text: "Jalan" }, en: { text: "Street" } } },
+      { id: "neighbors", floor: "G", zh: "鄰居", emoji: "🏘️", bounds: [-18, -6, 32.5, 31.5], name: { ja: J("近所", "きんじょ", "kinjo"), id: { text: "Lingkungan Sekitar" }, en: { text: "Neighborhood" } } },
       { id: "basement", floor: "B1", zh: "地下室", emoji: "🔦", bounds: [-7, -5, 7, 5], name: { ja: J("地下室", "ちかしつ", "chikashitsu"), id: { text: "Ruang Bawah Tanah" }, en: { text: "Basement" } } },
       { id: "entrance", floor: "1F", zh: "玄關", emoji: "🚪", bounds: [-1, 1, 3, 5], name: { ja: J("玄関", "げんかん", "genkan"), id: { text: "Pintu Masuk" }, en: { text: "Entrance" } } },
       { id: "living", floor: "1F", zh: "客廳", emoji: "🛋️", bounds: [-7, -5, 1, 1], name: { ja: J("リビング", "リビング", "ribingu"), id: { text: "Ruang Tamu" }, en: { text: "Living Room" } } },

@@ -30,7 +30,7 @@ export function createScene(canvas, category, { onPick, onHover } = {}) {
   const outline = new THREE.LineLoop(new THREE.BufferGeometry(), new THREE.LineBasicMaterial({ color: "#ffc35a", transparent: true, opacity: 0.9 })); outline.visible = false; scene.add(outline);
 
   const v3 = (x, y, z) => new THREE.Vector3(x, y, z);
-  const VIEWS = { B1: { pos: v3(10.5, 10.5, 15.5), target: v3(2.0, -3.2, 0.3) }, all: { pos: v3(28, 25, 44), target: v3(2.0, 1.5, 9.5) }, G: { pos: v3(22, 20, 40), target: v3(2.0, 0.5, 11.5) }, "1F": { pos: v3(10.5, 13.5, 15.5), target: v3(2.0, 0, 0.3) }, "2F": { pos: v3(12.5, 16.5, 16), target: v3(3.0, H, 0.3) }, "3F": { pos: v3(10.5, 18.5, 15), target: v3(1.5, 2 * H, -0.5) } };
+  const VIEWS = { B1: { pos: v3(10.5, 10.5, 15.5), target: v3(2.0, -3.2, 0.3) }, all: { pos: v3(47, 41, 60), target: v3(17.0, 1.0, 11.5) }, G: { pos: v3(42, 35, 56), target: v3(17.0, 0.4, 12.0) }, "1F": { pos: v3(10.5, 13.5, 15.5), target: v3(2.0, 0, 0.3) }, "2F": { pos: v3(12.5, 16.5, 16), target: v3(3.0, H, 0.3) }, "3F": { pos: v3(10.5, 18.5, 15), target: v3(1.5, 2 * H, -0.5) } };
   camera.position.copy(VIEWS.all.pos); controls.target.copy(VIEWS.all.target);
   let fly = null; const ease = (t) => (t < 0.5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2);
   function flyTo(pos, target, dur = 1000) { fly = { p0: camera.position.clone(), t0: controls.target.clone(), p1: pos, t1: target, start: performance.now(), dur }; }
@@ -38,7 +38,7 @@ export function createScene(canvas, category, { onPick, onHover } = {}) {
   // 樓層可見度：1F 隱藏 2F/3F；2F 隱藏 3F；前院/3F/全棟 全部顯示
   function applyFloor(f) { if (isolate && f) { for (const [id, g] of Object.entries(floors)) g.visible = id === f; return; } const hide = f === "B1" ? ["G", "1F", "2F", "3F"] : f === "1F" ? ["2F", "3F"] : f === "2F" ? ["3F"] : []; for (const [id, g] of Object.entries(floors)) g.visible = !hide.includes(id); }
   const floorY = (fid) => floors[fid].position.y;
-  function roomView(r) { if (r.id === "street") return { pos: v3(16, 15, 35), target: v3(3.5, 0.6, 16.5) }; if (r.id === "neighbors") return { pos: v3(18, 21, 43), target: v3(1.5, 1.2, 11.0) }; const [x0, z0, x1, z1] = r.bounds; const y = floorY(r.floor); const c = v3((x0 + x1) / 2, y + 0.4, (z0 + z1) / 2); const s = Math.max(x1 - x0, z1 - z0) * (r.id === "third_floor" ? 0.75 : 1); return { pos: c.clone().add(v3(s * 0.32, s * 0.95 + 2.2, s * 0.95 + 2.4)), target: c }; }
+  function roomView(r) { if (r.id === "street") return { pos: v3(34, 32, 50), target: v3(17.5, 0.4, 14.0) }; if (r.id === "neighbors") return { pos: v3(38, 35, 58), target: v3(17.0, 1.0, 11.5) }; const [x0, z0, x1, z1] = r.bounds; const y = floorY(r.floor); const c = v3((x0 + x1) / 2, y + 0.4, (z0 + z1) / 2); const s = Math.max(x1 - x0, z1 - z0) * (r.id === "third_floor" ? 0.75 : 1); return { pos: c.clone().add(v3(s * 0.32, s * 0.95 + 2.2, s * 0.95 + 2.4)), target: c }; }
   function setView(floor, roomId) {
     activeFloor = floor || null; activeRoom = roomId || null; applyFloor(activeFloor);
     const r = category.rooms.find((x) => x.id === roomId);
@@ -51,7 +51,7 @@ export function createScene(canvas, category, { onPick, onHover } = {}) {
   function focusObject(id, fly2 = true) {
     selected = id; roomHi = null; const g = objects[id]; if (!g) return;
     const c = g.userData.center;
-    if (fly2) { if (id === "left_neighbor" || id === "right_neighbor" || id === "across_neighbor") { const zOff = id === "across_neighbor" ? -4.5 : 5.5; const tgt = v3(g.position.x, 1.4, g.position.z + zOff); flyTo(tgt.clone().add(v3(id === "left_neighbor" ? 4.5 : -4.5, 6.2, id === "across_neighbor" ? -9.5 : 9.5)), tgt, 900); return; } const d = g.userData.size > 5 ? Math.max(7, Math.min(13.5, g.userData.size * 1.15)) : Math.max(2.4, Math.min(7, g.userData.size * 2.1)); const dir = camera.position.clone().sub(controls.target).setY(0).normalize(); if (!isFinite(dir.x)) dir.set(0.3, 0, 1).normalize();
+    if (fly2) { if (id === "intersection") { const tgt = v3(g.position.x, 0.3, g.position.z); flyTo(tgt.clone().add(v3(9.5, 17.5, 15.5)), tgt, 900); return; } if (id === "left_neighbor" || id === "right_neighbor" || id === "across_neighbor") { const zOff = id === "across_neighbor" ? -4.5 : 5.5; const tgt = v3(g.position.x, 1.4, g.position.z + zOff); flyTo(tgt.clone().add(v3(id === "left_neighbor" ? 4.5 : -4.5, 6.2, id === "across_neighbor" ? -9.5 : 9.5)), tgt, 900); return; } const d = g.userData.size > 5 ? Math.max(7, Math.min(13.5, g.userData.size * 1.15)) : Math.max(2.4, Math.min(7, g.userData.size * 2.1)); const dir = camera.position.clone().sub(controls.target).setY(0).normalize(); if (!isFinite(dir.x)) dir.set(0.3, 0, 1).normalize();
       flyTo(c.clone().add(dir.multiplyScalar(d)).add(v3(0, d * 0.75, 0)), c.clone(), 900); }
   }
   function clearSelection() { selected = null; roomHi = null; }
