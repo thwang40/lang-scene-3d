@@ -4805,6 +4805,726 @@
   "voice": "ja-JP-NanamiNeural"
  },
  {
+  "file": "ja/w_traffic_light.mp3",
+  "text": "しんごう",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_traffic_light_0.mp3",
+  "text": "前の信号が赤になります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_traffic_light_0.mp3",
+  "text": "前の信号が赤になる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_traffic_light_1.mp3",
+  "text": "信号の前で少し待ちます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_traffic_light_1.mp3",
+  "text": "信号の前で少し待つ。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_traffic_light_2.mp3",
+  "text": "信号が青に変わりました。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_traffic_light_2.mp3",
+  "text": "信号が青に変わった。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_traffic_light_3.mp3",
+  "text": "信号を見て道を渡ります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_traffic_light_3.mp3",
+  "text": "信号を見て道を渡る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_crosswalk.mp3",
+  "text": "おうだんほどう",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_crosswalk_0.mp3",
+  "text": "横断歩道の前で止まります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_crosswalk_0.mp3",
+  "text": "横断歩道の前で止まる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_crosswalk_1.mp3",
+  "text": "横断歩道で右と左を見ます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_crosswalk_1.mp3",
+  "text": "横断歩道で右と左を見る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_crosswalk_2.mp3",
+  "text": "車が止まったら横断歩道を渡ります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_crosswalk_2.mp3",
+  "text": "車が止まったら横断歩道を渡る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_crosswalk_3.mp3",
+  "text": "横断歩道を渡って向かい側へ行きます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_crosswalk_3.mp3",
+  "text": "横断歩道を渡って向かい側へ行く。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_sidewalk.mp3",
+  "text": "ほどう",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_sidewalk_0.mp3",
+  "text": "家の前の歩道に出ます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_sidewalk_0.mp3",
+  "text": "家の前の歩道に出る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_sidewalk_1.mp3",
+  "text": "歩道をゆっくり歩きます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_sidewalk_1.mp3",
+  "text": "歩道をゆっくり歩く。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_sidewalk_2.mp3",
+  "text": "自転車に気をつけて歩道を進みます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_sidewalk_2.mp3",
+  "text": "自転車に気をつけて歩道を進む。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_sidewalk_3.mp3",
+  "text": "角まで歩道を歩いて帰ります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_sidewalk_3.mp3",
+  "text": "角まで歩道を歩いて帰る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_street_lamp.mp3",
+  "text": "がいとう",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_street_lamp_0.mp3",
+  "text": "夕方になると街灯がつきます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_street_lamp_0.mp3",
+  "text": "夕方になると街灯がつく。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_street_lamp_1.mp3",
+  "text": "街灯が歩道を明るく照らします。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_street_lamp_1.mp3",
+  "text": "街灯が歩道を明るく照らす。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_street_lamp_2.mp3",
+  "text": "夜は街灯の下を歩きます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_street_lamp_2.mp3",
+  "text": "夜は街灯の下を歩く。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_street_lamp_3.mp3",
+  "text": "朝になると街灯が消えます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_street_lamp_3.mp3",
+  "text": "朝になると街灯が消える。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_bus_stop.mp3",
+  "text": "バスてい",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_bus_stop_0.mp3",
+  "text": "家の近くのバス停まで歩きます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_bus_stop_0.mp3",
+  "text": "家の近くのバス停まで歩く。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_bus_stop_1.mp3",
+  "text": "バス停で時刻表を見ます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_bus_stop_1.mp3",
+  "text": "バス停で時刻表を見る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_bus_stop_2.mp3",
+  "text": "バス停のベンチでバスを待ちます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_bus_stop_2.mp3",
+  "text": "バス停のベンチでバスを待つ。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_bus_stop_3.mp3",
+  "text": "バスが来たらバス停から乗ります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_bus_stop_3.mp3",
+  "text": "バスが来たらバス停から乗る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_vending_machine.mp3",
+  "text": "じどうはんばいき",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_vending_machine_0.mp3",
+  "text": "喉が渇いたので自動販売機に行きます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_vending_machine_0.mp3",
+  "text": "喉が渇いたので自動販売機に行く。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_vending_machine_1.mp3",
+  "text": "自動販売機にお金を入れます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_vending_machine_1.mp3",
+  "text": "自動販売機にお金を入れる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_vending_machine_2.mp3",
+  "text": "自動販売機のボタンを押して飲み物を買います。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_vending_machine_2.mp3",
+  "text": "自動販売機のボタンを押して飲み物を買う。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_vending_machine_3.mp3",
+  "text": "自動販売機から冷たいお茶を取り出します。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_vending_machine_3.mp3",
+  "text": "自動販売機から冷たいお茶を取り出す。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_garbage_truck.mp3",
+  "text": "ごみしゅうしゅうしゃ",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_garbage_truck_0.mp3",
+  "text": "遠くからゴミ収集車の音楽が聞こえます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_garbage_truck_0.mp3",
+  "text": "遠くからゴミ収集車の音楽が聞こえる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_garbage_truck_1.mp3",
+  "text": "急いで袋を持ってゴミ収集車に向かいます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_garbage_truck_1.mp3",
+  "text": "急いで袋を持ってゴミ収集車に向かう。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_garbage_truck_2.mp3",
+  "text": "ゴミ収集車にゴミを投げ入れます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_garbage_truck_2.mp3",
+  "text": "ゴミ収集車にゴミを投げ入れる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_garbage_truck_3.mp3",
+  "text": "ゴミ収集車が次の通りへ走って行きます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_garbage_truck_3.mp3",
+  "text": "ゴミ収集車が次の通りへ走って行く。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_delivery_van.mp3",
+  "text": "たくはいびん",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_delivery_van_0.mp3",
+  "text": "家の前に宅配便の車が止まります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_delivery_van_0.mp3",
+  "text": "家の前に宅配便の車が止まる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_delivery_van_1.mp3",
+  "text": "宅配便の人が荷物を運んで来ます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_delivery_van_1.mp3",
+  "text": "宅配便の人が荷物を運んで来る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_delivery_van_2.mp3",
+  "text": "玄関で宅配便の荷物を受け取ります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_delivery_van_2.mp3",
+  "text": "玄関で宅配便の荷物を受け取る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_delivery_van_3.mp3",
+  "text": "お礼を言って宅配便を見送ります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_delivery_van_3.mp3",
+  "text": "お礼を言って宅配便を見送る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_convenience_store.mp3",
+  "text": "コンビニ",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_convenience_store_0.mp3",
+  "text": "道を渡って角のコンビニへ行きます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_convenience_store_0.mp3",
+  "text": "道を渡って角のコンビニへ行く。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_convenience_store_1.mp3",
+  "text": "コンビニで飲み物とお弁当を買います。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_convenience_store_1.mp3",
+  "text": "コンビニで飲み物とお弁当を買う。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_convenience_store_2.mp3",
+  "text": "コンビニのレジで料金を払います。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_convenience_store_2.mp3",
+  "text": "コンビニのレジで料金を払う。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_convenience_store_3.mp3",
+  "text": "コンビニで荷物を受け取って帰ります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_convenience_store_3.mp3",
+  "text": "コンビニで荷物を受け取って帰る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_intersection.mp3",
+  "text": "こうさてん",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_intersection_0.mp3",
+  "text": "この道をまっすぐ交差点まで行きます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_intersection_0.mp3",
+  "text": "この道をまっすぐ交差点まで行く。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_intersection_1.mp3",
+  "text": "次の交差点を右に曲がります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_intersection_1.mp3",
+  "text": "次の交差点を右に曲がる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_intersection_2.mp3",
+  "text": "交差点の向かい側にコンビニがあります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_intersection_2.mp3",
+  "text": "交差点の向かい側にコンビニがある。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_intersection_3.mp3",
+  "text": "交差点では車に気をつけて渡ります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_intersection_3.mp3",
+  "text": "交差点では車に気をつけて渡る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_left_neighbor.mp3",
+  "text": "ひだりどなり",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_left_neighbor_0.mp3",
+  "text": "朝、左隣の人に挨拶します。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_left_neighbor_0.mp3",
+  "text": "朝、左隣の人に挨拶する。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_left_neighbor_1.mp3",
+  "text": "左隣の人と今日の天気を話します。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_left_neighbor_1.mp3",
+  "text": "左隣の人と今日の天気を話す。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_left_neighbor_2.mp3",
+  "text": "左隣の家にお土産を届けます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_left_neighbor_2.mp3",
+  "text": "左隣の家にお土産を届ける。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_left_neighbor_3.mp3",
+  "text": "雨が降りそうなので左隣に知らせます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_left_neighbor_3.mp3",
+  "text": "雨が降りそうなので左隣に知らせる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_right_neighbor.mp3",
+  "text": "みぎどなり",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_right_neighbor_0.mp3",
+  "text": "右隣の人に宅配を預かってもらいます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_right_neighbor_0.mp3",
+  "text": "右隣の人に宅配を預かってもらう。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_right_neighbor_1.mp3",
+  "text": "夜、右隣の家へ荷物を取りに行きます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_right_neighbor_1.mp3",
+  "text": "夜、右隣の家へ荷物を取りに行く。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_right_neighbor_2.mp3",
+  "text": "右隣の人にお礼の果物を渡します。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_right_neighbor_2.mp3",
+  "text": "右隣の人にお礼の果物を渡す。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_right_neighbor_3.mp3",
+  "text": "工事の前に右隣へ一言挨拶します。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_right_neighbor_3.mp3",
+  "text": "工事の前に右隣へ一言挨拶する。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_across_neighbor.mp3",
+  "text": "むかい",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_across_neighbor_0.mp3",
+  "text": "向かいの家の人に手を振ります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_across_neighbor_0.mp3",
+  "text": "向かいの家の人に手を振る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_across_neighbor_1.mp3",
+  "text": "道を渡って向かいの家を訪ねます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_across_neighbor_1.mp3",
+  "text": "道を渡って向かいの家を訪ねる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_across_neighbor_2.mp3",
+  "text": "車のライトがついていると向かいに伝えます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_across_neighbor_2.mp3",
+  "text": "車のライトがついていると向かいに伝える。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_across_neighbor_3.mp3",
+  "text": "向かいの人とまたねと言って別れます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_across_neighbor_3.mp3",
+  "text": "向かいの人とまたねと言って別れる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_neighbor_dog.mp3",
+  "text": "いぬ",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_neighbor_dog_0.mp3",
+  "text": "隣の犬が尻尾を振っています。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_neighbor_dog_0.mp3",
+  "text": "隣の犬が尻尾を振っている。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_neighbor_dog_1.mp3",
+  "text": "この犬を触ってもいいですか。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_neighbor_dog_1.mp3",
+  "text": "この犬を触ってもいい？",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_neighbor_dog_2.mp3",
+  "text": "しゃがんで犬の頭を優しくなでます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_neighbor_dog_2.mp3",
+  "text": "しゃがんで犬の頭を優しくなでる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_neighbor_dog_3.mp3",
+  "text": "散歩に行く犬にバイバイします。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_neighbor_dog_3.mp3",
+  "text": "散歩に行く犬にバイバイする。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_trash_station.mp3",
+  "text": "ごみおきば",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_trash_station_0.mp3",
+  "text": "朝、ゴミを分別してゴミ置き場へ運びます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_trash_station_0.mp3",
+  "text": "朝、ゴミを分別してゴミ置き場へ運ぶ。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_trash_station_1.mp3",
+  "text": "ゴミ置き場に燃えるゴミを出します。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_trash_station_1.mp3",
+  "text": "ゴミ置き場に燃えるゴミを出す。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_trash_station_2.mp3",
+  "text": "ゴミ置き場の青いネットをかけます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_trash_station_2.mp3",
+  "text": "ゴミ置き場の青いネットをかける。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_trash_station_3.mp3",
+  "text": "みんなでゴミ置き場をきれいに保ちます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_trash_station_3.mp3",
+  "text": "みんなでゴミ置き場をきれいに保つ。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_street_parking.mp3",
+  "text": "ろじょうちゅうしゃ",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_street_parking_0.mp3",
+  "text": "ここは路上駐車してもいいか確認します。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_street_parking_0.mp3",
+  "text": "ここは路上駐車してもいいか確認する。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_street_parking_1.mp3",
+  "text": "通りの向かいに少しだけ路上駐車します。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_street_parking_1.mp3",
+  "text": "通りの向かいに少しだけ路上駐車する。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_street_parking_2.mp3",
+  "text": "後ろの車に気をつけて路上駐車から出ます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_street_parking_2.mp3",
+  "text": "後ろの車に気をつけて路上駐車から出る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_street_parking_3.mp3",
+  "text": "邪魔にならないように路上駐車に気をつけます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_street_parking_3.mp3",
+  "text": "邪魔にならないように路上駐車に気をつける。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
   "file": "ja/w_room_parking.mp3",
   "text": "ちゅうしゃじょう",
   "voice": "ja-JP-NanamiNeural"
@@ -5390,6 +6110,96 @@
   "voice": "ja-JP-NanamiNeural"
  },
  {
+  "file": "ja/w_room_street.mp3",
+  "text": "とおり",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_street_0.mp3",
+  "text": "家の前の通りに出ます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_street_0.mp3",
+  "text": "家の前の通りに出る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_street_1.mp3",
+  "text": "この通りは静かで歩きやすいです。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_street_1.mp3",
+  "text": "この通りは静かで歩きやすい。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_street_2.mp3",
+  "text": "通りを渡ってコンビニへ行きます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_street_2.mp3",
+  "text": "通りを渡ってコンビニへ行く。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_street_3.mp3",
+  "text": "夕方、通りを散歩して帰ります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_street_3.mp3",
+  "text": "夕方、通りを散歩して帰る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_room_neighbors.mp3",
+  "text": "きんじょ",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_neighbors_0.mp3",
+  "text": "朝、近所を少し散歩します。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_neighbors_0.mp3",
+  "text": "朝、近所を少し散歩する。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_neighbors_1.mp3",
+  "text": "近所の人と笑顔で挨拶します。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_neighbors_1.mp3",
+  "text": "近所の人と笑顔で挨拶する。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_neighbors_2.mp3",
+  "text": "近所のみんなで助け合います。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_neighbors_2.mp3",
+  "text": "近所のみんなで助け合う。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_neighbors_3.mp3",
+  "text": "この近所は静かで住みやすいです。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_neighbors_3.mp3",
+  "text": "この近所は静かで住みやすい。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
   "file": "ja/d_garden_1_0.mp3",
   "text": "きれいな花ですね。",
   "voice": "ja-JP-NanamiNeural"
@@ -5967,6 +6777,76 @@
  {
   "file": "ja/d_basement_2_3.mp3",
   "text": "冷凍庫にありますよ。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ {
+  "file": "ja/d_neighbors_1_0.mp3",
+  "text": "おはようございます。今日もいい天気ですね。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/d_neighbors_1_1.mp3",
+  "text": "おはようございます。お出かけですか。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ {
+  "file": "ja/d_neighbors_1_2.mp3",
+  "text": "はい、その前に旅行のお土産をどうぞ。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/d_neighbors_1_3.mp3",
+  "text": "わあ、ありがとうございます。犬も喜んでいますよ。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ {
+  "file": "ja/d_neighbors_1_4.mp3",
+  "text": "可愛いですね。またあとでお話ししましょう。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/d_neighbors_2_0.mp3",
+  "text": "すみません、今日宅配便が来るのですが、預かってもらえますか。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/d_neighbors_2_1.mp3",
+  "text": "いいですよ。夜になったら取りに来てくださいね。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ {
+  "file": "ja/d_neighbors_2_2.mp3",
+  "text": "助かります！あ、空が暗いですね。雨が降りそうです。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/d_neighbors_2_3.mp3",
+  "text": "本当だ！ベランダの洗濯物を取り込みますね。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ {
+  "file": "ja/d_neighbors_2_4.mp3",
+  "text": "ありがとうございます。よろしくお願いします。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/d_street_1_0.mp3",
+  "text": "すみません、近くにコンビニはありますか。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/d_street_1_1.mp3",
+  "text": "はい、この道をまっすぐ行って、次の交差点の向かい側です。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ {
+  "file": "ja/d_street_1_2.mp3",
+  "text": "横断歩道を渡るんですね。バス停はどこですか。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/d_street_1_3.mp3",
+  "text": "バス停はこの歩道を左へ少し行ったところです。",
   "voice": "ja-JP-KeitaNeural"
  },
  {
@@ -8645,6 +9525,406 @@
   "voice": "id-ID-GadisNeural"
  },
  {
+  "file": "id/w_traffic_light.mp3",
+  "text": "lampu lalu lintas",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_traffic_light_0.mp3",
+  "text": "Lampu lalu lintas di depan jadi merah.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_traffic_light_1.mp3",
+  "text": "Aku tunggu sebentar di depan lampu lalu lintas.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_traffic_light_2.mp3",
+  "text": "Lampu lalu lintas sudah berubah jadi hijau.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_traffic_light_3.mp3",
+  "text": "Aku lihat lampu lalu lintas lalu menyeberang jalan.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_crosswalk.mp3",
+  "text": "zebra cross",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_crosswalk_0.mp3",
+  "text": "Aku berhenti di depan zebra cross.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_crosswalk_1.mp3",
+  "text": "Di zebra cross aku lihat kanan dan kiri.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_crosswalk_2.mp3",
+  "text": "Setelah mobil berhenti aku menyeberang di zebra cross.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_crosswalk_3.mp3",
+  "text": "Aku lewati zebra cross ke seberang jalan.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_sidewalk.mp3",
+  "text": "trotoar",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_sidewalk_0.mp3",
+  "text": "Aku keluar ke trotoar depan rumah.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_sidewalk_1.mp3",
+  "text": "Aku jalan pelan-pelan di trotoar.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_sidewalk_2.mp3",
+  "text": "Aku jalan di trotoar sambil hati-hati dengan sepeda.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_sidewalk_3.mp3",
+  "text": "Aku jalan kaki di trotoar sampai sudut lalu pulang.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_street_lamp.mp3",
+  "text": "lampu jalan",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_street_lamp_0.mp3",
+  "text": "Saat sore hari lampu jalan menyala.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_street_lamp_1.mp3",
+  "text": "Lampu jalan menerangi trotoar dengan terang.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_street_lamp_2.mp3",
+  "text": "Malam hari aku berjalan di bawah lampu jalan.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_street_lamp_3.mp3",
+  "text": "Saat pagi hari lampu jalan mati.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_bus_stop.mp3",
+  "text": "halte bus",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_bus_stop_0.mp3",
+  "text": "Aku jalan ke halte bus dekat rumah.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_bus_stop_1.mp3",
+  "text": "Aku lihat jadwal di halte bus.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_bus_stop_2.mp3",
+  "text": "Aku tunggu bus di bangku halte bus.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_bus_stop_3.mp3",
+  "text": "Kalau bus datang aku naik dari halte bus.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_vending_machine.mp3",
+  "text": "mesin penjual otomatis",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_vending_machine_0.mp3",
+  "text": "Karena haus aku pergi ke mesin penjual otomatis.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_vending_machine_1.mp3",
+  "text": "Aku masukkan uang ke mesin penjual otomatis.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_vending_machine_2.mp3",
+  "text": "Aku tekan tombol mesin penjual otomatis untuk beli minuman.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_vending_machine_3.mp3",
+  "text": "Aku ambil teh dingin dari mesin penjual otomatis.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_garbage_truck.mp3",
+  "text": "truk sampah",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_garbage_truck_0.mp3",
+  "text": "Dari jauh terdengar musik truk sampah.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_garbage_truck_1.mp3",
+  "text": "Aku cepat bawa kantong menuju truk sampah.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_garbage_truck_2.mp3",
+  "text": "Aku buang sampah ke dalam truk sampah.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_garbage_truck_3.mp3",
+  "text": "Truk sampah melaju ke jalan berikutnya.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_delivery_van.mp3",
+  "text": "mobil paket",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_delivery_van_0.mp3",
+  "text": "Mobil paket berhenti di depan rumah.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_delivery_van_1.mp3",
+  "text": "Kurir mobil paket membawa barang kiriman.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_delivery_van_2.mp3",
+  "text": "Aku terima barang dari mobil paket di pintu masuk.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_delivery_van_3.mp3",
+  "text": "Aku ucapkan terima kasih lalu melihat mobil paket pergi.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_convenience_store.mp3",
+  "text": "minimarket",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_convenience_store_0.mp3",
+  "text": "Aku menyeberang jalan ke minimarket di sudut.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_convenience_store_1.mp3",
+  "text": "Aku beli minuman dan bekal di minimarket.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_convenience_store_2.mp3",
+  "text": "Aku bayar tagihan di kasir minimarket.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_convenience_store_3.mp3",
+  "text": "Aku ambil paket di minimarket lalu pulang.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_intersection.mp3",
+  "text": "persimpangan",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_intersection_0.mp3",
+  "text": "Jalan lurus di jalan ini sampai persimpangan.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_intersection_1.mp3",
+  "text": "Belok kanan di persimpangan berikutnya.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_intersection_2.mp3",
+  "text": "Di seberang persimpangan ada minimarket.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_intersection_3.mp3",
+  "text": "Di persimpangan aku hati-hati dengan mobil saat menyeberang.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_left_neighbor.mp3",
+  "text": "tetangga kiri",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_left_neighbor_0.mp3",
+  "text": "Pagi hari aku menyapa tetangga kiri.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_left_neighbor_1.mp3",
+  "text": "Aku ngobrol soal cuaca hari ini dengan tetangga kiri.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_left_neighbor_2.mp3",
+  "text": "Aku antar oleh-oleh ke rumah tetangga kiri.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_left_neighbor_3.mp3",
+  "text": "Sepertinya mau hujan jadi aku kasih tahu tetangga kiri.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_right_neighbor.mp3",
+  "text": "tetangga kanan",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_right_neighbor_0.mp3",
+  "text": "Aku titip paket ke tetangga kanan.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_right_neighbor_1.mp3",
+  "text": "Malamnya aku ke rumah tetangga kanan ambil paket.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_right_neighbor_2.mp3",
+  "text": "Aku kasih buah sebagai ucapan terima kasih ke tetangga kanan.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_right_neighbor_3.mp3",
+  "text": "Sebelum renovasi aku permisi dulu ke tetangga kanan.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_across_neighbor.mp3",
+  "text": "tetangga seberang",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_across_neighbor_0.mp3",
+  "text": "Aku melambaikan tangan ke tetangga seberang.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_across_neighbor_1.mp3",
+  "text": "Aku menyeberang jalan untuk berkunjung ke tetangga seberang.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_across_neighbor_2.mp3",
+  "text": "Aku kasih tahu tetangga seberang kalau lampu mobilnya masih menyala.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_across_neighbor_3.mp3",
+  "text": "Aku bilang sampai jumpa lalu berpisah dengan tetangga seberang.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_neighbor_dog.mp3",
+  "text": "anjing",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_neighbor_dog_0.mp3",
+  "text": "Anjing tetangga sedang menggoyangkan ekornya.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_neighbor_dog_1.mp3",
+  "text": "Boleh aku elus anjing ini?",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_neighbor_dog_2.mp3",
+  "text": "Aku berjongkok lalu mengelus kepala anjing dengan lembut.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_neighbor_dog_3.mp3",
+  "text": "Aku dadah-dadah ke anjing yang mau jalan-jalan.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_trash_station.mp3",
+  "text": "tempat sampah umum",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_trash_station_0.mp3",
+  "text": "Pagi-pagi aku pilah sampah lalu bawa ke tempat sampah umum.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_trash_station_1.mp3",
+  "text": "Aku taruh sampah yang bisa dibakar di tempat sampah umum.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_trash_station_2.mp3",
+  "text": "Aku tutup jaring biru di tempat sampah umum.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_trash_station_3.mp3",
+  "text": "Kita semua menjaga tempat sampah umum tetap bersih.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_street_parking.mp3",
+  "text": "parkir pinggir jalan",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_street_parking_0.mp3",
+  "text": "Aku cek dulu apakah boleh parkir pinggir jalan di sini.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_street_parking_1.mp3",
+  "text": "Aku parkir pinggir jalan sebentar di seberang jalan.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_street_parking_2.mp3",
+  "text": "Aku hati-hati dengan mobil di belakang saat keluar dari parkir pinggir jalan.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_street_parking_3.mp3",
+  "text": "Aku hati-hati soal parkir pinggir jalan biar tidak mengganggu.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
   "file": "id/w_room_parking.mp3",
   "text": "tempat parkir",
   "voice": "id-ID-GadisNeural"
@@ -8967,6 +10247,56 @@
  {
   "file": "id/p_room_third_floor_3.mp3",
   "text": "Aku turun dari lantai tiga ke lantai dua.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_room_street.mp3",
+  "text": "jalan",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_street_0.mp3",
+  "text": "Aku keluar ke jalan depan rumah.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_street_1.mp3",
+  "text": "Jalan ini tenang dan nyaman untuk jalan kaki.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_street_2.mp3",
+  "text": "Aku menyeberang jalan ke minimarket.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_street_3.mp3",
+  "text": "Sore hari aku jalan santai di jalan lalu pulang.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_room_neighbors.mp3",
+  "text": "lingkungan sekitar",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_neighbors_0.mp3",
+  "text": "Pagi hari aku jalan-jalan sebentar di lingkungan sekitar.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_neighbors_1.mp3",
+  "text": "Aku menyapa orang-orang di lingkungan sekitar dengan senyum.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_neighbors_2.mp3",
+  "text": "Semua orang di lingkungan sekitar saling membantu.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_neighbors_3.mp3",
+  "text": "Lingkungan sekitar ini tenang dan nyaman ditinggali.",
   "voice": "id-ID-GadisNeural"
  },
  {
@@ -9547,6 +10877,76 @@
  {
   "file": "id/d_basement_2_3.mp3",
   "text": "Ada di freezer.",
+  "voice": "id-ID-ArdiNeural"
+ },
+ {
+  "file": "id/d_neighbors_1_0.mp3",
+  "text": "Selamat pagi. Hari ini cuacanya cerah lagi, ya.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/d_neighbors_1_1.mp3",
+  "text": "Selamat pagi. Mau pergi keluar?",
+  "voice": "id-ID-ArdiNeural"
+ },
+ {
+  "file": "id/d_neighbors_1_2.mp3",
+  "text": "Iya, sebelum itu ini ada oleh-oleh dari perjalanan.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/d_neighbors_1_3.mp3",
+  "text": "Wah, terima kasih banyak. Anjingku juga senang, tuh.",
+  "voice": "id-ID-ArdiNeural"
+ },
+ {
+  "file": "id/d_neighbors_1_4.mp3",
+  "text": "Lucu banget. Nanti kita ngobrol lagi, ya.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/d_neighbors_2_0.mp3",
+  "text": "Maaf, hari ini ada paket datang, boleh titip di rumah kamu?",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/d_neighbors_2_1.mp3",
+  "text": "Boleh kok. Nanti malam ambil saja ke sini, ya.",
+  "voice": "id-ID-ArdiNeural"
+ },
+ {
+  "file": "id/d_neighbors_2_2.mp3",
+  "text": "Terbantu banget! Eh, langitnya gelap. Sepertinya mau hujan.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/d_neighbors_2_3.mp3",
+  "text": "Beneran! Aku angkat jemuran di balkon dulu, ya.",
+  "voice": "id-ID-ArdiNeural"
+ },
+ {
+  "file": "id/d_neighbors_2_4.mp3",
+  "text": "Terima kasih banyak. Titip ya.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/d_street_1_0.mp3",
+  "text": "Permisi, apakah ada minimarket di dekat sini?",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/d_street_1_1.mp3",
+  "text": "Ada, jalan lurus saja di jalan ini, lalu di seberang persimpangan berikutnya.",
+  "voice": "id-ID-ArdiNeural"
+ },
+ {
+  "file": "id/d_street_1_2.mp3",
+  "text": "Berarti menyeberang zebra cross, ya. Kalau halte bus di mana?",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/d_street_1_3.mp3",
+  "text": "Halte bus tinggal jalan sedikit ke kiri di trotoar ini.",
   "voice": "id-ID-ArdiNeural"
  },
  {
@@ -12210,6 +13610,406 @@
   "voice": "en-US-JennyNeural"
  },
  {
+  "file": "en/w_traffic_light.mp3",
+  "text": "traffic light",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_traffic_light_0.mp3",
+  "text": "The traffic light ahead turns red.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_traffic_light_1.mp3",
+  "text": "I wait a moment at the traffic light.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_traffic_light_2.mp3",
+  "text": "The traffic light turned green.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_traffic_light_3.mp3",
+  "text": "I watch the traffic light and cross the street.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_crosswalk.mp3",
+  "text": "crosswalk",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_crosswalk_0.mp3",
+  "text": "I stop in front of the crosswalk.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_crosswalk_1.mp3",
+  "text": "I look right and left at the crosswalk.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_crosswalk_2.mp3",
+  "text": "I cross the crosswalk once the cars stop.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_crosswalk_3.mp3",
+  "text": "I use the crosswalk to get across the street.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_sidewalk.mp3",
+  "text": "sidewalk",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_sidewalk_0.mp3",
+  "text": "I step out onto the sidewalk in front of the house.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_sidewalk_1.mp3",
+  "text": "I walk slowly along the sidewalk.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_sidewalk_2.mp3",
+  "text": "I watch out for bicycles as I go along the sidewalk.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_sidewalk_3.mp3",
+  "text": "I walk along the sidewalk to the corner and head home.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_street_lamp.mp3",
+  "text": "street lamp",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_street_lamp_0.mp3",
+  "text": "The street lamp turns on in the evening.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_street_lamp_1.mp3",
+  "text": "The street lamp lights up the sidewalk brightly.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_street_lamp_2.mp3",
+  "text": "At night I walk under the street lamp.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_street_lamp_3.mp3",
+  "text": "The street lamp turns off in the morning.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_bus_stop.mp3",
+  "text": "bus stop",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_bus_stop_0.mp3",
+  "text": "I walk to the bus stop near my house.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_bus_stop_1.mp3",
+  "text": "I check the timetable at the bus stop.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_bus_stop_2.mp3",
+  "text": "I wait for the bus on the bench at the bus stop.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_bus_stop_3.mp3",
+  "text": "When the bus arrives, I board from the bus stop.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_vending_machine.mp3",
+  "text": "vending machine",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_vending_machine_0.mp3",
+  "text": "I'm thirsty, so I go to the vending machine.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_vending_machine_1.mp3",
+  "text": "I put money into the vending machine.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_vending_machine_2.mp3",
+  "text": "I press a button on the vending machine to buy a drink.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_vending_machine_3.mp3",
+  "text": "I take out a cold tea from the vending machine.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_garbage_truck.mp3",
+  "text": "garbage truck",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_garbage_truck_0.mp3",
+  "text": "I hear the garbage truck's music from afar.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_garbage_truck_1.mp3",
+  "text": "I hurry out with the bag toward the garbage truck.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_garbage_truck_2.mp3",
+  "text": "I toss the trash bag into the garbage truck.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_garbage_truck_3.mp3",
+  "text": "The garbage truck drives on to the next street.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_delivery_van.mp3",
+  "text": "delivery van",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_delivery_van_0.mp3",
+  "text": "The delivery van stops in front of the house.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_delivery_van_1.mp3",
+  "text": "The delivery van driver brings over the package.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_delivery_van_2.mp3",
+  "text": "I receive the package from the delivery van at the door.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_delivery_van_3.mp3",
+  "text": "I say thank you and see the delivery van off.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_convenience_store.mp3",
+  "text": "convenience store",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_convenience_store_0.mp3",
+  "text": "I cross the street to the corner convenience store.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_convenience_store_1.mp3",
+  "text": "I buy a drink and a bento at the convenience store.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_convenience_store_2.mp3",
+  "text": "I pay the bill at the convenience store register.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_convenience_store_3.mp3",
+  "text": "I pick up my parcel at the convenience store and head home.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_intersection.mp3",
+  "text": "intersection",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_intersection_0.mp3",
+  "text": "Go straight down this road to the intersection.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_intersection_1.mp3",
+  "text": "Turn right at the next intersection.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_intersection_2.mp3",
+  "text": "There is a convenience store across the intersection.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_intersection_3.mp3",
+  "text": "I watch out for cars when crossing the intersection.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_left_neighbor.mp3",
+  "text": "left-side neighbor",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_left_neighbor_0.mp3",
+  "text": "I greet the left-side neighbor in the morning.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_left_neighbor_1.mp3",
+  "text": "I chat about today's weather with the left-side neighbor.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_left_neighbor_2.mp3",
+  "text": "I bring a souvenir to the left-side neighbor's house.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_left_neighbor_3.mp3",
+  "text": "It looks like rain, so I let the left-side neighbor know.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_right_neighbor.mp3",
+  "text": "right-side neighbor",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_right_neighbor_0.mp3",
+  "text": "I ask the right-side neighbor to hold a delivery for me.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_right_neighbor_1.mp3",
+  "text": "In the evening I go to the right-side neighbor's to pick up the parcel.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_right_neighbor_2.mp3",
+  "text": "I give fruit to the right-side neighbor as a thank-you.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_right_neighbor_3.mp3",
+  "text": "I give a polite heads-up to the right-side neighbor before renovations.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_across_neighbor.mp3",
+  "text": "neighbor across the street",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_across_neighbor_0.mp3",
+  "text": "I wave to the neighbor across the street.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_across_neighbor_1.mp3",
+  "text": "I cross the road to visit the neighbor across the street.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_across_neighbor_2.mp3",
+  "text": "I tell the neighbor across the street their car lights are on.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_across_neighbor_3.mp3",
+  "text": "I say see you later to the neighbor across the street.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_neighbor_dog.mp3",
+  "text": "neighbor's dog",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_neighbor_dog_0.mp3",
+  "text": "The neighbor's dog is wagging its tail.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_neighbor_dog_1.mp3",
+  "text": "May I pet the neighbor's dog?",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_neighbor_dog_2.mp3",
+  "text": "I crouch down and gently pet the neighbor's dog's head.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_neighbor_dog_3.mp3",
+  "text": "I wave goodbye to the neighbor's dog going for a walk.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_trash_station.mp3",
+  "text": "trash collection spot",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_trash_station_0.mp3",
+  "text": "In the morning I sort the trash and carry it to the trash collection spot.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_trash_station_1.mp3",
+  "text": "I put out the burnable trash at the trash collection spot.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_trash_station_2.mp3",
+  "text": "I pull the blue net over the trash collection spot.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_trash_station_3.mp3",
+  "text": "Everyone keeps the trash collection spot clean.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_street_parking.mp3",
+  "text": "street parking",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_street_parking_0.mp3",
+  "text": "I check if street parking is allowed here.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_street_parking_1.mp3",
+  "text": "I use the street parking across the road for a moment.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_street_parking_2.mp3",
+  "text": "I watch for cars behind me when pulling out of street parking.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_street_parking_3.mp3",
+  "text": "I am careful with street parking so I don't get in the way.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
   "file": "en/w_room_parking.mp3",
   "text": "parking lot",
   "voice": "en-US-JennyNeural"
@@ -12532,6 +14332,56 @@
  {
   "file": "en/p_room_third_floor_3.mp3",
   "text": "I go down from the third floor to the second floor.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_room_street.mp3",
+  "text": "street",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_street_0.mp3",
+  "text": "I step out onto the street in front of the house.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_street_1.mp3",
+  "text": "This street is quiet and easy to walk on.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_street_2.mp3",
+  "text": "I cross the street to the convenience store.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_street_3.mp3",
+  "text": "In the evening I stroll along the street and head home.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_room_neighbors.mp3",
+  "text": "neighborhood",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_neighbors_0.mp3",
+  "text": "I take a short walk around the neighborhood in the morning.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_neighbors_1.mp3",
+  "text": "I greet people in the neighborhood with a smile.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_neighbors_2.mp3",
+  "text": "Everyone in the neighborhood helps each other out.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_neighbors_3.mp3",
+  "text": "This neighborhood is quiet and comfortable to live in.",
   "voice": "en-US-JennyNeural"
  },
  {
@@ -13112,6 +14962,76 @@
  {
   "file": "en/d_basement_2_3.mp3",
   "text": "There's some in the freezer.",
+  "voice": "en-US-GuyNeural"
+ },
+ {
+  "file": "en/d_neighbors_1_0.mp3",
+  "text": "Good morning! Nice weather again today, isn't it?",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/d_neighbors_1_1.mp3",
+  "text": "Good morning! Are you heading out?",
+  "voice": "en-US-GuyNeural"
+ },
+ {
+  "file": "en/d_neighbors_1_2.mp3",
+  "text": "Yes, but first here's a souvenir from our trip.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/d_neighbors_1_3.mp3",
+  "text": "Oh, thank you so much! Even the dog is happy!",
+  "voice": "en-US-GuyNeural"
+ },
+ {
+  "file": "en/d_neighbors_1_4.mp3",
+  "text": "So cute! Let's chat again later.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/d_neighbors_2_0.mp3",
+  "text": "Excuse me, a delivery is coming today—could you hold it for me?",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/d_neighbors_2_1.mp3",
+  "text": "Of course! Just come pick it up tonight.",
+  "voice": "en-US-GuyNeural"
+ },
+ {
+  "file": "en/d_neighbors_2_2.mp3",
+  "text": "That's a huge help! Oh, the sky looks dark—it might rain.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/d_neighbors_2_3.mp3",
+  "text": "You're right! I'll bring the laundry in from the balcony.",
+  "voice": "en-US-GuyNeural"
+ },
+ {
+  "file": "en/d_neighbors_2_4.mp3",
+  "text": "Thank you so much! I really appreciate it.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/d_street_1_0.mp3",
+  "text": "Excuse me, is there a convenience store nearby?",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/d_street_1_1.mp3",
+  "text": "Yes—go straight down this street, and it's across the next intersection.",
+  "voice": "en-US-GuyNeural"
+ },
+ {
+  "file": "en/d_street_1_2.mp3",
+  "text": "So I cross at the crosswalk. Where is the bus stop?",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/d_street_1_3.mp3",
+  "text": "The bus stop is just a short walk to the left along this sidewalk.",
   "voice": "en-US-GuyNeural"
  }
 ]

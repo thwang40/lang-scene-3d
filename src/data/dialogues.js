@@ -147,4 +147,21 @@ export const DIALOGUES = [
     L("B", J("すごいですね。映画を見ませんか。", "すごいですね。えいがを みませんか。", "sugoi desu ne. eiga o mimasen ka."), "Hebat. Mau nonton film?", "Great job! Want to watch a movie?"),
     L("A", J("いいですね。アイスもありますか。", "いいですね。アイスも ありますか。", "ii desu ne. aisu mo arimasu ka."), "Boleh. Ada es krim juga?", "Sounds good. Is there ice cream too?"),
     L("B", J("冷凍庫にありますよ。", "れいとうこに ありますよ。", "reitouko ni arimasu yo."), "Ada di freezer.", "There's some in the freezer.")] },
+  { id: "neighbors_1", room: "neighbors", title: "跟左鄰居打招呼送伴手禮", objects: ["left_neighbor","across_neighbor","neighbor_dog"], lines: [
+    L("A", J("おはようございます。今日もいい天気ですね。", "おはようございます。きょうも いい てんきですね。", "ohayou gozaimasu. kyou mo ii tenki desu ne."), "Selamat pagi. Hari ini cuacanya cerah lagi, ya.", "Good morning! Nice weather again today, isn't it?"),
+    L("B", J("おはようございます。お出かけですか。", "おはようございます。おでかけですか。", "ohayou gozaimasu. odekake desu ka."), "Selamat pagi. Mau pergi keluar?", "Good morning! Are you heading out?"),
+    L("A", J("はい、その前に旅行のお土産をどうぞ。", "はい、その まえに りょこうの おみやげを どうぞ。", "hai, sono mae ni ryokou no omiyage o douzo."), "Iya, sebelum itu ini ada oleh-oleh dari perjalanan.", "Yes, but first here's a souvenir from our trip."),
+    L("B", J("わあ、ありがとうございます。犬も喜んでいますよ。", "わあ、ありがとうございます。いぬも よろこんでいますよ。", "waa, arigatou gozaimasu. inu mo yorokonde imasu yo."), "Wah, terima kasih banyak. Anjingku juga senang, tuh.", "Oh, thank you so much! Even the dog is happy!"),
+    L("A", J("可愛いですね。またあとでお話ししましょう。", "かわいいですね。また あとで おはなししましょう。", "kawaii desu ne. mata ato de ohanashi shimashou."), "Lucu banget. Nanti kita ngobrol lagi, ya.", "So cute! Let's chat again later.")] },
+  { id: "neighbors_2", room: "neighbors", title: "請右鄰居代收包裹＆提醒下雨", objects: ["right_neighbor","delivery_van","trash_station"], lines: [
+    L("A", J("すみません、今日宅配便が来るのですが、預かってもらえますか。", "すみません、きょう たくはいびんが くるのですが、あずかって もらえますか。", "sumimasen, kyou takuhaibin ga kuru no desu ga, azukatte moraemasu ka."), "Maaf, hari ini ada paket datang, boleh titip di rumah kamu?", "Excuse me, a delivery is coming today—could you hold it for me?"),
+    L("B", J("いいですよ。夜になったら取りに来てくださいね。", "いいですよ。よるに なったら とりに きてくださいね。", "ii desu yo. yoru ni nattara tori ni kite kudasai ne."), "Boleh kok. Nanti malam ambil saja ke sini, ya.", "Of course! Just come pick it up tonight."),
+    L("A", J("助かります！あ、空が暗いですね。雨が降りそうです。", "たすかります！あ、そらが くらいですね。あめが ふりそうです。", "tasukarimasu! a, sora ga kurai desu ne. ame ga furisou desu."), "Terbantu banget! Eh, langitnya gelap. Sepertinya mau hujan.", "That's a huge help! Oh, the sky looks dark—it might rain."),
+    L("B", J("本当だ！ベランダの洗濯物を取り込みますね。", "ほんとうだ！ベランダの せんたくものを とりこみますね。", "hontou da! beranda no sentakumono o torikomimasu ne."), "Beneran! Aku angkat jemuran di balkon dulu, ya.", "You're right! I'll bring the laundry in from the balcony."),
+    L("A", J("ありがとうございます。よろしくお願いします。", "ありがとうございます。よろしく おねがいします。", "arigatou gozaimasu. yoroshiku onegaishimasu."), "Terima kasih banyak. Titip ya.", "Thank you so much! I really appreciate it.")] },
+  { id: "street_1", room: "street", title: "在十字路口問路去超商與公車站", objects: ["intersection","traffic_light","crosswalk","convenience_store","bus_stop"], lines: [
+    L("A", J("すみません、近くにコンビニはありますか。", "すみません、ちかくに コンビニは ありますか。", "sumimasen, chikaku ni konbini wa arimasu ka."), "Permisi, apakah ada minimarket di dekat sini?", "Excuse me, is there a convenience store nearby?"),
+    L("B", J("はい、この道をまっすぐ行って、次の交差点の向かい側です。", "はい、この みちを まっすぐ いって、つぎの こうさてんの むかいがわです。", "hai, kono michi o massugu itte, tsugi no kousaten no mukaigawa desu."), "Ada, jalan lurus saja di jalan ini, lalu di seberang persimpangan berikutnya.", "Yes—go straight down this street, and it's across the next intersection."),
+    L("A", J("横断歩道を渡るんですね。バス停はどこですか。", "おうだんほどうを わたるんですね。バスていは どこですか。", "oudanhodou o wataru n desu ne. basutei wa doko desu ka."), "Berarti menyeberang zebra cross, ya. Kalau halte bus di mana?", "So I cross at the crosswalk. Where is the bus stop?"),
+    L("B", J("バス停はこの歩道を左へ少し行ったところです。", "バスていは この ほどうを ひだりへ すこし いった ところです。", "basutei wa kono hodou o hidari e sukoshi itta tokoro desu."), "Halte bus tinggal jalan sedikit ke kiri di trotoar ini.", "The bus stop is just a short walk to the left along this sidewalk.")] },
 ];

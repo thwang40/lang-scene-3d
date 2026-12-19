@@ -452,6 +452,50 @@ export function createAnimator(scene, objects) {
   A.cut_scissors = ({ P }) => ({ update: (t) => { const s = Math.abs(Math.sin(t * 18)) * 0.35; if (P.b1) P.b1.rotation.y = 0.08 + s; if (P.b2) P.b2.rotation.y = -0.08 - s; } });
   A.ring_doorbell = ({ g, P }) => ({ update: (t) => { if (P.btn) { P.btn.userData.animE = new THREE.Color("#ffeb3b"); P.btn.userData.animEI = t > 0.2 && t < 0.85 ? 1.6 : 0.4; } if (t > 0.2 && t < 0.85) sparkles(g, 3, "#f7dc6f", 0.22); } });
 
+    // v5 新增：街道與鄰居 3D 動畫（含雙人鄰居互動與柴犬搖尾）
+  A.traffic_signal = ({ P }) => ({ update: (t) => {
+    if (P.red) P.red.userData.animEI = t < 0.45 ? 1.8 : 0.1;
+    if (P.yellow) P.yellow.userData.animEI = t >= 0.45 && t < 0.65 ? 1.8 : 0.1;
+    if (P.green) P.green.userData.animEI = t >= 0.65 ? 1.9 : 0.1;
+  } });
+  A.cross_road = () => ({ update: () => {} });
+  A.walk_sidewalk = () => ({ update: () => {} });
+  A.lamp_glow = ({ g, P }) => ({ update: (t) => { if (P.bulb) { P.bulb.userData.animE = new THREE.Color("#ffdf7e"); P.bulb.userData.animEI = t < 0.88 ? 2.2 : 0.7; } if (t > 0.2 && t < 0.85) sparkles(g, 3, "#ffeaa7", 4.1); } });
+  A.wait_bus = () => ({ update: () => {} });
+  A.buy_vending = ({ g, P }) => ({ update: (t) => { if (P.can) { P.can.visible = t > 0.35 && t < 0.92; P.can.position.y = 0.30 + Math.sin(Math.max(0, t - 0.35) * 6) * 0.08; } if (t > 0.35 && t < 0.8) sparkles(g, 3, "#5dade2", 1.1); } });
+  A.garbage_run = ({ g }) => ({ update: (t) => { g.position.x = g.userData.bx + Math.sin(t * Math.PI) * 1.4; if (t > 0.2 && t < 0.85) sparkles(g, 2, "#f1c40f", 1.5); } });
+  A.delivery_arrive = ({ g }) => ({ update: (t) => { g.position.x = g.userData.bx - Math.sin(t * Math.PI) * 1.3; if (t > 0.25 && t < 0.85) sparkles(g, 2, "#2ecc71", 1.4); } });
+  A.visit_konbini = ({ P }) => ({ update: (t) => { const k = hold(t, 0.2, 0.8); if (P.doorL) P.doorL.position.x = P.doorL.userData.x0 - 0.75 * k; if (P.doorR) P.doorR.position.x = P.doorR.userData.x0 + 0.75 * k; } });
+  A.give_directions = () => ({ update: () => {} });
+  A.pet_dog = ({ g, P }) => ({ update: (t) => { if (P.tail) P.tail.rotation.y = Math.sin(t * 28) * 0.65; if (P.head) P.head.rotation.z = Math.sin(t * 10) * 0.14; if (t > 0.2 && t < 0.85) sparkles(g, 3, "#f7dc6f", 0.65); } });
+  A.sort_trash = ({ g }) => ({ update: (t) => { if (t > 0.2 && t < 0.85) sparkles(g, 3, "#5dade2", 0.85); } });
+  A.park_street = () => ({ update: () => {} });
+  // 雙人鄰居互動（本尊青綠色衣服 ＋ 鄰居珊瑚紅／海軍藍／琥珀橘衣服，結束自動 dispose 雙人！）
+  const twoPersonNeighbor = (neighborOpts, frontZ) => ({ g }) => {
+    const me = createActor({ shirtColor: "#3d8b85" });
+    const nb = createActor(neighborOpts);
+    const pMe = floorAt(g, -0.55, frontZ, 0);
+    const pNb = floorAt(g, 0.55, frontZ, 0);
+    me.group.position.copy(pMe); me.group.rotation.y = Math.PI / 2;
+    nb.group.position.copy(pNb); nb.group.rotation.y = -Math.PI / 2;
+    scene.add(me.group); scene.add(nb.group);
+    return {
+      update: (t) => {
+        const k = hold(t, 0.12, 0.88);
+        me.resetPose(); nb.resetPose();
+        me.setReach("R", (1.6 + Math.sin(t * 16) * 0.35) * k, 0.55 * k);
+        nb.setReach("R", (1.6 + Math.cos(t * 16) * 0.35) * k, 0.55 * k);
+        me.torso.rotation.x = 0.16 * Math.sin(t * Math.PI * 2) * k;
+        nb.torso.rotation.x = 0.16 * Math.sin(t * Math.PI * 2) * k;
+        if (t > 0.2 && t < 0.85) sparkles(g, 2, "#ffeaa7", 1.5);
+      },
+      end: () => { me.dispose(); nb.dispose(); },
+    };
+  };
+  A.greet_left = twoPersonNeighbor({ shirtColor: "#e06c50", pantsColor: "#4a4e69", hairColor: "#4a3222" }, 6.2);
+  A.greet_right = twoPersonNeighbor({ shirtColor: "#4b7399", pantsColor: "#3d405b", hairColor: "#2b2118" }, 6.2);
+  A.greet_across = twoPersonNeighbor({ shirtColor: "#d99b38", pantsColor: "#495057", hairColor: "#5c4033" }, -5.4);
+
     // 新增：清理佛壇／香爐灰
   A.clean_altar = ({ g }) => ({
     update: (t) => { if (t > 0.15 && t < 0.88) sparkles(g, 5, "#fff4b8", 1.05); },
@@ -725,6 +769,20 @@ export function createAnimator(scene, objects) {
     mop_floor: () => ({ dx: -0.65, dz: 0.10, yaw: Math.PI / 2, update: (a, t) => { const k = hold(t, 0.15, 0.88); a.setSweep(t * 14, k); } }),
     cut_scissors: () => ({ dx: 0.68, dz: 0.10, yaw: -Math.PI / 2, update: (a, t) => { const k = hold(t, 0.15, 0.88); a.setReach("L", 1.05 * k, 0.4 * k); a.setReach("R", (1.05 + Math.sin(t * 22) * 0.15) * k, 0.45 * k); } }),
     ring_doorbell: () => ({ dx: -0.65, dz: 0, yaw: Math.PI / 2, update: (a, t) => { const k = hold(t, 0.2, 0.82); a.setReach("R", 1.25 * k, 0.3 * k); } }),
+    // v5 新增街道與鄰居 3D 小人演出
+    traffic_signal: () => ({ dx: -0.95, dz: 0.35, yaw: Math.PI, update: (a, t) => { const k = hold(t, 0.15, 0.85); a.head.rotation.x = -0.35 * k; a.setReach("R", 1.2 * k, 0.3 * k); } }),
+    cross_road: () => ({ dx: 0, dz: -3.2, yaw: 0, update: (a, t, _, pl) => { pl(0, lerp(-3.2, 3.2, ss(t)), 0); a.setWalk(t * 22, 1); } }),
+    walk_sidewalk: () => ({ dx: -1.4, dz: 0, yaw: Math.PI / 2, update: (a, t, _, pl) => { pl(lerp(-1.4, 1.4, ss(t)), 0, 0); a.setWalk(t * 20, 1); } }),
+    lamp_glow: () => ({ dx: 0.8, dz: 0.5, yaw: -Math.PI * 0.7, update: (a, t) => { const k = hold(t, 0.15, 0.85); a.head.rotation.x = -0.45 * k; a.setReach("R", 1.4 * k, 0.3 * k); } }),
+    wait_bus: () => ({ dx: 0.15, dz: 0.45, yaw: 0, update: (a, t) => { const k = hold(t, 0.15, 0.85); a.head.rotation.y = Math.sin(t * 8) * 0.35 * k; a.setReach("R", 0.9 * k, 0.4 * k); } }),
+    buy_vending: () => ({ dx: 0, dz: 0.88, yaw: Math.PI, update: (a, t) => { const k = hold(t, 0.15, 0.85); a.setReach("R", 1.25 * k, 0.35 * k); } }),
+    garbage_run: () => ({ dx: 0, dz: -1.65, yaw: 0, update: (a, t) => { const k = hold(t, 0.15, 0.85); a.setBothReach(1.15 * k, 0.45 * k, 0.15); } }),
+    delivery_arrive: () => ({ dx: 0, dz: 1.65, yaw: Math.PI, update: (a, t) => { const k = hold(t, 0.15, 0.85); a.setBothReach(1.15 * k, 0.5 * k, 0.18); } }),
+    visit_konbini: () => ({ dx: 0, dz: -4.4, yaw: 0, update: (a, t, _, pl) => { pl(0, lerp(-4.8, -3.5, ss(t)), 0); a.setWalk(t * 16, t < 0.85 ? 1 : 0); } }),
+    give_directions: () => ({ dx: 2.3, dz: -2.2, yaw: -Math.PI * 0.75, update: (a, t) => { const k = hold(t, 0.15, 0.88); a.setReach("R", 1.55 * k, 0.25 * k, Math.sin(t * 6) * 0.35 * k); } }),
+    pet_dog: () => ({ dx: 0.55, dz: 0.35, yaw: -Math.PI * 0.65, update: (a, t) => { const k = hold(t, 0.15, 0.88); a.setCrouch(0.75 * k); a.setScrub(t * 14, "R", k); } }),
+    sort_trash: () => ({ dx: 0, dz: 0.95, yaw: Math.PI, update: (a, t) => { const k = hold(t, 0.15, 0.85); a.torso.rotation.x = 0.2 * k; a.setBothReach(1.1 * k, 0.4 * k, 0.15); } }),
+    park_street: () => ({ dx: 0, dz: 1.55, yaw: Math.PI, update: (a, t) => { const k = hold(t, 0.15, 0.85); a.head.rotation.y = Math.sin(t * 9) * 0.35 * k; a.setReach("R", 1.1 * k, 0.3 * k); } }),
   };
   const RAW = { ...A };
   for (const [k, spec] of Object.entries(ACTOR_SPECS)) {

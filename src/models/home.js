@@ -753,6 +753,168 @@ Object.assign(B, {
     btn.rotation.x = PI / 2;
     g.userData.parts = { btn };
   },
+  // ---------- v5 新物品：路上 (10) ＋ 鄰居 (6) ----------
+  traffic_light(g) {
+    cyl(g, 0.08, 0.10, 4.2, STEEL("#566573"), 0, 2.1, 0, 14);
+    box(g, 1.5, 0.10, 0.10, STEEL("#566573"), -0.7, 4.05, 0);
+    rbox(g, 0.36, 0.96, 0.28, 0.04, mat("#2c3e50", { r: 0.4 }), -1.35, 3.85, 0);
+    const red = sph(g, 0.10, mat("#e74c3c", { e: "#ff3b30", ei: 1.2 }), -1.35, 4.12, 0.13);
+    const yellow = sph(g, 0.10, mat("#f1c40f", { e: "#ffd60a", ei: 0.15 }), -1.35, 3.85, 0.13);
+    const green = sph(g, 0.10, mat("#2ecc71", { e: "#34c759", ei: 0.15 }), -1.35, 3.58, 0.13);
+    g.userData.parts = { red, yellow, green };
+  },
+  crosswalk(g) {
+    for (let i = -3; i <= 3; i++) box(g, 2.2, 0.025, 0.48, mat("#f8f9fa", { r: 0.85 }), 0, 0.015, i * 0.95);
+    g.userData.parts = { body: g };
+  },
+  sidewalk(g) {
+    rbox(g, 3.2, 0.06, 1.9, 0.02, mat("#d5d2c8", { r: 0.9 }), 0, 0.03, 0);
+    for (const x of [-1.2, 0, 1.2]) box(g, 0.9, 0.015, 0.32, mat("#f4d03f", { r: 0.8 }), x, 0.065, 0.65);
+    g.userData.parts = { body: g };
+  },
+  street_lamp(g) {
+    cyl(g, 0.07, 0.10, 4.3, STEEL("#34495e"), 0, 2.15, 0, 14);
+    box(g, 0.85, 0.07, 0.07, STEEL("#34495e"), 0.38, 4.25, 0);
+    const bulb = sph(g, 0.18, mat("#fff6cc", { e: "#ffdf7e", ei: 0.7 }), 0.76, 4.10, 0);
+    g.userData.parts = { bulb };
+  },
+  bus_stop(g) {
+    // 站牌 + 候車亭 + 長椅
+    cyl(g, 0.05, 0.05, 2.3, STEEL("#5d6d7e"), -1.1, 1.15, 0, 12);
+    cyl(g, 0.28, 0.28, 0.05, mat("#2e86c1", { r: 0.3 }), -1.1, 2.35, 0, 20).rotation.x = PI / 2;
+    box(g, 0.32, 0.42, 0.04, mat("#ffffff"), -1.1, 1.55, 0.04);
+    for (const x of [-0.55, 0.85]) box(g, 0.08, 2.25, 0.08, STEEL("#5d6d7e"), x, 1.12, -0.45);
+    box(g, 1.65, 0.08, 0.95, mat("#5dade2", { t: 0.5, r: 0.15 }), 0.15, 2.25, -0.1);
+    box(g, 1.4, 0.9, 0.04, mat("#d6eaf8", { t: 0.35, r: 0.1 }), 0.15, 1.35, -0.45);
+    rbox(g, 1.25, 0.07, 0.36, 0.02, mat("#b5895a", WOOD), 0.15, 0.46, -0.15);
+    for (const x of [-0.35, 0.65]) box(g, 0.06, 0.44, 0.3, STEEL("#444"), x, 0.22, -0.15);
+    g.userData.parts = { body: g };
+  },
+  vending_machine(g) {
+    rbox(g, 1.0, 1.85, 0.62, 0.04, mat("#e74c3c", { r: 0.3 }), 0, 0.925, 0);
+    box(g, 0.84, 0.95, 0.03, mat("#eaf6ff", { e: "#ffffff", ei: 0.35 }), 0, 1.28, 0.31);
+    const cols = ["#2ecc71", "#3498db", "#f1c40f", "#e67e22", "#e74c3c", "#9b59b6"];
+    for (let r = 0; r < 3; r++) for (let c = 0; c < 6; c++) cyl(g, 0.038, 0.038, 0.12, mat(cols[(r + c) % 6]), -0.3 + c * 0.12, 1.56 - r * 0.28, 0.33, 10);
+    box(g, 0.68, 0.24, 0.06, mat("#1c2833"), 0, 0.32, 0.30);
+    const can = cyl(g, 0.04, 0.04, 0.12, mat("#3498db"), 0, 0.30, 0.35, 12); can.visible = false;
+    g.userData.parts = { can };
+  },
+  garbage_truck(g) {
+    // 黃色垃圾車（車頭朝 +z）
+    rbox(g, 1.75, 1.35, 1.35, 0.12, mat("#f1c40f", { r: 0.35 }), 0, 1.05, 1.35);
+    box(g, 1.52, 0.58, 0.08, mat("#a9cce3", { r: 0.1, m: 0.3 }), 0, 1.32, 2.02);
+    rbox(g, 1.85, 1.65, 2.75, 0.1, mat("#f7dc6f", { r: 0.4 }), 0, 1.22, -0.72);
+    box(g, 1.87, 0.28, 2.6, mat("#2e86c1"), 0, 1.25, -0.72);
+    for (const x of [-0.9, 0.9]) for (const z of [-1.45, 1.3]) cyl(g, 0.42, 0.42, 0.24, mat("#222"), x, 0.42, z, 18).rotation.z = PI / 2;
+    g.userData.parts = { body: g };
+  },
+  delivery_van(g) {
+    // 白色宅配車（車頭朝 +z）
+    rbox(g, 1.7, 1.28, 1.25, 0.12, mat("#f8f9fa", { r: 0.3 }), 0, 0.98, 1.3);
+    box(g, 1.48, 0.54, 0.08, mat("#a9cce3", { r: 0.1, m: 0.3 }), 0, 1.25, 1.92);
+    rbox(g, 1.78, 1.72, 2.65, 0.08, mat("#ffffff", { r: 0.35 }), 0, 1.22, -0.68);
+    box(g, 1.80, 0.35, 2.5, mat("#27ae60"), 0, 1.15, -0.68);
+    for (const x of [-0.88, 0.88]) for (const z of [-1.35, 1.25]) cyl(g, 0.38, 0.38, 0.22, mat("#222"), x, 0.38, z, 18).rotation.z = PI / 2;
+    g.userData.parts = { body: g };
+  },
+  convenience_store(g) {
+    // 轉角超商（正面朝 +z，擺放時 rotY=PI 朝向馬路）
+    box(g, 8.2, 3.4, 6.4, mat("#f8f9fa", { r: 0.6 }), 0, 1.7, 0);
+    // 招牌色帶（綠白橘超商風）
+    box(g, 8.35, 0.26, 6.55, mat("#e67e22"), 0, 3.35, 0);
+    box(g, 8.35, 0.22, 6.55, mat("#2ecc71"), 0, 3.08, 0);
+    box(g, 8.35, 0.18, 6.55, mat("#e74c3c"), 0, 2.86, 0);
+    // 看板
+    const signTex = canvasTex(256, 64, (c, w, hh) => { c.fillStyle = "#ffffff"; c.fillRect(0, 0, w, hh); c.fillStyle = "#1e8449"; c.font = "bold 36px sans-serif"; c.textAlign = "center"; c.textBaseline = "middle"; c.fillText("24H MART", w / 2, hh / 2 + 2); });
+    box(g, 3.2, 0.72, 0.12, mat("#fff", { map: signTex, emap: signTex, e: "#ffffff", ei: 0.45 }), 0, 3.85, 3.28);
+    // 落地玻璃與自動門
+    box(g, 6.8, 2.35, 0.08, mat("#d6f0ff", { t: 0.42, e: "#fff7e0", ei: 0.25 }), 0, 1.25, 3.2);
+    const doorL = box(g, 0.9, 2.2, 0.1, mat("#aed6f1", { t: 0.5 }), -0.45, 1.15, 3.23);
+    const doorR = box(g, 0.9, 2.2, 0.1, mat("#aed6f1", { t: 0.5 }), 0.45, 1.15, 3.23);
+    doorL.userData.x0 = -0.45; doorR.userData.x0 = 0.45;
+    g.userData.parts = { doorL, doorR };
+  },
+  intersection(g) {
+    // 十字路口標線箭頭＋路名方向指示牌
+    for (const [x, z, ry] of [[-1.6, -1.4, 0], [1.6, 1.4, PI], [1.4, -1.6, PI / 2]]) {
+      const a = box(g, 1.1, 0.02, 0.22, mat("#f8f9fa", { r: 0.85 }), x, 0.015, z); a.rotation.y = ry;
+    }
+    cyl(g, 0.06, 0.07, 3.1, STEEL("#566573"), 2.9, 1.55, -2.9, 12);
+    box(g, 0.95, 0.26, 0.06, mat("#2e86c1"), 3.25, 2.85, -2.9);
+    box(g, 0.06, 0.26, 0.95, mat("#27ae60"), 2.9, 2.55, -2.55);
+    g.userData.parts = { body: g };
+  },
+  left_neighbor(g) {
+    // 左鄰居家（奶油牆＋赤陶屋頂＋前院草坪）
+    box(g, 8.2, 5.2, 7.6, mat("#f6ead7", { r: 0.8 }), 0, 2.6, 0);
+    const r1 = box(g, 8.6, 0.25, 4.4, mat("#c05a3e", { r: 0.75 }), 0, 5.75, -1.9); r1.rotation.x = -0.32; const r2 = box(g, 8.6, 0.25, 4.4, mat("#c05a3e", { r: 0.75 }), 0, 5.75, 1.9); r2.rotation.x = 0.32; box(g, 8.3, 0.9, 0.4, mat("#c05a3e", { r: 0.75 }), 0, 5.95, 0);
+    box(g, 1.25, 2.2, 0.1, mat("#7e4f2d", WOOD), 0, 1.1, 3.82);
+    for (const x of [-2.4, 2.4]) for (const y of [1.6, 3.9]) box(g, 1.35, 1.1, 0.08, mat("#cde7f7", { e: "#fff4d2", ei: 0.2 }), x, y, 3.82);
+    box(g, 8.4, 0.2, 4.4, mat("#68aa60", { r: 1 }), 0, -0.1, 6.2);
+    box(g, 1.4, 0.04, 4.4, mat("#d2ccc0"), 0, 0.02, 6.2);
+    g.userData.parts = { body: g };
+  },
+  right_neighbor(g) {
+    // 右鄰居家（鼠尾草藍灰牆＋深板岩屋頂＋前院）
+    box(g, 7.8, 5.0, 7.6, mat("#dce6e2", { r: 0.8 }), 0, 2.5, 0);
+    const r1 = box(g, 8.2, 0.25, 4.4, mat("#4a5d6e", { r: 0.75 }), 0, 5.55, -1.9); r1.rotation.x = -0.32; const r2 = box(g, 8.2, 0.25, 4.4, mat("#4a5d6e", { r: 0.75 }), 0, 5.55, 1.9); r2.rotation.x = 0.32; box(g, 7.9, 0.9, 0.4, mat("#4a5d6e", { r: 0.75 }), 0, 5.75, 0);
+    box(g, 1.25, 2.2, 0.1, mat("#4e342e", WOOD), 0, 1.1, 3.82);
+    for (const x of [-2.2, 2.2]) for (const y of [1.6, 3.8]) box(g, 1.3, 1.05, 0.08, mat("#cde7f7", { e: "#fff4d2", ei: 0.2 }), x, y, 3.82);
+    box(g, 8.0, 0.2, 4.4, mat("#62a35c", { r: 1 }), 0, -0.1, 6.2);
+    box(g, 1.4, 0.04, 4.4, mat("#d2ccc0"), 0, 0.02, 6.2);
+    g.userData.parts = { body: g };
+  },
+  across_neighbor(g) {
+    // 對面鄰居家（暖黃色牆＋磚紅屋頂，正面朝 +z，擺放 rotY=PI 朝向我家）
+    box(g, 9.2, 5.0, 7.2, mat("#f9e7b8", { r: 0.8 }), 0, 2.5, 0);
+    const r1 = box(g, 9.6, 0.25, 4.2, mat("#a94438", { r: 0.75 }), 0, 5.55, -1.8); r1.rotation.x = -0.32; const r2 = box(g, 9.6, 0.25, 4.2, mat("#a94438", { r: 0.75 }), 0, 5.55, 1.8); r2.rotation.x = 0.32; box(g, 9.3, 0.9, 0.4, mat("#a94438", { r: 0.75 }), 0, 5.75, 0);
+    box(g, 1.3, 2.2, 0.1, mat("#6d4c41", WOOD), 0, 1.1, 3.62);
+    for (const x of [-2.7, 2.7]) for (const y of [1.6, 3.8]) box(g, 1.45, 1.05, 0.08, mat("#cde7f7", { e: "#fff4d2", ei: 0.2 }), x, y, 3.62);
+    box(g, 9.4, 0.2, 3.4, mat("#68aa60", { r: 1 }), 0, -0.1, 5.4);
+    box(g, 1.5, 0.04, 3.4, mat("#d2ccc0"), 0, 0.02, 5.4);
+    g.userData.parts = { body: g };
+  },
+  neighbor_dog(g) {
+    // 可愛柴犬小狗（正面朝 +z）
+    const fur = mat("#d99148", { r: 0.9 }), belly = mat("#f6e7d0", { r: 0.9 });
+    rbox(g, 0.34, 0.30, 0.62, 0.08, fur, 0, 0.34, 0);
+    rbox(g, 0.26, 0.12, 0.45, 0.04, belly, 0, 0.22, 0.03);
+    const head = new THREE.Group(); head.position.set(0, 0.54, 0.30);
+    rbox(head, 0.30, 0.28, 0.28, 0.08, fur, 0, 0, 0);
+    rbox(head, 0.16, 0.12, 0.14, 0.04, belly, 0, -0.04, 0.14);
+    sph(head, 0.03, mat("#222"), 0, -0.01, 0.22);
+    for (const s of [-1, 1]) {
+      sph(head, 0.024, mat("#1a1a1a"), s * 0.075, 0.04, 0.13);
+      cone(head, 0.055, 0.11, fur, s * 0.10, 0.17, -0.02, 4);
+    }
+    g.add(head);
+    for (const x of [-0.11, 0.11]) for (const z of [-0.20, 0.20]) cyl(g, 0.045, 0.04, 0.24, fur, x, 0.12, z, 10);
+    const tail = new THREE.Group(); tail.position.set(0, 0.44, -0.30);
+    const tm = cyl(tail, 0.035, 0.045, 0.26, fur, 0, 0.10, -0.06, 10); tm.rotation.x = -0.5;
+    g.add(tail);
+    g.userData.parts = { head, tail };
+  },
+  trash_station(g) {
+    // 社區垃圾分類站（鐵架＋藍網＋三色分類桶＋垃圾袋）
+    box(g, 2.2, 0.08, 1.1, mat("#bdc3c7", { r: 0.9 }), 0, 0.04, 0);
+    box(g, 2.1, 0.9, 0.04, mat("#5dade2", { t: 0.55 }), 0, 0.52, -0.5);
+    for (const [x, col] of [[-0.65, "#2ecc71"], [0, "#3498db"], [0.65, "#e67e22"]]) {
+      rbox(g, 0.48, 0.68, 0.46, 0.04, mat(col, { r: 0.5 }), x, 0.42, -0.05);
+      rbox(g, 0.52, 0.08, 0.50, 0.02, mat("#2c3e50"), x, 0.78, -0.05);
+    }
+    sph(g, 0.22, mat("#ecf0f1", { r: 0.7 }), 0.25, 0.26, 0.32);
+    g.userData.parts = { body: g };
+  },
+  street_parking(g) {
+    // 路邊停車格白線＋P 停車標誌
+    box(g, 4.6, 0.022, 0.10, mat("#f8f9fa"), 0, 0.015, -1.1);
+    box(g, 4.6, 0.022, 0.10, mat("#f8f9fa"), 0, 0.015, 1.1);
+    for (const x of [-2.3, 2.3]) box(g, 0.10, 0.022, 2.2, mat("#f8f9fa"), x, 0.015, 0);
+    cyl(g, 0.05, 0.05, 2.4, STEEL("#5d6d7e"), -2.4, 1.2, 1.35, 10);
+    const pTex = canvasTex(64, 64, (c, w, hh) => { c.fillStyle = "#2e86c1"; c.fillRect(0, 0, w, hh); c.fillStyle = "#ffffff"; c.font = "bold 46px sans-serif"; c.textAlign = "center"; c.textBaseline = "middle"; c.fillText("P", w / 2, hh / 2 + 2); });
+    box(g, 0.52, 0.52, 0.05, mat("#fff", { map: pTex }), -2.4, 2.25, 1.35);
+    g.userData.parts = { body: g };
+  },
 });
 
 const PLACE = [
@@ -779,6 +941,13 @@ const PLACE = [
   ["blanket", "master_bedroom", -5.25, 0.56, -2.0, PI / 2], ["alarm_clock", "master_bedroom", -6.72, 0.512, -3.38, 0.45], ["smartphone", "master_bedroom", -6.62, 0.512, -3.18, 0.25], ["glasses", "master_bedroom", -0.58, 0.76, -3.45, -0.5],
   ["mop", "storage", -4.35, 0, 1.95, -0.15], ["rag", "storage", -6.55, 0.79, 2.45, 0.15], ["scissors", "storage", -6.55, 1.24, 1.78, 0.3],
   ["doorbell", "entrance", 2.92, 1.05, 4.28, -PI / 2],
+  // v5：路上 (10) ＋ 鄰居 (6)
+  ["sidewalk", "street", 1.5, 0, 11.5, 0], ["street_lamp", "street", -5.5, 0, 11.9, 0], ["vending_machine", "street", 5.8, 0, 11.15, 0],
+  ["bus_stop", "street", -11.0, 0, 11.8, 0], ["traffic_light", "street", 14.8, 0, 12.2, 0], ["crosswalk", "street", 12.8, 0, 16.6, 0],
+  ["intersection", "street", 18.5, 0, 16.6, 0], ["garbage_truck", "street", -4.0, 0, 14.8, PI / 2], ["delivery_van", "street", 5.5, 0, 18.4, -PI / 2],
+  ["convenience_store", "street", 10.2, 0, 26.8, PI],
+  ["left_neighbor", "neighbors", -13.2, 0, 1.5, 0], ["right_neighbor", "neighbors", 18.8, 0, 1.5, 0], ["across_neighbor", "neighbors", -1.0, 0, 27.0, PI],
+  ["neighbor_dog", "neighbors", -9.9, 0, 8.6, 0.35], ["trash_station", "neighbors", -8.6, 0, 11.35, 0], ["street_parking", "neighbors", -12.5, 0, 19.3, 0],
 ];
 
 function flight(p, H, mat2) { const n = 16, run = 5.0 / n, rise = H / n; for (let i = 0; i < n; i++) { box(p, run + 0.02, 0.06, 0.8, mat("#b98555", WOOD), -1.4 - i * run, (i + 1) * rise - 0.03, 4.5); box(p, run, rise, 0.8, mat("#e9e2d6"), -1.4 - i * run, (i + 0.5) * rise - 0.03, 4.5); }
@@ -789,7 +958,7 @@ export function buildHome(root, category) {
   for (const f of category.floors) { const g = new THREE.Group(); g.name = "floor-" + f.id; g.position.y = f.level * H; root.add(g); floors[f.id] = g; }
   for (const r of category.rooms) { rooms[r.id] = new THREE.Group(); rooms[r.id].name = r.id; floors[r.floor].add(rooms[r.id]); }
   const base = new THREE.Mesh(new THREE.BoxGeometry(14.8, 0.36, 10.8), mat("#2a2f3a", { r: 0.8 })); base.position.y = -0.28; base.receiveShadow = true; floors.G.add(base);
-  const ground = new THREE.Mesh(new THREE.CircleGeometry(34, 64), mat("#141a26", { r: 1 })); ground.rotation.x = -PI / 2; ground.position.y = -3.78; ground.receiveShadow = true; root.add(ground);
+  const ground = new THREE.Mesh(new THREE.CircleGeometry(68, 64), mat("#141a26", { r: 1 })); ground.rotation.x = -PI / 2; ground.position.y = -3.78; ground.receiveShadow = true; root.add(ground);
   // 前院草地、步道、圍籬
   const G = rooms.garden;
   { const lawn = new THREE.Mesh(new THREE.BoxGeometry(14.8, 0.36, 5.0), mat("#fff", { map: canvasTex(256, 256, (c, w, h) => { c.fillStyle = "#5fa55a"; c.fillRect(0, 0, w, h); for (let i = 0; i < 2500; i++) { c.fillStyle = Math.random() < 0.5 ? "#6cb766" : "#4f9449"; c.fillRect(Math.random() * w, Math.random() * h, 2, 3); } }, [5, 2]), r: 1 })); lawn.position.set(0, -0.2, 7.9); lawn.receiveShadow = true; G.add(lawn);
@@ -885,6 +1054,25 @@ export function buildHome(root, category) {
     const line = mat("#f4f4f4", { r: 0.8 }); for (const x of [8.0, 9.4, 11.9, 13.2]) box(PK, 0.08, 0.022, 5.4, line, x, -0.029, 6.8); box(PK, 5.3, 0.022, 0.08, line, 10.6, -0.029, 4.15);
     const post = STEEL("#566573"); for (const x of [7.8, 13.4]) for (const z of [4.0, 9.6]) box(PK, 0.1, 2.5, 0.1, post, x, 1.25, z);
     box(PK, 6.0, 0.06, 6.2, mat("#aed6f1", { t: 0.35, r: 0.1 }), 10.6, 2.53, 6.8); for (const z of [4.0, 9.6]) box(PK, 5.7, 0.08, 0.08, post, 10.6, 2.46, z); }
+  // v5 社區道路與人行道網路（無縫接軌前院與停車場）
+  { const ST = rooms.street;
+    const roadM = mat("#3d434a", { r: 0.92 }), walkM = mat("#cdc8be", { r: 0.88 }), curbM = mat("#e5e2dc", { r: 0.85 }), yellowM = mat("#f4c430", { r: 0.8 });
+    // 主幹道（東西向 z[12.6, 20.6]）＋ 十字路口支道（南北向 x[15.5, 21.5]）
+    const mainRd = box(ST, 52, 0.24, 8.0, roadM, 3.0, -0.14, 16.6); mainRd.receiveShadow = true;
+    const crossRd = box(ST, 6.0, 0.24, 21.0, roadM, 18.5, -0.14, 20.9); crossRd.receiveShadow = true;
+    // 前側人行道 z[10.4, 12.6] 與 對面人行道 z[20.6, 22.8]
+    box(ST, 46, 0.28, 2.2, walkM, 0.0, -0.14, 11.5);
+    box(ST, 34, 0.28, 2.2, walkM, -1.5, -0.14, 21.7);
+    box(ST, 7.5, 0.28, 2.2, walkM, 25.25, -0.14, 21.7);
+    // 路緣石
+    box(ST, 46, 0.08, 0.14, curbM, 0.0, 0.01, 12.55);
+    box(ST, 34, 0.08, 0.14, curbM, -1.5, 0.01, 20.65);
+    // 雙線道中央黃色虛線
+    for (let x = -20; x <= 11; x += 2.6) box(ST, 1.4, 0.02, 0.12, yellowM, x, -0.01, 16.6);
+    for (let x = 22.5; x <= 27.5; x += 2.6) box(ST, 1.4, 0.02, 0.12, yellowM, x, -0.01, 16.6);
+    // 對面超商前空地＋社區草坪延伸
+    box(ST, 10.0, 0.22, 8.6, walkM, 10.2, -0.13, 27.0);
+  }
   // 電梯井（每層一段：玻璃井道、不鏽鋼門、樓層顯示、叫車按鈕）
   const elevDoors = {};
   for (const [fl, n] of [["B1", "B1"], ["1F", "1"], ["2F", "2"], ["3F", "3"]]) { const f = floors[fl]; const h = fl === "3F" ? 2.8 : fl === "B1" ? 2.7 : H - 0.22; const post = STEEL("#5d6d7e"), gl = mat("#cfe6f5", { t: 0.28, r: 0.05 }), st = STEEL("#c3cbd2");

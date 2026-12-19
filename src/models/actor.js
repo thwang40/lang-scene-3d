@@ -4,9 +4,9 @@ import * as THREE from "three";
 import { mat, rbox, cyl, sph } from "./kit.js";
 
 export function createActor(opts = {}) {
-  const shirtCol = opts.shirt || "#3d8b85";
-  const pantsCol = opts.pants || "#3a4d63";
-  const hairCol = opts.hair || "#3b2a20";
+  const shirtCol = opts.shirtColor || opts.shirt || "#3d8b85";
+  const pantsCol = opts.pantsColor || opts.pants || "#3a4d63";
+  const hairCol = opts.hairColor || opts.hair || "#3b2a20";
   const shoeCol = opts.shoes || "#4a3728";
   const skinCol = opts.skin || "#f3c9a8";
 
