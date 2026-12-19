@@ -227,3 +227,9 @@ h3.sec{margin:16px 0 8px;font-size:11.5px;letter-spacing:.09em;color:var(--acc);
 .speed-seg button{border:0;background:transparent;color:#cdd8ea;padding:4px 14px;font-size:12.5px;cursor:pointer;white-space:nowrap}
 .speed-seg button+button{border-left:1px solid var(--line)}
 .speed-seg button.on{background:rgba(255,195,90,.28);color:#fff;font-weight:700}
+
+/* 進入室內／看外觀切換鈕 */
+.btn.interior-toggle{background:linear-gradient(180deg,#2f9e6b,#1f7a50);border-color:rgba(140,240,190,.45);border-radius:999px;white-space:nowrap}
+.btn.interior-toggle.on{background:linear-gradient(180deg,#e6a23c,#c47d17);border-color:#ffd58a}
+#interior-fab{position:fixed;left:16px;top:128px;z-index:22;padding:8px 14px;font-size:14px;font-weight:600;box-shadow:0 6px 18px rgba(0,0,0,.35)}
+@media (max-width:860px){#interior-fab{left:10px;top:92px;padding:7px 12px;font-size:13px}}

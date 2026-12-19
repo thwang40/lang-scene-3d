@@ -99,7 +99,12 @@ let toastT = 0;
 function act(o, i) { const ph = o.ph[i]; const tid = ph.animOn || o.id; if (o.isRoomWord && !(ph.anim && sc.objects[tid])) { sc.setView(state.floor, o.room); sc.highlightRoom(o.room); return; } const dur = sc.anim.play(tid, ph.anim); const t = $("#toast"); t.hidden = false; t.innerHTML = "🎬 演出中…" + (phShown(o.id, i) ? " <b>" + esc(ph[state.lang]?.text || "") + "</b>" : ""); clearTimeout(toastT); toastT = setTimeout(() => (t.hidden = true), dur || 2800); }
 
 // 物品單字
-function renderVocab() { renderVocab0(); bmPaint(); }
+// 進入室內／看外觀：目前選取的是可開屋頂的建築本身，或屬於該建築的室內物品時，回傳該建築 id
+function interiorBuildingOf(id) { if (!id || !OBJ[id]) return null; if (sc.objects[id]?.userData.roofGroup) return id; const h = TOWN_HOST[id]; return h && sc.objects[h]?.userData.roofGroup ? h : null; }
+function interiorToggleHtml(id) { const bid = interiorBuildingOf(id); if (!bid) return ""; const open = sc.openBuilding === bid; const label = open ? "🏠 看外觀" : "🚪 進入室內"; return '<button class="btn interior-toggle' + (open ? " on" : "") + '" data-act="interior-toggle" data-bid="' + bid + '" aria-pressed="' + open + '" title="' + (open ? "蓋回屋頂，回到店家外觀" : "打開屋頂，進入店家室內") + '">' + label + "</button>"; }
+function syncInteriorFab() { const fab = $("#interior-fab"); if (!fab) return; const bid = state.tab === "vocab" ? interiorBuildingOf(state.obj) : null; fab.hidden = !bid; if (!bid) return; const open = sc.openBuilding === bid; fab.dataset.bid = bid; fab.textContent = open ? "🏠 看外觀" : "🚪 進入室內"; fab.classList.toggle("on", open); fab.setAttribute("aria-pressed", String(open)); }
+function toggleInterior(bid) { if (!bid) return; if (sc.openBuilding === bid) sc.exitBuilding(bid); else sc.enterBuilding(bid); renderVocab(); }
+function renderVocab() { renderVocab0(); bmPaint(); syncInteriorFab(); }
 function renderVocab0() {
   const el = $("#tab-vocab"), lg = L();
   if (state.obj) {
@@ -108,7 +113,7 @@ function renderVocab0() {
       '<div class="card"><div class="word-top"><span>' + o.emoji + " " + esc(r.zh) + "</span>" + badge(lvl(o)) + (o.isRoomWord ? '<span class="badge space" title="房間／空間的名稱">空間</span>' : "") + '<button class="ph-copy" data-act="copyword" title="複製單字">📋</button><button class="bm-btn" data-bm="' + bmKey("obj", o.id) + '"></button></div>' +
       '<div class="big">' + esc(w.text) + "</div>" + (lg.showReading && w.reading && w.reading !== w.text ? '<div class="reading">' + esc(w.reading) + "</div>" : "") + (lg.showRomaji && w.romaji ? '<div class="romaji">' + esc(w.romaji) + "</div>" : "") +
       '<div class="meaning">' + gloss(o.w.en.text) + "</div>" +
-      '<div class="play-row"><button class="btn" data-act="word" data-rate="1">🔊 播放發音</button><button class="btn ghost" data-act="word" data-rate="0.7">🐢 0.7× 慢速</button></div></div>' +
+      '<div class="play-row"><button class="btn" data-act="word" data-rate="1">🔊 播放發音</button><button class="btn ghost" data-act="word" data-rate="0.7">🐢 0.7× 慢速</button>' + interiorToggleHtml(o.id) + '</div></div>' +
       '<h3 class="sec ph-sec">常用生活短句・動作例句 <button class="btn ghost ph-toggle" id="ph-toggle" data-act="phall">' + (state.showPhrase ? "🙈 隱藏例句文字" : "👁 顯示例句文字") + '</button></h3><div class="hint-s ph-tip">' + (state.showPhrase ? "點 🎬 / 🔊 / 🐢 播放；點句子播放並看 3D 動作" : "先用聽的：點 🎬 / 🔊 / 🐢 播放，想確認再點模糊的句子") + '</div><div class="card' + (state.showPhrase ? "" : " ph-listen") + '">' + o.ph.map((p, i) => { const t = p[state.lang] || { text: "—" }; const hid = !phShown(o.id, i); const gkey = o.id + "." + i; const gram = !hid && lg.code === "ja" && GRAMMAR[gkey];
         const gramBtn = gram ? '<button class="ph-gram' + (state.gOpen[gkey] ? " on" : "") + '" data-act="gram" data-i="' + i + '">📖 文法</button>' : "";
         const extra = hid ? "" : (gram && state.gOpen[gkey] ? gramHtml(gkey, p.en.text) : "") + xrefHtml(o, i);
@@ -170,6 +175,7 @@ $("#tab-vocab").addEventListener("click", (e) => {
   if (a === "pheye") { state.phOv[o.id + ":" + i] = !phShown(o.id, i); return renderVocab(); }
   if (a === "xrback") return xrefBack();
   if (a === "back") { xrefStack.length = 0; state.obj = null; sc.clearSelection(); if (state.room) sc.setView(state.floor, state.room); renderVocab(); }
+  if (a === "interior-toggle") return toggleInterior(b.dataset.bid);
   if (a === "word") audio.play(wordItem(o), +b.dataset.rate === 0.7 ? 0.7 : audio.getSpeed());
   if (a === "ph" || a === "phs") { flashIcon(b); audio.play(phraseItem(o, i), a === "phs" ? 0.7 : audio.getSpeed()); act(o, i); }
   if (a === "dict" || a === "dicts") { flashIcon(b); audio.play(dictItem(o, i), a === "dicts" ? 0.7 : audio.getSpeed()); act(o, i); }
@@ -252,7 +258,7 @@ function renderAll() {
   $("#subtitle").textContent = cat().emoji + " " + cat().zh + "（B1～3F＋陽台＋電梯＋前院＋停車場）・正在學 " + lg.flag + " " + lg.label + "（" + lg.levelName + "）";
   renderNav(); renderLabels(); renderTopBtns();
   if (state.tab === "vocab") renderVocab(); else if (state.tab === "dialog") renderDialog(); else renderQuiz();
-  bmPaint();
+  bmPaint(); syncInteriorFab();
 }
 if (innerWidth <= 860) document.body.classList.add("panel-min");
 renderAll();
@@ -374,3 +380,5 @@ window.__lang.syncState = syncState;
 function paintSpeed() { document.querySelectorAll("#speed-seg [data-speed]").forEach((b) => { const on = +b.dataset.speed === audio.getSpeed(); b.classList.toggle("on", on); b.setAttribute("aria-pressed", on ? "true" : "false"); }); }
 paintSpeed();
 $("#speed-seg")?.addEventListener("click", (e) => { const b = e.target.closest("[data-speed]"); if (!b) return; audio.setSpeed(+b.dataset.speed); paintSpeed(); });
+
+$("#interior-fab")?.addEventListener("click", (e) => toggleInterior(e.currentTarget.dataset.bid));
