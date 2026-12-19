@@ -93,8 +93,8 @@ function renderLabels() {
 // ---------- 分頁 ----------
 document.querySelector(".tabs").addEventListener("click", (e) => { const b = e.target.closest(".tab"); if (b) setTab(b.dataset.tab); });
 function setTab(t) { state.tab = t; audio.stop(); document.querySelectorAll(".tab").forEach((b) => b.classList.toggle("active", b.dataset.tab === t)); for (const k of ["vocab", "dialog", "quiz"]) $("#tab-" + k).hidden = k !== t; if (t !== "quiz") state.quiz.target = null; if (t !== "dialog") sc.mark([]); renderAll(); openPanel(); }
-$("#panel-handle").addEventListener("click", () => document.body.classList.toggle("panel-min"));
-function openPanel() { document.body.classList.remove("panel-min"); }
+$("#panel-handle").addEventListener("click", () => { const b = document.body.classList; if (b.contains("panel-min")) b.remove("panel-min"); else if (!b.contains("panel-max")) b.add("panel-max"); else { b.remove("panel-max"); b.add("panel-min"); } });
+function openPanel() { document.body.classList.remove("panel-min", "panel-max"); }
 let toastT = 0;
 function act(o, i) { const ph = o.ph[i]; const tid = ph.animOn || o.id; if (o.isRoomWord && !(ph.anim && sc.objects[tid])) { sc.setView(state.floor, o.room); sc.highlightRoom(o.room); return; } const dur = sc.anim.play(tid, ph.anim); const t = $("#toast"); t.hidden = false; t.innerHTML = "🎬 演出中…" + (phShown(o.id, i) ? " <b>" + esc(ph[state.lang]?.text || "") + "</b>" : ""); clearTimeout(toastT); toastT = setTimeout(() => (t.hidden = true), dur || 2800); }
 
@@ -143,7 +143,7 @@ function xrefBackHtml() {
 }
 function xrefBack() {
   const top = xrefStack.pop(); if (!top || !OBJ[top.objId]) { renderVocab(); return; }
-  state.isolate = true; sc.setIsolate(true); if (innerWidth <= 860) document.body.classList.remove("panel-min");
+  state.isolate = true; sc.setIsolate(true); if (innerWidth <= 860) document.body.classList.remove("panel-min", "panel-max");
   if (top.wasRevealed && top.phIdx >= 0) state.phOv[top.objId + ":" + top.phIdx] = true;
   xrefNav = true; try { state.tab = "vocab"; document.querySelectorAll(".tab").forEach((b) => b.classList.toggle("active", b.dataset.tab === "vocab")); for (const k of ["vocab", "dialog", "quiz"]) $("#tab-" + k).hidden = k !== "vocab"; state.room = null; selectObject(top.objId, true, true); } finally { xrefNav = false; }
   setTimeout(() => flashEl(top.phIdx >= 0 ? document.querySelector('.ph-block[data-i="' + top.phIdx + '"]') : document.querySelector("#tab-vocab .card")), 150);
@@ -153,7 +153,7 @@ function xrefGo(id, i, fromIdx) {
   xrefNav = true; try { xrefGo0(id, i); } finally { xrefNav = false; }
 }
 function xrefGo0(id, i) {
-  if (!OBJ[id]) return; state.isolate = true; sc.setIsolate(true); if (innerWidth <= 860) document.body.classList.remove("panel-min");
+  if (!OBJ[id]) return; state.isolate = true; sc.setIsolate(true); if (innerWidth <= 860) document.body.classList.remove("panel-min", "panel-max");
   state.tab = "vocab"; document.querySelectorAll(".tab").forEach((b) => b.classList.toggle("active", b.dataset.tab === "vocab")); for (const k of ["vocab", "dialog", "quiz"]) $("#tab-" + k).hidden = k !== "vocab"; state.room = null; selectObject(id, true, true);
   setTimeout(() => flashEl(i >= 0 ? document.querySelector('.ph-block[data-i="' + i + '"]') : document.querySelector("#tab-vocab .card")), 150);
 }
@@ -316,7 +316,7 @@ function bmGo(key) {
   const it = BM.items[key]; if (!it) return;
   if (it.lang !== state.lang && LANG[it.lang]) setLang(it.lang);
   state.isolate = true; sc.setIsolate(true);
-  if (innerWidth <= 860) document.body.classList.remove("panel-min");
+  if (innerWidth <= 860) document.body.classList.remove("panel-min", "panel-max");
   if (it.kind === "dlg") { const d = DIALOGUES.find((x) => x.id === it.id); if (!d) return; setRoom(d.room); state.tab = "dialog"; setTab("dialog"); sc.mark(d.objects); setTimeout(() => flashEl(document.querySelector('.dlg[data-d="' + it.id + '"]')), 120); return; }
   xrefStack.length = 0;
   if (!OBJ[it.id]) return; state.tab = "vocab"; document.querySelectorAll(".tab").forEach((b) => b.classList.toggle("active", b.dataset.tab === "vocab")); for (const k of ["vocab", "dialog", "quiz"]) $("#tab-" + k).hidden = k !== "vocab"; state.room = null; selectObject(it.id, true, true);
