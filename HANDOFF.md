@@ -522,6 +522,7 @@ gh run list --limit 3                       # 等 "Deploy GitHub Pages" complete
 | 2026-12-18 | Grok Bot | 新增 24 個高頻家裡 3D 物品（廚房 7：`microwave`／`rice_cooker`／`kettle`／`bowl`／`chopsticks`／`knife`／`cutting_board`；客廳 5：`remote`／`trash_can`／`tissue_box`／`rug`／`outlet`；浴室 4：`hair_dryer`／`shampoo`／`soap`／`scale`；主臥 4：`blanket`／`alarm_clock`／`smartphone`／`glasses`；儲藏室 3：`mop`／`rag`／`scissors`；玄關 1：`doorbell`）。每個物品皆配齊 3D 模型、4 句動作連貫三語例句、英文文法說明、18 個新的 3D 小人專用動作與三語音檔（新增 96 句、456 個 MP3：336 edge-tts 日／英 + 120 Pocket TTS 印尼文）。全站累計 119 單詞（106 3D＋13 空間卡）、478 句、478 文法、2,623 MP3（0 缺漏／0 空檔）；通過 `stats.mjs`、`npm run build`、Playwright 24 物品／96 句測試與 6 房間截圖驗證 | 見 git log（本次 commit） |
 | 2026-12-19 | Grok Bot | 社區延伸「路上」與「鄰居」：在戶外（G）新增 `street`（路上／通り）與 `neighbors`（鄰居／近所）兩個區域（`只看單層` 切至室內樓層時自動隱藏），無縫延伸出雙線柏油路、人行道、十字路口、轉角超商，以及左／右／對面三棟不同色系的鄰居住家。新增 18 個單詞（16 個 3D 物品＋`room_street`／`room_neighbors` 空間卡）、72 句動作連貫例句、72 則文法、3 段社區與問路對話（14 句）、16 個新 3D 小人動畫（含 `createActor` 支援多色上衣的雙人鄰居互動與搖尾柴犬）、384 個新 MP3（280 edge-tts 日／英 + 104 Pocket TTS 印尼文）。全站累計 17 空間、137 單詞（122 3D＋15 空間卡）、550 句、550 文法、32 對話（130 句）、3,007 MP3（0 缺漏／0 空檔）；通過 `stats.mjs`、`npm run build`、Playwright 全套測試與 4 張社區實景驗證 | 見 git log（本次 commit） |
 | 2026-12-19 | Grok Bot | 新增完整四向十字路口（交差点）：南北雙線支道 x[16,21] 貫穿東西主幹道，向北延伸至 z=-8、向南延伸至 z=34，形成清楚的「＋」字路口；切開原本覆蓋北端的前側／對側人行道，沿支道兩側補人行道與路緣，路口四角做圓角人行道；`right_neighbor` 由 x=18.8 移到 x=27.6，落在東北街廓、不與支道重疊。`intersection` 重建：四面白色斑馬線＋各入口停止線、四向黃色中央虛線、四個「直行＋轉彎」平面車道箭頭（單一 ShapeGeometry）、四角黃色導盲磚、兩支橫桿車輛號誌＋行人號誌、西南角藍／綠路名牌（さくら通り／みどり通り）。鏡頭：點 `intersection` 拉遠框住整個十字路口；全棟總覽、戶外、路上、鄰居視角拉遠並右移，讓十字路口與右邊鄰居完整可見。未改任何單字文字與 MP3。統計：17 空間、137 單詞、550 句、550 文法、32 對話、3,007 MP3（0 缺漏）；B1/1F/2F/3F 只看單層仍隱藏路上／鄰居；build 0 errors | 見 git log（本次 commit） |
+| 2026-12-19 | Grok Bot | 修正「轉視角會 lag」：(1) 陰影貼圖改為手動更新（`shadowMap.autoUpdate = false`），只在樓層／只看單層可見度改變、動畫播放中與動畫結束後一幀重算，轉視角時不再每幀重畫 2048² 陰影（全棟總覽 1,605 個投影 mesh）；(2) 全棟總覽只顯示戶外（G：前院、車庫、路上、鄰居）的 27 個標籤，室內標籤等選樓層／房間才顯示；在總覽直接點選室內物品時仍會顯示該物品的標籤；(3) 標籤只在相機、尺寸、篩選或可見度改變時重新投影，隱藏標籤不投影，位置改用 `translate3d` 且只在值改變時寫 DOM，縮小標籤陰影並加 `will-change`／`contain`；(4) 沒有選取／標記／閃爍／變暗動畫時跳過每幀對全部 mesh 的材質更新；(5) hover 射線偵測改為每個 animation frame 最多一次（拖曳中原本就略過）；(6) 關閉不需要的 `preserveDrawingBuffer`。單字、例句、MP3 不變。統計：17 空間、137 單詞、550 句、32 對話、3,007 MP3（0 缺漏） | 見 git log（本次 commit） |
 |  | Codex | （在此新增） |  |
 
 ---
@@ -548,3 +549,9 @@ node scripts/verify/live-check.mjs http://localhost:4317/lang-scene-3d/ /tmp/sho
 gh run list --limit 3
 curl -s -o /dev/null -w "%{http_code}\n" https://thwang40.github.io/lang-scene-3d/audio/ja/w_room_parking.mp3
 ```
+
+### 效能守則（轉視角流暢度）
+- 陰影：`renderer.shadowMap.autoUpdate = false`；任何會改變影子的狀態（樓層可見度、只看單層、會移動物件的動畫）都要讓 `shadowMap.needsUpdate = true`。新增常駐動畫（例如一直擺動的樹）時要把它算進「moving」。
+- 標籤：不要在每幀無條件寫入標籤 DOM；新增會影響標籤顯示的狀態時，記得遞增 `labelVer`，否則標籤不會更新。
+- 全棟總覽只顯示戶外標籤；室內標籤在選定樓層／房間後顯示。
+- 量測：`/tmp/perf4.mjs` 類型的 Playwright 腳本可比較拖曳時的 frame time 與 `renderer.render` 耗時（headless 使用 SwiftShader，絕對值偏慢，只看前後比較）。

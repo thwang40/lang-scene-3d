@@ -7,9 +7,11 @@ import { createAnimator } from "./animations.js";
 const BUILDERS = { home: buildHome }; // 新的大分類場景在這裡登錄
 
 export function createScene(canvas, category, { onPick, onHover } = {}) {
-  const renderer = new THREE.WebGLRenderer({ canvas, antialias: true, alpha: true, preserveDrawingBuffer: true });
+  const renderer = new THREE.WebGLRenderer({ canvas, antialias: true, alpha: true, preserveDrawingBuffer: false });
   renderer.setPixelRatio(Math.min(devicePixelRatio, 2)); renderer.setSize(innerWidth, innerHeight);
   renderer.shadowMap.enabled = true; renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+  // 效能：光源與場景大多時間是靜止的（轉視角不會改變影子），陰影貼圖改為手動更新，只在樓層可見度改變或動畫播放時重算
+  renderer.shadowMap.autoUpdate = false; renderer.shadowMap.needsUpdate = true;
   renderer.toneMapping = THREE.ACESFilmicToneMapping; renderer.toneMappingExposure = 1.05; renderer.outputColorSpace = THREE.SRGBColorSpace;
   const scene = new THREE.Scene();
   const pmrem = new THREE.PMREMGenerator(renderer); scene.environment = pmrem.fromScene(new RoomEnvironment(), 0.04).texture; scene.environmentIntensity = 0.45;
@@ -36,7 +38,8 @@ export function createScene(canvas, category, { onPick, onHover } = {}) {
   function flyTo(pos, target, dur = 1000) { fly = { p0: camera.position.clone(), t0: controls.target.clone(), p1: pos, t1: target, start: performance.now(), dur }; }
   let activeRoom = null, activeFloor = null, dimT = 0, dimCur = 0, isolate = true;
   // 樓層可見度：1F 隱藏 2F/3F；2F 隱藏 3F；前院/3F/全棟 全部顯示
-  function applyFloor(f) { if (isolate && f) { for (const [id, g] of Object.entries(floors)) g.visible = id === f; return; } const hide = f === "B1" ? ["G", "1F", "2F", "3F"] : f === "1F" ? ["2F", "3F"] : f === "2F" ? ["3F"] : []; for (const [id, g] of Object.entries(floors)) g.visible = !hide.includes(id); }
+  let shadowDirty = true;
+  function applyFloor(f) { shadowDirty = true; if (isolate && f) { for (const [id, g] of Object.entries(floors)) g.visible = id === f; return; } const hide = f === "B1" ? ["G", "1F", "2F", "3F"] : f === "1F" ? ["2F", "3F"] : f === "2F" ? ["3F"] : []; for (const [id, g] of Object.entries(floors)) g.visible = !hide.includes(id); }
   const floorY = (fid) => floors[fid].position.y;
   function roomView(r) { if (r.id === "street") return { pos: v3(34, 32, 50), target: v3(17.5, 0.4, 14.0) }; if (r.id === "neighbors") return { pos: v3(38, 35, 58), target: v3(17.0, 1.0, 11.5) }; const [x0, z0, x1, z1] = r.bounds; const y = floorY(r.floor); const c = v3((x0 + x1) / 2, y + 0.4, (z0 + z1) / 2); const s = Math.max(x1 - x0, z1 - z0) * (r.id === "third_floor" ? 0.75 : 1); return { pos: c.clone().add(v3(s * 0.32, s * 0.95 + 2.2, s * 0.95 + 2.4)), target: c }; }
   function setView(floor, roomId) {
@@ -47,9 +50,9 @@ export function createScene(canvas, category, { onPick, onHover } = {}) {
     dimT = r ? 1 : 0;
   }
   const shown = (o) => { for (let p = o; p; p = p.parent) if (!p.visible) return false; return true; };
-  let selected = null, marked = new Set(), roomHi = null;
+  let selected = null, marked = new Set(), roomHi = null; let glowHook = false;
   function focusObject(id, fly2 = true) {
-    selected = id; roomHi = null; const g = objects[id]; if (!g) return;
+    selected = id; roomHi = null; if (!glowHook) { glowHook = true; queueMicrotask(() => { glowHook = false; if (selected && labelFilter && !labelFilter(selected)) labelVer++; }); } const g = objects[id]; if (!g) return;
     const c = g.userData.center;
     if (fly2) { if (id === "intersection") { const tgt = v3(g.position.x, 0.3, g.position.z); flyTo(tgt.clone().add(v3(9.5, 17.5, 15.5)), tgt, 900); return; } if (id === "left_neighbor" || id === "right_neighbor" || id === "across_neighbor") { const zOff = id === "across_neighbor" ? -4.5 : 5.5; const tgt = v3(g.position.x, 1.4, g.position.z + zOff); flyTo(tgt.clone().add(v3(id === "left_neighbor" ? 4.5 : -4.5, 6.2, id === "across_neighbor" ? -9.5 : 9.5)), tgt, 900); return; } const d = g.userData.size > 5 ? Math.max(7, Math.min(13.5, g.userData.size * 1.15)) : Math.max(2.4, Math.min(7, g.userData.size * 2.1)); const dir = camera.position.clone().sub(controls.target).setY(0).normalize(); if (!isFinite(dir.x)) dir.set(0.3, 0, 1).normalize();
       flyTo(c.clone().add(dir.multiplyScalar(d)).add(v3(0, d * 0.75, 0)), c.clone(), 900); }
@@ -61,17 +64,22 @@ export function createScene(canvas, category, { onPick, onHover } = {}) {
 
   const layer = document.getElementById("labels"); const pins = {};
   for (const id of Object.keys(objects)) { const el = document.createElement("button"); el.className = "pin"; el.dataset.id = id; el.addEventListener("click", (e) => { e.stopPropagation(); onPick?.(id); }); layer.appendChild(el); pins[id] = el; }
+  const pinState = {}; for (const id of Object.keys(pins)) pinState[id] = {};
+  let labelVer = 0;
+  const visVer = () => { let k = ""; for (const id in floors) k += floors[id].visible ? 1 : 0; for (const id in rooms) k += rooms[id].visible ? 1 : 0; return k; };
   let labelsOn = true, labelFilter = null;
-  function setLabels(map) { for (const [id, el] of Object.entries(pins)) el.innerHTML = map[id] || ""; }
-  function setLabelsVisible(b) { labelsOn = b; layer.hidden = !b; }
-  function setLabelFilter(fn) { labelFilter = fn; }
+  function setLabels(map) { labelVer++; for (const [id, el] of Object.entries(pins)) el.innerHTML = map[id] || ""; }
+  function setLabelsVisible(b) { labelsOn = b; layer.hidden = !b; labelVer++; }
+  function setLabelFilter(fn) { labelFilter = fn; labelVer++; }
 
   const ray = new THREE.Raycaster(), ndc = new THREE.Vector2(); let down = null, hoverId = null;
   const pickAt = (e) => { const r = canvas.getBoundingClientRect(); ndc.set(((e.clientX - r.left) / r.width) * 2 - 1, -((e.clientY - r.top) / r.height) * 2 + 1); ray.setFromCamera(ndc, camera);
     for (const h of ray.intersectObjects(root.children, true)) { if (!shown(h.object)) continue; let o = h.object; while (o && !o.userData.objId) o = o.parent; if (o) return o.userData.objId; if (h.object.isMesh && !(h.object.material && h.object.material.opacity < 0.5)) return null; } return null; };
   canvas.addEventListener("pointerdown", (e) => { down = { x: e.clientX, y: e.clientY }; });
   canvas.addEventListener("pointerup", (e) => { if (!down) return; const moved = Math.hypot(e.clientX - down.x, e.clientY - down.y); down = null; if (moved > 6) return; onPick?.(pickAt(e)); });
-  canvas.addEventListener("pointermove", (e) => { if (e.pointerType !== "mouse" || down) return; const id = pickAt(e); if (id !== hoverId) { hoverId = id; canvas.style.cursor = id ? "pointer" : "grab"; onHover?.(id, e); } else if (id) onHover?.(id, e); });
+  let hoverPend = null, hoverQueued = false;
+  canvas.addEventListener("pointermove", (e) => { if (e.pointerType !== "mouse" || down) return; hoverPend = { clientX: e.clientX, clientY: e.clientY }; if (hoverQueued) return; hoverQueued = true; requestAnimationFrame(() => { hoverQueued = false; if (!hoverPend || down) return; hoverMove(hoverPend); }); });
+  function hoverMove(e) { const id = pickAt(e); if (id !== hoverId) { hoverId = id; canvas.style.cursor = id ? "pointer" : "grab"; onHover?.(id, e); } else if (id) onHover?.(id, e); }
   canvas.addEventListener("pointerleave", () => onHover?.(null));
   addEventListener("resize", () => { camera.aspect = innerWidth / innerHeight; camera.updateProjectionMatrix(); renderer.setSize(innerWidth, innerHeight); });
 
@@ -81,7 +89,11 @@ export function createScene(canvas, category, { onPick, onHover } = {}) {
     controls.update(); anim.update(now);
     const dt = Math.min(0.4, (now - (frame.last || now)) / 1000); frame.last = now; dimCur += (dimT - dimCur) * Math.min(1, dt * 7); if (Math.abs(dimT - dimCur) < 0.002) dimCur = dimT;
     const pulse = 0.5 + 0.5 * Math.sin(now / 260);
-    for (const [m, rid, oid] of meshRoom) {
+    let flashing = false; for (const id in objects) { const fl = objects[id].userData.flash; if (fl && now - fl.t < 950) { flashing = true; break; } }
+    const animEmissive = anim.isPlaying();
+    const matKey = [dimCur, activeRoom, selected, roomHi, [...marked].join(","), flashing, animEmissive].join("|");
+    const matStatic = matKey === frame.matKey && !selected && !marked.size && !flashing && !animEmissive && !roomHi; frame.matKey = matKey;
+    if (!matStatic) for (const [m, rid, oid] of meshRoom) {
       const f = activeRoom && rid !== activeRoom ? 1 - 0.72 * dimCur : 1; m.material.color.copy(m.userData.base).multiplyScalar(f);
       let e = null, ei = 0; const fl = oid && objects[oid].userData.flash;
       if (m.userData.animE) { e = m.userData.animE; ei = m.userData.animEI; }
@@ -92,9 +104,19 @@ export function createScene(canvas, category, { onPick, onHover } = {}) {
       if (e) { m.material.emissive.copy(e); m.material.emissiveIntensity = ei; } else { m.material.emissive.copy(m.userData.baseE).multiplyScalar(f); m.material.emissiveIntensity = m.userData.baseEI; }
     }
     if (labelsOn) { const w = innerWidth, h = innerHeight;
-      for (const [id, el] of Object.entries(pins)) { const show = (!labelFilter || labelFilter(id)) && shown(objects[id]); tmp.copy(anchors[id]).project(camera);
-        if (!show || tmp.z > 1 || !el.innerHTML) { el.style.display = "none"; continue; } el.style.display = ""; el.style.transform = "translate(-50%,-100%) translate(" + ((tmp.x * 0.5 + 0.5) * w).toFixed(1) + "px," + ((-tmp.y * 0.5 + 0.5) * h).toFixed(1) + "px)";
-        el.classList.toggle("sel", id === selected); el.classList.toggle("mark", marked.has(id)); el.style.zIndex = String(1000 - Math.round(tmp.z * 900)); } }
+      // 只在相機／畫面尺寸／篩選條件改變時才重新投影；隱藏的標籤不投影，也不重複寫 DOM
+      const camKey = camera.matrixWorld.elements.join(",") + "|" + camera.projectionMatrix.elements.join(",") + "|" + w + "x" + h + "|" + selected + "|" + [...marked].join(",") + "|" + labelVer + "|" + visVer();
+      if (camKey !== frame.camKey) { frame.camKey = camKey;
+        for (const [id, el] of Object.entries(pins)) { const st = pinState[id]; const show = (!labelFilter || labelFilter(id) || id === selected) && shown(objects[id]);
+          if (show) tmp.copy(anchors[id]).project(camera);
+          if (!show || tmp.z > 1 || !el.innerHTML) { if (st.disp !== "none") { el.style.display = "none"; st.disp = "none"; } continue; }
+          if (st.disp !== "") { el.style.display = ""; st.disp = ""; }
+          const tf = "translate3d(" + ((tmp.x * 0.5 + 0.5) * w).toFixed(1) + "px," + ((-tmp.y * 0.5 + 0.5) * h).toFixed(1) + "px,0) translate(-50%,-100%)";
+          if (st.tf !== tf) { el.style.transform = tf; st.tf = tf; }
+          const sel = id === selected, mk = marked.has(id); if (st.sel !== sel) { el.classList.toggle("sel", sel); st.sel = sel; } if (st.mk !== mk) { el.classList.toggle("mark", mk); st.mk = mk; }
+          const z = String(1000 - Math.round(tmp.z * 900)); if (st.z !== z) { el.style.zIndex = z; st.z = z; } } } }
+    const moving = anim.isPlaying() || anim.particleCount > 0;
+    if (shadowDirty || moving || frame.wasMoving) renderer.shadowMap.needsUpdate = true; shadowDirty = false; frame.wasMoving = moving;
     renderer.render(scene, camera); requestAnimationFrame(frame);
   }
   requestAnimationFrame(frame);

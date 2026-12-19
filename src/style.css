@@ -20,7 +20,7 @@ button{font:inherit;color:inherit}
 .view-btn:hover{background:rgba(255,255,255,.06)}.view-btn.active{background:rgba(255,195,90,.16);border-color:rgba(255,195,90,.5);color:#fff}.view-btn.active small{color:#ffe2a8}
 #labels{position:fixed;inset:0;pointer-events:none;z-index:10}
 #labels[hidden]{display:none}
-.pin{position:absolute;left:0;top:0;pointer-events:auto;background:rgba(8,14,26,.82);border:1px solid rgba(140,180,255,.35);color:#fff;border-radius:9px;padding:3px 8px;font-size:12.5px;cursor:pointer;white-space:nowrap;line-height:1.2;text-align:center;box-shadow:0 4px 14px rgba(0,0,0,.35);transition:background .15s}
+.pin{position:absolute;left:0;top:0;pointer-events:auto;background:rgba(8,14,26,.82);border:1px solid rgba(140,180,255,.35);color:#fff;border-radius:9px;padding:3px 8px;font-size:12.5px;cursor:pointer;white-space:nowrap;line-height:1.2;text-align:center;box-shadow:0 2px 5px rgba(0,0,0,.35);will-change:transform;contain:layout style;transition:background .15s}
 .pin rt,.pin .rd{display:block;font-size:10px;color:#9fd3ff}
 .pin:after{content:"";position:absolute;left:50%;bottom:-5px;width:8px;height:8px;background:inherit;border-right:1px solid rgba(140,180,255,.35);border-bottom:1px solid rgba(140,180,255,.35);transform:translateX(-50%) rotate(45deg)}
 .pin:hover{background:rgba(42,116,201,.92)}.pin.sel{background:linear-gradient(180deg,#e6a23c,#c47d17);border-color:#ffd58a}.pin.mark{background:rgba(20,120,170,.92);border-color:#7fdcff}

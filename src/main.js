@@ -80,7 +80,7 @@ $("#floors").addEventListener("click", (e) => { const b = e.target.closest(".flo
 $("#rooms").addEventListener("click", (e) => { const b = e.target.closest(".view-btn"); if (b) { hideTip(); setRoom(b.dataset.room); } });
 function renderLabels() {
   const map = {}; for (const o of OBJECTS) { const w = W(o); map[o.id] = esc(w.text) + (L().showReading && w.reading && w.reading !== w.text ? '<span class="rd">' + esc(w.reading) + "</span>" : ""); }
-  sc.setLabels(map); sc.setLabelFilter((id) => state.room ? OBJ[id].room === state.room : state.floor ? roomOf(OBJ[id].room).floor === state.floor : true);
+  sc.setLabels(map); sc.setLabelFilter((id) => state.room ? OBJ[id].room === state.room : state.floor ? roomOf(OBJ[id].room).floor === state.floor : roomOf(OBJ[id].room).floor === "G");
 }
 
 // ---------- 分頁 ----------
