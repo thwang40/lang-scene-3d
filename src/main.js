@@ -1,7 +1,7 @@
 import "./style.css";
 import { LANGUAGES, LANG, DEFAULT_LANG } from "./data/languages.js";
 import { CATEGORIES, CATEGORY } from "./data/categories.js";
-import { OBJECTS, OBJ } from "./data/vocab.js";
+import { OBJECTS, OBJ, TOWN_HOST } from "./data/vocab.js";
 import { DIALOGUES } from "./data/dialogues.js";
 import { createScene } from "./scene.js";
 import * as audio from "./audio.js";
@@ -80,7 +80,14 @@ $("#floors").addEventListener("click", (e) => { const b = e.target.closest(".flo
 $("#rooms").addEventListener("click", (e) => { const b = e.target.closest(".view-btn"); if (b) { hideTip(); setRoom(b.dataset.room); } });
 function renderLabels() {
   const map = {}; for (const o of OBJECTS) { const w = W(o); map[o.id] = esc(w.text) + (L().showReading && w.reading && w.reading !== w.text ? '<span class="rd">' + esc(w.reading) + "</span>" : ""); }
-  sc.setLabels(map); sc.setLabelFilter((id) => state.room ? OBJ[id].room === state.room : state.floor ? roomOf(OBJ[id].room).floor === state.floor : roomOf(OBJ[id].room).floor === "G");
+  sc.setLabels(map); const OUTDOOR_OPEN = new Set(["slide", "swing", "fountain", "train", "platform", "postbox", "atm"]);
+  sc.setLabelFilter((id) => {
+    const h = TOWN_HOST[id];
+    if (sc.openBuilding) return h === sc.openBuilding || id === sc.openBuilding;
+    if (state.room) return OBJ[id].room === state.room && (!h || OUTDOOR_OPEN.has(id));
+    if (state.floor) return roomOf(OBJ[id].room).floor === state.floor && (!h || OUTDOOR_OPEN.has(id));
+    return roomOf(OBJ[id].room).floor === "G" && !h;
+  });
 }
 
 // ---------- 分頁 ----------

@@ -499,6 +499,23 @@ export function createAnimator(scene, objects) {
     // 新增：清理佛壇／香爐灰
 
   // v7 街區店家動畫（超市自動門＋提袋、咖啡廳、麵包店、診所、藥局、車站、公園、郵局、銀行 ATM、洗衣店、理髮店）
+
+  // v8 街區室內與公園／車站物件動畫
+  A.use_basket = ({ g }) => ({ dur: 2.8, update: (t) => { if (t > 0.2 && t < 0.8) sparkles(g, 2, "#85c1e9", 0.9); } });
+  A.pay_counter = ({ g }) => ({ dur: 2.8, update: (t) => { if (t > 0.25 && t < 0.8) sparkles(g, 2, "#ffeaa7", 1.1); } });
+  A.pick_shelf = ({ g }) => ({ dur: 2.8, update: (t) => { if (t > 0.2 && t < 0.8) sparkles(g, 2, "#f9e79f", 1.1); } });
+  A.open_cooler = ({ P }) => ({ dur: 3.0, touch: [P.door], update: (t) => { if (P.door) P.door.position.z = 0.38 + 0.16 * hold(t, 0.25, 0.78); } });
+  A.take_item = ({ g }) => ({ dur: 2.6, update: (t) => { if (t > 0.2 && t < 0.8) sparkles(g, 2, "#aed6f1", 0.8); } });
+  A.sip_table = ({ g }) => ({ dur: 2.8, update: (t) => { if (t > 0.2 && t < 0.8) sparkles(g, 2, "#f5cba7", 0.8); } });
+  A.read_item = ({ g }) => ({ dur: 2.8, update: (t) => { if (t > 0.2 && t < 0.8) sparkles(g, 2, "#fdebd0", 0.8); } });
+  A.talk_person = ({ g }) => ({ dur: 3.0, update: (t) => { if (t > 0.2 && t < 0.85) sparkles(g, 2, "#d6eaf8", 1.2); } });
+  A.use_kiosk = ({ g }) => ({ dur: 2.8, update: (t) => { if (t > 0.25 && t < 0.8) sparkles(g, 3, "#85c1e9", 1.1); } });
+  A.pass_gate = ({ P }) => ({ dur: 2.8, touch: [P.flapL, P.flapR], update: (t) => { const k = hold(t, 0.25, 0.78); if (P.flapL) P.flapL.position.x = P.flapL.userData.x0 - 0.28 * k; if (P.flapR) P.flapR.position.x = P.flapR.userData.x0 + 0.28 * k; } });
+  A.wait_here = ({ g }) => ({ dur: 2.8, update: (t) => { if (t > 0.2 && t < 0.85) sparkles(g, 2, "#f9e79f", 1.2); } });
+  A.train_move = ({ g }) => ({ dur: 3.2, update: (t) => { g.position.x = g.userData.bx + Math.sin(t * Math.PI) * 1.4; } });
+  A.play_slide = ({ g }) => ({ dur: 3.0, update: (t) => { if (t > 0.2 && t < 0.85) sparkles(g, 3, "#f7dc6f", 1.2); } });
+  A.play_swing = ({ P }) => ({ dur: 3.2, touch: [P.seats], update: (t) => { if (P.seats) P.seats.rotation.x = Math.sin(t * Math.PI * 4) * 0.45 * hold(t, 0.1, 0.9); } });
+  A.fountain_spray = ({ g }) => ({ dur: 3.0, update: (t) => { if (t > 0.1 && t < 0.9) sparkles(g, 5, "#85d8ff", 1.3); } });
   A.shop_supermarket = ({ P }) => ({ dur: 3.0, touch: [P.doorL, P.doorR], update: (t) => { const k = hold(t, 0.25, 0.78); if (P.doorL) P.doorL.position.x = P.doorL.userData.x0 - 0.6 * k; if (P.doorR) P.doorR.position.x = P.doorR.userData.x0 + 0.6 * k; } });
   A.carry_bag = ({ g }) => ({ dur: 3.0, update: (t) => { if (t > 0.2 && t < 0.85) sparkles(g, 2, "#ffeaa7", 2.0); } });
   A.visit_cafe = ({ g }) => ({ dur: 2.8, update: (t) => { if (t > 0.2 && t < 0.85) sparkles(g, 2, "#f5cba7", 2.0); } });
@@ -816,6 +833,21 @@ export function createAnimator(scene, objects) {
     use_atm: () => ({ dx: 1.85, dz: 3.7, yaw: Math.PI, update: (a, t) => { const k = hold(t, 0.15, 0.85); a.setBothReach(1.15 * k, 0.35 * k, 0.15); } }),
     visit_laundry: () => ({ dx: 0, dz: 4.0, yaw: Math.PI, update: (a, t, _, pl) => { pl(0, lerp(4.2, 3.1, ss(t)), Math.PI); a.setWalk(t * 16, t < 0.85 ? 1 : 0); } }),
     visit_salon: () => ({ dx: -0.3, dz: 4.0, yaw: Math.PI, update: (a, t, _, pl) => { pl(-0.3, lerp(4.2, 3.1, ss(t)), Math.PI); a.setWalk(t * 16, t < 0.85 ? 1 : 0); } }),
+    use_basket: () => ({ dx: 0, dz: 0.78, yaw: Math.PI, update: (a, t) => { const k = hold(t, 0.18, 0.82); a.setCrouch(0.45 * k); a.setBothReach(1.15 * k, 0.35 * k, 0.15); } }),
+    pay_counter: () => ({ dx: 0, dz: 0.95, yaw: Math.PI, update: (a, t) => { const k = hold(t, 0.15, 0.85); a.setReach("R", 1.2 * k, 0.35 * k); } }),
+    pick_shelf: () => ({ dx: 0, dz: 0.95, yaw: Math.PI, update: (a, t) => { const k = hold(t, 0.18, 0.82); a.setBothReach(1.2 * k, 0.3 * k, 0.15); } }),
+    open_cooler: () => ({ dx: 0.2, dz: 1.05, yaw: Math.PI, update: (a, t) => { const k = hold(t, 0.18, 0.82); a.setReach("R", 1.3 * k, 0.35 * k); } }),
+    take_item: () => ({ dx: 0, dz: 0.82, yaw: Math.PI, update: (a, t) => { const k = hold(t, 0.18, 0.82); a.setReach("R", 1.15 * k, 0.35 * k); } }),
+    sip_table: () => ({ dx: 0, dz: 0.75, yaw: Math.PI, update: (a, t) => { const k = hold(t, 0.15, 0.85); a.setSit(0.85); a.setReach("R", 1.2 * k + Math.sin(t * 10) * 0.16 * k, 0.5 * k); } }),
+    read_item: () => ({ dx: 0, dz: 0.82, yaw: Math.PI, update: (a, t) => { const k = hold(t, 0.15, 0.85); a.head.rotation.x = 0.25 * k; a.setBothReach(1.0 * k, 0.45 * k, 0.15); } }),
+    talk_person: () => ({ dx: 0, dz: 1.25, yaw: Math.PI, update: (a, t) => { const k = hold(t, 0.15, 0.85); a.head.rotation.x = Math.sin(t * 10) * 0.15 * k; a.setReach("R", 0.95 * k, 0.35 * k); } }),
+    use_kiosk: () => ({ dx: 0, dz: 0.95, yaw: Math.PI, update: (a, t) => { const k = hold(t, 0.15, 0.85); a.setReach("R", 1.3 * k, 0.3 * k); } }),
+    pass_gate: () => ({ dx: 0, dz: 1.15, yaw: Math.PI, update: (a, t, _, pl) => { pl(0, lerp(1.15, -1.05, ss(t)), Math.PI); a.setWalk(t * 16, 1, { lockRightArm: true }); a.setReach("R", 1.0 * hold(t, 0.15, 0.55), 0.3); } }),
+    wait_here: () => ({ dx: 0.6, dz: 1.05, yaw: 0, update: (a, t) => { const k = hold(t, 0.15, 0.85); a.head.rotation.y = Math.sin(t * 6) * 0.35 * k; } }),
+    play_slide: () => ({ dx: -0.7, dz: 0.95, yaw: Math.PI / 2, update: (a, t, _, pl) => { pl(lerp(-0.9, 1.4, ss(t)), 0.85, Math.PI / 2); a.setWalk(t * 16, 1); } }),
+    play_swing: () => ({ dx: 0.52, dz: 0.95, yaw: Math.PI, update: (a, t) => { const k = hold(t, 0.15, 0.85); a.setBothReach(1.1 * k, 0.35 * k, 0.15); } }),
+    fountain_spray: () => ({ dx: 0, dz: 1.75, yaw: Math.PI, update: (a, t) => { const k = hold(t, 0.15, 0.85); a.head.rotation.y = Math.sin(t * 6) * 0.25 * k; a.setReach("R", 1.15 * k, 0.35 * k); } }),
+
 
   };
   const RAW = { ...A };

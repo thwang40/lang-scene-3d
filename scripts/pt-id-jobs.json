@@ -5250,6 +5250,1021 @@
   "voice": 1
  },
  {
+  "out": "id/w_shopping_basket",
+  "segs": [
+   "keranjang belanja"
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_shopping_basket_0",
+  "segs": [
+   "Aku ambil keranjang belanja di pintu masuk."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_shopping_basket_1",
+  "segs": [
+   "Aku masukkan minuman ke keranjang belanja."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_shopping_basket_2",
+  "segs": [
+   "Aku bawa keranjang belanja ke kasir."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_shopping_basket_3",
+  "segs": [
+   "Setelah bayar aku kembalikan keranjang belanja."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/w_cash_register",
+  "segs": [
+   "kasir"
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_cash_register_0",
+  "segs": [
+   "Aku antre di kasir sambil membawa barang."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_cash_register_1",
+  "segs": [
+   "Aku minta satu kantong di kasir."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_cash_register_2",
+  "segs": [
+   "Aku bayar pakai kartu di kasir."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_cash_register_3",
+  "segs": [
+   "Aku terima kembalian di kasir."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/w_bento",
+  "segs": [
+   "nasi kotak"
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_bento_0",
+  "segs": [
+   "Aku pilih nasi kotak favorit dari rak."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_bento_1",
+  "segs": [
+   "Aku minta pegawai hangatkan nasi kotak."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_bento_2",
+  "segs": [
+   "Aku masukkan nasi kotak hangat ke kantong."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_bento_3",
+  "segs": [
+   "Sampai rumah aku makan nasi kotak."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/w_onigiri",
+  "segs": [
+   "onigiri"
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_onigiri_0",
+  "segs": [
+   "Aku cari onigiri untuk sarapan."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_onigiri_1",
+  "segs": [
+   "Aku beli satu onigiri isi salmon."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_onigiri_2",
+  "segs": [
+   "Aku buka bungkus onigiri pelan-pelan."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_onigiri_3",
+  "segs": [
+   "Aku makan onigiri sambil minum teh."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/w_drink_cooler",
+  "segs": [
+   "kulkas minuman"
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_drink_cooler_0",
+  "segs": [
+   "Aku jalan ke kulkas minuman di belakang toko."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_drink_cooler_1",
+  "segs": [
+   "Aku buka pintu kulkas minuman."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_drink_cooler_2",
+  "segs": [
+   "Aku ambil teh dingin dari kulkas minuman."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_drink_cooler_3",
+  "segs": [
+   "Aku tutup rapat pintu kulkas minuman."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/w_receipt",
+  "segs": [
+   "struk"
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_receipt_0",
+  "segs": [
+   "Aku terima struk dari kasir."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_receipt_1",
+  "segs": [
+   "Aku cek total harga di struk."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_receipt_2",
+  "segs": [
+   "Aku simpan struk ke dalam dompet."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_receipt_3",
+  "segs": [
+   "Kalau tidak perlu, aku buang struk ke tempat sampah."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/w_coffee",
+  "segs": [
+   "kopi"
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_coffee_0",
+  "segs": [
+   "Aku pesan secangkir kopi hangat."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_coffee_1",
+  "segs": [
+   "Aku tambah sedikit susu ke dalam kopi."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_coffee_2",
+  "segs": [
+   "Aku nikmati aroma kopi lalu meminumnya."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_coffee_3",
+  "segs": [
+   "Setelah habis minum kopi aku merasa santai."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/w_menu",
+  "segs": [
+   "menu"
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_menu_0",
+  "segs": [
+   "Aku buka buku menu di atas meja."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_menu_1",
+  "segs": [
+   "Aku pilih minuman sambil melihat menu."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_menu_2",
+  "segs": [
+   "Boleh aku minta menu bahasa Inggris?"
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_menu_3",
+  "segs": [
+   "Setelah pesan aku tutup buku menu."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/w_cafe_counter",
+  "segs": [
+   "meja kasir"
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_cafe_counter_0",
+  "segs": [
+   "Aku jalan ke meja kasir untuk pesan."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_cafe_counter_1",
+  "segs": [
+   "Aku bayar dulu di meja kasir."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_cafe_counter_2",
+  "segs": [
+   "Aku tunggu minuman di samping meja kasir."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_cafe_counter_3",
+  "segs": [
+   "Aku ambil kopi yang sudah jadi dari meja kasir."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/w_bread",
+  "segs": [
+   "roti"
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_bread_0",
+  "segs": [
+   "Aku ambil roti hangat ke atas nampan."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_bread_1",
+  "segs": [
+   "Aku beli dua potong roti manis dan roti tawar."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_bread_2",
+  "segs": [
+   "Pegawai masukkan roti ke kantong kertas."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_bread_3",
+  "segs": [
+   "Besok pagi aku makan roti untuk sarapan."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/w_cake",
+  "segs": [
+   "kue"
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_cake_0",
+  "segs": [
+   "Aku lihat berbagai kue di etalase kaca."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_cake_1",
+  "segs": [
+   "Aku pesan dua potong kue stroberi."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_cake_2",
+  "segs": [
+   "Aku minta kue dimasukkan ke kotak."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_cake_3",
+  "segs": [
+   "Aku makan kue sore bareng keluarga."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/w_doctor",
+  "segs": [
+   "dokter"
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_doctor_0",
+  "segs": [
+   "Aku sapa dokter di ruang periksa."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_doctor_1",
+  "segs": [
+   "Aku jelaskan gejala yang aku rasa ke dokter."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_doctor_2",
+  "segs": [
+   "Dokter memeriksa tenggorokan dan napasku."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_doctor_3",
+  "segs": [
+   "Aku dengarkan saran dokter lalu berterima kasih."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/w_thermometer",
+  "segs": [
+   "termometer"
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_thermometer_0",
+  "segs": [
+   "Aku pinjam termometer dari perawat."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_thermometer_1",
+  "segs": [
+   "Aku ukur suhu tubuh dengan termometer."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_thermometer_2",
+  "segs": [
+   "Aku cek angka di layar termometer."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_thermometer_3",
+  "segs": [
+   "Setelah selesai aku kembalikan termometer."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/w_reception_desk",
+  "segs": [
+   "meja pendaftaran"
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_reception_desk_0",
+  "segs": [
+   "Begitu masuk klinik aku langsung ke meja pendaftaran."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_reception_desk_1",
+  "segs": [
+   "Aku tulis nama di formulir meja pendaftaran."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_reception_desk_2",
+  "segs": [
+   "Aku ambil nomor antrean di meja pendaftaran lalu menunggu."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_reception_desk_3",
+  "segs": [
+   "Setelah periksa aku bayar di meja pendaftaran."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/w_medicine",
+  "segs": [
+   "obat"
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_medicine_0",
+  "segs": [
+   "Aku ambil obat di loket apotek."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_medicine_1",
+  "segs": [
+   "Aku tanya dosis dan aturan minum obat."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_medicine_2",
+  "segs": [
+   "Setelah makan aku minum obat dengan air."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_medicine_3",
+  "segs": [
+   "Habis minum obat aku istirahat yang cukup."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/w_mask",
+  "segs": [
+   "masker"
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_mask_0",
+  "segs": [
+   "Aku beli sekotak masker baru di apotek."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_mask_1",
+  "segs": [
+   "Saat flu aku selalu pakai masker."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_mask_2",
+  "segs": [
+   "Sebelum naik kereta aku rapikan masker."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_mask_3",
+  "segs": [
+   "Sampai rumah aku lepas masker lalu membuangnya."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/w_ticket_machine",
+  "segs": [
+   "mesin tiket"
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_ticket_machine_0",
+  "segs": [
+   "Aku berdiri di depan mesin tiket stasiun."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_ticket_machine_1",
+  "segs": [
+   "Aku pilih tujuan di layar mesin tiket."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_ticket_machine_2",
+  "segs": [
+   "Aku masukkan uang ke mesin tiket untuk beli tiket."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_ticket_machine_3",
+  "segs": [
+   "Aku ambil tiket dan kembalian dari mesin tiket."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/w_ticket_gate",
+  "segs": [
+   "gerbang tiket"
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_ticket_gate_0",
+  "segs": [
+   "Aku jalan menuju gerbang tiket sambil pegang tiket."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_ticket_gate_1",
+  "segs": [
+   "Aku tempel kartu di gerbang tiket."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_ticket_gate_2",
+  "segs": [
+   "Aku lewat gerbang tiket menuju peron."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_ticket_gate_3",
+  "segs": [
+   "Setelah sampai tujuan aku keluar lewat gerbang tiket."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/w_platform",
+  "segs": [
+   "peron"
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_platform_0",
+  "segs": [
+   "Aku jalan menuju peron jalur dua."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_platform_1",
+  "segs": [
+   "Aku tunggu di belakang garis kuning peron."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_platform_2",
+  "segs": [
+   "Aku cek jadwal di papan informasi peron."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_platform_3",
+  "segs": [
+   "Kereta mulai masuk ke peron."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/w_train",
+  "segs": [
+   "kereta"
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_train_0",
+  "segs": [
+   "Kereta berikutnya datang tiga menit lagi."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_train_1",
+  "segs": [
+   "Begitu pintu kereta terbuka aku langsung naik."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_train_2",
+  "segs": [
+   "Di dalam kereta aku duduk di kursi yang kosong."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_train_3",
+  "segs": [
+   "Aku turun dari kereta di stasiun berikutnya."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/w_train_ticket",
+  "segs": [
+   "tiket kereta"
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_train_ticket_0",
+  "segs": [
+   "Aku beli tiket kereta sekali jalan di mesin."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_train_ticket_1",
+  "segs": [
+   "Aku cek harga dan tujuan di tiket kereta."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_train_ticket_2",
+  "segs": [
+   "Aku simpan tiket kereta di saku supaya tidak hilang."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_train_ticket_3",
+  "segs": [
+   "Saat keluar aku masukkan tiket kereta ke gerbang."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/w_slide",
+  "segs": [
+   "perosotan"
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_slide_0",
+  "segs": [
+   "Aku lari menuju perosotan di taman."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_slide_1",
+  "segs": [
+   "Aku naik tangga perosotan pelan-pelan."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_slide_2",
+  "segs": [
+   "Aku meluncur dari atas perosotan."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_slide_3",
+  "segs": [
+   "Karena seru aku main perosotan berkali-kali."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/w_swing",
+  "segs": [
+   "ayunan"
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_swing_0",
+  "segs": [
+   "Aku duduk di ayunan yang kosong."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_swing_1",
+  "segs": [
+   "Aku pegang rantai ayunan erat-erat dengan dua tangan."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_swing_2",
+  "segs": [
+   "Aku dorong kaki supaya ayunan melambung tinggi."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_swing_3",
+  "segs": [
+   "Setelah berhenti baru aku turun dari ayunan."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/w_fountain",
+  "segs": [
+   "air mancur"
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_fountain_0",
+  "segs": [
+   "Di tengah taman ada air mancur yang besar."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_fountain_1",
+  "segs": [
+   "Di dekat air mancur terasa sejuk meski musim panas."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_fountain_2",
+  "segs": [
+   "Aku foto kenang-kenangan di depan air mancur."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_fountain_3",
+  "segs": [
+   "Aku istirahat sambil mendengarkan suara air mancur."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/w_postbox",
+  "segs": [
+   "kotak pos"
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_postbox_0",
+  "segs": [
+   "Aku jalan ke kotak pos sambil membawa surat."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_postbox_1",
+  "segs": [
+   "Aku cek perangko dulu di depan kotak pos."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_postbox_2",
+  "segs": [
+   "Aku masukkan surat ke lubang kotak pos."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_postbox_3",
+  "segs": [
+   "Aku lihat jadwal pengambilan di kotak pos."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/w_parcel",
+  "segs": [
+   "paket"
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_parcel_0",
+  "segs": [
+   "Aku bawa paket dari rumah ke kantor pos."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_parcel_1",
+  "segs": [
+   "Aku minta petugas timbang berat paket di loket."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_parcel_2",
+  "segs": [
+   "Aku bayar ongkos kirim paket lalu terima resinya."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_parcel_3",
+  "segs": [
+   "Aku harap paket sampai dengan selamat."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/w_envelope",
+  "segs": [
+   "amplop"
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_envelope_0",
+  "segs": [
+   "Aku lipat surat lalu masukkan ke amplop putih."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_envelope_1",
+  "segs": [
+   "Aku tulis alamat dan nama di bagian depan amplop."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_envelope_2",
+  "segs": [
+   "Aku tempel perangko di pojok kanan atas amplop."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_envelope_3",
+  "segs": [
+   "Aku tutup rapat amplop lalu mengirimkannya."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/w_atm",
+  "segs": [
+   "ATM"
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_atm_0",
+  "segs": [
+   "Aku antre di depan mesin ATM bank."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_atm_1",
+  "segs": [
+   "Aku masukkan kartu ke mesin ATM."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_atm_2",
+  "segs": [
+   "Aku tekan nomor PIN di layar ATM."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_atm_3",
+  "segs": [
+   "Aku ambil kartu dan uang dari mesin ATM."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/w_cash",
+  "segs": [
+   "uang tunai"
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_cash_0",
+  "segs": [
+   "Aku tarik sedikit uang tunai di ATM."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_cash_1",
+  "segs": [
+   "Aku hitung jumlah uang tunai yang baru ditarik."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_cash_2",
+  "segs": [
+   "Aku simpan uang tunai rapi di dompet."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_cash_3",
+  "segs": [
+   "Di toko kecil aku bayar pakai uang tunai."
+  ],
+  "voice": 2
+ },
+ {
   "out": "id/d_garden_1_0",
   "segs": [
    "Bunganya cantik, ya."

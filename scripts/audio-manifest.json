@@ -6740,6 +6740,1311 @@
   "voice": "ja-JP-NanamiNeural"
  },
  {
+  "file": "ja/w_shopping_basket.mp3",
+  "text": "かいものかご",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_shopping_basket_0.mp3",
+  "text": "入口で買い物かごを取ります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_shopping_basket_0.mp3",
+  "text": "入口で買い物かごを取る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_shopping_basket_1.mp3",
+  "text": "飲み物を買い物かごに入れます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_shopping_basket_1.mp3",
+  "text": "飲み物を買い物かごに入れる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_shopping_basket_2.mp3",
+  "text": "買い物かごをレジまで運びます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_shopping_basket_2.mp3",
+  "text": "買い物かごをレジまで運ぶ。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_shopping_basket_3.mp3",
+  "text": "会計のあと買い物かごを戻します。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_shopping_basket_3.mp3",
+  "text": "会計のあと買い物かごを戻す。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_cash_register.mp3",
+  "text": "れじ",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_cash_register_0.mp3",
+  "text": "商品を持ってレジに並びます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_cash_register_0.mp3",
+  "text": "商品を持ってレジに並ぶ。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_cash_register_1.mp3",
+  "text": "レジで袋を一枚お願いします。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_cash_register_1.mp3",
+  "text": "レジで袋を一枚お願いする。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_cash_register_2.mp3",
+  "text": "レジでカードで支払います。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_cash_register_2.mp3",
+  "text": "レジでカードで支払う。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_cash_register_3.mp3",
+  "text": "レジでお釣りを受け取ります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_cash_register_3.mp3",
+  "text": "レジでお釣りを受け取る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_bento.mp3",
+  "text": "べんとう",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_bento_0.mp3",
+  "text": "棚から好きな弁当を選びます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_bento_0.mp3",
+  "text": "棚から好きな弁当を選ぶ。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_bento_1.mp3",
+  "text": "店員さんに弁当を温めてもらいます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_bento_1.mp3",
+  "text": "店員さんに弁当を温めてもらう。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_bento_2.mp3",
+  "text": "温かい弁当を袋に入れます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_bento_2.mp3",
+  "text": "温かい弁当を袋に入れる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_bento_3.mp3",
+  "text": "家に帰って弁当を食べます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_bento_3.mp3",
+  "text": "家に帰って弁当を食べる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_onigiri.mp3",
+  "text": "おにぎり",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_onigiri_0.mp3",
+  "text": "朝ごはんにおにぎりを探します。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_onigiri_0.mp3",
+  "text": "朝ごはんにおにぎりを探す。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_onigiri_1.mp3",
+  "text": "鮭のおにぎりを一つ買います。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_onigiri_1.mp3",
+  "text": "鮭のおにぎりを一つ買う。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_onigiri_2.mp3",
+  "text": "おにぎりの海苔の袋を開けます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_onigiri_2.mp3",
+  "text": "おにぎりの海苔の袋を開ける。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_onigiri_3.mp3",
+  "text": "お茶と一緒におにぎりを食べます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_onigiri_3.mp3",
+  "text": "お茶と一緒におにぎりを食べる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_drink_cooler.mp3",
+  "text": "れいぞうけーす",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_drink_cooler_0.mp3",
+  "text": "店の奥の冷蔵ケースへ行きます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_drink_cooler_0.mp3",
+  "text": "店の奥の冷蔵ケースへ行く。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_drink_cooler_1.mp3",
+  "text": "冷蔵ケースのドアを開けます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_drink_cooler_1.mp3",
+  "text": "冷蔵ケースのドアを開ける。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_drink_cooler_2.mp3",
+  "text": "冷蔵ケースから冷たいお茶を取ります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_drink_cooler_2.mp3",
+  "text": "冷蔵ケースから冷たいお茶を取る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_drink_cooler_3.mp3",
+  "text": "冷蔵ケースのドアをしっかり閉めます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_drink_cooler_3.mp3",
+  "text": "冷蔵ケースのドアをしっかり閉める。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_receipt.mp3",
+  "text": "れしーと",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_receipt_0.mp3",
+  "text": "店員さんからレシートをもらいます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_receipt_0.mp3",
+  "text": "店員さんからレシートをもらう。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_receipt_1.mp3",
+  "text": "レシートの合計金額を確認します。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_receipt_1.mp3",
+  "text": "レシートの合計金額を確認する。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_receipt_2.mp3",
+  "text": "レシートを財布にしまいます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_receipt_2.mp3",
+  "text": "レシートを財布にしまう。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_receipt_3.mp3",
+  "text": "いらないレシートは箱に捨てます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_receipt_3.mp3",
+  "text": "いらないレシートは箱に捨てる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_coffee.mp3",
+  "text": "こーひー",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_coffee_0.mp3",
+  "text": "温かいコーヒーを一杯注文します。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_coffee_0.mp3",
+  "text": "温かいコーヒーを一杯注文する。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_coffee_1.mp3",
+  "text": "コーヒーに少しミルクを入れます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_coffee_1.mp3",
+  "text": "コーヒーに少しミルクを入れる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_coffee_2.mp3",
+  "text": "香りを楽しんでコーヒーを飲みます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_coffee_2.mp3",
+  "text": "香りを楽しんでコーヒーを飲む。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_coffee_3.mp3",
+  "text": "コーヒーを飲み終わって一息つきます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_coffee_3.mp3",
+  "text": "コーヒーを飲み終わって一息つく。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_menu.mp3",
+  "text": "めにゅー",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_menu_0.mp3",
+  "text": "テーブルの上のメニューを開きます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_menu_0.mp3",
+  "text": "テーブルの上のメニューを開く。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_menu_1.mp3",
+  "text": "メニューを見ながら飲み物を決めます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_menu_1.mp3",
+  "text": "メニューを見ながら飲み物を決める。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_menu_2.mp3",
+  "text": "英語のメニューをお願いできますか。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_menu_2.mp3",
+  "text": "英語のメニューをお願いする。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_menu_3.mp3",
+  "text": "注文が終わったらメニューを閉じます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_menu_3.mp3",
+  "text": "注文が終わったらメニューを閉じる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_cafe_counter.mp3",
+  "text": "かうんたー",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_cafe_counter_0.mp3",
+  "text": "注文するためにカウンターへ歩きます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_cafe_counter_0.mp3",
+  "text": "注文するためにカウンターへ歩く。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_cafe_counter_1.mp3",
+  "text": "カウンターで先にお金を払います。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_cafe_counter_1.mp3",
+  "text": "カウンターで先にお金を払う。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_cafe_counter_2.mp3",
+  "text": "カウンターの横で飲み物を待ちます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_cafe_counter_2.mp3",
+  "text": "カウンターの横で飲み物を待つ。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_cafe_counter_3.mp3",
+  "text": "カウンターからコーヒーを受け取ります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_cafe_counter_3.mp3",
+  "text": "カウンターからコーヒーを受け取る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_bread.mp3",
+  "text": "ぱん",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_bread_0.mp3",
+  "text": "焼きたてのパンをトレイに取ります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_bread_0.mp3",
+  "text": "焼きたてのパンをトレイに取る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_bread_1.mp3",
+  "text": "甘いパンと食パンを二つ買います。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_bread_1.mp3",
+  "text": "甘いパンと食パンを二つ買う。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_bread_2.mp3",
+  "text": "店員さんがパンを紙袋に入れます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_bread_2.mp3",
+  "text": "店員さんがパンを紙袋に入れる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_bread_3.mp3",
+  "text": "明日の朝ごはんにパンを食べます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_bread_3.mp3",
+  "text": "明日の朝ごはんにパンを食べる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_cake.mp3",
+  "text": "けーき",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_cake_0.mp3",
+  "text": "ショーケースの中のケーキを見ます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_cake_0.mp3",
+  "text": "ショーケースの中のケーキを見る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_cake_1.mp3",
+  "text": "イチゴのケーキを二つ注文します。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_cake_1.mp3",
+  "text": "イチゴのケーキを二つ注文する。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_cake_2.mp3",
+  "text": "ケーキを箱に詰めてもらいます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_cake_2.mp3",
+  "text": "ケーキを箱に詰めてもらう。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_cake_3.mp3",
+  "text": "家族と一緒におやつのケーキを食べます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_cake_3.mp3",
+  "text": "家族と一緒におやつのケーキを食べる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_doctor.mp3",
+  "text": "いしゃ",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_doctor_0.mp3",
+  "text": "診察室で医者に挨拶します。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_doctor_0.mp3",
+  "text": "診察室で医者に挨拶する。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_doctor_1.mp3",
+  "text": "医者に今の症状を説明します。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_doctor_1.mp3",
+  "text": "医者に今の症状を説明する。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_doctor_2.mp3",
+  "text": "医者が喉と胸の音を調べます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_doctor_2.mp3",
+  "text": "医者が喉と胸の音を調べる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_doctor_3.mp3",
+  "text": "医者の話をよく聞いてお礼を言います。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_doctor_3.mp3",
+  "text": "医者の話をよく聞いてお礼を言う。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_thermometer.mp3",
+  "text": "たいおんけい",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_thermometer_0.mp3",
+  "text": "看護師さんから体温計を借ります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_thermometer_0.mp3",
+  "text": "看護師さんから体温計を借りる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_thermometer_1.mp3",
+  "text": "体温計で今の熱を測ります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_thermometer_1.mp3",
+  "text": "体温計で今の熱を測る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_thermometer_2.mp3",
+  "text": "体温計の数字を確認します。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_thermometer_2.mp3",
+  "text": "体温計の数字を確認する。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_thermometer_3.mp3",
+  "text": "測り終わったら体温計を返します。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_thermometer_3.mp3",
+  "text": "測り終わったら体温計を返す。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_reception_desk.mp3",
+  "text": "うけつけ",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_reception_desk_0.mp3",
+  "text": "病院に入ってすぐ受付へ行きます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_reception_desk_0.mp3",
+  "text": "病院に入ってすぐ受付へ行く。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_reception_desk_1.mp3",
+  "text": "受付で名前と生年月日を書きます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_reception_desk_1.mp3",
+  "text": "受付で名前と生年月日を書く。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_reception_desk_2.mp3",
+  "text": "受付で番号札をもらって待ちます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_reception_desk_2.mp3",
+  "text": "受付で番号札をもらって待つ。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_reception_desk_3.mp3",
+  "text": "診察のあと受付で会計をします。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_reception_desk_3.mp3",
+  "text": "診察のあと受付で会計をする。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_medicine.mp3",
+  "text": "くすり",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_medicine_0.mp3",
+  "text": "薬局の窓口で薬を受け取ります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_medicine_0.mp3",
+  "text": "薬局の窓口で薬を受け取る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_medicine_1.mp3",
+  "text": "薬の飲み方と回数を聞きます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_medicine_1.mp3",
+  "text": "薬の飲み方と回数を聞く。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_medicine_2.mp3",
+  "text": "ご飯のあとに水で薬を飲みます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_medicine_2.mp3",
+  "text": "ご飯のあとに水で薬を飲む。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_medicine_3.mp3",
+  "text": "薬を飲んでゆっくり休みます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_medicine_3.mp3",
+  "text": "薬を飲んでゆっくり休む。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_mask.mp3",
+  "text": "ますく",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_mask_0.mp3",
+  "text": "薬局で新しいマスクを一箱買います。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_mask_0.mp3",
+  "text": "薬局で新しいマスクを一箱買う。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_mask_1.mp3",
+  "text": "風邪のときはマスクをつけます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_mask_1.mp3",
+  "text": "風邪のときはマスクをつける。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_mask_2.mp3",
+  "text": "電車に乗る前にマスクを直します。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_mask_2.mp3",
+  "text": "電車に乗る前にマスクを直す。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_mask_3.mp3",
+  "text": "家に帰ったらマスクを外して捨てます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_mask_3.mp3",
+  "text": "家に帰ったらマスクを外して捨てる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_ticket_machine.mp3",
+  "text": "けんばいき",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_ticket_machine_0.mp3",
+  "text": "駅の券売機の前に立ちます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_ticket_machine_0.mp3",
+  "text": "駅の券売機の前に立つ。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_ticket_machine_1.mp3",
+  "text": "券売機の画面で行き先を選びます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_ticket_machine_1.mp3",
+  "text": "券売機の画面で行き先を選ぶ。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_ticket_machine_2.mp3",
+  "text": "券売機にお金を入れて切符を買います。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_ticket_machine_2.mp3",
+  "text": "券売機にお金を入れて切符を買う。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_ticket_machine_3.mp3",
+  "text": "券売機から切符とお釣りを取ります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_ticket_machine_3.mp3",
+  "text": "券売機から切符とお釣りを取る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_ticket_gate.mp3",
+  "text": "かいさつ",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_ticket_gate_0.mp3",
+  "text": "切符を持って改札へ進みます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_ticket_gate_0.mp3",
+  "text": "切符を持って改札へ進む。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_ticket_gate_1.mp3",
+  "text": "改札にICカードをタッチします。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_ticket_gate_1.mp3",
+  "text": "改札にICカードをタッチする。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_ticket_gate_2.mp3",
+  "text": "改札を通ってホームへ向かいます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_ticket_gate_2.mp3",
+  "text": "改札を通ってホームへ向かう。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_ticket_gate_3.mp3",
+  "text": "駅に着いたら改札から外へ出ます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_ticket_gate_3.mp3",
+  "text": "駅に着いたら改札から外へ出る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_platform.mp3",
+  "text": "ほーむ",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_platform_0.mp3",
+  "text": "二番線のホームへ歩いて行きます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_platform_0.mp3",
+  "text": "二番線のホームへ歩いて行く。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_platform_1.mp3",
+  "text": "ホームの黄色い線の内側で待ちます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_platform_1.mp3",
+  "text": "ホームの黄色い線の内側で待つ。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_platform_2.mp3",
+  "text": "ホームの案内板で時刻を確認します。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_platform_2.mp3",
+  "text": "ホームの案内板で時刻を確認する。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_platform_3.mp3",
+  "text": "電車がホームに入ってきます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_platform_3.mp3",
+  "text": "電車がホームに入ってくる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_train.mp3",
+  "text": "でんしゃ",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_train_0.mp3",
+  "text": "次の電車があと三分で来ます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_train_0.mp3",
+  "text": "次の電車があと三分で来る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_train_1.mp3",
+  "text": "電車のドアが開いたら乗ります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_train_1.mp3",
+  "text": "電車のドアが開いたら乗る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_train_2.mp3",
+  "text": "電車の中で空いている席に座ります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_train_2.mp3",
+  "text": "電車の中で空いている席に座る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_train_3.mp3",
+  "text": "次の駅で電車を降ります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_train_3.mp3",
+  "text": "次の駅で電車を降りる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_train_ticket.mp3",
+  "text": "きっぷ",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_train_ticket_0.mp3",
+  "text": "券売機で片道の切符を買います。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_train_ticket_0.mp3",
+  "text": "券売機で片道の切符を買う。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_train_ticket_1.mp3",
+  "text": "切符の値段と行き先を確認します。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_train_ticket_1.mp3",
+  "text": "切符の値段と行き先を確認する。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_train_ticket_2.mp3",
+  "text": "なくさないように切符をポケットに入れます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_train_ticket_2.mp3",
+  "text": "なくさないように切符をポケットに入れる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_train_ticket_3.mp3",
+  "text": "降りるとき改札に切符を入れます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_train_ticket_3.mp3",
+  "text": "降りるとき改札に切符を入れる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_slide.mp3",
+  "text": "すべりだい",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_slide_0.mp3",
+  "text": "公園の滑り台まで走って行きます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_slide_0.mp3",
+  "text": "公園の滑り台まで走って行く。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_slide_1.mp3",
+  "text": "滑り台の階段をゆっくり上ります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_slide_1.mp3",
+  "text": "滑り台の階段をゆっくり上る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_slide_2.mp3",
+  "text": "上から一気に滑り台を滑ります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_slide_2.mp3",
+  "text": "上から一気に滑り台を滑る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_slide_3.mp3",
+  "text": "楽しくて滑り台を何回も遊びます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_slide_3.mp3",
+  "text": "楽しくて滑り台を何回も遊ぶ。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_swing.mp3",
+  "text": "ぶらんこ",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_swing_0.mp3",
+  "text": "空いているブランコに座ります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_swing_0.mp3",
+  "text": "空いているブランコに座る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_swing_1.mp3",
+  "text": "両手でブランコの鎖をしっかり握ります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_swing_1.mp3",
+  "text": "両手でブランコの鎖をしっかり握る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_swing_2.mp3",
+  "text": "足を伸ばしてブランコを高くこぎます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_swing_2.mp3",
+  "text": "足を伸ばしてブランコを高くこぐ。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_swing_3.mp3",
+  "text": "止まってからブランコを降ります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_swing_3.mp3",
+  "text": "止まってからブランコを降りる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_fountain.mp3",
+  "text": "ふんすい",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_fountain_0.mp3",
+  "text": "公園の真ん中に大きな噴水があります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_fountain_0.mp3",
+  "text": "公園の真ん中に大きな噴水がある。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_fountain_1.mp3",
+  "text": "噴水のそばは夏でも涼しいです。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_fountain_1.mp3",
+  "text": "噴水のそばは夏でも涼しい。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_fountain_2.mp3",
+  "text": "噴水の前で記念写真を撮ります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_fountain_2.mp3",
+  "text": "噴水の前で記念写真を撮る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_fountain_3.mp3",
+  "text": "噴水の音を聞きながら休みます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_fountain_3.mp3",
+  "text": "噴水の音を聞きながら休む。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_postbox.mp3",
+  "text": "ゆうびんぽすと",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_postbox_0.mp3",
+  "text": "手紙を持って郵便ポストまで歩きます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_postbox_0.mp3",
+  "text": "手紙を持って郵便ポストまで歩く。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_postbox_1.mp3",
+  "text": "切手が貼ってあるか郵便ポストの前で確認します。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_postbox_1.mp3",
+  "text": "切手が貼ってあるか郵便ポストの前で確認する。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_postbox_2.mp3",
+  "text": "郵便ポストの口に手紙を入れます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_postbox_2.mp3",
+  "text": "郵便ポストの口に手紙を入れる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_postbox_3.mp3",
+  "text": "郵便ポストの回収時間を見ます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_postbox_3.mp3",
+  "text": "郵便ポストの回収時間を見る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_parcel.mp3",
+  "text": "こづつみ",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_parcel_0.mp3",
+  "text": "家から小包を郵便局へ運びます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_parcel_0.mp3",
+  "text": "家から小包を郵便局へ運ぶ。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_parcel_1.mp3",
+  "text": "窓口で小包の重さを量ってもらいます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_parcel_1.mp3",
+  "text": "窓口で小包の重さを量ってもらう。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_parcel_2.mp3",
+  "text": "小包の送料を払って伝票をもらいます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_parcel_2.mp3",
+  "text": "小包の送料を払って伝票をもらう。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_parcel_3.mp3",
+  "text": "小包が無事に届くのを楽しみにします。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_parcel_3.mp3",
+  "text": "小包が無事に届くのを楽しみにする。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_envelope.mp3",
+  "text": "ふうとう",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_envelope_0.mp3",
+  "text": "白い封筒に手紙を折って入れます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_envelope_0.mp3",
+  "text": "白い封筒に手紙を折って入れる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_envelope_1.mp3",
+  "text": "封筒の表に住所と名前を書きます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_envelope_1.mp3",
+  "text": "封筒の表に住所と名前を書く。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_envelope_2.mp3",
+  "text": "封筒の右上に切手を貼ります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_envelope_2.mp3",
+  "text": "封筒の右上に切手を貼る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_envelope_3.mp3",
+  "text": "封筒をしっかり閉じて出します。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_envelope_3.mp3",
+  "text": "封筒をしっかり閉じて出す。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_atm.mp3",
+  "text": "えーてぃーえむ",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_atm_0.mp3",
+  "text": "銀行のATMの列に並びます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_atm_0.mp3",
+  "text": "銀行のATMの列に並ぶ。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_atm_1.mp3",
+  "text": "ATMにキャッシュカードを入れます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_atm_1.mp3",
+  "text": "ATMにキャッシュカードを入れる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_atm_2.mp3",
+  "text": "ATMの画面で暗証番号を押します。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_atm_2.mp3",
+  "text": "ATMの画面で暗証番号を押す。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_atm_3.mp3",
+  "text": "ATMからカードと現金を取ります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_atm_3.mp3",
+  "text": "ATMからカードと現金を取る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_cash.mp3",
+  "text": "げんきん",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_cash_0.mp3",
+  "text": "ATMで少し現金をおろします。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_cash_0.mp3",
+  "text": "ATMで少し現金をおろす。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_cash_1.mp3",
+  "text": "おろした現金の金額を数えます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_cash_1.mp3",
+  "text": "おろした現金の金額を数える。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_cash_2.mp3",
+  "text": "現金を丁寧に財布に入れます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_cash_2.mp3",
+  "text": "現金を丁寧に財布に入れる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_cash_3.mp3",
+  "text": "小さい店では現金で払います。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_cash_3.mp3",
+  "text": "小さい店では現金で払う。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
   "file": "ja/d_garden_1_0.mp3",
   "text": "きれいな花ですね。",
   "voice": "ja-JP-NanamiNeural"
@@ -11200,6 +12505,731 @@
   "voice": "id-ID-GadisNeural"
  },
  {
+  "file": "id/w_shopping_basket.mp3",
+  "text": "keranjang belanja",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_shopping_basket_0.mp3",
+  "text": "Aku ambil keranjang belanja di pintu masuk.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_shopping_basket_1.mp3",
+  "text": "Aku masukkan minuman ke keranjang belanja.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_shopping_basket_2.mp3",
+  "text": "Aku bawa keranjang belanja ke kasir.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_shopping_basket_3.mp3",
+  "text": "Setelah bayar aku kembalikan keranjang belanja.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_cash_register.mp3",
+  "text": "kasir",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_cash_register_0.mp3",
+  "text": "Aku antre di kasir sambil membawa barang.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_cash_register_1.mp3",
+  "text": "Aku minta satu kantong di kasir.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_cash_register_2.mp3",
+  "text": "Aku bayar pakai kartu di kasir.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_cash_register_3.mp3",
+  "text": "Aku terima kembalian di kasir.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_bento.mp3",
+  "text": "nasi kotak",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_bento_0.mp3",
+  "text": "Aku pilih nasi kotak favorit dari rak.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_bento_1.mp3",
+  "text": "Aku minta pegawai hangatkan nasi kotak.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_bento_2.mp3",
+  "text": "Aku masukkan nasi kotak hangat ke kantong.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_bento_3.mp3",
+  "text": "Sampai rumah aku makan nasi kotak.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_onigiri.mp3",
+  "text": "onigiri",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_onigiri_0.mp3",
+  "text": "Aku cari onigiri untuk sarapan.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_onigiri_1.mp3",
+  "text": "Aku beli satu onigiri isi salmon.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_onigiri_2.mp3",
+  "text": "Aku buka bungkus onigiri pelan-pelan.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_onigiri_3.mp3",
+  "text": "Aku makan onigiri sambil minum teh.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_drink_cooler.mp3",
+  "text": "kulkas minuman",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_drink_cooler_0.mp3",
+  "text": "Aku jalan ke kulkas minuman di belakang toko.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_drink_cooler_1.mp3",
+  "text": "Aku buka pintu kulkas minuman.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_drink_cooler_2.mp3",
+  "text": "Aku ambil teh dingin dari kulkas minuman.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_drink_cooler_3.mp3",
+  "text": "Aku tutup rapat pintu kulkas minuman.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_receipt.mp3",
+  "text": "struk",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_receipt_0.mp3",
+  "text": "Aku terima struk dari kasir.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_receipt_1.mp3",
+  "text": "Aku cek total harga di struk.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_receipt_2.mp3",
+  "text": "Aku simpan struk ke dalam dompet.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_receipt_3.mp3",
+  "text": "Kalau tidak perlu, aku buang struk ke tempat sampah.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_coffee.mp3",
+  "text": "kopi",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_coffee_0.mp3",
+  "text": "Aku pesan secangkir kopi hangat.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_coffee_1.mp3",
+  "text": "Aku tambah sedikit susu ke dalam kopi.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_coffee_2.mp3",
+  "text": "Aku nikmati aroma kopi lalu meminumnya.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_coffee_3.mp3",
+  "text": "Setelah habis minum kopi aku merasa santai.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_menu.mp3",
+  "text": "menu",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_menu_0.mp3",
+  "text": "Aku buka buku menu di atas meja.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_menu_1.mp3",
+  "text": "Aku pilih minuman sambil melihat menu.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_menu_2.mp3",
+  "text": "Boleh aku minta menu bahasa Inggris?",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_menu_3.mp3",
+  "text": "Setelah pesan aku tutup buku menu.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_cafe_counter.mp3",
+  "text": "meja kasir",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_cafe_counter_0.mp3",
+  "text": "Aku jalan ke meja kasir untuk pesan.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_cafe_counter_1.mp3",
+  "text": "Aku bayar dulu di meja kasir.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_cafe_counter_2.mp3",
+  "text": "Aku tunggu minuman di samping meja kasir.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_cafe_counter_3.mp3",
+  "text": "Aku ambil kopi yang sudah jadi dari meja kasir.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_bread.mp3",
+  "text": "roti",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_bread_0.mp3",
+  "text": "Aku ambil roti hangat ke atas nampan.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_bread_1.mp3",
+  "text": "Aku beli dua potong roti manis dan roti tawar.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_bread_2.mp3",
+  "text": "Pegawai masukkan roti ke kantong kertas.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_bread_3.mp3",
+  "text": "Besok pagi aku makan roti untuk sarapan.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_cake.mp3",
+  "text": "kue",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_cake_0.mp3",
+  "text": "Aku lihat berbagai kue di etalase kaca.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_cake_1.mp3",
+  "text": "Aku pesan dua potong kue stroberi.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_cake_2.mp3",
+  "text": "Aku minta kue dimasukkan ke kotak.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_cake_3.mp3",
+  "text": "Aku makan kue sore bareng keluarga.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_doctor.mp3",
+  "text": "dokter",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_doctor_0.mp3",
+  "text": "Aku sapa dokter di ruang periksa.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_doctor_1.mp3",
+  "text": "Aku jelaskan gejala yang aku rasa ke dokter.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_doctor_2.mp3",
+  "text": "Dokter memeriksa tenggorokan dan napasku.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_doctor_3.mp3",
+  "text": "Aku dengarkan saran dokter lalu berterima kasih.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_thermometer.mp3",
+  "text": "termometer",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_thermometer_0.mp3",
+  "text": "Aku pinjam termometer dari perawat.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_thermometer_1.mp3",
+  "text": "Aku ukur suhu tubuh dengan termometer.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_thermometer_2.mp3",
+  "text": "Aku cek angka di layar termometer.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_thermometer_3.mp3",
+  "text": "Setelah selesai aku kembalikan termometer.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_reception_desk.mp3",
+  "text": "meja pendaftaran",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_reception_desk_0.mp3",
+  "text": "Begitu masuk klinik aku langsung ke meja pendaftaran.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_reception_desk_1.mp3",
+  "text": "Aku tulis nama di formulir meja pendaftaran.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_reception_desk_2.mp3",
+  "text": "Aku ambil nomor antrean di meja pendaftaran lalu menunggu.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_reception_desk_3.mp3",
+  "text": "Setelah periksa aku bayar di meja pendaftaran.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_medicine.mp3",
+  "text": "obat",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_medicine_0.mp3",
+  "text": "Aku ambil obat di loket apotek.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_medicine_1.mp3",
+  "text": "Aku tanya dosis dan aturan minum obat.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_medicine_2.mp3",
+  "text": "Setelah makan aku minum obat dengan air.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_medicine_3.mp3",
+  "text": "Habis minum obat aku istirahat yang cukup.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_mask.mp3",
+  "text": "masker",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_mask_0.mp3",
+  "text": "Aku beli sekotak masker baru di apotek.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_mask_1.mp3",
+  "text": "Saat flu aku selalu pakai masker.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_mask_2.mp3",
+  "text": "Sebelum naik kereta aku rapikan masker.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_mask_3.mp3",
+  "text": "Sampai rumah aku lepas masker lalu membuangnya.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_ticket_machine.mp3",
+  "text": "mesin tiket",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_ticket_machine_0.mp3",
+  "text": "Aku berdiri di depan mesin tiket stasiun.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_ticket_machine_1.mp3",
+  "text": "Aku pilih tujuan di layar mesin tiket.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_ticket_machine_2.mp3",
+  "text": "Aku masukkan uang ke mesin tiket untuk beli tiket.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_ticket_machine_3.mp3",
+  "text": "Aku ambil tiket dan kembalian dari mesin tiket.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_ticket_gate.mp3",
+  "text": "gerbang tiket",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_ticket_gate_0.mp3",
+  "text": "Aku jalan menuju gerbang tiket sambil pegang tiket.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_ticket_gate_1.mp3",
+  "text": "Aku tempel kartu di gerbang tiket.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_ticket_gate_2.mp3",
+  "text": "Aku lewat gerbang tiket menuju peron.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_ticket_gate_3.mp3",
+  "text": "Setelah sampai tujuan aku keluar lewat gerbang tiket.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_platform.mp3",
+  "text": "peron",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_platform_0.mp3",
+  "text": "Aku jalan menuju peron jalur dua.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_platform_1.mp3",
+  "text": "Aku tunggu di belakang garis kuning peron.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_platform_2.mp3",
+  "text": "Aku cek jadwal di papan informasi peron.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_platform_3.mp3",
+  "text": "Kereta mulai masuk ke peron.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_train.mp3",
+  "text": "kereta",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_train_0.mp3",
+  "text": "Kereta berikutnya datang tiga menit lagi.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_train_1.mp3",
+  "text": "Begitu pintu kereta terbuka aku langsung naik.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_train_2.mp3",
+  "text": "Di dalam kereta aku duduk di kursi yang kosong.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_train_3.mp3",
+  "text": "Aku turun dari kereta di stasiun berikutnya.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_train_ticket.mp3",
+  "text": "tiket kereta",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_train_ticket_0.mp3",
+  "text": "Aku beli tiket kereta sekali jalan di mesin.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_train_ticket_1.mp3",
+  "text": "Aku cek harga dan tujuan di tiket kereta.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_train_ticket_2.mp3",
+  "text": "Aku simpan tiket kereta di saku supaya tidak hilang.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_train_ticket_3.mp3",
+  "text": "Saat keluar aku masukkan tiket kereta ke gerbang.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_slide.mp3",
+  "text": "perosotan",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_slide_0.mp3",
+  "text": "Aku lari menuju perosotan di taman.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_slide_1.mp3",
+  "text": "Aku naik tangga perosotan pelan-pelan.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_slide_2.mp3",
+  "text": "Aku meluncur dari atas perosotan.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_slide_3.mp3",
+  "text": "Karena seru aku main perosotan berkali-kali.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_swing.mp3",
+  "text": "ayunan",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_swing_0.mp3",
+  "text": "Aku duduk di ayunan yang kosong.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_swing_1.mp3",
+  "text": "Aku pegang rantai ayunan erat-erat dengan dua tangan.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_swing_2.mp3",
+  "text": "Aku dorong kaki supaya ayunan melambung tinggi.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_swing_3.mp3",
+  "text": "Setelah berhenti baru aku turun dari ayunan.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_fountain.mp3",
+  "text": "air mancur",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_fountain_0.mp3",
+  "text": "Di tengah taman ada air mancur yang besar.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_fountain_1.mp3",
+  "text": "Di dekat air mancur terasa sejuk meski musim panas.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_fountain_2.mp3",
+  "text": "Aku foto kenang-kenangan di depan air mancur.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_fountain_3.mp3",
+  "text": "Aku istirahat sambil mendengarkan suara air mancur.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_postbox.mp3",
+  "text": "kotak pos",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_postbox_0.mp3",
+  "text": "Aku jalan ke kotak pos sambil membawa surat.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_postbox_1.mp3",
+  "text": "Aku cek perangko dulu di depan kotak pos.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_postbox_2.mp3",
+  "text": "Aku masukkan surat ke lubang kotak pos.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_postbox_3.mp3",
+  "text": "Aku lihat jadwal pengambilan di kotak pos.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_parcel.mp3",
+  "text": "paket",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_parcel_0.mp3",
+  "text": "Aku bawa paket dari rumah ke kantor pos.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_parcel_1.mp3",
+  "text": "Aku minta petugas timbang berat paket di loket.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_parcel_2.mp3",
+  "text": "Aku bayar ongkos kirim paket lalu terima resinya.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_parcel_3.mp3",
+  "text": "Aku harap paket sampai dengan selamat.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_envelope.mp3",
+  "text": "amplop",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_envelope_0.mp3",
+  "text": "Aku lipat surat lalu masukkan ke amplop putih.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_envelope_1.mp3",
+  "text": "Aku tulis alamat dan nama di bagian depan amplop.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_envelope_2.mp3",
+  "text": "Aku tempel perangko di pojok kanan atas amplop.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_envelope_3.mp3",
+  "text": "Aku tutup rapat amplop lalu mengirimkannya.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_atm.mp3",
+  "text": "ATM",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_atm_0.mp3",
+  "text": "Aku antre di depan mesin ATM bank.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_atm_1.mp3",
+  "text": "Aku masukkan kartu ke mesin ATM.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_atm_2.mp3",
+  "text": "Aku tekan nomor PIN di layar ATM.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_atm_3.mp3",
+  "text": "Aku ambil kartu dan uang dari mesin ATM.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_cash.mp3",
+  "text": "uang tunai",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_cash_0.mp3",
+  "text": "Aku tarik sedikit uang tunai di ATM.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_cash_1.mp3",
+  "text": "Aku hitung jumlah uang tunai yang baru ditarik.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_cash_2.mp3",
+  "text": "Aku simpan uang tunai rapi di dompet.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_cash_3.mp3",
+  "text": "Di toko kecil aku bayar pakai uang tunai.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
   "file": "id/d_garden_1_0.mp3",
   "text": "Bunganya cantik, ya.",
   "voice": "id-ID-GadisNeural"
@@ -15642,6 +17672,731 @@
  {
   "file": "en/p_room_town_3.mp3",
   "text": "I like this quiet town.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_shopping_basket.mp3",
+  "text": "shopping basket",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_shopping_basket_0.mp3",
+  "text": "I grab a shopping basket at the entrance.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_shopping_basket_1.mp3",
+  "text": "I put drinks into the shopping basket.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_shopping_basket_2.mp3",
+  "text": "I carry the shopping basket to the register.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_shopping_basket_3.mp3",
+  "text": "I put the shopping basket back after paying.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_cash_register.mp3",
+  "text": "cash register",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_cash_register_0.mp3",
+  "text": "I line up at the cash register with my items.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_cash_register_1.mp3",
+  "text": "I ask for a bag at the cash register.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_cash_register_2.mp3",
+  "text": "I pay by card at the cash register.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_cash_register_3.mp3",
+  "text": "I receive my change at the cash register.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_bento.mp3",
+  "text": "bento box",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_bento_0.mp3",
+  "text": "I choose my favorite bento box from the shelf.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_bento_1.mp3",
+  "text": "I ask the clerk to heat up my bento box.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_bento_2.mp3",
+  "text": "I put the warm bento box into my bag.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_bento_3.mp3",
+  "text": "I get home and eat my bento box.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_onigiri.mp3",
+  "text": "rice ball",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_onigiri_0.mp3",
+  "text": "I look for a rice ball for breakfast.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_onigiri_1.mp3",
+  "text": "I buy one salmon rice ball.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_onigiri_2.mp3",
+  "text": "I unwrap the rice ball carefully.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_onigiri_3.mp3",
+  "text": "I eat the rice ball together with tea.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_drink_cooler.mp3",
+  "text": "drink cooler",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_drink_cooler_0.mp3",
+  "text": "I walk to the drink cooler at the back of the store.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_drink_cooler_1.mp3",
+  "text": "I open the door of the drink cooler.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_drink_cooler_2.mp3",
+  "text": "I take a cold tea from the drink cooler.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_drink_cooler_3.mp3",
+  "text": "I close the drink cooler door firmly.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_receipt.mp3",
+  "text": "receipt",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_receipt_0.mp3",
+  "text": "I get the receipt from the cashier.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_receipt_1.mp3",
+  "text": "I check the total amount on the receipt.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_receipt_2.mp3",
+  "text": "I put the receipt away in my wallet.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_receipt_3.mp3",
+  "text": "I drop the receipt in the bin if I don't need it.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_coffee.mp3",
+  "text": "coffee",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_coffee_0.mp3",
+  "text": "I order a cup of hot coffee.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_coffee_1.mp3",
+  "text": "I add a little milk to my coffee.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_coffee_2.mp3",
+  "text": "I enjoy the aroma and drink my coffee.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_coffee_3.mp3",
+  "text": "I finish my coffee and take a breather.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_menu.mp3",
+  "text": "menu",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_menu_0.mp3",
+  "text": "I open the menu on the table.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_menu_1.mp3",
+  "text": "I decide on a drink while looking at the menu.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_menu_2.mp3",
+  "text": "Could I please see the English menu?",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_menu_3.mp3",
+  "text": "I close the menu after ordering.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_cafe_counter.mp3",
+  "text": "counter",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_cafe_counter_0.mp3",
+  "text": "I walk up to the counter to order.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_cafe_counter_1.mp3",
+  "text": "I pay first at the counter.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_cafe_counter_2.mp3",
+  "text": "I wait for my drink beside the counter.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_cafe_counter_3.mp3",
+  "text": "I pick up my coffee from the counter.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_bread.mp3",
+  "text": "bread",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_bread_0.mp3",
+  "text": "I place freshly baked bread onto my tray.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_bread_1.mp3",
+  "text": "I buy a sweet bun and a loaf of bread.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_bread_2.mp3",
+  "text": "The clerk puts the bread into a paper bag.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_bread_3.mp3",
+  "text": "I'll eat the bread for breakfast tomorrow.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_cake.mp3",
+  "text": "cake",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_cake_0.mp3",
+  "text": "I look at the cakes inside the display case.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_cake_1.mp3",
+  "text": "I order two slices of strawberry cake.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_cake_2.mp3",
+  "text": "I have the cake packed in a box.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_cake_3.mp3",
+  "text": "I enjoy the cake with my family as a snack.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_doctor.mp3",
+  "text": "doctor",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_doctor_0.mp3",
+  "text": "I greet the doctor in the exam room.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_doctor_1.mp3",
+  "text": "I explain my symptoms to the doctor.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_doctor_2.mp3",
+  "text": "The doctor checks my throat and breathing.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_doctor_3.mp3",
+  "text": "I listen to the doctor's advice and say thank you.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_thermometer.mp3",
+  "text": "thermometer",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_thermometer_0.mp3",
+  "text": "I borrow a thermometer from the nurse.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_thermometer_1.mp3",
+  "text": "I take my temperature with the thermometer.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_thermometer_2.mp3",
+  "text": "I check the reading on the thermometer.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_thermometer_3.mp3",
+  "text": "I return the thermometer once I'm done.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_reception_desk.mp3",
+  "text": "reception desk",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_reception_desk_0.mp3",
+  "text": "I head straight to the reception desk after entering.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_reception_desk_1.mp3",
+  "text": "I write my name on the form at the reception desk.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_reception_desk_2.mp3",
+  "text": "I take a number slip at the reception desk and wait.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_reception_desk_3.mp3",
+  "text": "I settle the bill at the reception desk after the exam.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_medicine.mp3",
+  "text": "medicine",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_medicine_0.mp3",
+  "text": "I pick up my medicine at the pharmacy counter.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_medicine_1.mp3",
+  "text": "I ask about the dosage and how to take the medicine.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_medicine_2.mp3",
+  "text": "I take the medicine with water after a meal.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_medicine_3.mp3",
+  "text": "I rest comfortably after taking the medicine.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_mask.mp3",
+  "text": "face mask",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_mask_0.mp3",
+  "text": "I buy a new box of face masks at the pharmacy.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_mask_1.mp3",
+  "text": "I put on a face mask when I have a cold.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_mask_2.mp3",
+  "text": "I adjust my face mask before boarding the train.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_mask_3.mp3",
+  "text": "I take off my face mask and throw it away at home.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_ticket_machine.mp3",
+  "text": "ticket machine",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_ticket_machine_0.mp3",
+  "text": "I stand in front of the station ticket machine.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_ticket_machine_1.mp3",
+  "text": "I select my destination on the ticket machine screen.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_ticket_machine_2.mp3",
+  "text": "I insert money into the ticket machine to buy a ticket.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_ticket_machine_3.mp3",
+  "text": "I take my ticket and change from the ticket machine.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_ticket_gate.mp3",
+  "text": "ticket gate",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_ticket_gate_0.mp3",
+  "text": "I walk up to the ticket gate with my ticket.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_ticket_gate_1.mp3",
+  "text": "I tap my IC card on the ticket gate.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_ticket_gate_2.mp3",
+  "text": "I walk through the ticket gate toward the platform.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_ticket_gate_3.mp3",
+  "text": "I exit through the ticket gate when I arrive.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_platform.mp3",
+  "text": "platform",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_platform_0.mp3",
+  "text": "I walk over to platform number two.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_platform_1.mp3",
+  "text": "I wait behind the yellow line on the platform.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_platform_2.mp3",
+  "text": "I check the departure time on the platform sign.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_platform_3.mp3",
+  "text": "The train pulls into the platform.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_train.mp3",
+  "text": "train",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_train_0.mp3",
+  "text": "The next train arrives in three minutes.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_train_1.mp3",
+  "text": "I board the train as soon as the doors open.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_train_2.mp3",
+  "text": "I sit in an empty seat inside the train.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_train_3.mp3",
+  "text": "I get off the train at the next station.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_train_ticket.mp3",
+  "text": "train ticket",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_train_ticket_0.mp3",
+  "text": "I buy a one-way train ticket at the machine.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_train_ticket_1.mp3",
+  "text": "I check the fare and destination on my train ticket.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_train_ticket_2.mp3",
+  "text": "I keep my train ticket in my pocket so I don't lose it.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_train_ticket_3.mp3",
+  "text": "I insert my train ticket into the gate when exiting.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_slide.mp3",
+  "text": "slide",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_slide_0.mp3",
+  "text": "I run over to the slide in the park.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_slide_1.mp3",
+  "text": "I climb up the steps of the slide slowly.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_slide_2.mp3",
+  "text": "I slide all the way down from the top of the slide.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_slide_3.mp3",
+  "text": "It's so fun that I go down the slide again and again.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_swing.mp3",
+  "text": "swing",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_swing_0.mp3",
+  "text": "I sit down on an empty swing.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_swing_1.mp3",
+  "text": "I hold onto the swing chains tightly with both hands.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_swing_2.mp3",
+  "text": "I pump my legs to make the swing go high.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_swing_3.mp3",
+  "text": "I wait until the swing stops before getting off.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_fountain.mp3",
+  "text": "fountain",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_fountain_0.mp3",
+  "text": "There is a big fountain in the middle of the park.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_fountain_1.mp3",
+  "text": "It feels cool beside the fountain even in summer.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_fountain_2.mp3",
+  "text": "I take a souvenir photo in front of the fountain.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_fountain_3.mp3",
+  "text": "I relax while listening to the sound of the fountain.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_postbox.mp3",
+  "text": "postbox",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_postbox_0.mp3",
+  "text": "I walk over to the postbox holding my letter.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_postbox_1.mp3",
+  "text": "I check that the stamp is attached in front of the postbox.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_postbox_2.mp3",
+  "text": "I drop the letter into the slot of the postbox.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_postbox_3.mp3",
+  "text": "I check the pickup schedule on the postbox.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_parcel.mp3",
+  "text": "parcel",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_parcel_0.mp3",
+  "text": "I carry the parcel from home to the post office.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_parcel_1.mp3",
+  "text": "I have the parcel weighed at the counter.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_parcel_2.mp3",
+  "text": "I pay the shipping fee for the parcel and get a slip.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_parcel_3.mp3",
+  "text": "I hope the parcel arrives safely.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_envelope.mp3",
+  "text": "envelope",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_envelope_0.mp3",
+  "text": "I fold the letter and put it into a white envelope.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_envelope_1.mp3",
+  "text": "I write the address and name on the front of the envelope.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_envelope_2.mp3",
+  "text": "I stick a stamp on the top right corner of the envelope.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_envelope_3.mp3",
+  "text": "I seal the envelope tightly and send it.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_atm.mp3",
+  "text": "ATM",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_atm_0.mp3",
+  "text": "I wait in line for the bank ATM.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_atm_1.mp3",
+  "text": "I insert my bank card into the ATM.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_atm_2.mp3",
+  "text": "I enter my PIN on the ATM screen.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_atm_3.mp3",
+  "text": "I take my card and money from the ATM.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_cash.mp3",
+  "text": "cash",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_cash_0.mp3",
+  "text": "I withdraw a little cash at the ATM.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_cash_1.mp3",
+  "text": "I count the cash I just withdrew.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_cash_2.mp3",
+  "text": "I put the cash neatly into my wallet.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_cash_3.mp3",
+  "text": "I pay with cash at small shops.",
   "voice": "en-US-JennyNeural"
  },
  {

@@ -1,5 +1,6 @@
 // 「家裡」場景：三層透天剖面屋＋2F 陽台＋前院花園＋停車場＋電梯，15 個空間（含 B1 地下室）、82 個可點物品。各物品在 userData.parts 提供動畫用零件。
 import * as THREE from "three";
+import { TOWN_HOST } from "../data/vocab.js";
 import { mat, box, rbox, cyl, sph, tor, cone, halfSphere, hit, canvasTex, woodTex, tileTex } from "./kit.js";
 const PI = Math.PI;
 const WOOD = { r: 0.55 }, CHROME = (c = "#d9dee4") => mat(c, { m: 0.9, r: 0.22 });
@@ -963,11 +964,19 @@ Object.assign(B, {
     g.userData.parts = { body: g };
   },
   supermarket(g) {
-    // 動態品牌超市（JA: LAWSON / ID: Indomaret / EN: SUPERMARKET；正面朝 +z，擺放時 rotY=PI 朝北面向主幹道）
-    box(g, 8.2, 3.5, 6.4, mat("#f8f9fa", { r: 0.6 }), 0, 1.75, 0);
-    const sTop = box(g, 8.38, 0.28, 6.56, mat("#0068b7"), 0, 3.42, 0);
-    const sMid = box(g, 8.38, 0.22, 6.56, mat("#ffffff"), 0, 3.16, 0);
-    const sBot = box(g, 8.38, 0.20, 6.56, mat("#e60012"), 0, 2.94, 0);
+    // 動態品牌超市（可自動開屋頂的透視室內空間；JA: LAWSON / ID: Indomaret / EN: SUPERMARKET）
+    const W = 8.2, H0 = 3.2, D = 6.4, t = 0.16;
+    const wallM = mat("#f8f9fa", { r: 0.65 }), floorM = mat("#f3efe6", { r: 0.9 });
+    box(g, W, 0.12, D, floorM, 0, 0.06, 0);
+    box(g, W, H0, t, wallM, 0, H0 / 2, -D / 2 + t / 2);
+    box(g, t, H0, D, wallM, -W / 2 + t / 2, H0 / 2, 0);
+    box(g, t, H0, D, wallM, W / 2 - t / 2, H0 / 2, 0);
+    for (const x of [-W / 2 + 0.45, W / 2 - 0.45]) box(g, 0.9, H0, t, wallM, x, H0 / 2, D / 2 - t / 2);
+    box(g, W, 0.72, 0.22, wallM, 0, H0 - 0.36, D / 2 - 0.08);
+    // 正面招牌色帶（掛在正面簷口，開屋頂時一樣看得到品牌）
+    const sTop = box(g, W + 0.18, 0.24, 0.28, mat("#0068b7"), 0, H0 + 0.12, D / 2 - 0.02);
+    const sMid = box(g, W + 0.18, 0.18, 0.28, mat("#ffffff"), 0, H0 - 0.09, D / 2 - 0.02);
+    const sBot = box(g, W + 0.18, 0.16, 0.28, mat("#e60012"), 0, H0 - 0.26, D / 2 - 0.02);
     const mkSign = (bg, fg, title, sub, bar) => canvasTex(320, 88, (c, w, hh) => {
       c.fillStyle = bg; c.fillRect(0, 0, w, hh);
       if (bar) { c.fillStyle = bar; c.fillRect(0, hh - 14, w, 14); }
@@ -982,127 +991,369 @@ Object.assign(B, {
       en: { tex: mkSign("#1b8a4b", "#ffffff", "SUPERMARKET", "FRESH MART", "#f39c12"), c: ["#1b8a4b", "#ffffff", "#f39c12"] },
     };
     const signM = mat("#ffffff", { map: brands.ja.tex, emap: brands.ja.tex, e: "#ffffff", ei: 0.45 });
-    const signMesh = box(g, 4.4, 1.0, 0.16, signM, 0, 4.15, 3.28);
-    // 落地玻璃與自動門
-    box(g, 6.8, 2.35, 0.08, mat("#d6f0ff", { t: 0.42, e: "#fff7e0", ei: 0.25 }), 0, 1.25, 3.2);
-    const doorL = box(g, 0.9, 2.2, 0.1, mat("#aed6f1", { t: 0.5 }), -0.45, 1.15, 3.24);
-    const doorR = box(g, 0.9, 2.2, 0.1, mat("#aed6f1", { t: 0.5 }), 0.45, 1.15, 3.24);
+    const signMesh = box(g, 4.4, 0.96, 0.16, signM, 0, H0 + 0.72, D / 2 + 0.04);
+    box(g, 6.4, 2.35, 0.06, mat("#d6f0ff", { t: 0.35, e: "#fff7e0", ei: 0.18 }), 0, 1.25, D / 2 - 0.08);
+    const doorL = box(g, 0.9, 2.2, 0.08, mat("#aed6f1", { t: 0.45 }), -0.45, 1.15, D / 2 - 0.04);
+    const doorR = box(g, 0.9, 2.2, 0.08, mat("#aed6f1", { t: 0.45 }), 0.45, 1.15, D / 2 - 0.04);
     doorL.userData.x0 = -0.45; doorR.userData.x0 = 0.45;
+    const roof = new THREE.Group(); g.add(roof);
+    const rTop = box(roof, W + 0.18, 0.24, D + 0.14, mat("#0068b7"), 0, H0 + 0.12, 0);
+    g.userData.roofGroup = roof;
     g.userData.setBrand = (lang) => {
       const b = brands[lang] || brands.en;
       signMesh.material.map = b.tex; signMesh.material.emissiveMap = b.tex; signMesh.material.needsUpdate = true;
       [sTop, sMid, sBot].forEach((m, i) => { m.material.color.set(b.c[i]); if (m.userData.base) m.userData.base.set(b.c[i]); });
+      rTop.material.color.set(b.c[0]); if (rTop.userData.base) rTop.userData.base.set(b.c[0]);
     };
     g.userData.parts = { doorL, doorR };
   },
   cafe(g) {
-    // 轉角咖啡廳（暖木外牆＋條紋遮陽棚＋戶外小圓桌）
-    box(g, 6.0, 3.4, 5.2, mat("#f5e6d3", { r: 0.78 }), 0, 1.7, 0);
-    box(g, 6.2, 0.35, 5.4, mat("#5d4037", { r: 0.7 }), 0, 3.55, 0);
-    // 條紋遮陽棚
+    const W = 6.0, H0 = 3.1, D = 5.2, t = 0.15;
+    const wallM = mat("#f5e6d3", { r: 0.78 });
+    box(g, W, 0.12, D, mat("#d7b899", { r: 0.88 }), 0, 0.06, 0);
+    box(g, W, H0, t, wallM, 0, H0 / 2, -D / 2 + t / 2);
+    box(g, t, H0, D, wallM, -W / 2 + t / 2, H0 / 2, 0);
+    box(g, t, H0, D, wallM, W / 2 - t / 2, H0 / 2, 0);
+    box(g, W, 0.75, t, wallM, 0, H0 - 0.375, D / 2 - t / 2);
     const awnTex = canvasTex(128, 64, (c, w, hh) => { for (let i = 0; i < 8; i++) { c.fillStyle = i % 2 ? "#fdf2e9" : "#8d4925"; c.fillRect(i * 16, 0, 16, hh); } });
-    const awn = box(g, 5.4, 0.14, 1.2, mat("#fff", { map: awnTex }), 0, 2.45, 3.05); awn.rotation.x = 0.28;
+    const awn = box(g, 5.4, 0.12, 1.1, mat("#fff", { map: awnTex }), 0, 2.45, 3.0); awn.rotation.x = 0.28;
     const signTex = canvasTex(256, 64, (c, w, hh) => { c.fillStyle = "#4e342e"; c.fillRect(0, 0, w, hh); c.fillStyle = "#ffe0b2"; c.font = "bold 36px sans-serif"; c.textAlign = "center"; c.textBaseline = "middle"; c.fillText("CAFE", w / 2, hh / 2 + 2); });
-    box(g, 2.8, 0.68, 0.12, mat("#fff", { map: signTex, emap: signTex, e: "#ffffff", ei: 0.4 }), 0, 3.95, 2.68);
-    box(g, 4.6, 2.0, 0.08, mat("#ffecc7", { t: 0.45, e: "#ffdf9e", ei: 0.3 }), 0, 1.15, 2.6);
-    box(g, 1.1, 2.1, 0.1, mat("#6d4c41", WOOD), -1.6, 1.05, 2.63);
-    // 戶外咖啡小桌與椅子
-    cyl(g, 0.45, 0.45, 0.06, mat("#8d6e63", WOOD), 1.4, 0.72, 3.45, 16);
-    cyl(g, 0.05, 0.06, 0.7, STEEL("#444"), 1.4, 0.35, 3.45, 10);
-    for (const x of [0.75, 2.05]) box(g, 0.42, 0.46, 0.42, mat("#a1887f", WOOD), x, 0.23, 3.45);
+    box(g, 2.8, 0.66, 0.12, mat("#fff", { map: signTex, emap: signTex, e: "#ffffff", ei: 0.4 }), 0, 3.65, 2.66);
+    box(g, 4.6, 2.0, 0.06, mat("#ffecc7", { t: 0.35, e: "#ffdf9e", ei: 0.2 }), 0, 1.15, 2.54);
+    for (const x of [-1.5, 1.4]) { cyl(g, 0.5, 0.5, 0.06, mat("#8d6e63", WOOD), x, 0.72, 1.2, 16); cyl(g, 0.05, 0.06, 0.68, STEEL("#444"), x, 0.36, 1.2, 10); }
+    const roof = new THREE.Group(); g.add(roof);
+    box(roof, W + 0.2, 0.3, D + 0.2, mat("#5d4037", { r: 0.7 }), 0, H0 + 0.15, 0);
+    g.userData.roofGroup = roof;
     g.userData.parts = { body: g };
   },
   bakery(g) {
-    // 麵包店（奶油牆＋焦糖屋簷＋麵包櫥窗）
-    box(g, 5.6, 3.4, 5.2, mat("#fdf3dc", { r: 0.8 }), 0, 1.7, 0);
-    box(g, 5.8, 0.45, 5.4, mat("#b9770e", { r: 0.7 }), 0, 3.6, 0);
+    const W = 5.6, H0 = 3.1, D = 5.2, t = 0.15;
+    const wallM = mat("#fdf3dc", { r: 0.8 });
+    box(g, W, 0.12, D, mat("#f3e5c8", { r: 0.9 }), 0, 0.06, 0);
+    box(g, W, H0, t, wallM, 0, H0 / 2, -D / 2 + t / 2);
+    box(g, t, H0, D, wallM, -W / 2 + t / 2, H0 / 2, 0);
+    box(g, t, H0, D, wallM, W / 2 - t / 2, H0 / 2, 0);
+    box(g, W, 0.75, t, wallM, 0, H0 - 0.375, D / 2 - t / 2);
     const awnTex = canvasTex(128, 64, (c, w, hh) => { for (let i = 0; i < 8; i++) { c.fillStyle = i % 2 ? "#fff8e7" : "#d35400"; c.fillRect(i * 16, 0, 16, hh); } });
-    const awn = box(g, 5.0, 0.14, 1.1, mat("#fff", { map: awnTex }), 0, 2.45, 3.0); awn.rotation.x = 0.28;
+    const awn = box(g, 5.0, 0.12, 1.05, mat("#fff", { map: awnTex }), 0, 2.45, 2.98); awn.rotation.x = 0.28;
     const signTex = canvasTex(256, 64, (c, w, hh) => { c.fillStyle = "#b9770e"; c.fillRect(0, 0, w, hh); c.fillStyle = "#fff8e7"; c.font = "bold 36px sans-serif"; c.textAlign = "center"; c.textBaseline = "middle"; c.fillText("BAKERY", w / 2, hh / 2 + 2); });
-    box(g, 2.8, 0.68, 0.12, mat("#fff", { map: signTex, emap: signTex, e: "#ffffff", ei: 0.4 }), 0, 4.05, 2.68);
-    box(g, 3.0, 1.75, 0.08, mat("#fff2cc", { t: 0.42, e: "#ffd98c", ei: 0.3 }), 0.7, 1.25, 2.6);
-    box(g, 1.1, 2.1, 0.1, mat("#873600", WOOD), -1.65, 1.05, 2.63);
-    // 櫥窗裡的麵包意象
-    for (const x of [0.1, 0.7, 1.3]) sph(g, 0.2, mat("#e59866", { r: 0.85 }), x, 0.95, 2.45, 1.3, 0.7, 0.9);
+    box(g, 2.8, 0.66, 0.12, mat("#fff", { map: signTex, emap: signTex, e: "#ffffff", ei: 0.4 }), 0, 3.65, 2.66);
+    box(g, 4.0, 1.9, 0.06, mat("#fff2cc", { t: 0.35 }), 0, 1.15, 2.54);
+    const roof = new THREE.Group(); g.add(roof);
+    box(roof, W + 0.2, 0.38, D + 0.2, mat("#b9770e", { r: 0.7 }), 0, H0 + 0.19, 0);
+    g.userData.roofGroup = roof;
     g.userData.parts = { body: g };
   },
   clinic(g) {
-    // 診所（純白兩層醫療建築＋紅十字招牌）
-    box(g, 6.4, 4.8, 6.0, mat("#f8fafc", { r: 0.65 }), 0, 2.4, 0);
-    box(g, 6.6, 0.3, 6.2, mat("#d6eaf8", { r: 0.6 }), 0, 4.9, 0);
+    const W = 6.4, H0 = 3.5, D = 6.0, t = 0.16;
+    const wallM = mat("#f8fafc", { r: 0.65 });
+    box(g, W, 0.12, D, mat("#eaf2f8", { r: 0.85 }), 0, 0.06, 0);
+    box(g, W, H0, t, wallM, 0, H0 / 2, -D / 2 + t / 2);
+    box(g, t, H0, D, wallM, -W / 2 + t / 2, H0 / 2, 0);
+    box(g, t, H0, D, wallM, W / 2 - t / 2, H0 / 2, 0);
+    box(g, W, 0.9, t, wallM, 0, H0 - 0.45, D / 2 - t / 2);
     const signTex = canvasTex(256, 72, (c, w, hh) => { c.fillStyle = "#ffffff"; c.fillRect(0, 0, w, hh); c.fillStyle = "#e74c3c"; c.fillRect(22, 16, 12, 40); c.fillRect(8, 30, 40, 12); c.fillStyle = "#1b4f72"; c.font = "bold 36px sans-serif"; c.textAlign = "left"; c.textBaseline = "middle"; c.fillText("CLINIC", 64, hh / 2 + 2); });
-    box(g, 3.4, 0.82, 0.14, mat("#fff", { map: signTex, emap: signTex, e: "#ffffff", ei: 0.45 }), 0, 5.4, 3.06);
-    for (const x of [-1.8, 1.8]) box(g, 1.5, 1.15, 0.08, mat("#cce6f8", { e: "#eaf6ff", ei: 0.25 }), x, 3.45, 3.02);
-    box(g, 2.4, 2.25, 0.08, mat("#d6f0ff", { t: 0.45 }), 0, 1.15, 3.02);
-    box(g, 3.0, 0.16, 1.1, mat("#5dade2"), 0, 2.45, 3.45);
+    box(g, 3.4, 0.82, 0.14, mat("#fff", { map: signTex, emap: signTex, e: "#ffffff", ei: 0.45 }), 0, H0 + 0.55, D / 2 + 0.04);
+    box(g, 4.4, 2.25, 0.06, mat("#d6f0ff", { t: 0.35 }), 0, 1.15, D / 2 - 0.06);
+    box(g, 3.0, 0.14, 1.0, mat("#5dade2"), 0, 2.45, D / 2 + 0.45);
+    const roof = new THREE.Group(); g.add(roof);
+    box(roof, W + 0.2, 0.3, D + 0.2, mat("#d6eaf8", { r: 0.6 }), 0, H0 + 0.15, 0);
+    g.userData.roofGroup = roof;
     g.userData.parts = { body: g };
   },
   pharmacy(g) {
-    // 藥局（白配薄荷綠＋綠十字招牌）
-    box(g, 5.2, 3.6, 5.6, mat("#f4fbf7", { r: 0.7 }), 0, 1.8, 0);
-    box(g, 5.4, 0.35, 5.8, mat("#27ae60", { r: 0.55 }), 0, 3.7, 0);
+    const W = 5.2, H0 = 3.2, D = 5.6, t = 0.15;
+    const wallM = mat("#f4fbf7", { r: 0.7 });
+    box(g, W, 0.12, D, mat("#e8f8f0", { r: 0.85 }), 0, 0.06, 0);
+    box(g, W, H0, t, wallM, 0, H0 / 2, -D / 2 + t / 2);
+    box(g, t, H0, D, wallM, -W / 2 + t / 2, H0 / 2, 0);
+    box(g, t, H0, D, wallM, W / 2 - t / 2, H0 / 2, 0);
+    box(g, W, 0.8, t, wallM, 0, H0 - 0.4, D / 2 - t / 2);
     const signTex = canvasTex(256, 72, (c, w, hh) => { c.fillStyle = "#ffffff"; c.fillRect(0, 0, w, hh); c.fillStyle = "#27ae60"; c.fillRect(20, 16, 12, 40); c.fillRect(6, 30, 40, 12); c.fillStyle = "#196f3d"; c.font = "bold 30px sans-serif"; c.textAlign = "left"; c.textBaseline = "middle"; c.fillText("PHARMACY", 58, hh / 2 + 2); });
-    box(g, 3.2, 0.78, 0.14, mat("#fff", { map: signTex, emap: signTex, e: "#ffffff", ei: 0.45 }), 0, 4.2, 2.86);
-    box(g, 3.8, 2.1, 0.08, mat("#d5f5e3", { t: 0.45, e: "#e9f7ef", ei: 0.25 }), 0, 1.15, 2.82);
+    box(g, 3.2, 0.76, 0.14, mat("#fff", { map: signTex, emap: signTex, e: "#ffffff", ei: 0.45 }), 0, H0 + 0.55, D / 2 + 0.04);
+    box(g, 3.8, 2.1, 0.06, mat("#d5f5e3", { t: 0.35 }), 0, 1.15, D / 2 - 0.06);
+    const roof = new THREE.Group(); g.add(roof);
+    box(roof, W + 0.2, 0.32, D + 0.2, mat("#27ae60", { r: 0.55 }), 0, H0 + 0.16, 0);
+    g.userData.roofGroup = roof;
     g.userData.parts = { body: g };
   },
   station(g) {
-    // 車站（斜屋頂站體＋鐘＋改札口雨棚＋後方月台與鐵軌）
-    box(g, 9.2, 3.6, 5.2, mat("#edf2f7", { r: 0.7 }), 0, 1.8, 0.4);
-    const r1 = box(g, 9.6, 0.28, 3.4, mat("#2c3e50", { r: 0.65 }), 0, 4.25, -0.8); r1.rotation.x = -0.35;
-    const r2 = box(g, 9.6, 0.28, 3.4, mat("#2c3e50", { r: 0.65 }), 0, 4.25, 1.6); r2.rotation.x = 0.35;
+    const W = 9.2, H0 = 3.2, D = 5.2, t = 0.16;
+    const wallM = mat("#edf2f7", { r: 0.7 });
+    box(g, W, 0.12, D, mat("#e2e8f0", { r: 0.85 }), 0, 0.06, 0.4);
+    box(g, t, H0, D, wallM, -W / 2 + t / 2, H0 / 2, 0.4);
+    box(g, t, H0, D, wallM, W / 2 - t / 2, H0 / 2, 0.4);
+    box(g, W, 0.78, t, wallM, 0, H0 - 0.39, 3.0 - t / 2);
     const signTex = canvasTex(320, 72, (c, w, hh) => { c.fillStyle = "#1a5276"; c.fillRect(0, 0, w, hh); c.fillStyle = "#ffffff"; c.font = "bold 36px sans-serif"; c.textAlign = "center"; c.textBaseline = "middle"; c.fillText("駅  STATION", w / 2, hh / 2 + 2); });
-    box(g, 4.2, 0.86, 0.16, mat("#fff", { map: signTex, emap: signTex, e: "#ffffff", ei: 0.45 }), 0, 3.55, 3.12);
-    // 入口與自動改札口
-    box(g, 4.8, 2.35, 0.08, mat("#d6eaf8", { t: 0.42 }), 0, 1.2, 3.02);
-    box(g, 5.2, 0.16, 1.3, mat("#5d6d7e"), 0, 2.55, 3.55);
-    for (const x of [-0.9, 0.9]) box(g, 0.22, 0.9, 0.9, STEEL("#5d6d7e"), x, 0.45, 3.35);
-    // 後方月台與鐵軌
-    box(g, 11.2, 0.55, 2.0, mat("#bdc3c7", { r: 0.9 }), 0, 0.275, -3.2);
-    box(g, 11.2, 0.03, 0.24, mat("#f4d03f"), 0, 0.56, -4.0);
-    for (const z of [-4.6, -5.3]) box(g, 12.2, 0.08, 0.1, STEEL("#555"), 0, 0.04, z);
+    box(g, 4.2, 0.84, 0.16, mat("#fff", { map: signTex, emap: signTex, e: "#ffffff", ei: 0.45 }), 0, 3.45, 3.1);
+    box(g, 5.2, 0.14, 1.2, mat("#5d6d7e"), 0, 2.55, 3.55);
+    box(g, 11.4, 0.42, 2.0, mat("#bdc3c7", { r: 0.9 }), 0, 0.21, -3.2);
+    box(g, 11.4, 0.03, 0.24, mat("#f4d03f"), 0, 0.43, -4.0);
+    for (const z of [-4.6, -5.3]) box(g, 13.0, 0.08, 0.1, STEEL("#555"), 0, 0.04, z);
+    const roof = new THREE.Group(); g.add(roof);
+    const r1 = box(roof, 9.6, 0.26, 3.4, mat("#2c3e50", { r: 0.65 }), 0, 3.85, -0.8); r1.rotation.x = -0.32;
+    const r2 = box(roof, 9.6, 0.26, 3.4, mat("#2c3e50", { r: 0.65 }), 0, 3.85, 1.6); r2.rotation.x = 0.32;
+    g.userData.roofGroup = roof;
     g.userData.parts = { body: g };
   },
   park(g) {
-    // 街角公園（草地＋步道＋大樹＋溜滑梯＋木長椅）
     box(g, 9.2, 0.18, 8.4, mat("#6ab04c", { r: 0.95 }), 0, -0.05, 0);
-    box(g, 1.8, 0.04, 8.4, mat("#d5cfc3", { r: 0.9 }), 0, 0.05, 0);
-    box(g, 9.2, 0.04, 1.8, mat("#d5cfc3", { r: 0.9 }), 0, 0.05, 0);
-    // 3 棵樹
-    for (const [x, z, s] of [[-3.1, -2.6, 1.05], [3.1, -2.4, 0.95], [3.0, 2.6, 1.0]]) {
-      cyl(g, 0.18 * s, 0.24 * s, 1.6 * s, mat("#7e5109", WOOD), x, 0.8 * s, z, 10);
-      sph(g, 1.05 * s, mat("#27ae60", { r: 0.9 }), x, 2.15 * s, z);
+    box(g, 1.6, 0.04, 8.4, mat("#d5cfc3", { r: 0.9 }), 0, 0.05, 0);
+    box(g, 9.2, 0.04, 1.6, mat("#d5cfc3", { r: 0.9 }), 0, 0.05, 0);
+    for (const [x, z, s] of [[3.2, -2.6, 1.05], [-3.4, -3.1, 0.85], [3.3, 3.2, 0.9]]) {
+      cyl(g, 0.16 * s, 0.22 * s, 1.5 * s, mat("#7e5109", WOOD), x, 0.75 * s, z, 10);
+      sph(g, 0.95 * s, mat("#27ae60", { r: 0.9 }), x, 2.0 * s, z);
     }
-    // 溜滑梯
-    box(g, 0.9, 1.5, 0.9, mat("#f39c12", { r: 0.5 }), -2.6, 0.78, 2.0);
-    const chute = box(g, 0.7, 0.1, 2.1, mat("#e74c3c", { r: 0.35 }), -1.35, 0.82, 2.0); chute.rotation.z = -0.58;
-    // 公園木長椅
     box(g, 1.9, 0.1, 0.55, mat("#a0522d", WOOD), 1.8, 0.52, -0.1);
     box(g, 1.9, 0.45, 0.08, mat("#a0522d", WOOD), 1.8, 0.82, -0.35);
     g.userData.parts = { body: g };
   },
   post_office(g) {
-    // 郵局（奶油牆＋橘紅屋頂＋〒招牌＋門口紅色郵筒）
-    box(g, 5.8, 3.6, 5.0, mat("#fef9ef", { r: 0.78 }), 0, 1.8, 0);
-    box(g, 6.0, 0.38, 5.2, mat("#e74c3c", { r: 0.6 }), 0, 3.72, 0);
+    const W = 5.8, H0 = 3.2, D = 5.0, t = 0.15;
+    const wallM = mat("#fef9ef", { r: 0.78 });
+    box(g, W, 0.12, D, mat("#f5efe2", { r: 0.9 }), 0, 0.06, 0);
+    box(g, W, H0, t, wallM, 0, H0 / 2, -D / 2 + t / 2);
+    box(g, t, H0, D, wallM, -W / 2 + t / 2, H0 / 2, 0);
+    box(g, t, H0, D, wallM, W / 2 - t / 2, H0 / 2, 0);
+    box(g, W, 0.78, t, wallM, 0, H0 - 0.39, D / 2 - t / 2);
     const signTex = canvasTex(256, 72, (c, w, hh) => { c.fillStyle = "#e74c3c"; c.fillRect(0, 0, w, hh); c.fillStyle = "#ffffff"; c.font = "bold 36px sans-serif"; c.textAlign = "center"; c.textBaseline = "middle"; c.fillText("〒 POST", w / 2, hh / 2 + 2); });
-    box(g, 3.0, 0.78, 0.14, mat("#fff", { map: signTex, emap: signTex, e: "#ffffff", ei: 0.45 }), 0, 4.2, 2.56);
-    box(g, 4.0, 2.1, 0.08, mat("#d6eaf8", { t: 0.42 }), 0, 1.15, 2.52);
-    // 門口紅郵筒
-    cyl(g, 0.12, 0.14, 0.9, STEEL("#555"), 2.1, 0.45, 3.05, 10);
-    rbox(g, 0.48, 0.62, 0.4, 0.06, mat("#e74c3c", { r: 0.4 }), 2.1, 1.15, 3.05);
+    box(g, 3.0, 0.76, 0.14, mat("#fff", { map: signTex, emap: signTex, e: "#ffffff", ei: 0.45 }), 0, H0 + 0.55, D / 2 + 0.04);
+    box(g, 4.0, 2.1, 0.06, mat("#d6eaf8", { t: 0.35 }), 0, 1.15, D / 2 - 0.06);
+    const roof = new THREE.Group(); g.add(roof);
+    box(roof, W + 0.2, 0.34, D + 0.2, mat("#e74c3c", { r: 0.6 }), 0, H0 + 0.17, 0);
+    g.userData.roofGroup = roof;
     g.userData.parts = { body: g };
   },
   bank_atm(g) {
-    // 銀行＋ATM（深藍白現代外牆＋發光 ATM 機台）
-    box(g, 5.4, 4.2, 5.0, mat("#eef3f8", { r: 0.65 }), 0, 2.1, 0);
-    box(g, 5.6, 0.4, 5.2, mat("#1f4e78", { r: 0.55 }), 0, 4.35, 0);
+    const W = 5.4, H0 = 3.4, D = 5.0, t = 0.15;
+    const wallM = mat("#eef3f8", { r: 0.65 });
+    box(g, W, 0.12, D, mat("#e5ecf4", { r: 0.85 }), 0, 0.06, 0);
+    box(g, W, H0, t, wallM, 0, H0 / 2, -D / 2 + t / 2);
+    box(g, t, H0, D, wallM, -W / 2 + t / 2, H0 / 2, 0);
+    box(g, t, H0, D, wallM, W / 2 - t / 2, H0 / 2, 0);
+    box(g, W, 0.82, t, wallM, 0, H0 - 0.41, D / 2 - t / 2);
     const signTex = canvasTex(256, 72, (c, w, hh) => { c.fillStyle = "#1f4e78"; c.fillRect(0, 0, w, hh); c.fillStyle = "#ffffff"; c.font = "bold 36px sans-serif"; c.textAlign = "center"; c.textBaseline = "middle"; c.fillText("BANK · ATM", w / 2, hh / 2 + 2); });
-    box(g, 3.4, 0.8, 0.14, mat("#fff", { map: signTex, emap: signTex, e: "#ffffff", ei: 0.45 }), 0, 4.8, 2.56);
-    box(g, 3.8, 2.2, 0.08, mat("#cde5f7", { t: 0.42 }), -0.4, 1.15, 2.52);
-    // 外牆 ATM 機台
-    rbox(g, 0.8, 1.75, 0.55, 0.06, mat("#2e86c1", { r: 0.4 }), 1.85, 0.9, 2.72);
-    box(g, 0.52, 0.42, 0.04, mat("#d6f5ff", { e: "#85d8ff", ei: 0.8 }), 1.85, 1.25, 3.0);
+    box(g, 3.4, 0.78, 0.14, mat("#fff", { map: signTex, emap: signTex, e: "#ffffff", ei: 0.45 }), 0, H0 + 0.55, D / 2 + 0.04);
+    box(g, 3.8, 2.2, 0.06, mat("#cde5f7", { t: 0.35 }), -0.4, 1.15, D / 2 - 0.06);
+    const roof = new THREE.Group(); g.add(roof);
+    box(roof, W + 0.2, 0.36, D + 0.2, mat("#1f4e78", { r: 0.55 }), 0, H0 + 0.18, 0);
+    g.userData.roofGroup = roof;
+    g.userData.parts = { body: g };
+  },
+
+  // ---- 29 個街區室內與設施 3D 物件 ----
+  shopping_basket(g) {
+    for (let i = 0; i < 3; i++) rbox(g, 0.62, 0.24, 0.44, 0.04, mat("#2e86c1", { r: 0.5 }), 0, 0.24 + i * 0.16, 0);
+    box(g, 0.58, 0.05, 0.05, mat("#f4d03f"), 0, 0.72, 0.16);
+    hit(g, 0.9, 0.9, 0.8, 0, 0.45, 0);
+    g.userData.parts = { body: g };
+  },
+  cash_register(g) {
+    box(g, 1.65, 0.9, 0.75, mat("#ecf0f1", { r: 0.6 }), 0, 0.45, 0);
+    box(g, 1.7, 0.06, 0.8, mat("#34495e", { r: 0.5 }), 0, 0.92, 0);
+    rbox(g, 0.48, 0.38, 0.32, 0.03, mat("#2c3e50", { r: 0.4 }), -0.15, 1.14, 0);
+    box(g, 0.36, 0.22, 0.03, mat("#85c1e9", { e: "#5dade2", ei: 0.7 }), -0.15, 1.18, 0.16);
+    g.userData.parts = { body: g };
+  },
+  bento(g) {
+    box(g, 1.7, 1.25, 0.7, mat("#f4f6f7", { r: 0.6 }), 0, 0.625, 0);
+    for (const [x, c1, c2] of [[-0.42, "#e74c3c", "#f9e79f"], [0.0, "#e67e22", "#abebc6"], [0.42, "#c0392b", "#f7dc6f"]]) {
+      rbox(g, 0.36, 0.1, 0.28, 0.02, mat("#2c3e50"), x, 1.31, 0.05);
+      box(g, 0.14, 0.04, 0.2, mat(c1), x - 0.08, 1.37, 0.05);
+      box(g, 0.14, 0.04, 0.2, mat(c2), x + 0.08, 1.37, 0.05);
+    }
+    g.userData.parts = { body: g };
+  },
+  onigiri(g) {
+    box(g, 1.5, 1.15, 0.7, mat("#fdfefe", { r: 0.6 }), 0, 0.575, 0);
+    for (const x of [-0.38, 0, 0.38]) {
+      cone(g, 0.16, 0.26, mat("#ffffff", { r: 0.85 }), x, 1.3, 0.05);
+      box(g, 0.18, 0.12, 0.18, mat("#1e272e", { r: 0.9 }), x, 1.23, 0.05);
+    }
+    g.userData.parts = { body: g };
+  },
+  drink_cooler(g) {
+    box(g, 4.6, 2.2, 0.75, mat("#d6eaf8", { r: 0.35 }), 0, 1.1, 0);
+    const door = box(g, 4.3, 1.85, 0.05, mat("#aed6f1", { t: 0.42, e: "#e8f8ff", ei: 0.35 }), 0, 1.15, 0.38);
+    const cols = ["#2ecc71", "#e74c3c", "#f39c12", "#3498db", "#9b59b6", "#1abc9c"];
+    for (let r = 0; r < 3; r++) for (let i = 0; i < 6; i++) cyl(g, 0.09, 0.09, 0.34, mat(cols[(i + r) % 6]), -1.75 + i * 0.7, 0.55 + r * 0.56, 0.12, 10);
+    g.userData.parts = { door };
+  },
+  receipt(g) {
+    rbox(g, 0.28, 0.2, 0.26, 0.03, mat("#2c3e50"), 0, 0.1, 0);
+    const paper = box(g, 0.16, 0.38, 0.02, mat("#ffffff", { e: "#f8f9fa", ei: 0.2 }), 0, 0.35, 0.02); paper.rotation.x = 0.22;
+    hit(g, 0.65, 0.7, 0.65, 0, 0.3, 0);
+    g.userData.parts = { paper };
+  },
+  coffee(g) {
+    cyl(g, 0.13, 0.1, 0.22, mat("#ffffff", { r: 0.3 }), 0, 0.12, 0, 14);
+    cyl(g, 0.11, 0.11, 0.02, mat("#4e342e"), 0, 0.22, 0, 14);
+    cyl(g, 0.18, 0.18, 0.02, mat("#ecf0f1"), 0, 0.01, 0, 14);
+    hit(g, 0.65, 0.6, 0.65, 0, 0.2, 0);
+    g.userData.parts = { body: g };
+  },
+  menu(g) {
+    const p1 = box(g, 0.3, 0.42, 0.03, mat("#6e2c00", WOOD), -0.14, 0.22, 0); p1.rotation.y = 0.35;
+    const p2 = box(g, 0.3, 0.42, 0.03, mat("#fef5e7"), 0.14, 0.22, 0); p2.rotation.y = -0.35;
+    hit(g, 0.75, 0.65, 0.65, 0, 0.25, 0);
+    g.userData.parts = { body: g };
+  },
+  cafe_counter(g) {
+    box(g, 3.6, 0.98, 0.85, mat("#7e5109", WOOD), 0, 0.49, 0);
+    box(g, 3.7, 0.08, 0.92, mat("#f5e6d3"), 0, 1.0, 0);
+    rbox(g, 0.65, 0.52, 0.48, 0.04, STEEL("#7f8c8d"), -0.9, 1.3, 0);
+    rbox(g, 0.85, 0.45, 0.48, 0.04, mat("#d6f0ff", { t: 0.48 }), 0.75, 1.26, 0.05);
+    g.userData.parts = { body: g };
+  },
+  bread(g) {
+    box(g, 1.8, 1.4, 0.75, mat("#b9770e", WOOD), 0, 0.7, 0);
+    for (const y of [0.85, 1.45]) for (const x of [-0.55, 0, 0.55]) sph(g, 0.2, mat("#e59866", { r: 0.85 }), x, y, 0.12, 1.25, 0.65, 0.9);
+    g.userData.parts = { body: g };
+  },
+  cake(g) {
+    box(g, 1.7, 0.9, 0.85, mat("#fdf2e9", { r: 0.6 }), 0, 0.45, 0);
+    box(g, 1.65, 0.7, 0.8, mat("#d6f0ff", { t: 0.42 }), 0, 1.25, 0);
+    cyl(g, 0.28, 0.28, 0.24, mat("#fff5f5"), -0.38, 1.08, 0, 16);
+    sph(g, 0.08, mat("#e74c3c"), -0.38, 1.24, 0);
+    cyl(g, 0.26, 0.26, 0.24, mat("#5d4037"), 0.38, 1.08, 0, 16);
+    g.userData.parts = { body: g };
+  },
+  doctor(g) {
+    box(g, 1.6, 0.78, 0.8, mat("#f8f9fa", { r: 0.6 }), 0, 0.39, 0.45);
+    cyl(g, 0.2, 0.24, 0.72, mat("#ffffff", { r: 0.6 }), 0, 0.92, -0.1, 12);
+    sph(g, 0.21, mat("#f5cba7", { r: 0.75 }), 0, 1.48, -0.1);
+    tor(g, 0.18, 0.025, mat("#2c3e50"), 0, 1.22, -0.02, PI);
+    hit(g, 1.6, 1.8, 1.5, 0, 0.9, 0.2);
+    g.userData.parts = { body: g };
+  },
+  thermometer(g) {
+    box(g, 0.9, 0.8, 0.65, mat("#ebf5fb", { r: 0.5 }), 0, 0.4, 0);
+    rbox(g, 0.52, 0.08, 0.14, 0.03, mat("#ffffff"), 0, 0.86, 0);
+    box(g, 0.18, 0.04, 0.08, mat("#85c1e9", { e: "#5dade2", ei: 0.7 }), -0.04, 0.91, 0);
+    box(g, 0.12, 0.05, 0.06, STEEL("#bfc9ca"), 0.28, 0.86, 0);
+    hit(g, 0.95, 1.0, 0.8, 0, 0.5, 0);
+    g.userData.parts = { body: g };
+  },
+  reception_desk(g) {
+    box(g, 2.2, 1.05, 0.78, mat("#d6eaf8", { r: 0.55 }), 0, 0.525, 0);
+    box(g, 2.26, 0.08, 0.86, mat("#ffffff"), 0, 1.08, 0);
+    rbox(g, 0.5, 0.36, 0.06, 0.02, mat("#2c3e50"), 0.3, 1.3, 0);
+    g.userData.parts = { body: g };
+  },
+  medicine(g) {
+    box(g, 2.2, 1.6, 0.65, mat("#f4fbf7", { r: 0.6 }), 0, 0.8, 0);
+    const cols = ["#27ae60", "#e74c3c", "#3498db", "#f39c12"];
+    for (let i = 0; i < 4; i++) {
+      cyl(g, 0.11, 0.11, 0.28, mat(cols[i]), -0.75 + i * 0.5, 1.75, 0.08, 12);
+      cyl(g, 0.09, 0.09, 0.06, mat("#ffffff"), -0.75 + i * 0.5, 1.92, 0.08, 12);
+    }
+    g.userData.parts = { body: g };
+  },
+  mask(g) {
+    box(g, 1.0, 0.9, 0.65, mat("#e8f8f5", { r: 0.6 }), 0, 0.45, 0);
+    rbox(g, 0.55, 0.26, 0.32, 0.03, mat("#5dade2"), 0, 1.04, 0);
+    box(g, 0.38, 0.2, 0.03, mat("#d6f0ff", { e: "#eaf6ff", ei: 0.25 }), 0, 1.24, 0);
+    hit(g, 1.0, 1.3, 0.8, 0, 0.65, 0);
+    g.userData.parts = { body: g };
+  },
+  ticket_machine(g) {
+    rbox(g, 1.15, 1.95, 0.65, 0.06, mat("#2e86c1", { r: 0.4 }), 0, 0.975, 0);
+    box(g, 0.72, 0.52, 0.04, mat("#d6f5ff", { e: "#76d7ea", ei: 0.8 }), 0, 1.35, 0.33);
+    box(g, 0.6, 0.18, 0.06, STEEL("#bdc3c7"), 0, 0.82, 0.34);
+    g.userData.parts = { body: g };
+  },
+  ticket_gate(g) {
+    for (const x of [-0.72, 0.72]) {
+      rbox(g, 0.28, 0.95, 1.25, 0.04, STEEL("#7f8c8d"), x, 0.475, 0);
+      box(g, 0.22, 0.04, 0.28, mat("#3498db", { e: "#5dade2", ei: 0.85 }), x, 0.97, 0.36);
+    }
+    const flapL = box(g, 0.48, 0.45, 0.05, mat("#e74c3c", { t: 0.7 }), -0.34, 0.58, 0);
+    const flapR = box(g, 0.48, 0.45, 0.05, mat("#e74c3c", { t: 0.7 }), 0.34, 0.58, 0);
+    flapL.userData.x0 = -0.34; flapR.userData.x0 = 0.34;
+    g.userData.parts = { flapL, flapR };
+  },
+  platform(g) {
+    const signTex = canvasTex(256, 64, (c, w, hh) => { c.fillStyle = "#ffffff"; c.fillRect(0, 0, w, hh); c.fillStyle = "#27ae60"; c.fillRect(0, hh - 16, w, 16); c.fillStyle = "#1c2833"; c.font = "bold 30px sans-serif"; c.textAlign = "center"; c.textBaseline = "middle"; c.fillText("1  PLATFORM", w / 2, 24); });
+    cyl(g, 0.05, 0.05, 2.1, STEEL("#5d6d7e"), -1.4, 1.45, 0, 10);
+    cyl(g, 0.05, 0.05, 2.1, STEEL("#5d6d7e"), 1.4, 1.45, 0, 10);
+    box(g, 3.1, 0.68, 0.1, mat("#fff", { map: signTex, emap: signTex, e: "#fff", ei: 0.35 }), 0, 2.35, 0);
+    box(g, 2.2, 0.45, 0.5, mat("#5d6d7e"), 0, 0.65, 0.35);
+    g.userData.parts = { body: g };
+  },
+  train(g) {
+    rbox(g, 11.4, 2.4, 1.85, 0.18, mat("#ecf0f1", { r: 0.3, m: 0.35 }), 0, 1.55, 0);
+    box(g, 11.46, 0.38, 1.9, mat("#2e86c1", { r: 0.4 }), 0, 1.25, 0);
+    for (let i = -4; i <= 4; i++) box(g, 0.85, 0.72, 1.92, mat("#34495e", { e: "#aed6f1", ei: 0.25 }), i * 1.15, 1.88, 0);
+    for (const x of [-5.72, 5.72]) sph(g, 0.14, mat("#f9e79f", { e: "#fff3a0", ei: 1.0 }), x, 1.1, 0.45);
+    g.userData.parts = { body: g };
+  },
+  train_ticket(g) {
+    box(g, 0.75, 0.85, 0.55, mat("#d6eaf8", { r: 0.5 }), 0, 0.425, 0);
+    const tk = box(g, 0.48, 0.04, 0.28, mat("#85c1e9", { e: "#d6f0ff", ei: 0.3 }), 0, 0.88, 0);
+    box(g, 0.44, 0.045, 0.06, mat("#1b4f72"), 0, 0.885, 0.08);
+    hit(g, 0.9, 1.1, 0.8, 0, 0.55, 0);
+    g.userData.parts = { tk };
+  },
+  slide(g) {
+    box(g, 0.95, 1.65, 0.95, mat("#f39c12", { r: 0.5 }), -0.7, 0.85, 0);
+    const chute = box(g, 0.72, 0.1, 2.2, mat("#e74c3c", { r: 0.35 }), 0.65, 0.88, 0); chute.rotation.z = -0.58;
+    box(g, 0.1, 1.7, 0.85, mat("#d35400"), -1.25, 0.85, 0);
+    g.userData.parts = { body: g };
+  },
+  swing(g) {
+    const p = STEEL("#5dade2");
+    for (const x of [-1.25, 1.25]) {
+      const l1 = cyl(g, 0.06, 0.06, 2.4, p, x, 1.15, -0.45, 10); l1.rotation.x = 0.22;
+      const l2 = cyl(g, 0.06, 0.06, 2.4, p, x, 1.15, 0.45, 10); l2.rotation.x = -0.22;
+    }
+    cyl(g, 0.06, 0.06, 2.65, p, 0, 2.28, 0, 10).rotation.z = PI / 2;
+    const seats = new THREE.Group(); seats.position.set(0, 2.25, 0); g.add(seats);
+    for (const x of [-0.52, 0.52]) {
+      for (const dx of [-0.2, 0.2]) cyl(seats, 0.015, 0.015, 1.55, STEEL("#aaa"), x + dx, -0.78, 0, 6);
+      box(seats, 0.52, 0.07, 0.28, mat("#f4d03f"), x, -1.55, 0);
+    }
+    g.userData.parts = { seats };
+  },
+  fountain(g) {
+    cyl(g, 1.25, 1.35, 0.38, mat("#d5d8dc", { r: 0.8 }), 0, 0.22, 0, 20);
+    cyl(g, 1.08, 1.08, 0.1, mat("#5dade2", { t: 0.72, e: "#85c1e9", ei: 0.35 }), 0, 0.38, 0, 20);
+    cyl(g, 0.2, 0.26, 0.95, mat("#ccd1d1", { r: 0.75 }), 0, 0.78, 0, 14);
+    cyl(g, 0.55, 0.28, 0.22, mat("#d5d8dc", { r: 0.8 }), 0, 1.18, 0, 16);
+    sph(g, 0.22, mat("#aed6f1", { t: 0.65, e: "#d6f5ff", ei: 0.5 }), 0, 1.55, 0, 0.8, 1.4, 0.8);
+    g.userData.parts = { body: g };
+  },
+  postbox(g) {
+    cyl(g, 0.14, 0.16, 0.95, STEEL("#444"), 0, 0.475, 0, 12);
+    rbox(g, 0.56, 0.72, 0.46, 0.06, mat("#e74c3c", { r: 0.38 }), 0, 1.25, 0);
+    box(g, 0.34, 0.06, 0.04, mat("#1c2833"), 0, 1.42, 0.23);
+    g.userData.parts = { body: g };
+  },
+  parcel(g) {
+    box(g, 1.7, 0.9, 0.78, mat("#f5cba7", { r: 0.7 }), 0, 0.45, 0);
+    rbox(g, 0.58, 0.44, 0.48, 0.02, mat("#c49a6c", { r: 0.9 }), -0.25, 1.12, 0);
+    box(g, 0.6, 0.06, 0.12, mat("#f4d03f"), -0.25, 1.35, 0);
+    rbox(g, 0.38, 0.32, 0.34, 0.02, mat("#b98755", { r: 0.9 }), 0.38, 1.06, 0.05);
+    g.userData.parts = { body: g };
+  },
+  envelope(g) {
+    box(g, 1.2, 0.85, 0.65, mat("#fef9ef", { r: 0.7 }), 0, 0.425, 0);
+    box(g, 0.52, 0.04, 0.34, mat("#ffffff", { e: "#f8f9fa", ei: 0.15 }), 0, 0.88, 0);
+    box(g, 0.1, 0.045, 0.12, mat("#e74c3c"), 0.17, 0.885, -0.08);
+    hit(g, 1.2, 1.1, 0.8, 0, 0.55, 0);
+    g.userData.parts = { body: g };
+  },
+  atm(g) {
+    rbox(g, 1.05, 1.95, 0.68, 0.06, mat("#1f618d", { r: 0.38 }), 0, 0.975, 0);
+    box(g, 0.68, 0.48, 0.04, mat("#d6f5ff", { e: "#85d8ff", ei: 0.85 }), 0, 1.35, 0.35);
+    box(g, 0.56, 0.16, 0.06, STEEL("#bdc3c7"), 0, 0.88, 0.36);
+    g.userData.parts = { body: g };
+  },
+  cash(g) {
+    box(g, 1.5, 0.9, 0.72, mat("#eaf2f8", { r: 0.6 }), 0, 0.45, 0);
+    for (let i = 0; i < 4; i++) box(g, 0.44, 0.03, 0.22, mat("#27ae60", { r: 0.75 }), -0.1, 0.92 + i * 0.035, 0);
+    box(g, 0.1, 0.16, 0.23, mat("#f9e79f"), -0.1, 0.98, 0);
+    cyl(g, 0.1, 0.1, 0.08, mat("#f1c40f", { m: 0.7, r: 0.3 }), 0.35, 0.94, 0.04, 14);
+    hit(g, 1.5, 1.2, 0.85, 0, 0.6, 0);
     g.userData.parts = { body: g };
   },
   laundry(g) {
@@ -1177,6 +1428,17 @@ const PLACE = [
   ["cafe", "town", 36.0, 0, 6.4, 0], ["bakery", "town", 42.6, 0, 6.4, 0], ["station", "town", 51.6, 0, 5.2, 0],
   ["post_office", "town", 26.8, 0, 36.2, -PI / 2], ["bank_atm", "town", 26.8, 0, 42.4, -PI / 2],
   ["laundry", "town", 10.4, 0, 34.4, PI / 2], ["hair_salon", "town", 10.4, 0, 40.4, PI / 2],
+  ["drink_cooler", "town", 38.6, 0, 29.25, PI], ["bento", "town", 40.0, 0, 27.1, PI], ["onigiri", "town", 37.6, 0, 27.1, PI],
+  ["shopping_basket", "town", 41.2, 0, 25.2, PI], ["cash_register", "town", 36.3, 0, 25.4, PI / 2], ["receipt", "town", 36.3, 0.94, 24.55, PI],
+  ["cafe_counter", "town", 35.8, 0, 4.7, 0], ["coffee", "town", 37.4, 0.75, 7.6, 0], ["menu", "town", 34.5, 0.75, 7.6, 0],
+  ["bread", "town", 41.4, 0, 5.4, 0], ["cake", "town", 43.9, 0, 6.4, 0],
+  ["reception_desk", "town", 48.5, 0, 25.3, PI], ["doctor", "town", 46.0, 0, 28.0, PI], ["thermometer", "town", 48.4, 0, 28.1, PI],
+  ["medicine", "town", 54.6, 0, 27.8, PI], ["mask", "town", 52.6, 0, 25.8, PI],
+  ["ticket_machine", "town", 48.5, 0, 5.5, 0], ["ticket_gate", "town", 51.8, 0, 6.2, 0], ["train_ticket", "town", 49.9, 0, 6.7, 0],
+  ["platform", "town", 51.6, 0, 2.0, 0], ["train", "town", 51.6, 0, 0.25, 0],
+  ["slide", "town", 26.0, 0, 29.6, 0], ["swing", "town", 25.6, 0, 25.5, 0], ["fountain", "town", 30.8, 0, 29.6, 0],
+  ["postbox", "town", 23.8, 0, 38.2, -PI / 2], ["parcel", "town", 27.2, 0, 35.1, -PI / 2], ["envelope", "town", 26.8, 0, 37.3, -PI / 2],
+  ["atm", "town", 24.4, 0, 44.0, -PI / 2], ["cash", "town", 27.2, 0, 41.8, -PI / 2],
 ];
 
 function flight(p, H, mat2) { const n = 16, run = 5.0 / n, rise = H / n; for (let i = 0; i < n; i++) { box(p, run + 0.02, 0.06, 0.8, mat("#b98555", WOOD), -1.4 - i * run, (i + 1) * rise - 0.03, 4.5); box(p, run, rise, 0.8, mat("#e9e2d6"), -1.4 - i * run, (i + 0.5) * rise - 0.03, 4.5); }
@@ -1330,7 +1592,7 @@ export function buildHome(root, category) {
     if (fl === "3F") box(f, 1.7, 0.1, 1.7, post, -2.4, h + 0.05, 2.4); }
   // 物品
   const objects = {};
-  for (const [id, rid, x, y, z, ry] of PLACE) { const g = new THREE.Group(); g.userData.H = H; B[id](g); g.position.set(x, y, z); g.rotation.y = ry; g.userData.objId = id; g.userData.room = rid; rooms[rid].add(g); objects[id] = g; }
+  for (const [id, rid, x, y, z, ry] of PLACE) { const g = new THREE.Group(); g.userData.H = H; B[id](g); g.position.set(x, y, z); g.rotation.y = ry; g.userData.objId = id; g.userData.room = rid; if (TOWN_HOST[id]) g.userData.host = TOWN_HOST[id]; rooms[rid].add(g); objects[id] = g; }
   objects.elevator_car.userData.parts.doors = elevDoors; objects.projector.userData.parts.screen = projScreen; objects.projector.userData.parts.beamLen = 4.15; objects.elevator_car.userData.parts.H = H;
   return { rooms, objects, floors, H };
 }
