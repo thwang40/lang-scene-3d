@@ -15,11 +15,11 @@ export function createScene(canvas, category, { onPick, onHover } = {}) {
   renderer.toneMapping = THREE.ACESFilmicToneMapping; renderer.toneMappingExposure = 1.05; renderer.outputColorSpace = THREE.SRGBColorSpace;
   const scene = new THREE.Scene();
   const pmrem = new THREE.PMREMGenerator(renderer); scene.environment = pmrem.fromScene(new RoomEnvironment(), 0.04).texture; scene.environmentIntensity = 0.45;
-  const camera = new THREE.PerspectiveCamera(40, innerWidth / innerHeight, 0.3, 200);
-  const controls = new OrbitControls(camera, canvas); controls.enableDamping = true; controls.dampingFactor = 0.08; controls.maxPolarAngle = Math.PI * 0.47; controls.minDistance = 1.2; controls.maxDistance = 95;
+  const camera = new THREE.PerspectiveCamera(40, innerWidth / innerHeight, 0.3, 260);
+  const controls = new OrbitControls(camera, canvas); controls.enableDamping = true; controls.dampingFactor = 0.08; controls.maxPolarAngle = Math.PI * 0.47; controls.minDistance = 1.2; controls.maxDistance = 135;
   scene.add(new THREE.HemisphereLight("#dfe8ff", "#3a2e24", 0.9));
   const key = new THREE.DirectionalLight("#fff4e2", 2.3); key.position.set(10, 22, 14); key.castShadow = true; key.shadow.mapSize.set(2048, 2048);
-  Object.assign(key.shadow.camera, { left: -32, right: 34, top: 32, bottom: -28, near: 1, far: 100 }); key.shadow.bias = -0.0004; key.shadow.normalBias = 0.02; scene.add(key);
+  Object.assign(key.shadow.camera, { left: -32, right: 64, top: 36, bottom: -54, near: 1, far: 145 }); key.shadow.bias = -0.0004; key.shadow.normalBias = 0.02; scene.add(key);
   const fill = new THREE.DirectionalLight("#9fc2ff", 0.5); fill.position.set(-10, 8, -6); scene.add(fill);
   const root = new THREE.Group(); scene.add(root);
   const { rooms, objects, floors, H } = BUILDERS[category.builder](root, category);
@@ -32,7 +32,7 @@ export function createScene(canvas, category, { onPick, onHover } = {}) {
   const outline = new THREE.LineLoop(new THREE.BufferGeometry(), new THREE.LineBasicMaterial({ color: "#ffc35a", transparent: true, opacity: 0.9 })); outline.visible = false; scene.add(outline);
 
   const v3 = (x, y, z) => new THREE.Vector3(x, y, z);
-  const VIEWS = { B1: { pos: v3(10.5, 10.5, 15.5), target: v3(2.0, -3.2, 0.3) }, all: { pos: v3(47, 41, 60), target: v3(17.0, 1.0, 11.5) }, G: { pos: v3(42, 35, 56), target: v3(17.0, 0.4, 12.0) }, "1F": { pos: v3(10.5, 13.5, 15.5), target: v3(2.0, 0, 0.3) }, "2F": { pos: v3(12.5, 16.5, 16), target: v3(3.0, H, 0.3) }, "3F": { pos: v3(10.5, 18.5, 15), target: v3(1.5, 2 * H, -0.5) } };
+  const VIEWS = { B1: { pos: v3(10.5, 10.5, 15.5), target: v3(2.0, -3.2, 0.3) }, all: { pos: v3(66, 56, 86), target: v3(31.0, 1.0, 19.0) }, G: { pos: v3(62, 52, 82), target: v3(31.0, 0.4, 19.5) }, "1F": { pos: v3(10.5, 13.5, 15.5), target: v3(2.0, 0, 0.3) }, "2F": { pos: v3(12.5, 16.5, 16), target: v3(3.0, H, 0.3) }, "3F": { pos: v3(10.5, 18.5, 15), target: v3(1.5, 2 * H, -0.5) } };
   camera.position.copy(VIEWS.all.pos); controls.target.copy(VIEWS.all.target);
   let fly = null; const ease = (t) => (t < 0.5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2);
   function flyTo(pos, target, dur = 1000) { fly = { p0: camera.position.clone(), t0: controls.target.clone(), p1: pos, t1: target, start: performance.now(), dur }; }
@@ -41,7 +41,7 @@ export function createScene(canvas, category, { onPick, onHover } = {}) {
   let shadowDirty = true;
   function applyFloor(f) { shadowDirty = true; if (isolate && f) { for (const [id, g] of Object.entries(floors)) g.visible = id === f; return; } const hide = f === "B1" ? ["G", "1F", "2F", "3F"] : f === "1F" ? ["2F", "3F"] : f === "2F" ? ["3F"] : []; for (const [id, g] of Object.entries(floors)) g.visible = !hide.includes(id); }
   const floorY = (fid) => floors[fid].position.y;
-  function roomView(r) { if (r.id === "street") return { pos: v3(34, 32, 50), target: v3(17.5, 0.4, 14.0) }; if (r.id === "neighbors") return { pos: v3(38, 35, 58), target: v3(17.0, 1.0, 11.5) }; const [x0, z0, x1, z1] = r.bounds; const y = floorY(r.floor); const c = v3((x0 + x1) / 2, y + 0.4, (z0 + z1) / 2); const s = Math.max(x1 - x0, z1 - z0) * (r.id === "third_floor" ? 0.75 : 1); return { pos: c.clone().add(v3(s * 0.32, s * 0.95 + 2.2, s * 0.95 + 2.4)), target: c }; }
+  function roomView(r) { if (r.id === "street") return { pos: v3(34, 32, 50), target: v3(17.5, 0.4, 14.0) }; if (r.id === "neighbors") return { pos: v3(38, 35, 58), target: v3(17.0, 1.0, 11.5) }; if (r.id === "town") return { pos: v3(62, 46, 74), target: v3(38.0, 1.0, 21.0) }; const [x0, z0, x1, z1] = r.bounds; const y = floorY(r.floor); const c = v3((x0 + x1) / 2, y + 0.4, (z0 + z1) / 2); const s = Math.max(x1 - x0, z1 - z0) * (r.id === "third_floor" ? 0.75 : 1); return { pos: c.clone().add(v3(s * 0.32, s * 0.95 + 2.2, s * 0.95 + 2.4)), target: c }; }
   function setView(floor, roomId) {
     activeFloor = floor || null; activeRoom = roomId || null; applyFloor(activeFloor);
     const r = category.rooms.find((x) => x.id === roomId);
@@ -54,7 +54,7 @@ export function createScene(canvas, category, { onPick, onHover } = {}) {
   function focusObject(id, fly2 = true) {
     selected = id; roomHi = null; if (!glowHook) { glowHook = true; queueMicrotask(() => { glowHook = false; if (selected && labelFilter && !labelFilter(selected)) labelVer++; }); } const g = objects[id]; if (!g) return;
     const c = g.userData.center;
-    if (fly2) { if (id === "intersection") { const tgt = v3(g.position.x, 0.3, g.position.z); flyTo(tgt.clone().add(v3(9.5, 17.5, 15.5)), tgt, 900); return; } if (id === "left_neighbor" || id === "right_neighbor" || id === "across_neighbor") { const zOff = id === "across_neighbor" ? -4.5 : 5.5; const tgt = v3(g.position.x, 1.4, g.position.z + zOff); flyTo(tgt.clone().add(v3(id === "left_neighbor" ? 4.5 : -4.5, 6.2, id === "across_neighbor" ? -9.5 : 9.5)), tgt, 900); return; } const d = g.userData.size > 5 ? Math.max(7, Math.min(13.5, g.userData.size * 1.15)) : Math.max(2.4, Math.min(7, g.userData.size * 2.1)); const dir = camera.position.clone().sub(controls.target).setY(0).normalize(); if (!isFinite(dir.x)) dir.set(0.3, 0, 1).normalize();
+    if (fly2) { if (id === "intersection") { const tgt = v3(g.position.x, 0.3, g.position.z); flyTo(tgt.clone().add(v3(9.5, 17.5, 15.5)), tgt, 900); return; } if (id === "left_neighbor" || id === "right_neighbor" || id === "across_neighbor") { const zOff = id === "across_neighbor" ? -4.5 : 5.5; const tgt = v3(g.position.x, 1.4, g.position.z + zOff); flyTo(tgt.clone().add(v3(id === "left_neighbor" ? 4.5 : -4.5, 6.2, id === "across_neighbor" ? -9.5 : 9.5)), tgt, 900); return; } if (g.userData.room === "town") { if (id === "park") { const tgt = v3(g.position.x, 0.8, g.position.z); flyTo(tgt.clone().add(v3(-8.5, 10.5, 10.5)), tgt, 900); return; } const fx = Math.sin(g.rotation.y), fz = Math.cos(g.rotation.y); const tgt = v3(g.position.x + fx * 1.6, 2.0, g.position.z + fz * 1.6); flyTo(tgt.clone().add(v3(fx * 11.2 - fz * 2.8, 6.2, fz * 11.2 + fx * 2.8)), tgt, 900); return; } const d = g.userData.size > 5 ? Math.max(7, Math.min(13.5, g.userData.size * 1.15)) : Math.max(2.4, Math.min(7, g.userData.size * 2.1)); const dir = camera.position.clone().sub(controls.target).setY(0).normalize(); if (!isFinite(dir.x)) dir.set(0.3, 0, 1).normalize();
       flyTo(c.clone().add(dir.multiplyScalar(d)).add(v3(0, d * 0.75, 0)), c.clone(), 900); }
   }
   function clearSelection() { selected = null; roomHi = null; }
@@ -121,5 +121,6 @@ export function createScene(canvas, category, { onPick, onHover } = {}) {
   }
   requestAnimationFrame(frame);
   function setIsolate(b) { isolate = !!b; applyFloor(activeFloor); }
-  return { setView, setIsolate, get isolate() { return isolate; }, focusObject, clearSelection, highlightRoom, mark, flash, setLabels, setLabelsVisible, setLabelFilter, objects, floors, anim, roomFloor, get activeRoom() { return activeRoom; }, get activeFloor() { return activeFloor; }, camera, controls, renderer };
+  function setLang(code) { for (const g of Object.values(objects)) g.userData.setBrand?.(code); }
+  return { setView, setIsolate, setLang, get isolate() { return isolate; }, focusObject, clearSelection, highlightRoom, mark, flash, setLabels, setLabelsVisible, setLabelFilter, objects, floors, anim, roomFloor, get activeRoom() { return activeRoom; }, get activeFloor() { return activeFloor; }, camera, controls, renderer };
 }

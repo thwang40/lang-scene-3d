@@ -497,6 +497,23 @@ export function createAnimator(scene, objects) {
   A.greet_across = twoPersonNeighbor({ shirtColor: "#d99b38", pantsColor: "#495057", hairColor: "#5c4033" }, -5.4);
 
     // 新增：清理佛壇／香爐灰
+
+  // v7 街區店家動畫（超市自動門＋提袋、咖啡廳、麵包店、診所、藥局、車站、公園、郵局、銀行 ATM、洗衣店、理髮店）
+  A.shop_supermarket = ({ P }) => ({ dur: 3.0, touch: [P.doorL, P.doorR], update: (t) => { const k = hold(t, 0.25, 0.78); if (P.doorL) P.doorL.position.x = P.doorL.userData.x0 - 0.6 * k; if (P.doorR) P.doorR.position.x = P.doorR.userData.x0 + 0.6 * k; } });
+  A.carry_bag = ({ g }) => ({ dur: 3.0, update: (t) => { if (t > 0.2 && t < 0.85) sparkles(g, 2, "#ffeaa7", 2.0); } });
+  A.visit_cafe = ({ g }) => ({ dur: 2.8, update: (t) => { if (t > 0.2 && t < 0.85) sparkles(g, 2, "#f5cba7", 2.0); } });
+  A.sip_cafe = ({ g }) => ({ dur: 3.0, update: (t) => { if (t > 0.2 && t < 0.85) sparkles(g, 2, "#d7bde2", 1.8); } });
+  A.visit_bakery = ({ g }) => ({ dur: 2.8, update: (t) => { if (t > 0.2 && t < 0.85) sparkles(g, 3, "#f9e79f", 2.0); } });
+  A.visit_clinic = ({ g }) => ({ dur: 2.8, update: (t) => { if (t > 0.2 && t < 0.85) sparkles(g, 2, "#aed6f1", 2.2); } });
+  A.visit_pharmacy = ({ g }) => ({ dur: 2.8, update: (t) => { if (t > 0.2 && t < 0.85) sparkles(g, 2, "#a9dfbf", 2.0); } });
+  A.tap_station = ({ g }) => ({ dur: 2.8, update: (t) => { if (t > 0.3 && t < 0.75) sparkles(g, 3, "#85c1e9", 2.0); } });
+  A.wait_station = ({ g }) => ({ dur: 3.0, update: (t) => { if (t > 0.2 && t < 0.85) sparkles(g, 2, "#aed6f1", 2.2); } });
+  A.stroll_park = ({ g }) => ({ dur: 3.2, update: (t) => { if (t > 0.2 && t < 0.85) sparkles(g, 3, "#abebc6", 2.2); } });
+  A.sit_park = ({ g }) => ({ dur: 3.0, update: (t) => { if (t > 0.2 && t < 0.85) sparkles(g, 2, "#f9e79f", 1.8); } });
+  A.mail_post = ({ g }) => ({ dur: 2.8, update: (t) => { if (t > 0.25 && t < 0.8) sparkles(g, 3, "#f5b7b1", 2.0); } });
+  A.use_atm = ({ g }) => ({ dur: 2.8, update: (t) => { if (t > 0.25 && t < 0.8) sparkles(g, 3, "#85c1e9", 2.0); } });
+  A.visit_laundry = ({ g }) => ({ dur: 2.8, update: (t) => { if (t > 0.2 && t < 0.85) sparkles(g, 2, "#aed6f1", 2.0); } });
+  A.visit_salon = ({ g }) => ({ dur: 2.8, update: (t) => { if (t > 0.2 && t < 0.85) sparkles(g, 3, "#f5b7b1", 2.0); } });
   A.clean_altar = ({ g }) => ({
     update: (t) => { if (t > 0.15 && t < 0.88) sparkles(g, 5, "#fff4b8", 1.05); },
   });
@@ -783,6 +800,23 @@ export function createAnimator(scene, objects) {
     pet_dog: () => ({ dx: 0.55, dz: 0.35, yaw: -Math.PI * 0.65, update: (a, t) => { const k = hold(t, 0.15, 0.88); a.setCrouch(0.75 * k); a.setScrub(t * 14, "R", k); } }),
     sort_trash: () => ({ dx: 0, dz: 0.95, yaw: Math.PI, update: (a, t) => { const k = hold(t, 0.15, 0.85); a.torso.rotation.x = 0.2 * k; a.setBothReach(1.1 * k, 0.4 * k, 0.15); } }),
     park_street: () => ({ dx: 0, dz: 1.55, yaw: Math.PI, update: (a, t) => { const k = hold(t, 0.15, 0.85); a.head.rotation.y = Math.sin(t * 9) * 0.35 * k; a.setReach("R", 1.1 * k, 0.3 * k); } }),
+    // v7 街區店家
+    shop_supermarket: () => ({ dx: 0, dz: 4.5, yaw: Math.PI, update: (a, t, _, pl) => { pl(0, lerp(4.8, 3.4, ss(t)), Math.PI); a.setWalk(t * 16, t < 0.85 ? 1 : 0); } }),
+    carry_bag: () => ({ dx: 0, dz: 4.2, yaw: 0, update: (a, t, _, pl) => { pl(lerp(-0.4, 0.8, ss(t)), lerp(3.5, 4.8, ss(t)), 0.2); a.setWalk(t * 16, 1, { lockRightArm: true }); a.setReach("R", 0.55, 0.15); } }),
+    visit_cafe: () => ({ dx: -1.6, dz: 4.2, yaw: Math.PI, update: (a, t, _, pl) => { pl(-1.6, lerp(4.4, 3.2, ss(t)), Math.PI); a.setWalk(t * 16, t < 0.85 ? 1 : 0); } }),
+    sip_cafe: () => ({ dx: 0.75, dz: 3.45, yaw: Math.PI / 2, update: (a, t) => { const k = hold(t, 0.15, 0.85); a.setSit(0.9); a.setReach("R", 1.15 * k + Math.sin(t * 10) * 0.18 * k, 0.55 * k); } }),
+    visit_bakery: () => ({ dx: -1.65, dz: 4.1, yaw: Math.PI, update: (a, t, _, pl) => { pl(-1.65, lerp(4.3, 3.2, ss(t)), Math.PI); a.setWalk(t * 16, t < 0.85 ? 1 : 0); } }),
+    visit_clinic: () => ({ dx: 0, dz: 4.4, yaw: Math.PI, update: (a, t, _, pl) => { pl(0, lerp(4.6, 3.5, ss(t)), Math.PI); a.setWalk(t * 16, t < 0.85 ? 1 : 0); } }),
+    visit_pharmacy: () => ({ dx: 0, dz: 4.2, yaw: Math.PI, update: (a, t, _, pl) => { pl(0, lerp(4.4, 3.3, ss(t)), Math.PI); a.setWalk(t * 16, t < 0.85 ? 1 : 0); } }),
+    tap_station: () => ({ dx: 0, dz: 4.4, yaw: Math.PI, update: (a, t, _, pl) => { pl(0, lerp(4.6, 3.4, ss(t)), Math.PI); a.setWalk(t * 14, t < 0.5 ? 1 : 0, { lockRightArm: true }); a.setReach("R", 1.05 * hold(t, 0.35, 0.78), 0.3); } }),
+    wait_station: () => ({ dx: 0.4, dz: 4.2, yaw: 0, update: (a, t) => { const k = hold(t, 0.15, 0.85); a.head.rotation.y = Math.sin(t * 6) * 0.4 * k; a.setReach("L", 0.75 * k, 0.35 * k); } }),
+    stroll_park: () => ({ dx: 0, dz: 3.0, yaw: Math.PI, update: (a, t, _, pl) => { pl(Math.sin(t * Math.PI) * 1.1, lerp(3.2, -2.4, ss(t)), Math.PI); a.setWalk(t * 18, 1); } }),
+    sit_park: () => ({ dx: 1.8, dz: 0.15, yaw: 0, update: (a, t) => { a.setSit(0.95); a.head.rotation.y = Math.sin(t * 5) * 0.25; } }),
+    mail_post: () => ({ dx: 2.1, dz: 3.85, yaw: Math.PI, update: (a, t) => { const k = hold(t, 0.2, 0.8); a.setReach("R", 1.3 * k, 0.25 * k); } }),
+    use_atm: () => ({ dx: 1.85, dz: 3.7, yaw: Math.PI, update: (a, t) => { const k = hold(t, 0.15, 0.85); a.setBothReach(1.15 * k, 0.35 * k, 0.15); } }),
+    visit_laundry: () => ({ dx: 0, dz: 4.0, yaw: Math.PI, update: (a, t, _, pl) => { pl(0, lerp(4.2, 3.1, ss(t)), Math.PI); a.setWalk(t * 16, t < 0.85 ? 1 : 0); } }),
+    visit_salon: () => ({ dx: -0.3, dz: 4.0, yaw: Math.PI, update: (a, t, _, pl) => { pl(-0.3, lerp(4.2, 3.1, ss(t)), Math.PI); a.setWalk(t * 16, t < 0.85 ? 1 : 0); } }),
+
   };
   const RAW = { ...A };
   for (const [k, spec] of Object.entries(ACTOR_SPECS)) {

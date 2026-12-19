@@ -962,6 +962,174 @@ Object.assign(B, {
     sph(g, 0.22, mat("#ecf0f1", { r: 0.7 }), 0.25, 0.26, 0.32);
     g.userData.parts = { body: g };
   },
+  supermarket(g) {
+    // 動態品牌超市（JA: LAWSON / ID: Indomaret / EN: SUPERMARKET；正面朝 +z，擺放時 rotY=PI 朝北面向主幹道）
+    box(g, 8.2, 3.5, 6.4, mat("#f8f9fa", { r: 0.6 }), 0, 1.75, 0);
+    const sTop = box(g, 8.38, 0.28, 6.56, mat("#0068b7"), 0, 3.42, 0);
+    const sMid = box(g, 8.38, 0.22, 6.56, mat("#ffffff"), 0, 3.16, 0);
+    const sBot = box(g, 8.38, 0.20, 6.56, mat("#e60012"), 0, 2.94, 0);
+    const mkSign = (bg, fg, title, sub, bar) => canvasTex(320, 88, (c, w, hh) => {
+      c.fillStyle = bg; c.fillRect(0, 0, w, hh);
+      if (bar) { c.fillStyle = bar; c.fillRect(0, hh - 14, w, 14); }
+      c.strokeStyle = "#ffffff"; c.lineWidth = 4; c.strokeRect(4, 4, w - 8, hh - 8);
+      c.fillStyle = fg; c.font = "bold 40px sans-serif"; c.textAlign = "center"; c.textBaseline = "middle";
+      c.fillText(title, w / 2, sub ? hh / 2 - 8 : hh / 2 + 1);
+      if (sub) { c.font = "bold 16px sans-serif"; c.fillText(sub, w / 2, hh - 22); }
+    });
+    const brands = {
+      ja: { tex: mkSign("#0068b7", "#ffffff", "LAWSON", "STATION", "#e60012"), c: ["#0068b7", "#ffffff", "#e60012"] },
+      id: { tex: mkSign("#0054a6", "#ffffff", "Indomaret", null, "#ffd200"), c: ["#ed1c24", "#0054a6", "#ffd200"] },
+      en: { tex: mkSign("#1b8a4b", "#ffffff", "SUPERMARKET", "FRESH MART", "#f39c12"), c: ["#1b8a4b", "#ffffff", "#f39c12"] },
+    };
+    const signM = mat("#ffffff", { map: brands.ja.tex, emap: brands.ja.tex, e: "#ffffff", ei: 0.45 });
+    const signMesh = box(g, 4.4, 1.0, 0.16, signM, 0, 4.15, 3.28);
+    // 落地玻璃與自動門
+    box(g, 6.8, 2.35, 0.08, mat("#d6f0ff", { t: 0.42, e: "#fff7e0", ei: 0.25 }), 0, 1.25, 3.2);
+    const doorL = box(g, 0.9, 2.2, 0.1, mat("#aed6f1", { t: 0.5 }), -0.45, 1.15, 3.24);
+    const doorR = box(g, 0.9, 2.2, 0.1, mat("#aed6f1", { t: 0.5 }), 0.45, 1.15, 3.24);
+    doorL.userData.x0 = -0.45; doorR.userData.x0 = 0.45;
+    g.userData.setBrand = (lang) => {
+      const b = brands[lang] || brands.en;
+      signMesh.material.map = b.tex; signMesh.material.emissiveMap = b.tex; signMesh.material.needsUpdate = true;
+      [sTop, sMid, sBot].forEach((m, i) => { m.material.color.set(b.c[i]); if (m.userData.base) m.userData.base.set(b.c[i]); });
+    };
+    g.userData.parts = { doorL, doorR };
+  },
+  cafe(g) {
+    // 轉角咖啡廳（暖木外牆＋條紋遮陽棚＋戶外小圓桌）
+    box(g, 6.0, 3.4, 5.2, mat("#f5e6d3", { r: 0.78 }), 0, 1.7, 0);
+    box(g, 6.2, 0.35, 5.4, mat("#5d4037", { r: 0.7 }), 0, 3.55, 0);
+    // 條紋遮陽棚
+    const awnTex = canvasTex(128, 64, (c, w, hh) => { for (let i = 0; i < 8; i++) { c.fillStyle = i % 2 ? "#fdf2e9" : "#8d4925"; c.fillRect(i * 16, 0, 16, hh); } });
+    const awn = box(g, 5.4, 0.14, 1.2, mat("#fff", { map: awnTex }), 0, 2.45, 3.05); awn.rotation.x = 0.28;
+    const signTex = canvasTex(256, 64, (c, w, hh) => { c.fillStyle = "#4e342e"; c.fillRect(0, 0, w, hh); c.fillStyle = "#ffe0b2"; c.font = "bold 36px sans-serif"; c.textAlign = "center"; c.textBaseline = "middle"; c.fillText("CAFE", w / 2, hh / 2 + 2); });
+    box(g, 2.8, 0.68, 0.12, mat("#fff", { map: signTex, emap: signTex, e: "#ffffff", ei: 0.4 }), 0, 3.95, 2.68);
+    box(g, 4.6, 2.0, 0.08, mat("#ffecc7", { t: 0.45, e: "#ffdf9e", ei: 0.3 }), 0, 1.15, 2.6);
+    box(g, 1.1, 2.1, 0.1, mat("#6d4c41", WOOD), -1.6, 1.05, 2.63);
+    // 戶外咖啡小桌與椅子
+    cyl(g, 0.45, 0.45, 0.06, mat("#8d6e63", WOOD), 1.4, 0.72, 3.45, 16);
+    cyl(g, 0.05, 0.06, 0.7, STEEL("#444"), 1.4, 0.35, 3.45, 10);
+    for (const x of [0.75, 2.05]) box(g, 0.42, 0.46, 0.42, mat("#a1887f", WOOD), x, 0.23, 3.45);
+    g.userData.parts = { body: g };
+  },
+  bakery(g) {
+    // 麵包店（奶油牆＋焦糖屋簷＋麵包櫥窗）
+    box(g, 5.6, 3.4, 5.2, mat("#fdf3dc", { r: 0.8 }), 0, 1.7, 0);
+    box(g, 5.8, 0.45, 5.4, mat("#b9770e", { r: 0.7 }), 0, 3.6, 0);
+    const awnTex = canvasTex(128, 64, (c, w, hh) => { for (let i = 0; i < 8; i++) { c.fillStyle = i % 2 ? "#fff8e7" : "#d35400"; c.fillRect(i * 16, 0, 16, hh); } });
+    const awn = box(g, 5.0, 0.14, 1.1, mat("#fff", { map: awnTex }), 0, 2.45, 3.0); awn.rotation.x = 0.28;
+    const signTex = canvasTex(256, 64, (c, w, hh) => { c.fillStyle = "#b9770e"; c.fillRect(0, 0, w, hh); c.fillStyle = "#fff8e7"; c.font = "bold 36px sans-serif"; c.textAlign = "center"; c.textBaseline = "middle"; c.fillText("BAKERY", w / 2, hh / 2 + 2); });
+    box(g, 2.8, 0.68, 0.12, mat("#fff", { map: signTex, emap: signTex, e: "#ffffff", ei: 0.4 }), 0, 4.05, 2.68);
+    box(g, 3.0, 1.75, 0.08, mat("#fff2cc", { t: 0.42, e: "#ffd98c", ei: 0.3 }), 0.7, 1.25, 2.6);
+    box(g, 1.1, 2.1, 0.1, mat("#873600", WOOD), -1.65, 1.05, 2.63);
+    // 櫥窗裡的麵包意象
+    for (const x of [0.1, 0.7, 1.3]) sph(g, 0.2, mat("#e59866", { r: 0.85 }), x, 0.95, 2.45, 1.3, 0.7, 0.9);
+    g.userData.parts = { body: g };
+  },
+  clinic(g) {
+    // 診所（純白兩層醫療建築＋紅十字招牌）
+    box(g, 6.4, 4.8, 6.0, mat("#f8fafc", { r: 0.65 }), 0, 2.4, 0);
+    box(g, 6.6, 0.3, 6.2, mat("#d6eaf8", { r: 0.6 }), 0, 4.9, 0);
+    const signTex = canvasTex(256, 72, (c, w, hh) => { c.fillStyle = "#ffffff"; c.fillRect(0, 0, w, hh); c.fillStyle = "#e74c3c"; c.fillRect(22, 16, 12, 40); c.fillRect(8, 30, 40, 12); c.fillStyle = "#1b4f72"; c.font = "bold 36px sans-serif"; c.textAlign = "left"; c.textBaseline = "middle"; c.fillText("CLINIC", 64, hh / 2 + 2); });
+    box(g, 3.4, 0.82, 0.14, mat("#fff", { map: signTex, emap: signTex, e: "#ffffff", ei: 0.45 }), 0, 5.4, 3.06);
+    for (const x of [-1.8, 1.8]) box(g, 1.5, 1.15, 0.08, mat("#cce6f8", { e: "#eaf6ff", ei: 0.25 }), x, 3.45, 3.02);
+    box(g, 2.4, 2.25, 0.08, mat("#d6f0ff", { t: 0.45 }), 0, 1.15, 3.02);
+    box(g, 3.0, 0.16, 1.1, mat("#5dade2"), 0, 2.45, 3.45);
+    g.userData.parts = { body: g };
+  },
+  pharmacy(g) {
+    // 藥局（白配薄荷綠＋綠十字招牌）
+    box(g, 5.2, 3.6, 5.6, mat("#f4fbf7", { r: 0.7 }), 0, 1.8, 0);
+    box(g, 5.4, 0.35, 5.8, mat("#27ae60", { r: 0.55 }), 0, 3.7, 0);
+    const signTex = canvasTex(256, 72, (c, w, hh) => { c.fillStyle = "#ffffff"; c.fillRect(0, 0, w, hh); c.fillStyle = "#27ae60"; c.fillRect(20, 16, 12, 40); c.fillRect(6, 30, 40, 12); c.fillStyle = "#196f3d"; c.font = "bold 30px sans-serif"; c.textAlign = "left"; c.textBaseline = "middle"; c.fillText("PHARMACY", 58, hh / 2 + 2); });
+    box(g, 3.2, 0.78, 0.14, mat("#fff", { map: signTex, emap: signTex, e: "#ffffff", ei: 0.45 }), 0, 4.2, 2.86);
+    box(g, 3.8, 2.1, 0.08, mat("#d5f5e3", { t: 0.45, e: "#e9f7ef", ei: 0.25 }), 0, 1.15, 2.82);
+    g.userData.parts = { body: g };
+  },
+  station(g) {
+    // 車站（斜屋頂站體＋鐘＋改札口雨棚＋後方月台與鐵軌）
+    box(g, 9.2, 3.6, 5.2, mat("#edf2f7", { r: 0.7 }), 0, 1.8, 0.4);
+    const r1 = box(g, 9.6, 0.28, 3.4, mat("#2c3e50", { r: 0.65 }), 0, 4.25, -0.8); r1.rotation.x = -0.35;
+    const r2 = box(g, 9.6, 0.28, 3.4, mat("#2c3e50", { r: 0.65 }), 0, 4.25, 1.6); r2.rotation.x = 0.35;
+    const signTex = canvasTex(320, 72, (c, w, hh) => { c.fillStyle = "#1a5276"; c.fillRect(0, 0, w, hh); c.fillStyle = "#ffffff"; c.font = "bold 36px sans-serif"; c.textAlign = "center"; c.textBaseline = "middle"; c.fillText("駅  STATION", w / 2, hh / 2 + 2); });
+    box(g, 4.2, 0.86, 0.16, mat("#fff", { map: signTex, emap: signTex, e: "#ffffff", ei: 0.45 }), 0, 3.55, 3.12);
+    // 入口與自動改札口
+    box(g, 4.8, 2.35, 0.08, mat("#d6eaf8", { t: 0.42 }), 0, 1.2, 3.02);
+    box(g, 5.2, 0.16, 1.3, mat("#5d6d7e"), 0, 2.55, 3.55);
+    for (const x of [-0.9, 0.9]) box(g, 0.22, 0.9, 0.9, STEEL("#5d6d7e"), x, 0.45, 3.35);
+    // 後方月台與鐵軌
+    box(g, 11.2, 0.55, 2.0, mat("#bdc3c7", { r: 0.9 }), 0, 0.275, -3.2);
+    box(g, 11.2, 0.03, 0.24, mat("#f4d03f"), 0, 0.56, -4.0);
+    for (const z of [-4.6, -5.3]) box(g, 12.2, 0.08, 0.1, STEEL("#555"), 0, 0.04, z);
+    g.userData.parts = { body: g };
+  },
+  park(g) {
+    // 街角公園（草地＋步道＋大樹＋溜滑梯＋木長椅）
+    box(g, 9.2, 0.18, 8.4, mat("#6ab04c", { r: 0.95 }), 0, -0.05, 0);
+    box(g, 1.8, 0.04, 8.4, mat("#d5cfc3", { r: 0.9 }), 0, 0.05, 0);
+    box(g, 9.2, 0.04, 1.8, mat("#d5cfc3", { r: 0.9 }), 0, 0.05, 0);
+    // 3 棵樹
+    for (const [x, z, s] of [[-3.1, -2.6, 1.05], [3.1, -2.4, 0.95], [3.0, 2.6, 1.0]]) {
+      cyl(g, 0.18 * s, 0.24 * s, 1.6 * s, mat("#7e5109", WOOD), x, 0.8 * s, z, 10);
+      sph(g, 1.05 * s, mat("#27ae60", { r: 0.9 }), x, 2.15 * s, z);
+    }
+    // 溜滑梯
+    box(g, 0.9, 1.5, 0.9, mat("#f39c12", { r: 0.5 }), -2.6, 0.78, 2.0);
+    const chute = box(g, 0.7, 0.1, 2.1, mat("#e74c3c", { r: 0.35 }), -1.35, 0.82, 2.0); chute.rotation.z = -0.58;
+    // 公園木長椅
+    box(g, 1.9, 0.1, 0.55, mat("#a0522d", WOOD), 1.8, 0.52, -0.1);
+    box(g, 1.9, 0.45, 0.08, mat("#a0522d", WOOD), 1.8, 0.82, -0.35);
+    g.userData.parts = { body: g };
+  },
+  post_office(g) {
+    // 郵局（奶油牆＋橘紅屋頂＋〒招牌＋門口紅色郵筒）
+    box(g, 5.8, 3.6, 5.0, mat("#fef9ef", { r: 0.78 }), 0, 1.8, 0);
+    box(g, 6.0, 0.38, 5.2, mat("#e74c3c", { r: 0.6 }), 0, 3.72, 0);
+    const signTex = canvasTex(256, 72, (c, w, hh) => { c.fillStyle = "#e74c3c"; c.fillRect(0, 0, w, hh); c.fillStyle = "#ffffff"; c.font = "bold 36px sans-serif"; c.textAlign = "center"; c.textBaseline = "middle"; c.fillText("〒 POST", w / 2, hh / 2 + 2); });
+    box(g, 3.0, 0.78, 0.14, mat("#fff", { map: signTex, emap: signTex, e: "#ffffff", ei: 0.45 }), 0, 4.2, 2.56);
+    box(g, 4.0, 2.1, 0.08, mat("#d6eaf8", { t: 0.42 }), 0, 1.15, 2.52);
+    // 門口紅郵筒
+    cyl(g, 0.12, 0.14, 0.9, STEEL("#555"), 2.1, 0.45, 3.05, 10);
+    rbox(g, 0.48, 0.62, 0.4, 0.06, mat("#e74c3c", { r: 0.4 }), 2.1, 1.15, 3.05);
+    g.userData.parts = { body: g };
+  },
+  bank_atm(g) {
+    // 銀行＋ATM（深藍白現代外牆＋發光 ATM 機台）
+    box(g, 5.4, 4.2, 5.0, mat("#eef3f8", { r: 0.65 }), 0, 2.1, 0);
+    box(g, 5.6, 0.4, 5.2, mat("#1f4e78", { r: 0.55 }), 0, 4.35, 0);
+    const signTex = canvasTex(256, 72, (c, w, hh) => { c.fillStyle = "#1f4e78"; c.fillRect(0, 0, w, hh); c.fillStyle = "#ffffff"; c.font = "bold 36px sans-serif"; c.textAlign = "center"; c.textBaseline = "middle"; c.fillText("BANK · ATM", w / 2, hh / 2 + 2); });
+    box(g, 3.4, 0.8, 0.14, mat("#fff", { map: signTex, emap: signTex, e: "#ffffff", ei: 0.45 }), 0, 4.8, 2.56);
+    box(g, 3.8, 2.2, 0.08, mat("#cde5f7", { t: 0.42 }), -0.4, 1.15, 2.52);
+    // 外牆 ATM 機台
+    rbox(g, 0.8, 1.75, 0.55, 0.06, mat("#2e86c1", { r: 0.4 }), 1.85, 0.9, 2.72);
+    box(g, 0.52, 0.42, 0.04, mat("#d6f5ff", { e: "#85d8ff", ei: 0.8 }), 1.85, 1.25, 3.0);
+    g.userData.parts = { body: g };
+  },
+  laundry(g) {
+    // 洗衣店（白藍條紋遮陽棚＋滾筒洗衣機櫥窗）
+    box(g, 5.2, 3.4, 5.0, mat("#f5f9fc", { r: 0.72 }), 0, 1.7, 0);
+    box(g, 5.4, 0.35, 5.2, mat("#3498db", { r: 0.55 }), 0, 3.55, 0);
+    const awnTex = canvasTex(128, 64, (c, w, hh) => { for (let i = 0; i < 8; i++) { c.fillStyle = i % 2 ? "#ffffff" : "#3498db"; c.fillRect(i * 16, 0, 16, hh); } });
+    const awn = box(g, 4.6, 0.14, 1.0, mat("#fff", { map: awnTex }), 0, 2.4, 2.95); awn.rotation.x = 0.28;
+    const signTex = canvasTex(256, 64, (c, w, hh) => { c.fillStyle = "#2980b9"; c.fillRect(0, 0, w, hh); c.fillStyle = "#ffffff"; c.font = "bold 34px sans-serif"; c.textAlign = "center"; c.textBaseline = "middle"; c.fillText("LAUNDRY", w / 2, hh / 2 + 2); });
+    box(g, 2.9, 0.72, 0.14, mat("#fff", { map: signTex, emap: signTex, e: "#ffffff", ei: 0.4 }), 0, 3.95, 2.56);
+    box(g, 3.8, 2.0, 0.08, mat("#d6f0ff", { t: 0.45 }), 0, 1.15, 2.52);
+    // 兩台滾筒洗衣機窗意象
+    for (const x of [-0.9, 0.3]) { const c = cyl(g, 0.34, 0.34, 0.06, STEEL("#85c1e9"), x, 0.9, 2.42, 16); c.rotation.x = PI / 2; }
+    g.userData.parts = { body: g };
+  },
+  hair_salon(g) {
+    // 理髮店／美容院（暖粉白時尚外觀＋紅白藍旋轉柱＋SALON招牌）
+    box(g, 5.2, 3.4, 5.0, mat("#fdf2f5", { r: 0.75 }), 0, 1.7, 0);
+    box(g, 5.4, 0.35, 5.2, mat("#c0392b", { r: 0.6 }), 0, 3.55, 0);
+    const signTex = canvasTex(256, 64, (c, w, hh) => { c.fillStyle = "#922b21"; c.fillRect(0, 0, w, hh); c.fillStyle = "#fdebd0"; c.font = "bold 36px sans-serif"; c.textAlign = "center"; c.textBaseline = "middle"; c.fillText("SALON", w / 2, hh / 2 + 2); });
+    box(g, 2.8, 0.72, 0.14, mat("#fff", { map: signTex, emap: signTex, e: "#ffffff", ei: 0.4 }), 0, 3.95, 2.56);
+    box(g, 3.6, 2.05, 0.08, mat("#fde8ef", { t: 0.42, e: "#fff0f5", ei: 0.25 }), -0.3, 1.15, 2.52);
+    // 紅白藍理髮柱
+    const barbTex = canvasTex(64, 128, (c, w, hh) => { c.fillStyle = "#fff"; c.fillRect(0, 0, w, hh); for (let i = -2; i < 8; i++) { c.fillStyle = i % 2 ? "#e74c3c" : "#2e86c1"; c.beginPath(); c.moveTo(0, i * 24); c.lineTo(w, i * 24 + 18); c.lineTo(w, i * 24 + 30); c.lineTo(0, i * 24 + 12); c.fill(); } });
+    cyl(g, 0.14, 0.14, 1.25, mat("#fff", { map: barbTex, e: "#fff", ei: 0.2 }), 2.05, 1.5, 2.75, 14);
+    g.userData.parts = { body: g };
+  },
   street_parking(g) {
     // 路邊停車格白線＋P 停車標誌
     box(g, 4.6, 0.022, 0.10, mat("#f8f9fa"), 0, 0.015, -1.1);
@@ -1005,6 +1173,10 @@ const PLACE = [
   ["convenience_store", "street", 10.2, 0, 26.8, PI],
   ["left_neighbor", "neighbors", -13.2, 0, 1.5, 0], ["right_neighbor", "neighbors", 27.6, 0, 1.5, 0], ["across_neighbor", "neighbors", -1.0, 0, 27.0, PI],
   ["neighbor_dog", "neighbors", -9.9, 0, 8.6, 0.35], ["trash_station", "neighbors", -8.6, 0, 11.35, 0], ["street_parking", "neighbors", -12.5, 0, 19.3, 0],
+  ["park", "town", 28.2, 0, 27.6, 0], ["supermarket", "town", 38.6, 0, 26.8, PI], ["clinic", "town", 47.2, 0, 26.8, PI], ["pharmacy", "town", 53.8, 0, 26.8, PI],
+  ["cafe", "town", 36.0, 0, 6.4, 0], ["bakery", "town", 42.6, 0, 6.4, 0], ["station", "town", 51.6, 0, 5.2, 0],
+  ["post_office", "town", 26.8, 0, 36.2, -PI / 2], ["bank_atm", "town", 26.8, 0, 42.4, -PI / 2],
+  ["laundry", "town", 10.4, 0, 34.4, PI / 2], ["hair_salon", "town", 10.4, 0, 40.4, PI / 2],
 ];
 
 function flight(p, H, mat2) { const n = 16, run = 5.0 / n, rise = H / n; for (let i = 0; i < n; i++) { box(p, run + 0.02, 0.06, 0.8, mat("#b98555", WOOD), -1.4 - i * run, (i + 1) * rise - 0.03, 4.5); box(p, run, rise, 0.8, mat("#e9e2d6"), -1.4 - i * run, (i + 0.5) * rise - 0.03, 4.5); }
@@ -1115,31 +1287,35 @@ export function buildHome(root, category) {
   { const ST = rooms.street;
     const roadM = mat("#3d434a", { r: 0.92 }), walkM = mat("#cdc8be", { r: 0.88 }), curbM = mat("#e5e2dc", { r: 0.85 }), yellowM = mat("#f4c430", { r: 0.8 });
     // 主幹道（東西向 z[12.6, 20.6]）＋ v6 完整十字路口：南北向支道 x[16.0, 21.0] 貫穿主幹道，北至 z=-8、南至 z=34
-    const mainRd = box(ST, 56, 0.24, 8.0, roadM, 3.0, -0.14, 16.6); mainRd.receiveShadow = true;
-    const crossRd = box(ST, 5.0, 0.24, 42.0, roadM, 18.5, -0.14, 13.0); crossRd.receiveShadow = true;
+    const mainRd = box(ST, 83, 0.24, 8.0, roadM, 16.5, -0.14, 16.6); mainRd.receiveShadow = true;
+    const crossRd = box(ST, 5.0, 0.24, 55.0, roadM, 18.5, -0.14, 19.0); crossRd.receiveShadow = true;
     // 前側人行道 z[10.4, 12.6]（在南北支道處斷開）與 對面人行道 z[20.6, 22.8]
     box(ST, 39.0, 0.28, 2.2, walkM, -3.5, -0.14, 11.5);
-    box(ST, 10.0, 0.28, 2.2, walkM, 26.0, -0.14, 11.5);
+    box(ST, 37.0, 0.28, 2.2, walkM, 39.5, -0.14, 11.5);
     box(ST, 34.5, 0.28, 2.2, walkM, -1.25, -0.14, 21.7);
-    box(ST, 10.0, 0.28, 2.2, walkM, 26.0, -0.14, 21.7);
+    box(ST, 37.0, 0.28, 2.2, walkM, 39.5, -0.14, 21.7);
     // 南北支道兩側人行道 x[13.8, 16.0] / x[21.0, 23.2]（路口四角另外做圓角人行道）
-    for (const x of [14.9, 22.1]) { box(ST, 2.2, 0.28, 20.6, walkM, x, -0.14, 0.1); box(ST, 2.2, 0.28, 11.2, walkM, x, -0.14, 28.4); }
+    for (const x of [14.9, 22.1]) { box(ST, 2.2, 0.28, 20.6, walkM, x, -0.14, 0.1); box(ST, 2.2, 0.28, 23.7, walkM, x, -0.14, 34.65); }
     // 路口四角的圓角人行道（四分之一圓）
     for (const [cx, cz, a0] of [[16.0, 12.6, PI], [21.0, 12.6, -PI / 2], [16.0, 20.6, PI / 2], [21.0, 20.6, 0]]) {
       const q = new THREE.Mesh(new THREE.CylinderGeometry(2.2, 2.2, 0.28, 20, 1, false, a0, PI / 2), walkM); q.position.set(cx, -0.14, cz); q.receiveShadow = true; ST.add(q);
     }
     // 路緣石
     box(ST, 39.0, 0.08, 0.14, curbM, -3.5, 0.01, 12.55);
-    box(ST, 10.0, 0.08, 0.14, curbM, 26.0, 0.01, 12.55);
+    box(ST, 37.0, 0.08, 0.14, curbM, 39.5, 0.01, 12.55);
     box(ST, 34.5, 0.08, 0.14, curbM, -1.25, 0.01, 20.65);
+    box(ST, 37.0, 0.08, 0.14, curbM, 39.5, 0.01, 20.65);
     // 雙線道中央黃色虛線
     for (let x = -20; x <= 11; x += 2.6) box(ST, 1.4, 0.02, 0.12, yellowM, x, -0.01, 16.6);
-    for (let x = 26.2; x <= 29.5; x += 2.6) box(ST, 1.4, 0.02, 0.12, yellowM, x, -0.01, 16.6);
-    // 南北支道中央黃色虛線（北側 z[-8, 7.4]、南側 z[25.8, 34]；路口前停止線之後不畫）
+    for (let x = 26.2; x <= 56.5; x += 2.6) box(ST, 1.4, 0.02, 0.12, yellowM, x, -0.01, 16.6);
+    // 南北支道中央黃色虛線（北側 z[-8, 7.4]、南側 z[25.8, 45.5]；路口前停止線之後不畫）
     for (let z = -7.2; z <= 6.8; z += 2.6) box(ST, 0.12, 0.02, 1.4, yellowM, 18.5, -0.01, z);
-    for (let z = 26.4; z <= 33.4; z += 2.6) box(ST, 0.12, 0.02, 1.4, yellowM, 18.5, -0.01, z);
-    // 對面超商前空地＋社區草坪延伸
-    box(ST, 10.0, 0.22, 8.6, walkM, 10.2, -0.13, 27.0);
+    for (let z = 26.4; z <= 45.2; z += 2.6) box(ST, 0.12, 0.02, 1.4, yellowM, 18.5, -0.01, z);
+    // 商業街區地面鋪裝（超商／東南街區／東北商店街／南北向店家）
+    box(ST, 10.0, 0.22, 22.8, walkM, 10.2, -0.13, 34.1);
+    box(ST, 35.0, 0.22, 10.4, walkM, 40.5, -0.13, 27.6);
+    box(ST, 26.0, 0.22, 12.2, walkM, 45.0, -0.13, 4.4);
+    box(ST, 8.8, 0.22, 13.8, walkM, 27.2, -0.13, 39.6);
   }
   // 電梯井（每層一段：玻璃井道、不鏽鋼門、樓層顯示、叫車按鈕）
   const elevDoors = {};

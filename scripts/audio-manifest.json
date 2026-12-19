@@ -6200,6 +6200,546 @@
   "voice": "ja-JP-NanamiNeural"
  },
  {
+  "file": "ja/w_supermarket.mp3",
+  "text": "ろーそん",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_supermarket_0.mp3",
+  "text": "交差点の近くのローソンへ行きます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_supermarket_0.mp3",
+  "text": "交差点の近くのローソンへ行く。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_supermarket_1.mp3",
+  "text": "ローソンで飲み物とおにぎりを買います。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_supermarket_1.mp3",
+  "text": "ローソンで飲み物とおにぎりを買う。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_supermarket_2.mp3",
+  "text": "ローソンのレジでカードで払います。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_supermarket_2.mp3",
+  "text": "ローソンのレジでカードで払う。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_supermarket_3.mp3",
+  "text": "ローソンの袋を持って家へ帰ります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_supermarket_3.mp3",
+  "text": "ローソンの袋を持って家へ帰る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_cafe.mp3",
+  "text": "かふぇ",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_cafe_0.mp3",
+  "text": "午後に友達とカフェへ入ります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_cafe_0.mp3",
+  "text": "午後に友達とカフェへ入る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_cafe_1.mp3",
+  "text": "カフェでアイスコーヒーを注文します。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_cafe_1.mp3",
+  "text": "カフェでアイスコーヒーを注文する。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_cafe_2.mp3",
+  "text": "カフェの席でゆっくり休みます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_cafe_2.mp3",
+  "text": "カフェの席でゆっくり休む。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_cafe_3.mp3",
+  "text": "カフェでお会計をして外に出ます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_cafe_3.mp3",
+  "text": "カフェでお会計をして外に出る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_bakery.mp3",
+  "text": "ぱんや",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_bakery_0.mp3",
+  "text": "朝早く近所のパン屋へ行きます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_bakery_0.mp3",
+  "text": "朝早く近所のパン屋へ行く。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_bakery_1.mp3",
+  "text": "パン屋で焼きたてのパンを選びます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_bakery_1.mp3",
+  "text": "パン屋で焼きたてのパンを選ぶ。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_bakery_2.mp3",
+  "text": "パン屋で朝ごはんのパンを買います。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_bakery_2.mp3",
+  "text": "パン屋で朝ごはんのパンを買う。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_bakery_3.mp3",
+  "text": "パン屋からいい匂いがします。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_bakery_3.mp3",
+  "text": "パン屋からいい匂いがする。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_clinic.mp3",
+  "text": "びょういん",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_clinic_0.mp3",
+  "text": "熱があるので近くの病院へ行きます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_clinic_0.mp3",
+  "text": "熱があるので近くの病院へ行く。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_clinic_1.mp3",
+  "text": "病院の受付で保険証を出します。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_clinic_1.mp3",
+  "text": "病院の受付で保険証を出す。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_clinic_2.mp3",
+  "text": "病院で先生に診てもらいます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_clinic_2.mp3",
+  "text": "病院で先生に診てもらう。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_clinic_3.mp3",
+  "text": "病院で処方箋をもらって帰ります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_clinic_3.mp3",
+  "text": "病院で処方箋をもらって帰る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_pharmacy.mp3",
+  "text": "やっきょく",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_pharmacy_0.mp3",
+  "text": "病院の隣の薬局へ寄ります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_pharmacy_0.mp3",
+  "text": "病院の隣の薬局へ寄る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_pharmacy_1.mp3",
+  "text": "薬局で処方箋を渡します。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_pharmacy_1.mp3",
+  "text": "薬局で処方箋を渡す。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_pharmacy_2.mp3",
+  "text": "薬局で薬の飲み方を聞きます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_pharmacy_2.mp3",
+  "text": "薬局で薬の飲み方を聞く。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_pharmacy_3.mp3",
+  "text": "薬局で風邪薬を受け取ります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_pharmacy_3.mp3",
+  "text": "薬局で風邪薬を受け取る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_station.mp3",
+  "text": "えき",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_station_0.mp3",
+  "text": "家から歩いて駅まで行きます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_station_0.mp3",
+  "text": "家から歩いて駅まで行く。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_station_1.mp3",
+  "text": "駅の改札でカードをタッチします。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_station_1.mp3",
+  "text": "駅の改札でカードをタッチする。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_station_2.mp3",
+  "text": "駅のホームで電車を待ちます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_station_2.mp3",
+  "text": "駅のホームで電車を待つ。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_station_3.mp3",
+  "text": "駅から電車に乗って出かけます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_station_3.mp3",
+  "text": "駅から電車に乗って出かける。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_park.mp3",
+  "text": "こうえん",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_park_0.mp3",
+  "text": "天気のいい日に公園を散歩します。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_park_0.mp3",
+  "text": "天気のいい日に公園を散歩する。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_park_1.mp3",
+  "text": "公園のベンチに座って休みます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_park_1.mp3",
+  "text": "公園のベンチに座って休む。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_park_2.mp3",
+  "text": "子どもたちが公園で元気に遊びます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_park_2.mp3",
+  "text": "子どもたちが公園で元気に遊ぶ。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_park_3.mp3",
+  "text": "夕方まで公園でのんびりします。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_park_3.mp3",
+  "text": "夕方まで公園でのんびりする。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_post_office.mp3",
+  "text": "ゆうびんきょく",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_post_office_0.mp3",
+  "text": "手紙を出すために郵便局へ行きます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_post_office_0.mp3",
+  "text": "手紙を出すために郵便局へ行く。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_post_office_1.mp3",
+  "text": "郵便局で切手を二枚買います。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_post_office_1.mp3",
+  "text": "郵便局で切手を二枚買う。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_post_office_2.mp3",
+  "text": "郵便局から家族へ荷物を送ります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_post_office_2.mp3",
+  "text": "郵便局から家族へ荷物を送る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_post_office_3.mp3",
+  "text": "郵便局のポストに手紙を入れます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_post_office_3.mp3",
+  "text": "郵便局のポストに手紙を入れる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_bank_atm.mp3",
+  "text": "ぎんこう",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_bank_atm_0.mp3",
+  "text": "買い物の前に銀行へ寄ります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_bank_atm_0.mp3",
+  "text": "買い物の前に銀行へ寄る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_bank_atm_1.mp3",
+  "text": "銀行のATMでお金をおろします。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_bank_atm_1.mp3",
+  "text": "銀行のATMでお金をおろす。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_bank_atm_2.mp3",
+  "text": "銀行で残高を確認します。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_bank_atm_2.mp3",
+  "text": "銀行で残高を確認する。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_bank_atm_3.mp3",
+  "text": "銀行で両替をお願いします。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_bank_atm_3.mp3",
+  "text": "銀行で両替をお願いする。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_laundry.mp3",
+  "text": "くりーにんぐ",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_laundry_0.mp3",
+  "text": "コートをクリーニングに出します。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_laundry_0.mp3",
+  "text": "コートをクリーニングに出す。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_laundry_1.mp3",
+  "text": "クリーニングの仕上がりの日を確認します。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_laundry_1.mp3",
+  "text": "クリーニングの仕上がりの日を確認する。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_laundry_2.mp3",
+  "text": "週末にクリーニングを取りに行きます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_laundry_2.mp3",
+  "text": "週末にクリーニングを取りに行く。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_laundry_3.mp3",
+  "text": "クリーニングが終わった服を受け取ります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_laundry_3.mp3",
+  "text": "クリーニングが終わった服を受け取る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_hair_salon.mp3",
+  "text": "びよういん",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_hair_salon_0.mp3",
+  "text": "休みの日に美容院を予約します。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_hair_salon_0.mp3",
+  "text": "休みの日に美容院を予約する。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_hair_salon_1.mp3",
+  "text": "美容院で髪を少し切ってもらいます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_hair_salon_1.mp3",
+  "text": "美容院で髪を少し切ってもらう。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_hair_salon_2.mp3",
+  "text": "美容院でシャンプーをしてもらいます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_hair_salon_2.mp3",
+  "text": "美容院でシャンプーをしてもらう。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_hair_salon_3.mp3",
+  "text": "美容院を出て気分がすっきりします。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_hair_salon_3.mp3",
+  "text": "美容院を出て気分がすっきりする。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_room_town.mp3",
+  "text": "まち",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_town_0.mp3",
+  "text": "この町には便利な店がたくさんあります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_town_0.mp3",
+  "text": "この町には便利な店がたくさんある。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_town_1.mp3",
+  "text": "休みの日に町をのんびり歩きます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_town_1.mp3",
+  "text": "休みの日に町をのんびり歩く。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_town_2.mp3",
+  "text": "町のはずれに小さい駅があります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_town_2.mp3",
+  "text": "町のはずれに小さい駅がある。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_town_3.mp3",
+  "text": "私はこの静かな町が好きです。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_town_3.mp3",
+  "text": "私はこの静かな町が好きだ。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
   "file": "ja/d_garden_1_0.mp3",
   "text": "きれいな花ですね。",
   "voice": "ja-JP-NanamiNeural"
@@ -6847,6 +7387,66 @@
  {
   "file": "ja/d_street_1_3.mp3",
   "text": "バス停はこの歩道を左へ少し行ったところです。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ {
+  "file": "ja/d_town_1_0.mp3",
+  "text": "いらっしゃいませ。ローソンへようこそ。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/d_town_1_1.mp3",
+  "text": "このお茶とおにぎりを一つずつください。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ {
+  "file": "ja/d_town_1_2.mp3",
+  "text": "袋はご入用ですか。カードも使えますよ。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/d_town_1_3.mp3",
+  "text": "はい、一枚お願いします。カードで払います。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ {
+  "file": "ja/d_town_2_0.mp3",
+  "text": "こんにちは。カフェで少し休んでいきますか。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/d_town_2_1.mp3",
+  "text": "はい、アイスコーヒーを一つお願いします。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ {
+  "file": "ja/d_town_2_2.mp3",
+  "text": "お待たせしました。隣のパン屋のパンもおいしいですよ。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/d_town_2_3.mp3",
+  "text": "ありがとう。帰りにパン屋へ寄って買います。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ {
+  "file": "ja/d_town_3_0.mp3",
+  "text": "病院の診察は終わりましたか。体調はどうですか。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/d_town_3_1.mp3",
+  "text": "はい、処方箋をもらったので隣の薬局へ行きます。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ {
+  "file": "ja/d_town_3_2.mp3",
+  "text": "薬を受け取ったら、駅から電車で帰りますか。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/d_town_3_3.mp3",
+  "text": "ええ、郵便局にも少し寄ってから駅へ行きます。",
   "voice": "ja-JP-KeitaNeural"
  },
  {
@@ -10300,6 +10900,306 @@
   "voice": "id-ID-GadisNeural"
  },
  {
+  "file": "id/w_supermarket.mp3",
+  "text": "Indomaret",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_supermarket_0.mp3",
+  "text": "Aku pergi ke Indomaret dekat persimpangan.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_supermarket_1.mp3",
+  "text": "Aku beli minuman dan roti di Indomaret.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_supermarket_2.mp3",
+  "text": "Aku bayar pakai kartu di kasir Indomaret.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_supermarket_3.mp3",
+  "text": "Aku bawa kantong Indomaret lalu pulang ke rumah.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_cafe.mp3",
+  "text": "kafe",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_cafe_0.mp3",
+  "text": "Sore hari aku masuk ke kafe bersama teman.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_cafe_1.mp3",
+  "text": "Aku pesan es kopi di kafe.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_cafe_2.mp3",
+  "text": "Aku istirahat santai di kursi kafe.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_cafe_3.mp3",
+  "text": "Aku bayar di kafe lalu keluar.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_bakery.mp3",
+  "text": "toko roti",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_bakery_0.mp3",
+  "text": "Pagi-pagi aku pergi ke toko roti dekat rumah.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_bakery_1.mp3",
+  "text": "Aku pilih roti hangat di toko roti.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_bakery_2.mp3",
+  "text": "Aku beli roti untuk sarapan di toko roti.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_bakery_3.mp3",
+  "text": "Wangi roti tercium harum dari toko roti.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_clinic.mp3",
+  "text": "klinik",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_clinic_0.mp3",
+  "text": "Karena demam, aku pergi ke klinik terdekat.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_clinic_1.mp3",
+  "text": "Aku tunjukkan kartu identitas di pendaftaran klinik.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_clinic_2.mp3",
+  "text": "Aku diperiksa dokter di klinik.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_clinic_3.mp3",
+  "text": "Aku ambil resep dokter dari klinik lalu pulang.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_pharmacy.mp3",
+  "text": "apotek",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_pharmacy_0.mp3",
+  "text": "Aku mampir ke apotek di sebelah klinik.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_pharmacy_1.mp3",
+  "text": "Aku serahkan resep dokter di apotek.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_pharmacy_2.mp3",
+  "text": "Aku tanya cara minum obat di apotek.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_pharmacy_3.mp3",
+  "text": "Aku terima obat flu di apotek.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_station.mp3",
+  "text": "stasiun",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_station_0.mp3",
+  "text": "Aku jalan kaki dari rumah sampai stasiun.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_station_1.mp3",
+  "text": "Aku tempel kartu di gerbang stasiun.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_station_2.mp3",
+  "text": "Aku tunggu kereta di peron stasiun.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_station_3.mp3",
+  "text": "Aku naik kereta dari stasiun untuk pergi keluar.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_park.mp3",
+  "text": "taman",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_park_0.mp3",
+  "text": "Saat cuaca cerah aku jalan santai di taman.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_park_1.mp3",
+  "text": "Aku duduk istirahat di bangku taman.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_park_2.mp3",
+  "text": "Anak-anak bermain dengan ceria di taman.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_park_3.mp3",
+  "text": "Aku bersantai di taman sampai sore.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_post_office.mp3",
+  "text": "kantor pos",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_post_office_0.mp3",
+  "text": "Aku pergi ke kantor pos untuk kirim surat.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_post_office_1.mp3",
+  "text": "Aku beli dua perangko di kantor pos.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_post_office_2.mp3",
+  "text": "Aku kirim paket ke keluarga dari kantor pos.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_post_office_3.mp3",
+  "text": "Aku masukkan surat ke kotak pos di kantor pos.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_bank_atm.mp3",
+  "text": "bank",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_bank_atm_0.mp3",
+  "text": "Sebelum belanja aku mampir ke bank.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_bank_atm_1.mp3",
+  "text": "Aku tarik uang tunai di ATM bank.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_bank_atm_2.mp3",
+  "text": "Aku cek saldo di bank.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_bank_atm_3.mp3",
+  "text": "Aku minta tukar uang di bank.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_laundry.mp3",
+  "text": "laundry",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_laundry_0.mp3",
+  "text": "Aku antar mantel ke laundry.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_laundry_1.mp3",
+  "text": "Aku cek hari selesai di laundry.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_laundry_2.mp3",
+  "text": "Akhir pekan aku ambil pakaian di laundry.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_laundry_3.mp3",
+  "text": "Aku terima baju yang sudah bersih dari laundry.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_hair_salon.mp3",
+  "text": "salon",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_hair_salon_0.mp3",
+  "text": "Di hari libur aku pesan jadwal di salon.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_hair_salon_1.mp3",
+  "text": "Aku potong rambut sedikit di salon.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_hair_salon_2.mp3",
+  "text": "Aku keramas di salon.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_hair_salon_3.mp3",
+  "text": "Keluar dari salon rasanya segar sekali.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_room_town.mp3",
+  "text": "lingkungan",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_town_0.mp3",
+  "text": "Di lingkungan ini ada banyak toko yang praktis.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_town_1.mp3",
+  "text": "Di hari libur aku jalan santai keliling lingkungan.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_town_2.mp3",
+  "text": "Di ujung lingkungan ada stasiun kecil.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_town_3.mp3",
+  "text": "Aku suka lingkungan yang tenang ini.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
   "file": "id/d_garden_1_0.mp3",
   "text": "Bunganya cantik, ya.",
   "voice": "id-ID-GadisNeural"
@@ -10947,6 +11847,66 @@
  {
   "file": "id/d_street_1_3.mp3",
   "text": "Halte bus tinggal jalan sedikit ke kiri di trotoar ini.",
+  "voice": "id-ID-ArdiNeural"
+ },
+ {
+  "file": "id/d_town_1_0.mp3",
+  "text": "Selamat datang di Indomaret.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/d_town_1_1.mp3",
+  "text": "Aku mau teh ini dan satu roti, ya.",
+  "voice": "id-ID-ArdiNeural"
+ },
+ {
+  "file": "id/d_town_1_2.mp3",
+  "text": "Perlu kantong belanja? Bisa bayar pakai kartu juga.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/d_town_1_3.mp3",
+  "text": "Iya, satu kantong ya. Aku bayar pakai kartu.",
+  "voice": "id-ID-ArdiNeural"
+ },
+ {
+  "file": "id/d_town_2_0.mp3",
+  "text": "Halo, mau istirahat sebentar di kafe?",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/d_town_2_1.mp3",
+  "text": "Iya, aku pesan satu es kopi, ya.",
+  "voice": "id-ID-ArdiNeural"
+ },
+ {
+  "file": "id/d_town_2_2.mp3",
+  "text": "Ini pesanannya. Roti di toko roti sebelah juga enak, lho.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/d_town_2_3.mp3",
+  "text": "Makasih! Nanti pulangnya aku mampir beli di toko roti.",
+  "voice": "id-ID-ArdiNeural"
+ },
+ {
+  "file": "id/d_town_3_0.mp3",
+  "text": "Sudah selesai periksa di klinik? Badan kamu gimana?",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/d_town_3_1.mp3",
+  "text": "Sudah, aku dapat resep jadi mau ke apotek sebelah.",
+  "voice": "id-ID-ArdiNeural"
+ },
+ {
+  "file": "id/d_town_3_2.mp3",
+  "text": "Habis ambil obat, kamu pulang naik kereta dari stasiun?",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/d_town_3_3.mp3",
+  "text": "Iya, aku mampir sebentar ke kantor pos dulu baru ke stasiun.",
   "voice": "id-ID-ArdiNeural"
  },
  {
@@ -14385,6 +15345,306 @@
   "voice": "en-US-JennyNeural"
  },
  {
+  "file": "en/w_supermarket.mp3",
+  "text": "supermarket",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_supermarket_0.mp3",
+  "text": "I walk to the supermarket near the intersection.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_supermarket_1.mp3",
+  "text": "I buy drinks and snacks at the supermarket.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_supermarket_2.mp3",
+  "text": "I pay by card at the supermarket register.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_supermarket_3.mp3",
+  "text": "I carry my supermarket bag and walk home.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_cafe.mp3",
+  "text": "cafe",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_cafe_0.mp3",
+  "text": "I go into the cafe with a friend in the afternoon.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_cafe_1.mp3",
+  "text": "I order an iced coffee at the cafe.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_cafe_2.mp3",
+  "text": "I relax at a table in the cafe.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_cafe_3.mp3",
+  "text": "I pay the bill at the cafe and head outside.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_bakery.mp3",
+  "text": "bakery",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_bakery_0.mp3",
+  "text": "I walk to the neighborhood bakery early in the morning.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_bakery_1.mp3",
+  "text": "I pick out freshly baked bread at the bakery.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_bakery_2.mp3",
+  "text": "I buy bread for breakfast at the bakery.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_bakery_3.mp3",
+  "text": "A delicious smell comes from the bakery.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_clinic.mp3",
+  "text": "clinic",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_clinic_0.mp3",
+  "text": "I have a fever, so I go to the nearby clinic.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_clinic_1.mp3",
+  "text": "I check in at the clinic reception desk.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_clinic_2.mp3",
+  "text": "I have the doctor examine me at the clinic.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_clinic_3.mp3",
+  "text": "I get a prescription at the clinic and head out.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_pharmacy.mp3",
+  "text": "pharmacy",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_pharmacy_0.mp3",
+  "text": "I stop by the pharmacy next to the clinic.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_pharmacy_1.mp3",
+  "text": "I hand over my prescription at the pharmacy.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_pharmacy_2.mp3",
+  "text": "I ask how to take the medicine at the pharmacy.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_pharmacy_3.mp3",
+  "text": "I pick up my cold medicine at the pharmacy.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_station.mp3",
+  "text": "station",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_station_0.mp3",
+  "text": "I walk from home to the station.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_station_1.mp3",
+  "text": "I tap my card at the station ticket gate.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_station_2.mp3",
+  "text": "I wait for the train on the station platform.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_station_3.mp3",
+  "text": "I get on the train at the station and head out.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_park.mp3",
+  "text": "park",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_park_0.mp3",
+  "text": "I take a walk in the park on a sunny day.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_park_1.mp3",
+  "text": "I sit and rest on a park bench.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_park_2.mp3",
+  "text": "Children play happily in the park.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_park_3.mp3",
+  "text": "I relax in the park until evening.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_post_office.mp3",
+  "text": "post office",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_post_office_0.mp3",
+  "text": "I go to the post office to mail a letter.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_post_office_1.mp3",
+  "text": "I buy two stamps at the post office.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_post_office_2.mp3",
+  "text": "I send a parcel to my family from the post office.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_post_office_3.mp3",
+  "text": "I drop the letter into the post office mailbox.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_bank_atm.mp3",
+  "text": "bank",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_bank_atm_0.mp3",
+  "text": "I stop by the bank before shopping.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_bank_atm_1.mp3",
+  "text": "I withdraw cash at the bank ATM.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_bank_atm_2.mp3",
+  "text": "I check my balance at the bank.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_bank_atm_3.mp3",
+  "text": "I ask to exchange money at the bank.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_laundry.mp3",
+  "text": "dry cleaner",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_laundry_0.mp3",
+  "text": "I drop my coat off at the dry cleaner.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_laundry_1.mp3",
+  "text": "I check the pickup date at the dry cleaner.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_laundry_2.mp3",
+  "text": "I go to pick up my clothes from the dry cleaner on the weekend.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_laundry_3.mp3",
+  "text": "I pick up my freshly cleaned clothes from the dry cleaner.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_hair_salon.mp3",
+  "text": "hair salon",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_hair_salon_0.mp3",
+  "text": "I book an appointment at the hair salon on my day off.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_hair_salon_1.mp3",
+  "text": "I get my hair trimmed a little at the hair salon.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_hair_salon_2.mp3",
+  "text": "I get my hair washed at the hair salon.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_hair_salon_3.mp3",
+  "text": "I leave the hair salon feeling refreshed.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_room_town.mp3",
+  "text": "town",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_town_0.mp3",
+  "text": "This town has lots of convenient shops.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_town_1.mp3",
+  "text": "On my day off I stroll around town.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_town_2.mp3",
+  "text": "There is a small station at the edge of town.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_town_3.mp3",
+  "text": "I like this quiet town.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
   "file": "en/d_garden_1_0.mp3",
   "text": "What pretty flowers!",
   "voice": "en-US-JennyNeural"
@@ -15032,6 +16292,66 @@
  {
   "file": "en/d_street_1_3.mp3",
   "text": "The bus stop is just a short walk to the left along this sidewalk.",
+  "voice": "en-US-GuyNeural"
+ },
+ {
+  "file": "en/d_town_1_0.mp3",
+  "text": "Welcome to the supermarket.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/d_town_1_1.mp3",
+  "text": "I'd like this tea and one snack, please.",
+  "voice": "en-US-GuyNeural"
+ },
+ {
+  "file": "en/d_town_1_2.mp3",
+  "text": "Would you like a bag? We also take cards.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/d_town_1_3.mp3",
+  "text": "Yes, one bag please. I'll pay by card.",
+  "voice": "en-US-GuyNeural"
+ },
+ {
+  "file": "en/d_town_2_0.mp3",
+  "text": "Hello! Would you like to rest for a bit at the cafe?",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/d_town_2_1.mp3",
+  "text": "Yes, one iced coffee, please.",
+  "voice": "en-US-GuyNeural"
+ },
+ {
+  "file": "en/d_town_2_2.mp3",
+  "text": "Here you go. The bread at the bakery next door is great too!",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/d_town_2_3.mp3",
+  "text": "Thanks! I'll stop by the bakery on my way home.",
+  "voice": "en-US-GuyNeural"
+ },
+ {
+  "file": "en/d_town_3_0.mp3",
+  "text": "Did you finish your checkup at the clinic? How are you feeling?",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/d_town_3_1.mp3",
+  "text": "Yes, I got a prescription so I'm heading to the pharmacy next door.",
+  "voice": "en-US-GuyNeural"
+ },
+ {
+  "file": "en/d_town_3_2.mp3",
+  "text": "After you pick up your medicine, are you taking the train from the station?",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/d_town_3_3.mp3",
+  "text": "Yes, I'll stop by the post office briefly and then head to the station.",
   "voice": "en-US-GuyNeural"
  }
 ]

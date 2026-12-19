@@ -21,6 +21,20 @@
   "voice": 2
  },
  {
+  "out": "id/p_flower_2",
+  "segs": [
+   "Aku cium bau bunga."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_flower_3",
+  "segs": [
+   "Aku potong bunga lalu pajang."
+  ],
+  "voice": 2
+ },
+ {
   "out": "id/w_tree",
   "segs": [
    "pohon"
@@ -40,6 +54,20 @@
    "Ada pohon besar."
   ],
   "voice": 1
+ },
+ {
+  "out": "id/p_tree_2",
+  "segs": [
+   "Aku siram pohon."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_tree_3",
+  "segs": [
+   "Aku sapu daun pohon."
+  ],
+  "voice": 0
  },
  {
   "out": "id/w_mailbox",
@@ -63,6 +91,20 @@
   "voice": 0
  },
  {
+  "out": "id/p_mailbox_2",
+  "segs": [
+   "Aku ambil surat dari kotak surat."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_mailbox_3",
+  "segs": [
+   "Aku tutup kotak surat."
+  ],
+  "voice": 2
+ },
+ {
   "out": "id/w_bicycle",
   "segs": [
    "sepeda"
@@ -84,6 +126,20 @@
   "voice": 3
  },
  {
+  "out": "id/p_bicycle_2",
+  "segs": [
+   "Aku parkir sepeda."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_bicycle_3",
+  "segs": [
+   "Aku kunci sepeda."
+  ],
+  "voice": 0
+ },
+ {
   "out": "id/w_watering_can",
   "segs": [
    "penyiram tanaman"
@@ -101,6 +157,20 @@
   "out": "id/p_watering_can_1",
   "segs": [
    "Aku siram bunga pakai penyiram."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_watering_can_2",
+  "segs": [
+   "Aku cuci penyiram tanaman."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_watering_can_3",
+  "segs": [
+   "Aku taruh penyiram tanaman di halaman."
   ],
   "voice": 2
  },
@@ -133,6 +203,13 @@
   "voice": 2
  },
  {
+  "out": "id/p_bench_3",
+  "segs": [
+   "Aku bangun dari bangku."
+  ],
+  "voice": 3
+ },
+ {
   "out": "id/w_door",
   "segs": [
    "pintu"
@@ -150,6 +227,20 @@
   "out": "id/p_door_1",
   "segs": [
    "Tolong tutup pintunya."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_door_2",
+  "segs": [
+   "Aku kunci pintunya."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_door_3",
+  "segs": [
+   "Aku ketuk pintunya."
   ],
   "voice": 1
  },
@@ -175,6 +266,20 @@
   "voice": 0
  },
  {
+  "out": "id/p_shoes_2",
+  "segs": [
+   "Aku lap sepatu."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_shoes_3",
+  "segs": [
+   "Aku rapikan sepatu."
+  ],
+  "voice": 3
+ },
+ {
   "out": "id/w_shoe_rack",
   "segs": [
    "rak sepatu"
@@ -196,6 +301,20 @@
   "voice": 3
  },
  {
+  "out": "id/p_shoe_rack_2",
+  "segs": [
+   "Aku ambil sepatu dari rak sepatu."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_shoe_rack_3",
+  "segs": [
+   "Aku tutup pintu rak sepatu."
+  ],
+  "voice": 1
+ },
+ {
   "out": "id/w_keys",
   "segs": [
    "kunci"
@@ -215,6 +334,20 @@
    "Aku kunci pintunya."
   ],
   "voice": 2
+ },
+ {
+  "out": "id/p_keys_2",
+  "segs": [
+   "Aku buka kunci pintunya."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_keys_3",
+  "segs": [
+   "Aku taruh kunci di pintu masuk."
+  ],
+  "voice": 3
  },
  {
   "out": "id/w_umbrella",
@@ -245,6 +378,13 @@
   "voice": 0
  },
  {
+  "out": "id/p_umbrella_3",
+  "segs": [
+   "Aku taruh payung di pintu masuk."
+  ],
+  "voice": 0
+ },
+ {
   "out": "id/w_mirror",
   "segs": [
    "cermin"
@@ -264,6 +404,20 @@
    "Aku lap cermin."
   ],
   "voice": 0
+ },
+ {
+  "out": "id/p_mirror_2",
+  "segs": [
+   "Aku rapikan rambut di depan cermin."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_mirror_3",
+  "segs": [
+   "Aku cek baju di depan cermin."
+  ],
+  "voice": 2
  },
  {
   "out": "id/w_sofa",
@@ -287,6 +441,20 @@
   "voice": 3
  },
  {
+  "out": "id/p_sofa_2",
+  "segs": [
+   "Aku istirahat di sofa."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_sofa_3",
+  "segs": [
+   "Aku berdiri dari sofa."
+  ],
+  "voice": 0
+ },
+ {
   "out": "id/w_tv",
   "segs": [
    "televisi"
@@ -304,6 +472,20 @@
   "out": "id/p_tv_1",
   "segs": [
    "Tolong nyalakan TV."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_tv_2",
+  "segs": [
+   "Aku ganti saluran televisi."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_tv_3",
+  "segs": [
+   "Tolong matikan televisinya."
   ],
   "voice": 2
  },
@@ -329,6 +511,20 @@
   "voice": 1
  },
  {
+  "out": "id/p_table_2",
+  "segs": [
+   "Aku lap atas meja."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_table_3",
+  "segs": [
+   "Aku bereskan meja."
+  ],
+  "voice": 0
+ },
+ {
   "out": "id/w_chair",
   "segs": [
    "kursi"
@@ -348,6 +544,20 @@
    "Kursi ini kosong?"
   ],
   "voice": 0
+ },
+ {
+  "out": "id/p_chair_2",
+  "segs": [
+   "Aku tarik kursi."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_chair_3",
+  "segs": [
+   "Aku kembalikan kursi ke tempatnya."
+  ],
+  "voice": 2
  },
  {
   "out": "id/w_clock",
@@ -371,6 +581,20 @@
   "voice": 3
  },
  {
+  "out": "id/p_clock_2",
+  "segs": [
+   "Aku ganti baterai jam dinding."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_clock_3",
+  "segs": [
+   "Aku atur waktu jam dinding."
+  ],
+  "voice": 0
+ },
+ {
   "out": "id/w_window",
   "segs": [
    "jendela"
@@ -388,6 +612,20 @@
   "out": "id/p_window_1",
   "segs": [
    "Tolong tutup jendelanya."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_window_2",
+  "segs": [
+   "Aku lihat ke luar lewat jendela."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_window_3",
+  "segs": [
+   "Aku lap jendela."
   ],
   "voice": 2
  },
@@ -413,6 +651,20 @@
   "voice": 1
  },
  {
+  "out": "id/p_lamp_2",
+  "segs": [
+   "Aku tekan sakelar lampu."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_lamp_3",
+  "segs": [
+   "Aku matikan lampu lalu tidur."
+  ],
+  "voice": 0
+ },
+ {
   "out": "id/w_fridge",
   "segs": [
    "kulkas"
@@ -432,6 +684,20 @@
    "Ada susu di kulkas."
   ],
   "voice": 0
+ },
+ {
+  "out": "id/p_fridge_2",
+  "segs": [
+   "Aku ambil susu dari kulkas."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_fridge_3",
+  "segs": [
+   "Tolong tutup kulkasnya."
+  ],
+  "voice": 2
  },
  {
   "out": "id/w_stove",
@@ -455,6 +721,20 @@
   "voice": 3
  },
  {
+  "out": "id/p_stove_2",
+  "segs": [
+   "Aku matikan api kompor."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_stove_3",
+  "segs": [
+   "Aku lap kompor."
+  ],
+  "voice": 0
+ },
+ {
   "out": "id/w_sink",
   "segs": [
    "bak cuci piring"
@@ -472,6 +752,20 @@
   "out": "id/p_sink_1",
   "segs": [
    "Aku cuci tangan di bak cuci."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_sink_2",
+  "segs": [
+   "Aku cuci sayur di bak cuci piring."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_sink_3",
+  "segs": [
+   "Aku bersihkan bak cuci piring."
   ],
   "voice": 2
  },
@@ -497,6 +791,20 @@
   "voice": 1
  },
  {
+  "out": "id/p_cup_2",
+  "segs": [
+   "Aku tuang air ke gelas."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_cup_3",
+  "segs": [
+   "Aku cuci gelas."
+  ],
+  "voice": 0
+ },
+ {
   "out": "id/w_plate",
   "segs": [
    "piring"
@@ -516,6 +824,20 @@
    "Piring ini bersih."
   ],
   "voice": 0
+ },
+ {
+  "out": "id/p_plate_2",
+  "segs": [
+   "Aku taruh makanan di piring."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_plate_3",
+  "segs": [
+   "Aku cuci lalu rapikan piring."
+  ],
+  "voice": 2
  },
  {
   "out": "id/w_pot",
@@ -539,6 +861,20 @@
   "voice": 3
  },
  {
+  "out": "id/p_pot_2",
+  "segs": [
+   "Aku buka tutup panci."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_pot_3",
+  "segs": [
+   "Aku cuci panci."
+  ],
+  "voice": 0
+ },
+ {
   "out": "id/w_apple",
   "segs": [
    "apel"
@@ -556,6 +892,20 @@
   "out": "id/p_apple_1",
   "segs": [
    "Apel ini enak."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_apple_2",
+  "segs": [
+   "Aku cuci apel."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_apple_3",
+  "segs": [
+   "Aku potong apel."
   ],
   "voice": 2
  },
@@ -581,6 +931,20 @@
   "voice": 1
  },
  {
+  "out": "id/p_toilet_2",
+  "segs": [
+   "Aku siram kloset."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_toilet_3",
+  "segs": [
+   "Aku bersihkan kloset."
+  ],
+  "voice": 0
+ },
+ {
   "out": "id/w_washbasin",
   "segs": [
    "wastafel"
@@ -600,6 +964,20 @@
    "Handuknya di atas wastafel."
   ],
   "voice": 0
+ },
+ {
+  "out": "id/p_washbasin_2",
+  "segs": [
+   "Aku cuci tangan di wastafel."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_washbasin_3",
+  "segs": [
+   "Aku lap wastafel."
+  ],
+  "voice": 2
  },
  {
   "out": "id/w_shower",
@@ -623,6 +1001,20 @@
   "voice": 3
  },
  {
+  "out": "id/p_shower_2",
+  "segs": [
+   "Aku keramas pakai pancuran."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_shower_3",
+  "segs": [
+   "Aku matikan pancuran."
+  ],
+  "voice": 0
+ },
+ {
   "out": "id/w_towel",
   "segs": [
    "handuk"
@@ -640,6 +1032,20 @@
   "out": "id/p_towel_1",
   "segs": [
    "Minta handuk."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_towel_2",
+  "segs": [
+   "Aku lap muka dengan handuk."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_towel_3",
+  "segs": [
+   "Aku gantung handuk."
   ],
   "voice": 2
  },
@@ -665,6 +1071,20 @@
   "voice": 1
  },
  {
+  "out": "id/p_toothbrush_2",
+  "segs": [
+   "Aku bilas sikat gigi."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_toothbrush_3",
+  "segs": [
+   "Aku taruh kembali sikat gigi."
+  ],
+  "voice": 0
+ },
+ {
   "out": "id/w_toilet_paper",
   "segs": [
    "tisu toilet"
@@ -684,6 +1104,20 @@
    "Tisu toiletnya di sini."
   ],
   "voice": 0
+ },
+ {
+  "out": "id/p_toilet_paper_2",
+  "segs": [
+   "Aku ambil tisu toilet."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_toilet_paper_3",
+  "segs": [
+   "Aku ganti tisu toilet."
+  ],
+  "voice": 2
  },
  {
   "out": "id/w_bed",
@@ -707,6 +1141,20 @@
   "voice": 3
  },
  {
+  "out": "id/p_bed_2",
+  "segs": [
+   "Aku berbaring di tempat tidur."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_bed_3",
+  "segs": [
+   "Aku rapikan tempat tidur."
+  ],
+  "voice": 0
+ },
+ {
   "out": "id/w_pillow",
   "segs": [
    "bantal"
@@ -724,6 +1172,20 @@
   "out": "id/p_pillow_1",
   "segs": [
    "Minta satu bantal lagi."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_pillow_2",
+  "segs": [
+   "Aku taruh kepala di bantal."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_pillow_3",
+  "segs": [
+   "Aku jemur bantal."
   ],
   "voice": 2
  },
@@ -749,6 +1211,20 @@
   "voice": 1
  },
  {
+  "out": "id/p_desk_2",
+  "segs": [
+   "Aku bereskan meja belajar."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_desk_3",
+  "segs": [
+   "Aku lap meja belajar."
+  ],
+  "voice": 0
+ },
+ {
   "out": "id/w_computer",
   "segs": [
    "komputer"
@@ -768,6 +1244,20 @@
    "Aku nulis email di komputer."
   ],
   "voice": 0
+ },
+ {
+  "out": "id/p_computer_2",
+  "segs": [
+   "Aku nyalakan komputer."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_computer_3",
+  "segs": [
+   "Aku matikan komputer."
+  ],
+  "voice": 2
  },
  {
   "out": "id/w_book",
@@ -791,6 +1281,20 @@
   "voice": 3
  },
  {
+  "out": "id/p_book_2",
+  "segs": [
+   "Aku buka buku."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_book_3",
+  "segs": [
+   "Aku tutup buku lalu taruh lagi."
+  ],
+  "voice": 0
+ },
+ {
   "out": "id/w_wardrobe",
   "segs": [
    "lemari pakaian"
@@ -808,6 +1312,20 @@
   "out": "id/p_wardrobe_1",
   "segs": [
    "Aku ambil baju dari lemari."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_wardrobe_2",
+  "segs": [
+   "Aku buka lemari pakaian."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_wardrobe_3",
+  "segs": [
+   "Aku tutup lemari pakaian."
   ],
   "voice": 2
  },
@@ -833,6 +1351,20 @@
   "voice": 1
  },
  {
+  "out": "id/p_washing_machine_2",
+  "segs": [
+   "Aku masukkan baju ke mesin cuci."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_washing_machine_3",
+  "segs": [
+   "Aku keluarkan baju dari mesin cuci."
+  ],
+  "voice": 0
+ },
+ {
   "out": "id/w_clothesline",
   "segs": [
    "jemuran"
@@ -852,6 +1384,20 @@
    "Baju di jemuran cepat kering."
   ],
   "voice": 0
+ },
+ {
+  "out": "id/p_clothesline_2",
+  "segs": [
+   "Aku lap jemuran."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_clothesline_3",
+  "segs": [
+   "Aku angkat baju dari jemuran."
+  ],
+  "voice": 2
  },
  {
   "out": "id/w_clothes",
@@ -875,6 +1421,20 @@
   "voice": 3
  },
  {
+  "out": "id/p_clothes_2",
+  "segs": [
+   "Aku pakai baju."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_clothes_3",
+  "segs": [
+   "Aku simpan baju."
+  ],
+  "voice": 0
+ },
+ {
   "out": "id/w_potted_plant",
   "segs": [
    "tanaman pot"
@@ -892,6 +1452,20 @@
   "out": "id/p_potted_plant_1",
   "segs": [
    "Daun tanaman pot jadi besar."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_potted_plant_2",
+  "segs": [
+   "Aku taruh tanaman pot di tempat terang."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_potted_plant_3",
+  "segs": [
+   "Aku buang daun kering tanaman pot."
   ],
   "voice": 2
  },
@@ -917,6 +1491,20 @@
   "voice": 1
  },
  {
+  "out": "id/p_slippers_2",
+  "segs": [
+   "Aku jalan pakai sandal."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_slippers_3",
+  "segs": [
+   "Aku rapikan sandal."
+  ],
+  "voice": 0
+ },
+ {
   "out": "id/w_balcony_chair",
   "segs": [
    "kursi balkon"
@@ -936,6 +1524,20 @@
    "Aku minum teh di kursi balkon."
   ],
   "voice": 0
+ },
+ {
+  "out": "id/p_balcony_chair_2",
+  "segs": [
+   "Aku duduk di kursi balkon."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_balcony_chair_3",
+  "segs": [
+   "Aku lap kursi balkon."
+  ],
+  "voice": 2
  },
  {
   "out": "id/w_stairs",
@@ -959,6 +1561,20 @@
   "voice": 3
  },
  {
+  "out": "id/p_stairs_2",
+  "segs": [
+   "Aku jalan pelan di tangga."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_stairs_3",
+  "segs": [
+   "Aku bersihkan tangga."
+  ],
+  "voice": 0
+ },
+ {
   "out": "id/w_air_conditioner",
   "segs": [
    "AC"
@@ -976,6 +1592,20 @@
   "out": "id/p_air_conditioner_1",
   "segs": [
    "Kamarnya sejuk pakai AC."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_air_conditioner_2",
+  "segs": [
+   "Aku turunkan suhu AC."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_air_conditioner_3",
+  "segs": [
+   "Tolong matikan AC."
   ],
   "voice": 2
  },
@@ -1001,6 +1631,20 @@
   "voice": 1
  },
  {
+  "out": "id/p_fan_2",
+  "segs": [
+   "Aku besarkan angin kipas angin."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_fan_3",
+  "segs": [
+   "Aku matikan kipas angin."
+  ],
+  "voice": 0
+ },
+ {
   "out": "id/w_curtain",
   "segs": [
    "gorden"
@@ -1020,6 +1664,20 @@
    "Aku tutup gorden."
   ],
   "voice": 0
+ },
+ {
+  "out": "id/p_curtain_2",
+  "segs": [
+   "Aku buka gorden sedikit."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_curtain_3",
+  "segs": [
+   "Aku cuci gorden."
+  ],
+  "voice": 2
  },
  {
   "out": "id/w_suitcase",
@@ -1043,6 +1701,20 @@
   "voice": 3
  },
  {
+  "out": "id/p_suitcase_2",
+  "segs": [
+   "Aku tutup koper."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_suitcase_3",
+  "segs": [
+   "Aku simpan koper di kamar."
+  ],
+  "voice": 0
+ },
+ {
   "out": "id/w_guitar",
   "segs": [
    "gitar"
@@ -1060,6 +1732,20 @@
   "out": "id/p_guitar_1",
   "segs": [
    "Aku nyanyi sambil main gitar."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_guitar_2",
+  "segs": [
+   "Aku setel nada gitar."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_guitar_3",
+  "segs": [
+   "Aku taruh kembali gitar ke tempatnya."
   ],
   "voice": 2
  },
@@ -1155,6 +1841,20 @@
   "voice": 3
  },
  {
+  "out": "id/p_scooter_2",
+  "segs": [
+   "Aku parkir sepeda motor."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_scooter_3",
+  "segs": [
+   "Aku cuci sepeda motor."
+  ],
+  "voice": 0
+ },
+ {
   "out": "id/w_garage_gate",
   "segs": [
    "pintu garasi"
@@ -1211,6 +1911,20 @@
   "voice": 3
  },
  {
+  "out": "id/p_helmet_2",
+  "segs": [
+   "Aku pakai helm lalu berangkat."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_helmet_3",
+  "segs": [
+   "Aku taruh helm di sepeda motor."
+  ],
+  "voice": 2
+ },
+ {
   "out": "id/w_tire",
   "segs": [
    "ban"
@@ -1230,6 +1944,20 @@
    "Aku ganti ban."
   ],
   "voice": 2
+ },
+ {
+  "out": "id/p_tire_2",
+  "segs": [
+   "Aku cek angin ban."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_tire_3",
+  "segs": [
+   "Aku cuci ban."
+  ],
+  "voice": 0
  },
  {
   "out": "id/w_cardboard_box",
@@ -1253,6 +1981,20 @@
   "voice": 1
  },
  {
+  "out": "id/p_cardboard_box_2",
+  "segs": [
+   "Aku masukkan barang ke kardus."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_cardboard_box_3",
+  "segs": [
+   "Aku tutup kardus."
+  ],
+  "voice": 2
+ },
+ {
   "out": "id/w_vacuum",
   "segs": [
    "penyedot debu"
@@ -1270,6 +2012,20 @@
   "out": "id/p_vacuum_1",
   "segs": [
    "Aku bersihkan kamar pakai penyedot debu."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_vacuum_2",
+  "segs": [
+   "Aku nyalakan penyedot debu."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_vacuum_3",
+  "segs": [
+   "Aku simpan penyedot debu."
   ],
   "voice": 0
  },
@@ -1295,6 +2051,20 @@
   "voice": 3
  },
  {
+  "out": "id/p_toolbox_2",
+  "segs": [
+   "Aku buka kotak perkakas."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_toolbox_3",
+  "segs": [
+   "Aku tutup lalu simpan kotak perkakas."
+  ],
+  "voice": 2
+ },
+ {
   "out": "id/w_ladder",
   "segs": [
    "tangga lipat"
@@ -1314,6 +2084,20 @@
    "Aku turun dari tangga."
   ],
   "voice": 2
+ },
+ {
+  "out": "id/p_ladder_2",
+  "segs": [
+   "Aku dirikan tangga lipat."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_ladder_3",
+  "segs": [
+   "Aku simpan tangga lipat."
+  ],
+  "voice": 0
  },
  {
   "out": "id/w_broom",
@@ -1337,6 +2121,20 @@
   "voice": 1
  },
  {
+  "out": "id/p_broom_2",
+  "segs": [
+   "Aku ambil sapu."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_broom_3",
+  "segs": [
+   "Aku taruh kembali sapu."
+  ],
+  "voice": 2
+ },
+ {
   "out": "id/w_elevator_car",
   "segs": [
    "lift"
@@ -1354,6 +2152,20 @@
   "out": "id/p_elevator_car_1",
   "segs": [
    "Aku ke lantai tiga naik lift."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_elevator_car_2",
+  "segs": [
+   "Aku tunggu lift."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_elevator_car_3",
+  "segs": [
+   "Aku keluar dari lift."
   ],
   "voice": 0
  },
@@ -1379,6 +2191,20 @@
   "voice": 3
  },
  {
+  "out": "id/p_elevator_button_2",
+  "segs": [
+   "Aku tekan tombol lift ke atas."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_elevator_button_3",
+  "segs": [
+   "Tolong tekan tombol lift ke bawah."
+  ],
+  "voice": 2
+ },
+ {
   "out": "id/w_bunk_bed",
   "segs": [
    "tempat tidur tingkat"
@@ -1398,6 +2224,20 @@
    "Aku naik tempat tidur tingkat lewat tangga."
   ],
   "voice": 2
+ },
+ {
+  "out": "id/p_bunk_bed_2",
+  "segs": [
+   "Aku turun dari tempat tidur tingkat."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_bunk_bed_3",
+  "segs": [
+   "Aku rapikan tempat tidur tingkat."
+  ],
+  "voice": 0
  },
  {
   "out": "id/w_toys",
@@ -1421,6 +2261,20 @@
   "voice": 1
  },
  {
+  "out": "id/p_toys_2",
+  "segs": [
+   "Aku keluarkan mainan."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_toys_3",
+  "segs": [
+   "Aku masukkan mainan ke kotak lagi."
+  ],
+  "voice": 2
+ },
+ {
   "out": "id/w_plush_toy",
   "segs": [
    "boneka"
@@ -1438,6 +2292,20 @@
   "out": "id/p_plush_toy_1",
   "segs": [
    "Aku suka boneka beruang."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_plush_toy_2",
+  "segs": [
+   "Aku tidur bersama boneka."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_plush_toy_3",
+  "segs": [
+   "Aku taruh boneka di tempat tidur."
   ],
   "voice": 0
  },
@@ -1463,6 +2331,20 @@
   "voice": 3
  },
  {
+  "out": "id/p_backpack_2",
+  "segs": [
+   "Aku tutup resleting tas sekolah."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_backpack_3",
+  "segs": [
+   "Aku taruh tas sekolah di samping meja."
+  ],
+  "voice": 2
+ },
+ {
   "out": "id/w_globe",
   "segs": [
    "bola dunia"
@@ -1482,6 +2364,20 @@
    "Aku cari Jepang di bola dunia."
   ],
   "voice": 2
+ },
+ {
+  "out": "id/p_globe_2",
+  "segs": [
+   "Aku cari Taiwan di bola dunia."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_globe_3",
+  "segs": [
+   "Aku lap debu di bola dunia."
+  ],
+  "voice": 0
  },
  {
   "out": "id/w_dryer",
@@ -1505,6 +2401,20 @@
   "voice": 1
  },
  {
+  "out": "id/p_dryer_2",
+  "segs": [
+   "Aku masukkan baju ke mesin pengering."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_dryer_3",
+  "segs": [
+   "Aku ambil baju hangat dari mesin pengering."
+  ],
+  "voice": 2
+ },
+ {
   "out": "id/w_detergent",
   "segs": [
    "deterjen"
@@ -1522,6 +2432,20 @@
   "out": "id/p_detergent_1",
   "segs": [
    "Aku beli deterjen."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_detergent_2",
+  "segs": [
+   "Aku buka tutup deterjen."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_detergent_3",
+  "segs": [
+   "Aku tutup deterjen lalu taruh lagi."
   ],
   "voice": 0
  },
@@ -1547,6 +2471,20 @@
   "voice": 3
  },
  {
+  "out": "id/p_laundry_basket_2",
+  "segs": [
+   "Aku ambil baju dari keranjang cucian."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_laundry_basket_3",
+  "segs": [
+   "Aku taruh kembali keranjang cucian."
+  ],
+  "voice": 2
+ },
+ {
   "out": "id/w_iron",
   "segs": [
    "setrika"
@@ -1566,6 +2504,20 @@
    "Setrikanya panas."
   ],
   "voice": 2
+ },
+ {
+  "out": "id/p_iron_2",
+  "segs": [
+   "Aku nyalakan setrika."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_iron_3",
+  "segs": [
+   "Aku matikan lalu simpan setrika."
+  ],
+  "voice": 0
  },
  {
   "out": "id/w_altar_table",
@@ -1589,6 +2541,20 @@
   "voice": 1
  },
  {
+  "out": "id/p_altar_table_2",
+  "segs": [
+   "Aku membungkuk di depan altar."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_altar_table_3",
+  "segs": [
+   "Aku taruh bunga di altar."
+  ],
+  "voice": 2
+ },
+ {
   "out": "id/w_incense",
   "segs": [
    "dupa"
@@ -1606,6 +2572,20 @@
   "out": "id/p_incense_1",
   "segs": [
    "Dupanya wangi."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_incense_2",
+  "segs": [
+   "Aku bakar ujung dupa."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_incense_3",
+  "segs": [
+   "Aku pegang dupa sambil berdoa."
   ],
   "voice": 0
  },
@@ -1631,6 +2611,20 @@
   "voice": 3
  },
  {
+  "out": "id/p_incense_burner_2",
+  "segs": [
+   "Aku berdoa di depan tempat dupa."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_incense_burner_3",
+  "segs": [
+   "Aku lap tempat dupa sampai bersih."
+  ],
+  "voice": 2
+ },
+ {
   "out": "id/w_candle",
   "segs": [
    "lilin"
@@ -1650,6 +2644,20 @@
    "Aku matikan lilin."
   ],
   "voice": 2
+ },
+ {
+  "out": "id/p_candle_2",
+  "segs": [
+   "Aku pasang lilin."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_candle_3",
+  "segs": [
+   "Aku cek api lilin sudah mati."
+  ],
+  "voice": 0
  },
  {
   "out": "id/w_offering_fruit",
@@ -1673,6 +2681,20 @@
   "voice": 1
  },
  {
+  "out": "id/p_offering_fruit_2",
+  "segs": [
+   "Aku cuci buah sesajen."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_offering_fruit_3",
+  "segs": [
+   "Aku angkat buah sesajen dari altar."
+  ],
+  "voice": 2
+ },
+ {
   "out": "id/w_dehumidifier",
   "segs": [
    "alat pengering udara"
@@ -1690,6 +2712,20 @@
   "out": "id/p_dehumidifier_1",
   "segs": [
    "Aku kurangi kelembapan pakai alat pengering udara."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_dehumidifier_2",
+  "segs": [
+   "Aku buang air alat pengering udara."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_dehumidifier_3",
+  "segs": [
+   "Aku matikan alat pengering udara."
   ],
   "voice": 0
  },
@@ -1715,6 +2751,20 @@
   "voice": 3
  },
  {
+  "out": "id/p_treadmill_2",
+  "segs": [
+   "Aku naikkan kecepatan treadmill."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_treadmill_3",
+  "segs": [
+   "Aku hentikan lalu turun dari treadmill."
+  ],
+  "voice": 2
+ },
+ {
   "out": "id/w_projector",
   "segs": [
    "proyektor"
@@ -1734,6 +2784,20 @@
    "Aku nyalakan proyektor."
   ],
   "voice": 2
+ },
+ {
+  "out": "id/p_projector_2",
+  "segs": [
+   "Aku atur fokus proyektor."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_projector_3",
+  "segs": [
+   "Aku matikan proyektor."
+  ],
+  "voice": 0
  },
  {
   "out": "id/w_freezer",
@@ -1757,6 +2821,20 @@
   "voice": 1
  },
  {
+  "out": "id/p_freezer_2",
+  "segs": [
+   "Aku masukkan daging ke lemari es beku."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_freezer_3",
+  "segs": [
+   "Aku tutup rapat lemari es beku."
+  ],
+  "voice": 2
+ },
+ {
   "out": "id/w_water_heater",
   "segs": [
    "pemanas air"
@@ -1778,6 +2856,20 @@
   "voice": 0
  },
  {
+  "out": "id/p_water_heater_2",
+  "segs": [
+   "Aku cek suhu pemanas air."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_water_heater_3",
+  "segs": [
+   "Aku matikan pemanas air."
+  ],
+  "voice": 0
+ },
+ {
   "out": "id/w_flashlight",
   "segs": [
    "senter"
@@ -1795,6 +2887,1420 @@
   "out": "id/p_flashlight_1",
   "segs": [
    "Aku sorot tempat gelap pakai senter."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_flashlight_2",
+  "segs": [
+   "Aku cek baterai senter."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_flashlight_3",
+  "segs": [
+   "Aku matikan lalu simpan senter."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/w_microwave",
+  "segs": [
+   "microwave"
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_microwave_0",
+  "segs": [
+   "Aku buka microwave."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_microwave_1",
+  "segs": [
+   "Aku panaskan makanan di microwave."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_microwave_2",
+  "segs": [
+   "Aku keluarkan makanan dari microwave."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_microwave_3",
+  "segs": [
+   "Aku lap bagian dalam microwave."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/w_rice_cooker",
+  "segs": [
+   "penanak nasi"
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_rice_cooker_0",
+  "segs": [
+   "Aku masukkan beras ke penanak nasi."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_rice_cooker_1",
+  "segs": [
+   "Aku masak nasi dengan penanak nasi."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_rice_cooker_2",
+  "segs": [
+   "Aku buka tutup penanak nasi."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_rice_cooker_3",
+  "segs": [
+   "Aku matikan sakelar penanak nasi."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/w_kettle",
+  "segs": [
+   "ketel"
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_kettle_0",
+  "segs": [
+   "Aku isi ketel dengan air."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_kettle_1",
+  "segs": [
+   "Aku rebus air pakai ketel."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_kettle_2",
+  "segs": [
+   "Aku tuang air panas dari ketel."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_kettle_3",
+  "segs": [
+   "Aku taruh ketel kembali ke tempatnya."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/w_bowl",
+  "segs": [
+   "mangkuk"
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_bowl_0",
+  "segs": [
+   "Aku ambil mangkuk dari rak."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_bowl_1",
+  "segs": [
+   "Aku isi mangkuk dengan nasi."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_bowl_2",
+  "segs": [
+   "Aku makan sambil pegang mangkuk."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_bowl_3",
+  "segs": [
+   "Setelah makan aku cuci mangkuk."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/w_chopsticks",
+  "segs": [
+   "sumpit"
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_chopsticks_0",
+  "segs": [
+   "Aku susun sumpit di atas meja."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_chopsticks_1",
+  "segs": [
+   "Aku makan nasi pakai sumpit."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_chopsticks_2",
+  "segs": [
+   "Setelah makan aku cuci sumpit."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_chopsticks_3",
+  "segs": [
+   "Aku simpan sumpit yang sudah kering."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/w_knife",
+  "segs": [
+   "pisau"
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_knife_0",
+  "segs": [
+   "Sebelum masak aku ambil pisau."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_knife_1",
+  "segs": [
+   "Aku potong sayur pakai pisau."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_knife_2",
+  "segs": [
+   "Aku cuci pisau yang sudah dipakai."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_knife_3",
+  "segs": [
+   "Aku simpan pisau di tempat aman."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/w_cutting_board",
+  "segs": [
+   "talenan"
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_cutting_board_0",
+  "segs": [
+   "Aku taruh talenan di dapur."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_cutting_board_1",
+  "segs": [
+   "Aku potong daging di atas talenan."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_cutting_board_2",
+  "segs": [
+   "Aku cuci talenan pakai sabun cuci."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_cutting_board_3",
+  "segs": [
+   "Aku berdirikan talenan biar kering."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/w_remote",
+  "segs": [
+   "remot"
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_remote_0",
+  "segs": [
+   "Aku ambil remot dari meja."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_remote_1",
+  "segs": [
+   "Aku nyalakan TV pakai remot."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_remote_2",
+  "segs": [
+   "Aku kecilkan suara pakai remot."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_remote_3",
+  "segs": [
+   "Setelah selesai aku kembalikan remot."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/w_trash_can",
+  "segs": [
+   "tempat sampah"
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_trash_can_0",
+  "segs": [
+   "Aku buka tutup tempat sampah."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_trash_can_1",
+  "segs": [
+   "Aku buang sampah ke tempat sampah."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_trash_can_2",
+  "segs": [
+   "Kalau tempat sampah penuh aku ganti kantongnya."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_trash_can_3",
+  "segs": [
+   "Aku lap tempat sampah sampai bersih."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/w_tissue_box",
+  "segs": [
+   "tisu"
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_tissue_box_0",
+  "segs": [
+   "Aku ambil selembar tisu dari kotak."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_tissue_box_1",
+  "segs": [
+   "Aku lap meja pakai tisu."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_tissue_box_2",
+  "segs": [
+   "Aku buang tisu yang sudah dipakai."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_tissue_box_3",
+  "segs": [
+   "Aku keluarkan kotak tisu baru."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/w_rug",
+  "segs": [
+   "karpet"
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_rug_0",
+  "segs": [
+   "Aku gelar karpet di ruang tamu."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_rug_1",
+  "segs": [
+   "Aku duduk di atas karpet."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_rug_2",
+  "segs": [
+   "Aku bersihkan karpet pakai penyedot debu."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_rug_3",
+  "segs": [
+   "Aku bersihkan kotoran di karpet."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/w_outlet",
+  "segs": [
+   "stopkontak"
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_outlet_0",
+  "segs": [
+   "Aku cari stopkontak di dinding."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_outlet_1",
+  "segs": [
+   "Aku colokkan pengisi daya ke stopkontak."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_outlet_2",
+  "segs": [
+   "Setelah penuh aku cabut dari stopkontak."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_outlet_3",
+  "segs": [
+   "Sebelum pergi aku cek stopkontak."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/w_hair_dryer",
+  "segs": [
+   "pengering rambut"
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_hair_dryer_0",
+  "segs": [
+   "Aku nyalakan pengering rambut."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_hair_dryer_1",
+  "segs": [
+   "Aku keringkan rambut pakai pengering rambut."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_hair_dryer_2",
+  "segs": [
+   "Aku matikan pengering rambut."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_hair_dryer_3",
+  "segs": [
+   "Aku simpan pengering rambut ke tempatnya."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/w_shampoo",
+  "segs": [
+   "sampo"
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_shampoo_0",
+  "segs": [
+   "Aku tuang sampo ke tangan."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_shampoo_1",
+  "segs": [
+   "Aku keramas pakai sampo."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_shampoo_2",
+  "segs": [
+   "Aku bilas sampo pakai shower."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_shampoo_3",
+  "segs": [
+   "Aku taruh sampo kembali ke rak."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/w_soap",
+  "segs": [
+   "sabun"
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_soap_0",
+  "segs": [
+   "Aku ambil sabun di tangan."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_soap_1",
+  "segs": [
+   "Aku cuci tangan bersih pakai sabun."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_soap_2",
+  "segs": [
+   "Aku bilas busa sabun dengan air."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_soap_3",
+  "segs": [
+   "Aku taruh sabun kembali ke tempatnya."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/w_scale",
+  "segs": [
+   "timbangan"
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_scale_0",
+  "segs": [
+   "Pagi-pagi aku keluarkan timbangan."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_scale_1",
+  "segs": [
+   "Aku naik ke atas timbangan."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_scale_2",
+  "segs": [
+   "Aku lihat angka di timbangan."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_scale_3",
+  "segs": [
+   "Setelah menimbang aku simpan timbangan."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/w_blanket",
+  "segs": [
+   "selimut"
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_blanket_0",
+  "segs": [
+   "Sebelum tidur aku bentangkan selimut."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_blanket_1",
+  "segs": [
+   "Karena dingin aku pakai selimut."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_blanket_2",
+  "segs": [
+   "Bangun pagi aku lipat selimut."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_blanket_3",
+  "segs": [
+   "Saat hari cerah aku jemur selimut."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/w_alarm_clock",
+  "segs": [
+   "jam weker"
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_alarm_clock_0",
+  "segs": [
+   "Sebelum tidur aku setel jam weker."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_alarm_clock_1",
+  "segs": [
+   "Jam enam pagi jam weker berbunyi."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_alarm_clock_2",
+  "segs": [
+   "Aku ulurkan tangan untuk matikan jam weker."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_alarm_clock_3",
+  "segs": [
+   "Aku cek jam di jam weker."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/w_smartphone",
+  "segs": [
+   "ponsel"
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_smartphone_0",
+  "segs": [
+   "Pagi-pagi aku ambil ponsel."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_smartphone_1",
+  "segs": [
+   "Aku cek pesan di ponsel."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_smartphone_2",
+  "segs": [
+   "Malam hari aku isi daya ponsel."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_smartphone_3",
+  "segs": [
+   "Sebelum tidur aku taruh ponsel di samping tempat tidur."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/w_glasses",
+  "segs": [
+   "kacamata"
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_glasses_0",
+  "segs": [
+   "Bangun pagi aku pakai kacamata."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_glasses_1",
+  "segs": [
+   "Aku baca buku sambil pakai kacamata."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_glasses_2",
+  "segs": [
+   "Sebelum tidur aku lepas kacamata."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_glasses_3",
+  "segs": [
+   "Aku lap kacamata lalu taruh di meja."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/w_mop",
+  "segs": [
+   "pel"
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_mop_0",
+  "segs": [
+   "Aku ambil pel dari gudang."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_mop_1",
+  "segs": [
+   "Aku basahi pel dengan air."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_mop_2",
+  "segs": [
+   "Aku pel lantai pakai pel."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_mop_3",
+  "segs": [
+   "Setelah selesai aku cuci dan jemur pel."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/w_rag",
+  "segs": [
+   "lap"
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_rag_0",
+  "segs": [
+   "Aku basahi dan peras lap dengan air."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_rag_1",
+  "segs": [
+   "Aku lap rak pakai lap."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_rag_2",
+  "segs": [
+   "Aku cuci lap yang kotor."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_rag_3",
+  "segs": [
+   "Aku jemur lap sampai kering."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/w_scissors",
+  "segs": [
+   "gunting"
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_scissors_0",
+  "segs": [
+   "Aku ambil gunting dari rak."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_scissors_1",
+  "segs": [
+   "Aku potong kertas pakai gunting."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_scissors_2",
+  "segs": [
+   "Aku potong selotip kotak pakai gunting."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_scissors_3",
+  "segs": [
+   "Setelah selesai aku kembalikan gunting ke tempatnya."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/w_doorbell",
+  "segs": [
+   "bel pintu"
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_doorbell_0",
+  "segs": [
+   "Bel pintu di pintu masuk berbunyi."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_doorbell_1",
+  "segs": [
+   "Aku cek layar bel pintu."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_doorbell_2",
+  "segs": [
+   "Aku jawab bel pintu."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_doorbell_3",
+  "segs": [
+   "Setelah bicara lewat bel pintu aku buka pintu."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/w_traffic_light",
+  "segs": [
+   "lampu lalu lintas"
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_traffic_light_0",
+  "segs": [
+   "Lampu lalu lintas di depan jadi merah."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_traffic_light_1",
+  "segs": [
+   "Aku tunggu sebentar di depan lampu lalu lintas."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_traffic_light_2",
+  "segs": [
+   "Lampu lalu lintas sudah berubah jadi hijau."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_traffic_light_3",
+  "segs": [
+   "Aku lihat lampu lalu lintas lalu menyeberang jalan."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/w_crosswalk",
+  "segs": [
+   "zebra cross"
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_crosswalk_0",
+  "segs": [
+   "Aku berhenti di depan zebra cross."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_crosswalk_1",
+  "segs": [
+   "Di zebra cross aku lihat kanan dan kiri."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_crosswalk_2",
+  "segs": [
+   "Setelah mobil berhenti aku menyeberang di zebra cross."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_crosswalk_3",
+  "segs": [
+   "Aku lewati zebra cross ke seberang jalan."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/w_sidewalk",
+  "segs": [
+   "trotoar"
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_sidewalk_0",
+  "segs": [
+   "Aku keluar ke trotoar depan rumah."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_sidewalk_1",
+  "segs": [
+   "Aku jalan pelan-pelan di trotoar."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_sidewalk_2",
+  "segs": [
+   "Aku jalan di trotoar sambil hati-hati dengan sepeda."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_sidewalk_3",
+  "segs": [
+   "Aku jalan kaki di trotoar sampai sudut lalu pulang."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/w_street_lamp",
+  "segs": [
+   "lampu jalan"
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_street_lamp_0",
+  "segs": [
+   "Saat sore hari lampu jalan menyala."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_street_lamp_1",
+  "segs": [
+   "Lampu jalan menerangi trotoar dengan terang."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_street_lamp_2",
+  "segs": [
+   "Malam hari aku berjalan di bawah lampu jalan."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_street_lamp_3",
+  "segs": [
+   "Saat pagi hari lampu jalan mati."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/w_bus_stop",
+  "segs": [
+   "halte bus"
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_bus_stop_0",
+  "segs": [
+   "Aku jalan ke halte bus dekat rumah."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_bus_stop_1",
+  "segs": [
+   "Aku lihat jadwal di halte bus."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_bus_stop_2",
+  "segs": [
+   "Aku tunggu bus di bangku halte bus."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_bus_stop_3",
+  "segs": [
+   "Kalau bus datang aku naik dari halte bus."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/w_vending_machine",
+  "segs": [
+   "mesin penjual otomatis"
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_vending_machine_0",
+  "segs": [
+   "Karena haus aku pergi ke mesin penjual otomatis."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_vending_machine_1",
+  "segs": [
+   "Aku masukkan uang ke mesin penjual otomatis."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_vending_machine_2",
+  "segs": [
+   "Aku tekan tombol mesin penjual otomatis untuk beli minuman."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_vending_machine_3",
+  "segs": [
+   "Aku ambil teh dingin dari mesin penjual otomatis."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/w_garbage_truck",
+  "segs": [
+   "truk sampah"
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_garbage_truck_0",
+  "segs": [
+   "Dari jauh terdengar musik truk sampah."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_garbage_truck_1",
+  "segs": [
+   "Aku cepat bawa kantong menuju truk sampah."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_garbage_truck_2",
+  "segs": [
+   "Aku buang sampah ke dalam truk sampah."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_garbage_truck_3",
+  "segs": [
+   "Truk sampah melaju ke jalan berikutnya."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/w_delivery_van",
+  "segs": [
+   "mobil paket"
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_delivery_van_0",
+  "segs": [
+   "Mobil paket berhenti di depan rumah."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_delivery_van_1",
+  "segs": [
+   "Kurir mobil paket membawa barang kiriman."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_delivery_van_2",
+  "segs": [
+   "Aku terima barang dari mobil paket di pintu masuk."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_delivery_van_3",
+  "segs": [
+   "Aku ucapkan terima kasih lalu melihat mobil paket pergi."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/w_convenience_store",
+  "segs": [
+   "minimarket"
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_convenience_store_0",
+  "segs": [
+   "Aku menyeberang jalan ke minimarket di sudut."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_convenience_store_1",
+  "segs": [
+   "Aku beli minuman dan bekal di minimarket."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_convenience_store_2",
+  "segs": [
+   "Aku bayar tagihan di kasir minimarket."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_convenience_store_3",
+  "segs": [
+   "Aku ambil paket di minimarket lalu pulang."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/w_intersection",
+  "segs": [
+   "persimpangan"
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_intersection_0",
+  "segs": [
+   "Jalan lurus di jalan ini sampai persimpangan."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_intersection_1",
+  "segs": [
+   "Belok kanan di persimpangan berikutnya."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_intersection_2",
+  "segs": [
+   "Di seberang persimpangan ada minimarket."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_intersection_3",
+  "segs": [
+   "Di persimpangan aku hati-hati dengan mobil saat menyeberang."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/w_left_neighbor",
+  "segs": [
+   "tetangga kiri"
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_left_neighbor_0",
+  "segs": [
+   "Pagi hari aku menyapa tetangga kiri."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_left_neighbor_1",
+  "segs": [
+   "Aku ngobrol soal cuaca hari ini dengan tetangga kiri."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_left_neighbor_2",
+  "segs": [
+   "Aku antar oleh-oleh ke rumah tetangga kiri."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_left_neighbor_3",
+  "segs": [
+   "Sepertinya mau hujan jadi aku kasih tahu tetangga kiri."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/w_right_neighbor",
+  "segs": [
+   "tetangga kanan"
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_right_neighbor_0",
+  "segs": [
+   "Aku titip paket ke tetangga kanan."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_right_neighbor_1",
+  "segs": [
+   "Malamnya aku ke rumah tetangga kanan ambil paket."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_right_neighbor_2",
+  "segs": [
+   "Aku kasih buah sebagai ucapan terima kasih ke tetangga kanan."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_right_neighbor_3",
+  "segs": [
+   "Sebelum renovasi aku permisi dulu ke tetangga kanan."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/w_across_neighbor",
+  "segs": [
+   "tetangga seberang"
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_across_neighbor_0",
+  "segs": [
+   "Aku melambaikan tangan ke tetangga seberang."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_across_neighbor_1",
+  "segs": [
+   "Aku menyeberang jalan untuk berkunjung ke tetangga seberang."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_across_neighbor_2",
+  "segs": [
+   "Aku kasih tahu tetangga seberang kalau lampu mobilnya masih menyala."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_across_neighbor_3",
+  "segs": [
+   "Aku bilang sampai jumpa lalu berpisah dengan tetangga seberang."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/w_neighbor_dog",
+  "segs": [
+   "anjing"
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_neighbor_dog_0",
+  "segs": [
+   "Anjing tetangga sedang menggoyangkan ekornya."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_neighbor_dog_1",
+  "segs": [
+   "Boleh aku elus anjing ini?"
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_neighbor_dog_2",
+  "segs": [
+   "Aku berjongkok lalu mengelus kepala anjing dengan lembut."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_neighbor_dog_3",
+  "segs": [
+   "Aku dadah-dadah ke anjing yang mau jalan-jalan."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/w_trash_station",
+  "segs": [
+   "tempat sampah umum"
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_trash_station_0",
+  "segs": [
+   "Pagi-pagi aku pilah sampah lalu bawa ke tempat sampah umum."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_trash_station_1",
+  "segs": [
+   "Aku taruh sampah yang bisa dibakar di tempat sampah umum."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_trash_station_2",
+  "segs": [
+   "Aku tutup jaring biru di tempat sampah umum."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_trash_station_3",
+  "segs": [
+   "Kita semua menjaga tempat sampah umum tetap bersih."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/w_street_parking",
+  "segs": [
+   "parkir pinggir jalan"
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_street_parking_0",
+  "segs": [
+   "Aku cek dulu apakah boleh parkir pinggir jalan di sini."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_street_parking_1",
+  "segs": [
+   "Aku parkir pinggir jalan sebentar di seberang jalan."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_street_parking_2",
+  "segs": [
+   "Aku hati-hati dengan mobil di belakang saat keluar dari parkir pinggir jalan."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_street_parking_3",
+  "segs": [
+   "Aku hati-hati soal parkir pinggir jalan biar tidak mengganggu."
   ],
   "voice": 3
  },
@@ -1827,6 +4333,13 @@
   "voice": 3
  },
  {
+  "out": "id/p_room_parking_3",
+  "segs": [
+   "Aku sapu tempat parkir sampai bersih."
+  ],
+  "voice": 3
+ },
+ {
   "out": "id/w_room_garden",
   "segs": [
    "halaman depan"
@@ -1846,6 +4359,20 @@
    "Aku santai di halaman depan."
   ],
   "voice": 2
+ },
+ {
+  "out": "id/p_room_garden_2",
+  "segs": [
+   "Aku bersihkan halaman depan."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_room_garden_3",
+  "segs": [
+   "Aku masuk rumah dari halaman depan."
+  ],
+  "voice": 1
  },
  {
   "out": "id/w_room_basement",
@@ -1869,6 +4396,20 @@
   "voice": 1
  },
  {
+  "out": "id/p_room_basement_2",
+  "segs": [
+   "Aku nyalakan lampu ruang bawah tanah."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_room_basement_3",
+  "segs": [
+   "Aku keluar dari ruang bawah tanah."
+  ],
+  "voice": 3
+ },
+ {
   "out": "id/w_room_entrance",
   "segs": [
    "pintu masuk"
@@ -1890,6 +4431,20 @@
   "voice": 0
  },
  {
+  "out": "id/p_room_entrance_2",
+  "segs": [
+   "Aku kunci pintu masuk."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_room_entrance_3",
+  "segs": [
+   "Aku sapu pintu masuk."
+  ],
+  "voice": 1
+ },
+ {
   "out": "id/w_room_living",
   "segs": [
    "ruang tamu"
@@ -1907,6 +4462,20 @@
   "out": "id/p_room_living_1",
   "segs": [
    "Aku bersihkan ruang tamu."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_room_living_2",
+  "segs": [
+   "Aku ngobrol dengan keluarga di ruang tamu."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_room_living_3",
+  "segs": [
+   "Aku matikan lampu ruang tamu."
   ],
   "voice": 3
  },
@@ -1932,6 +4501,20 @@
   "voice": 2
  },
  {
+  "out": "id/p_room_kitchen_2",
+  "segs": [
+   "Aku cuci piring di dapur."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_room_kitchen_3",
+  "segs": [
+   "Aku matikan lampu dapur."
+  ],
+  "voice": 1
+ },
+ {
   "out": "id/w_room_storage",
   "segs": [
    "gudang"
@@ -1951,6 +4534,20 @@
    "Aku keluarin tangga lipat dari gudang."
   ],
   "voice": 1
+ },
+ {
+  "out": "id/p_room_storage_2",
+  "segs": [
+   "Aku rapikan isi gudang."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_room_storage_3",
+  "segs": [
+   "Aku tutup pintu gudang."
+  ],
+  "voice": 3
  },
  {
   "out": "id/w_room_master_bedroom",
@@ -1974,6 +4571,20 @@
   "voice": 0
  },
  {
+  "out": "id/p_room_master_bedroom_2",
+  "segs": [
+   "Aku matikan lampu kamar tidur utama."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_room_master_bedroom_3",
+  "segs": [
+   "Aku bersihkan kamar tidur utama."
+  ],
+  "voice": 1
+ },
+ {
   "out": "id/w_room_kids_room",
   "segs": [
    "kamar anak"
@@ -1991,6 +4602,20 @@
   "out": "id/p_room_kids_room_1",
   "segs": [
    "Aku beresin kamar anak."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_room_kids_room_2",
+  "segs": [
+   "Aku belajar di kamar anak."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_room_kids_room_3",
+  "segs": [
+   "Aku buka jendela kamar anak."
   ],
   "voice": 3
  },
@@ -2016,6 +4641,20 @@
   "voice": 2
  },
  {
+  "out": "id/p_room_laundry_2",
+  "segs": [
+   "Aku bawa keranjang cucian ke ruang cuci."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_room_laundry_3",
+  "segs": [
+   "Aku rapikan ruang cuci."
+  ],
+  "voice": 1
+ },
+ {
   "out": "id/w_room_balcony",
   "segs": [
    "balkon"
@@ -2035,6 +4674,20 @@
    "Aku keluar ke balkon."
   ],
   "voice": 1
+ },
+ {
+  "out": "id/p_room_balcony_2",
+  "segs": [
+   "Aku cari angin di balkon."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_room_balcony_3",
+  "segs": [
+   "Aku angkat jemuran dari balkon."
+  ],
+  "voice": 3
  },
  {
   "out": "id/w_room_altar_room",
@@ -2058,6 +4711,20 @@
   "voice": 0
  },
  {
+  "out": "id/p_room_altar_room_2",
+  "segs": [
+   "Aku taruh sesajen di ruang altar."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_room_altar_room_3",
+  "segs": [
+   "Aku buka jendela untuk ganti udara ruang altar."
+  ],
+  "voice": 1
+ },
+ {
   "out": "id/w_room_third_floor",
   "segs": [
    "lantai tiga"
@@ -2077,6 +4744,510 @@
    "Aku main gitar di lantai tiga."
   ],
   "voice": 3
+ },
+ {
+  "out": "id/p_room_third_floor_2",
+  "segs": [
+   "Aku baca buku di lantai tiga."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_room_third_floor_3",
+  "segs": [
+   "Aku turun dari lantai tiga ke lantai dua."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/w_room_street",
+  "segs": [
+   "jalan"
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_room_street_0",
+  "segs": [
+   "Aku keluar ke jalan depan rumah."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_room_street_1",
+  "segs": [
+   "Jalan ini tenang dan nyaman untuk jalan kaki."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_room_street_2",
+  "segs": [
+   "Aku menyeberang jalan ke minimarket."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_room_street_3",
+  "segs": [
+   "Sore hari aku jalan santai di jalan lalu pulang."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/w_room_neighbors",
+  "segs": [
+   "lingkungan sekitar"
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_room_neighbors_0",
+  "segs": [
+   "Pagi hari aku jalan-jalan sebentar di lingkungan sekitar."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_room_neighbors_1",
+  "segs": [
+   "Aku menyapa orang-orang di lingkungan sekitar dengan senyum."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_room_neighbors_2",
+  "segs": [
+   "Semua orang di lingkungan sekitar saling membantu."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_room_neighbors_3",
+  "segs": [
+   "Lingkungan sekitar ini tenang dan nyaman ditinggali."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/w_supermarket",
+  "segs": [
+   "Indomaret"
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_supermarket_0",
+  "segs": [
+   "Aku pergi ke Indomaret dekat persimpangan."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_supermarket_1",
+  "segs": [
+   "Aku beli minuman dan roti di Indomaret."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_supermarket_2",
+  "segs": [
+   "Aku bayar pakai kartu di kasir Indomaret."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_supermarket_3",
+  "segs": [
+   "Aku bawa kantong Indomaret lalu pulang ke rumah."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/w_cafe",
+  "segs": [
+   "kafe"
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_cafe_0",
+  "segs": [
+   "Sore hari aku masuk ke kafe bersama teman."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_cafe_1",
+  "segs": [
+   "Aku pesan es kopi di kafe."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_cafe_2",
+  "segs": [
+   "Aku istirahat santai di kursi kafe."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_cafe_3",
+  "segs": [
+   "Aku bayar di kafe lalu keluar."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/w_bakery",
+  "segs": [
+   "toko roti"
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_bakery_0",
+  "segs": [
+   "Pagi-pagi aku pergi ke toko roti dekat rumah."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_bakery_1",
+  "segs": [
+   "Aku pilih roti hangat di toko roti."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_bakery_2",
+  "segs": [
+   "Aku beli roti untuk sarapan di toko roti."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_bakery_3",
+  "segs": [
+   "Wangi roti tercium harum dari toko roti."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/w_clinic",
+  "segs": [
+   "klinik"
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_clinic_0",
+  "segs": [
+   "Karena demam, aku pergi ke klinik terdekat."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_clinic_1",
+  "segs": [
+   "Aku tunjukkan kartu identitas di pendaftaran klinik."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_clinic_2",
+  "segs": [
+   "Aku diperiksa dokter di klinik."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_clinic_3",
+  "segs": [
+   "Aku ambil resep dokter dari klinik lalu pulang."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/w_pharmacy",
+  "segs": [
+   "apotek"
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_pharmacy_0",
+  "segs": [
+   "Aku mampir ke apotek di sebelah klinik."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_pharmacy_1",
+  "segs": [
+   "Aku serahkan resep dokter di apotek."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_pharmacy_2",
+  "segs": [
+   "Aku tanya cara minum obat di apotek."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_pharmacy_3",
+  "segs": [
+   "Aku terima obat flu di apotek."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/w_station",
+  "segs": [
+   "stasiun"
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_station_0",
+  "segs": [
+   "Aku jalan kaki dari rumah sampai stasiun."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_station_1",
+  "segs": [
+   "Aku tempel kartu di gerbang stasiun."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_station_2",
+  "segs": [
+   "Aku tunggu kereta di peron stasiun."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_station_3",
+  "segs": [
+   "Aku naik kereta dari stasiun untuk pergi keluar."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/w_park",
+  "segs": [
+   "taman"
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_park_0",
+  "segs": [
+   "Saat cuaca cerah aku jalan santai di taman."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_park_1",
+  "segs": [
+   "Aku duduk istirahat di bangku taman."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_park_2",
+  "segs": [
+   "Anak-anak bermain dengan ceria di taman."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_park_3",
+  "segs": [
+   "Aku bersantai di taman sampai sore."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/w_post_office",
+  "segs": [
+   "kantor pos"
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_post_office_0",
+  "segs": [
+   "Aku pergi ke kantor pos untuk kirim surat."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_post_office_1",
+  "segs": [
+   "Aku beli dua perangko di kantor pos."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_post_office_2",
+  "segs": [
+   "Aku kirim paket ke keluarga dari kantor pos."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_post_office_3",
+  "segs": [
+   "Aku masukkan surat ke kotak pos di kantor pos."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/w_bank_atm",
+  "segs": [
+   "bank"
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_bank_atm_0",
+  "segs": [
+   "Sebelum belanja aku mampir ke bank."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_bank_atm_1",
+  "segs": [
+   "Aku tarik uang tunai di ATM bank."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_bank_atm_2",
+  "segs": [
+   "Aku cek saldo di bank."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_bank_atm_3",
+  "segs": [
+   "Aku minta tukar uang di bank."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/w_laundry",
+  "segs": [
+   "laundry"
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_laundry_0",
+  "segs": [
+   "Aku antar mantel ke laundry."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_laundry_1",
+  "segs": [
+   "Aku cek hari selesai di laundry."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_laundry_2",
+  "segs": [
+   "Akhir pekan aku ambil pakaian di laundry."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_laundry_3",
+  "segs": [
+   "Aku terima baju yang sudah bersih dari laundry."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/w_hair_salon",
+  "segs": [
+   "salon"
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_hair_salon_0",
+  "segs": [
+   "Di hari libur aku pesan jadwal di salon."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_hair_salon_1",
+  "segs": [
+   "Aku potong rambut sedikit di salon."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_hair_salon_2",
+  "segs": [
+   "Aku keramas di salon."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_hair_salon_3",
+  "segs": [
+   "Keluar dari salon rasanya segar sekali."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/w_room_town",
+  "segs": [
+   "lingkungan"
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_room_town_0",
+  "segs": [
+   "Di lingkungan ini ada banyak toko yang praktis."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_room_town_1",
+  "segs": [
+   "Di hari libur aku jalan santai keliling lingkungan."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_room_town_2",
+  "segs": [
+   "Di ujung lingkungan ada stasiun kecil."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_room_town_3",
+  "segs": [
+   "Aku suka lingkungan yang tenang ini."
+  ],
+  "voice": 1
  },
  {
   "out": "id/d_garden_1_0",
@@ -2887,6 +6058,188 @@
   "out": "id/d_basement_2_3",
   "segs": [
    "Ada di freezer."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/d_neighbors_1_0",
+  "segs": [
+   "Selamat pagi. Hari ini cuacanya cerah lagi, ya."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/d_neighbors_1_1",
+  "segs": [
+   "Selamat pagi. Mau pergi keluar?"
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/d_neighbors_1_2",
+  "segs": [
+   "Iya, sebelum itu ini ada oleh-oleh dari perjalanan."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/d_neighbors_1_3",
+  "segs": [
+   "Wah, terima kasih banyak. Anjingku juga senang, tuh."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/d_neighbors_1_4",
+  "segs": [
+   "Lucu banget. Nanti kita ngobrol lagi, ya."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/d_neighbors_2_0",
+  "segs": [
+   "Maaf, hari ini ada paket datang, boleh titip di rumah kamu?"
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/d_neighbors_2_1",
+  "segs": [
+   "Boleh kok. Nanti malam ambil saja ke sini, ya."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/d_neighbors_2_2",
+  "segs": [
+   "Terbantu banget! Eh, langitnya gelap. Sepertinya mau hujan."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/d_neighbors_2_3",
+  "segs": [
+   "Beneran! Aku angkat jemuran di balkon dulu, ya."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/d_neighbors_2_4",
+  "segs": [
+   "Terima kasih banyak. Titip ya."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/d_street_1_0",
+  "segs": [
+   "Permisi, apakah ada minimarket di dekat sini?"
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/d_street_1_1",
+  "segs": [
+   "Ada, jalan lurus saja di jalan ini, lalu di seberang persimpangan berikutnya."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/d_street_1_2",
+  "segs": [
+   "Berarti menyeberang zebra cross, ya. Kalau halte bus di mana?"
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/d_street_1_3",
+  "segs": [
+   "Halte bus tinggal jalan sedikit ke kiri di trotoar ini."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/d_town_1_0",
+  "segs": [
+   "Selamat datang di Indomaret."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/d_town_1_1",
+  "segs": [
+   "Aku mau teh ini dan satu roti, ya."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/d_town_1_2",
+  "segs": [
+   "Perlu kantong belanja? Bisa bayar pakai kartu juga."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/d_town_1_3",
+  "segs": [
+   "Iya, satu kantong ya. Aku bayar pakai kartu."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/d_town_2_0",
+  "segs": [
+   "Halo, mau istirahat sebentar di kafe?"
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/d_town_2_1",
+  "segs": [
+   "Iya, aku pesan satu es kopi, ya."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/d_town_2_2",
+  "segs": [
+   "Ini pesanannya. Roti di toko roti sebelah juga enak, lho."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/d_town_2_3",
+  "segs": [
+   "Makasih! Nanti pulangnya aku mampir beli di toko roti."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/d_town_3_0",
+  "segs": [
+   "Sudah selesai periksa di klinik? Badan kamu gimana?"
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/d_town_3_1",
+  "segs": [
+   "Sudah, aku dapat resep jadi mau ke apotek sebelah."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/d_town_3_2",
+  "segs": [
+   "Habis ambil obat, kamu pulang naik kereta dari stasiun?"
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/d_town_3_3",
+  "segs": [
+   "Iya, aku mampir sebentar ke kantor pos dulu baru ke stasiun."
   ],
   "voice": 1
  }

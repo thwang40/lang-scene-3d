@@ -37,7 +37,7 @@ const dictItem = (o, i) => ({ src: audio.dictSrc(state.lang, o.id, i), text: o.p
 const lineItem = (d, i) => ({ src: audio.lineSrc(state.lang, d.id, i), text: d.lines[i][state.lang]?.text, speechLang: L().speechLang });
 
 // ---------- 3D ----------
-const sc = createScene($("#scene"), cat(), { onPick, onHover });
+const sc = createScene($("#scene"), cat(), { onPick, onHover }); sc.setLang(state.lang);
 window.__lang = { state, sc, audio, OBJECTS, DIALOGUES, setFloor: (f) => setFloor(f), setRoom: (r) => setRoom(r) };
 $("#loading").remove();
 let lastPick = 0;
@@ -63,7 +63,7 @@ function hideTip() { $("#tooltip").hidden = true; }
 $("#cat").innerHTML = CATEGORIES.map((c) => '<option value="' + c.id + '">' + c.emoji + " " + esc(c.zh) + "</option>").join("") + '<option disabled>🍜 餐廳（即將推出）</option><option disabled>🚉 車站（即將推出）</option><option disabled>🛒 超市（即將推出）</option><option disabled>🏢 辦公室（即將推出）</option>';
 $("#langs").innerHTML = LANGUAGES.map((l) => '<button class="lang-btn" role="tab" data-lang="' + l.code + '" title="' + esc(l.label + "（" + l.levelName + "）") + '">' + l.flag + ' <span class="nm">' + esc(l.label) + '</span><span class="lv">' + esc(l.badge) + "</span></button>").join("");
 $("#langs").addEventListener("click", (e) => { const b = e.target.closest(".lang-btn"); if (b) setLang(b.dataset.lang); });
-function setLang(code) { xrefStack.length = 0; state.lang = code; persist(); audio.stop(); state.quiz.target = null; renderAll(); }
+function setLang(code) { xrefStack.length = 0; state.lang = code; sc.setLang(code); persist(); audio.stop(); state.quiz.target = null; renderAll(); }
 $("#label-btn").addEventListener("click", () => { state.labels = !state.labels; persist(); renderTopBtns(); });
 $("#en-btn").addEventListener("click", () => { state.showEn = !state.showEn; document.querySelectorAll(".gl.peek").forEach((x) => x.classList.remove("peek")); renderTopBtns(); });
 function renderTopBtns() { const b = $("#label-btn"); b.classList.toggle("on", state.labels); b.querySelector("span").textContent = state.labels ? "隱藏標籤" : "顯示標籤"; sc.setLabelsVisible(state.labels);
