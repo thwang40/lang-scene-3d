@@ -14,7 +14,7 @@ for (const [name, w, h] of [["desktop", 1440, 900], ["m375", 375, 667], ["m390",
   const p = await (await b.newContext({ viewport: { width: w, height: h } })).newPage(); const errs = [];
   p.on("console", (m) => m.type() === "error" && errs.push(m.text())); p.on("pageerror", (e) => errs.push(e.message));
   await p.goto(url, { waitUntil: "networkidle" }); await p.waitForFunction(() => window.__lang);
-  await p.click('.floor-btn[data-floor="G"]'); await p.waitForTimeout(500); await p.click('.view-btn[data-room="parking"]'); await p.waitForTimeout(1000);
+  await p.$eval('.floor-btn[data-floor="G"]', (e) => e.click()); await p.waitForTimeout(500); await p.$eval('.view-btn[data-room="parking"]', (e) => e.click()); await p.waitForTimeout(1000); // DOM click：手機版樓層導覽預設收合成小膠囊
   const first = await p.evaluate(() => document.querySelector(".obj-chip")?.dataset.obj); ok(first === "room_parking", name + ": 駐車場 space card is first in 停車場 (" + first + ")");
   await p.$eval('.obj-chip[data-obj="room_parking"]', (e) => e.click()); await p.waitForTimeout(1800); // DOM click：手機版面板的黏性分頁列會擋住 Playwright 的座標點擊
   ok(await p.evaluate(() => !!document.querySelector(".badge.space")), name + ": 空間 pill shown");
