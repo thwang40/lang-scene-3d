@@ -55,8 +55,8 @@ function selectObject(id, fly = true, quiet = false) {
   sc.mark([]); if (state.tab !== "vocab") setTab("vocab"); else renderVocab();
   if (!quiet) audio.play(wordItem(o)); openPanel(); bmPaint();
 }
-function setFloor(f) { xrefStack.length = 0; if (f) { state.isolate = true; sc.setIsolate(true); } state.floor = f; state.room = null; state.obj = null; sc.clearSelection(); sc.mark([]); sc.setView(f, null); renderNav(); renderAll(); }
-function setRoom(id) { xrefStack.length = 0; const r = roomOf(id); state.room = id; state.floor = r.floor; state.obj = null; sc.clearSelection(); sc.mark([]); sc.setView(r.floor, id); renderNav(); renderAll(); }
+function setFloor(f) { if (!f) setNavOpen(false); xrefStack.length = 0; if (f) { state.isolate = true; sc.setIsolate(true); } state.floor = f; state.room = null; state.obj = null; sc.clearSelection(); sc.mark([]); sc.setView(f, null); renderNav(); renderAll(); }
+function setRoom(id) { setNavOpen(false); xrefStack.length = 0; const r = roomOf(id); state.room = id; state.floor = r.floor; state.obj = null; sc.clearSelection(); sc.mark([]); sc.setView(r.floor, id); renderNav(); renderAll(); }
 function hideTip() { $("#tooltip").hidden = true; }
 
 // ---------- 頂部 ----------
@@ -70,13 +70,21 @@ function renderTopBtns() { const b = $("#label-btn"); b.classList.toggle("on", s
   const e = $("#en-btn"); e.classList.toggle("on", state.showEn); e.innerHTML = state.showEn ? "🙈 <span>隱藏英文提示</span>" : "👁 <span>顯示英文提示</span>"; e.hidden = state.lang === "en"; document.body.classList.toggle("show-en", state.showEn); }
 document.addEventListener("click", (e) => { const p = e.target.closest('[data-act="peek"]'); if (p) { e.stopPropagation(); p.parentElement.classList.toggle("peek"); } }, true);
 
+function renderNavPill() { const t = $("#nav-toggle"); if (!t) return; const r = state.room ? roomOf(state.room) : null; const f = cat().floors.find((x) => x.id === state.floor);
+  const txt = r ? (r.floor === "G" ? "🌳 " : "🏠 " + r.floor + "・") + r.zh : state.floor ? (f ? f.emoji + " " : "") + (f ? f.zh : state.floor) : "🏠 全棟總覽";
+  t.textContent = txt + " ▾"; t.setAttribute("aria-expanded", String(document.body.classList.contains("nav-open"))); }
+function setNavOpen(b) { document.body.classList.toggle("nav-open", !!b); renderNavPill(); sc.updateMobileOffset?.(); }
 function renderNav() {
   const fl = [{ id: null, emoji: "🏠", zh: "全棟總覽" }].concat(cat().floors);
   $("#floors").innerHTML = fl.map((f) => '<button class="floor-btn' + (state.floor === f.id ? " active" : "") + '" data-floor="' + (f.id || "") + '">' + (f.id === null ? "🏠 " : f.id === "G" ? "🌳 " : "") + esc(f.zh) + "</button>").join("") +
     (state.floor ? '<button class="floor-btn iso' + (state.isolate ? " on" : "") + '" id="iso-btn" title="只顯示選取的樓層／疊層顯示">' + (state.isolate ? "🔲 只看單層" : "🧱 疊層顯示") + "</button>" : "");
   $("#rooms").innerHTML = floorRooms(state.floor).map((r) => '<button class="view-btn' + (state.room === r.id ? " active" : "") + '" data-room="' + r.id + '">' + r.emoji + " " + esc(r.zh) + "<small>" + esc(r.name[state.lang]?.text || "") + "</small></button>").join("");
+  renderNavPill();
 }
 $("#floors").addEventListener("click", (e) => { const b = e.target.closest(".floor-btn"); if (!b) return; hideTip(); if (b.id === "iso-btn") { state.isolate = !state.isolate; sc.setIsolate(state.isolate); renderNav(); return; } setFloor(b.dataset.floor || null); });
+$("#nav-toggle").addEventListener("click", () => setNavOpen(!document.body.classList.contains("nav-open")));
+$("#nav-close").addEventListener("click", () => setNavOpen(false));
+document.addEventListener("pointerdown", (e) => { if (!document.body.classList.contains("nav-open")) return; if (e.target.closest("#nav")) return; setNavOpen(false); }, true);
 $("#rooms").addEventListener("click", (e) => { const b = e.target.closest(".view-btn"); if (b) { hideTip(); setRoom(b.dataset.room); } });
 function renderLabels() {
   const map = {}; for (const o of OBJECTS) { const w = W(o); map[o.id] = esc(w.text) + (L().showReading && w.reading && w.reading !== w.text ? '<span class="rd">' + esc(w.reading) + "</span>" : ""); }
@@ -93,8 +101,9 @@ function renderLabels() {
 // ---------- 分頁 ----------
 document.querySelector(".tabs").addEventListener("click", (e) => { const b = e.target.closest(".tab"); if (b) setTab(b.dataset.tab); });
 function setTab(t) { state.tab = t; audio.stop(); document.querySelectorAll(".tab").forEach((b) => b.classList.toggle("active", b.dataset.tab === t)); for (const k of ["vocab", "dialog", "quiz"]) $("#tab-" + k).hidden = k !== t; if (t !== "quiz") state.quiz.target = null; if (t !== "dialog") sc.mark([]); renderAll(); openPanel(); }
-$("#panel-handle").addEventListener("click", () => { const b = document.body.classList; if (b.contains("panel-min")) b.remove("panel-min"); else if (!b.contains("panel-max")) b.add("panel-max"); else { b.remove("panel-max"); b.add("panel-min"); } });
-function openPanel() { document.body.classList.remove("panel-min", "panel-max"); }
+$("#panel-handle").addEventListener("click", () => { const b = document.body.classList; if (b.contains("panel-min")) b.remove("panel-min"); else if (!b.contains("panel-max")) b.add("panel-max"); else { b.remove("panel-max"); b.add("panel-min"); } syncPanelHint(); });
+function openPanel() { document.body.classList.remove("panel-min", "panel-max"); syncPanelHint(); }
+function syncPanelHint() { const e = $("#panel-handle .ph-hint"); if (!e) return; e.textContent = document.body.classList.contains("panel-min") ? "▴ 展開" : "▾ 收合"; }
 let toastT = 0;
 function act(o, i) { const ph = o.ph[i]; const tid = ph.animOn || o.id; if (o.isRoomWord && !(ph.anim && sc.objects[tid])) { sc.setView(state.floor, o.room); sc.highlightRoom(o.room); return; } const dur = sc.anim.play(tid, ph.anim); const t = $("#toast"); t.hidden = false; t.innerHTML = "🎬 演出中…" + (phShown(o.id, i) ? " <b>" + esc(ph[state.lang]?.text || "") + "</b>" : ""); clearTimeout(toastT); toastT = setTimeout(() => (t.hidden = true), dur || 2800); }
 
@@ -258,7 +267,7 @@ function renderAll() {
   $("#subtitle").textContent = cat().emoji + " " + cat().zh + "（B1～3F＋陽台＋電梯＋前院＋停車場）・正在學 " + lg.flag + " " + lg.label + "（" + lg.levelName + "）";
   renderNav(); renderLabels(); renderTopBtns();
   if (state.tab === "vocab") renderVocab(); else if (state.tab === "dialog") renderDialog(); else renderQuiz();
-  bmPaint(); syncInteriorFab();
+  bmPaint(); syncInteriorFab(); syncPanelHint();
 }
 if (innerWidth <= 860) document.body.classList.add("panel-min");
 renderAll();

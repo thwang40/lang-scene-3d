@@ -21,9 +21,9 @@
   <button id="sync-btn" class="tool-btn sync-btn out" title="用 Google 登入同步">☁️<span class="sdot"></span><span class="slab">登入同步</span></button>
   <button id="bm-top" class="tool-btn bm-top" data-bma="all" title="全部時間註記">🏷<span id="bm-count"></span></button>
 </header>
-<nav class="views" id="nav" aria-label="樓層與房間"><div class="floors" id="floors"></div><div class="rooms" id="rooms"></div></nav>
+<nav class="views" id="nav" aria-label="樓層與房間"><button id="nav-toggle" class="nav-pill" aria-expanded="false"></button><div class="floors" id="floors"></div><div class="rooms" id="rooms"></div><button id="nav-close" class="nav-close" aria-label="收合樓層導覽">✕</button></nav>
 <aside id="panel">
-  <button id="panel-handle" aria-label="展開／收合學習面板"><span></span></button>
+  <button id="panel-handle" aria-label="展開／收合學習面板"><span></span><em class="ph-hint" aria-hidden="true"></em></button>
   <div class="tabs" role="tablist">
     <button class="tab active" data-tab="vocab">📦 物品單字</button>
     <button class="tab" data-tab="dialog">💬 情境對話</button>

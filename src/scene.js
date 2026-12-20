@@ -87,11 +87,28 @@ export function createScene(canvas, category, { onPick, onHover } = {}) {
   function hoverMove(e) { const id = pickAt(e); if (id !== hoverId) { hoverId = id; canvas.style.cursor = id ? "pointer" : "grab"; onHover?.(id, e); } else if (id) onHover?.(id, e); }
   canvas.addEventListener("pointerleave", () => onHover?.(null));
   addEventListener("resize", () => { camera.aspect = innerWidth / innerHeight; camera.updateProjectionMatrix(); renderer.setSize(innerWidth, innerHeight); });
+  // 手機版：底部面板＋樓層列擋住畫面下半部 → 用 setViewOffset 把 3D 視覺中心上移到「未被遮擋的 3D 區域」正中央
+  let viewShift = 0, lastTop = -1, lastBottom = -1;
+  function updateMobileOffset() {
+    const w = innerWidth, h = innerHeight;
+    if (w > 860) { if (viewShift !== 0 || (camera.view && camera.view.enabled)) { camera.clearViewOffset(); viewShift = 0; labelVer++; } lastTop = lastBottom = -1; return; }
+    const tb = document.querySelector(".topbar"), pn = document.getElementById("panel");
+    const top = tb ? tb.getBoundingClientRect().bottom : 0;
+    let bottom = pn ? pn.getBoundingClientRect().top : h;
+    const nav = document.getElementById("nav");
+    if (nav && document.body.classList.contains("nav-open")) bottom = Math.min(bottom, nav.getBoundingClientRect().top);
+    if (bottom <= top + 40) bottom = h;
+    const shift = Math.round(h / 2 - (top + bottom) / 2); // >0：子視窗往下取 → 畫面內容往上移
+    if (top === lastTop && bottom === lastBottom && shift === viewShift) return;
+    lastTop = top; lastBottom = bottom; viewShift = shift;
+    if (Math.abs(shift) < 1) camera.clearViewOffset(); else camera.setViewOffset(w, h, 0, shift, w, h);
+    camera.updateProjectionMatrix(); labelVer++;
+  }
 
   const tmp = new THREE.Vector3(), cSel = new THREE.Color("#ffb347"), cMark = new THREE.Color("#4fd1ff"), cOk = new THREE.Color("#3ddc84"), cBad = new THREE.Color("#ff4d5e");
   function frame(now) {
     if (fly) { const t = Math.min(1, (now - fly.start) / fly.dur), k = ease(t); camera.position.lerpVectors(fly.p0, fly.p1, k); controls.target.lerpVectors(fly.t0, fly.t1, k); if (t >= 1) fly = null; }
-    controls.update(); anim.update(now);
+    controls.update(); anim.update(now); updateMobileOffset();
     const dt = Math.min(0.4, (now - (frame.last || now)) / 1000); frame.last = now; dimCur += (dimT - dimCur) * Math.min(1, dt * 7); if (Math.abs(dimT - dimCur) < 0.002) dimCur = dimT;
     const pulse = 0.5 + 0.5 * Math.sin(now / 260);
     let flashing = false; for (const id in objects) { const fl = objects[id].userData.flash; if (fl && now - fl.t < 950) { flashing = true; break; } }
@@ -127,5 +144,5 @@ export function createScene(canvas, category, { onPick, onHover } = {}) {
   requestAnimationFrame(frame);
   function setIsolate(b) { isolate = !!b; applyFloor(activeFloor); }
   function setLang(code) { for (const g of Object.values(objects)) g.userData.setBrand?.(code); }
-  return { setView, setIsolate, setLang, get isolate() { return isolate; }, focusObject, clearSelection, highlightRoom, mark, flash, setLabels, setLabelsVisible, setLabelFilter, objects, floors, anim, roomFloor, get activeRoom() { return activeRoom; }, get activeFloor() { return activeFloor; }, get openBuilding() { return openBuilding; }, setOpenBuilding, enterBuilding, exitBuilding, camera, controls, renderer };
+  return { setView, setIsolate, setLang, get isolate() { return isolate; }, focusObject, clearSelection, highlightRoom, mark, flash, setLabels, setLabelsVisible, setLabelFilter, objects, floors, anim, roomFloor, get activeRoom() { return activeRoom; }, get activeFloor() { return activeFloor; }, get openBuilding() { return openBuilding; }, updateMobileOffset, get viewShift() { return viewShift; }, setOpenBuilding, enterBuilding, exitBuilding, camera, controls, renderer };
 }
