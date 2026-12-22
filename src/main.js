@@ -268,7 +268,7 @@ function renderAll() {
   $("#subtitle").textContent = cat().emoji + " " + cat().zh + "（B1～3F＋陽台＋電梯＋前院＋停車場）・正在學 " + lg.flag + " " + lg.label + "（" + lg.levelName + "）";
   renderNav(); renderLabels(); renderTopBtns();
   if (state.tab === "vocab") renderVocab(); else if (state.tab === "dialog") renderDialog(); else renderQuiz();
-  bmPaint(); syncInteriorFab(); syncPanelHint(); rvCountBadge();
+  bmPaint(); syncInteriorFab(); syncPanelHint(); rvCountBadge(); learnedCountPaint();
 }
 if (innerWidth <= 860) document.body.classList.add("panel-min");
 renderAll();
@@ -392,6 +392,7 @@ let rvLang = null, rvShowAll = false, rvReveal = new Set(), rvPlayTok = 0;
 const rvItem = (lang, kind, id, i) => kind === "dl" ? { src: audio.lineSrc(lang, id, i), text: DIALOGUES.find((d) => d.id === id)?.lines[i]?.[lang]?.text, speechLang: LANG[lang].speechLang } : { src: audio.phraseSrc(lang, id, i), text: OBJ[id]?.ph[i]?.[lang]?.text, speechLang: LANG[lang].speechLang };
 const rvDictItem = (lang, id, i) => ({ src: audio.dictSrc(lang, id, i), text: OBJ[id]?.ph[i]?.[lang]?.dictText, speechLang: LANG[lang].speechLang });
 function rvValid(key) { const p = rvParse(key); if (!LANG[p.lang]) return false; if (p.kind === "ph") return !!OBJ[p.id]?.ph[p.i]; if (p.kind === "dl") return !!DIALOGUES.find((d) => d.id === p.id)?.lines[p.i]; return false; }
+function learnedCountPaint() { const e = $("#learned-count"); if (!e) return; const n = OBJECTS.filter((o) => lnHas(state.lang, o.id)).length; e.textContent = "✅ 已學習 " + n + " / " + OBJECTS.length; e.title = L().label + "已學習 " + n + " 個，共 " + OBJECTS.length + " 個單字（依語言分開計算）"; }
 function rvCountBadge() { const n = rvKeys(state.lang).filter(rvValid).length; const c = $("#rv-count"); if (c) c.textContent = n ? String(n) : ""; const b = $("#rv-top"); if (b) b.title = "不熟句子複習清單（" + L().label + " " + n + " 句・依語言分開）"; }
 function openRvModal() { rvLang = state.lang; rvShowAll = false; rvReveal = new Set(); $("#rv-modal").hidden = false; renderRvModal(); }
 function closeRvModal() { $("#rv-modal").hidden = true; rvPlayTok++; audio.stop(); }

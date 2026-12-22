@@ -295,3 +295,10 @@ h3.sec{margin:16px 0 8px;font-size:11.5px;letter-spacing:.09em;color:var(--acc);
 .rv-line.rv-hid .rv-tx .t1,.rv-line.rv-hid .rv-tx .t2,.rv-line.rv-hid .rv-tx .t3{filter:blur(7px);opacity:.55;user-select:none;-webkit-user-select:none}
 .rv-acts{display:flex;gap:6px;justify-content:flex-end;flex-wrap:wrap;margin-top:4px}
 .btn.rv-done{background:linear-gradient(180deg,#2f9e6b,#1f7a50);border-color:rgba(140,240,190,.45)}
+/* v10.1：左上角已學習計數 ✅ 已學習 X / Y */
+.learned-count{position:fixed;left:16px;top:72px;z-index:21;pointer-events:none;padding:5px 12px;border-radius:999px;background:rgba(14,20,34,.72);border:1px solid rgba(200,212,226,.28);color:#e3e9f0;font-size:12.5px;font-weight:600;white-space:nowrap;backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);box-shadow:0 4px 14px rgba(0,0,0,.3)}
+@media (max-width:860px){.learned-count{left:10px;top:92px;padding:4px 10px;font-size:12px}#interior-fab{top:128px}}
+.grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+.obj-chip{min-width:0}
+.obj-chip.learned .t b{white-space:normal;overflow:visible;text-overflow:clip}
+.obj-chip .learned-pill{display:block;width:max-content;margin:2px 0 0}
