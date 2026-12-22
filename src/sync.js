@@ -7,7 +7,11 @@ const DEBOUNCE_MS = 1200;
 let m = null, app = null, auth = null, db = null, user = null, initP = null, unsub = null;
 let syncing = false, pending = false, timer = null, gen = 0;
 const S = { ready: false, failed: false, user: null, syncing: false, lastSynced: +(localStorage.getItem("langscene.syncAt") || 0) || 0, err: "", initErr: "" };
-let hooks = { getStore: () => ({ items: {}, tomb: {} }), applyStore: () => {}, onStatus: () => {} };
+let hooks = { getStore: () => ({ items: {}, tomb: {} }), applyStore: () => {}, onStatus: () => {}, getStudy: null, applyStudy: null };
+// v10：同一份文件內另存 review（不熟複習）與 learned（已學習），同樣 per-key 合併；舊資料沒有這兩個欄位時視為空。
+const EXTRA = ["review", "learned"];
+const packExtra = () => { const st = hooks.getStudy ? hooks.getStudy() : null; const o = {}; if (st) for (const k of EXTRA) o[k] = packMarks(st[k]); return o; };
+const sameKeys = (a, b) => JSON.stringify(Object.keys(a).sort()) === JSON.stringify(Object.keys(b).sort()) && Object.keys(a).every((k) => (a[k].updatedAt || 0) === (b[k]?.updatedAt || 0));
 const emit = () => { S.user = user ? { email: user.email || "", name: user.displayName || "" } : null; S.syncing = syncing; try { hooks.onStatus({ ...S }); } catch (e) {} };
 export const syncState = () => ({ ...S, user: user ? { email: user.email || "" } : null });
 const ref = () => (db && user ? m.doc(db, "users", user.uid, "apps", "lang-scene-3d") : null);
@@ -44,7 +48,9 @@ function onAuth(u) {
   // real-time: another device changed the cloud copy -> merge it in
   unsub = m.onSnapshot(ref(), (snap) => {
     if (snap.metadata.hasPendingWrites || syncing || !snap.exists()) return;
-    const cloud = (snap.data() || {}).marks || {}, local = hooks.getStore();
+    const data = snap.data() || {};
+    if (hooks.getStudy && hooks.applyStudy) { const ls = hooks.getStudy(); for (const k of EXTRA) { const c = data[k] || {}; const mg = mergeMarks(packMarks(ls[k]), c); const nx = applyMarks({ items: {}, tomb: {} }, mg); if (marksSig(nx) !== marksSig(ls[k])) hooks.applyStudy(k, nx); if (!sameKeys(mg, c)) schedule(); } }
+    const cloud = data.marks || {}, local = hooks.getStore();
     const merged = mergeMarks(packMarks(local), cloud), next = applyMarks({ items: {}, tomb: {} }, merged);
     if (marksSig(next) !== marksSig(local)) { hooks.applyStore(next); }
     if (JSON.stringify(Object.keys(merged).sort()) !== JSON.stringify(Object.keys(cloud).sort()) || Object.keys(merged).some((k) => (merged[k].updatedAt || 0) !== (cloud[k]?.updatedAt || 0))) schedule();
@@ -59,14 +65,18 @@ export async function syncNow(reason = "") {
     const r = ref();
     const merged = await m.runTransaction(db, async (tx) => {
       const snap = await tx.get(r);
-      const cloud = snap.exists() ? (snap.data() || {}).marks || {} : {};
+      const cd = snap.exists() ? (snap.data() || {}) : {};
+      const cloud = cd.marks || {};
       const out = mergeMarks(packMarks(hooks.getStore()), cloud);
-      tx.set(r, { marks: out, app: "lang-scene-3d", updatedAt: Date.now() });
-      return out;
+      const ex = {}; const ls = hooks.getStudy ? hooks.getStudy() : null;
+      if (ls) for (const k of EXTRA) ex[k] = mergeMarks(packMarks(ls[k]), cd[k] || {});
+      tx.set(r, { marks: out, ...ex, app: "lang-scene-3d", updatedAt: Date.now() }, { merge: true });
+      return { marks: out, ...ex };
     });
     const local = hooks.getStore();
-    const finalPacked = gen !== g0 ? mergeMarks(packMarks(local), merged) : merged;   // keep taps made during the transaction
+    const finalPacked = gen !== g0 ? mergeMarks(packMarks(local), merged.marks) : merged.marks;   // keep taps made during the transaction
     const next = applyMarks({ items: {}, tomb: {} }, finalPacked);
+    if (hooks.getStudy && hooks.applyStudy) { const ls = hooks.getStudy(); for (const k of EXTRA) { if (!merged[k]) continue; const fp = gen !== g0 ? mergeMarks(packMarks(ls[k]), merged[k]) : merged[k]; const nx = applyMarks({ items: {}, tomb: {} }, fp); if (marksSig(nx) !== marksSig(ls[k])) hooks.applyStudy(k, nx); } }
     if (marksSig(next) !== marksSig(local)) hooks.applyStore(next);
     S.lastSynced = Date.now(); try { localStorage.setItem("langscene.syncAt", String(S.lastSynced)); } catch (e) {}
     pending = pending || gen !== g0;

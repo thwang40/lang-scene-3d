@@ -6,6 +6,7 @@ import { DIALOGUES } from "./data/dialogues.js";
 import { createScene } from "./scene.js";
 import * as audio from "./audio.js";
 import { BM, bmSet, bmDel, bmClear, bmNewest, bmTime, bmOnChange, bmReplace } from "./bookmarks.js";
+import { ST, stOnChange, stReplace, rvKey, rvHas, rvToggle, rvDel, rvKeys, rvParse, lnHas, lnToggle, lnCount } from "./study.js";
 import { xrefFor } from "./data/crossref.js";
 import { GRAMMAR } from "./data/grammar.js";
 import { initSync, syncNow, signIn, signOutSync, notifyLocalChange, syncState } from "./sync.js";
@@ -122,21 +123,21 @@ function renderVocab0() {
       '<div class="card"><div class="word-top"><span>' + o.emoji + " " + esc(r.zh) + "</span>" + badge(lvl(o)) + (o.isRoomWord ? '<span class="badge space" title="房間／空間的名稱">空間</span>' : "") + '<button class="ph-copy" data-act="copyword" title="複製單字">📋</button><button class="bm-btn" data-bm="' + bmKey("obj", o.id) + '"></button></div>' +
       '<div class="big">' + esc(w.text) + "</div>" + (lg.showReading && w.reading && w.reading !== w.text ? '<div class="reading">' + esc(w.reading) + "</div>" : "") + (lg.showRomaji && w.romaji ? '<div class="romaji">' + esc(w.romaji) + "</div>" : "") +
       '<div class="meaning">' + gloss(o.w.en.text) + "</div>" +
-      '<div class="play-row"><button class="btn" data-act="word" data-rate="1">🔊 播放發音</button><button class="btn ghost" data-act="word" data-rate="0.7">🐢 0.7× 慢速</button>' + interiorToggleHtml(o.id) + '</div></div>' +
+      '<div class="play-row"><button class="btn" data-act="word" data-rate="1">🔊 播放發音</button><button class="btn ghost" data-act="word" data-rate="0.7">🐢 0.7× 慢速</button>' + interiorToggleHtml(o.id) + learnedBtnHtml(o.id) + '</div></div>' +
       '<h3 class="sec ph-sec">常用生活短句・動作例句 <button class="btn ghost ph-toggle" id="ph-toggle" data-act="phall">' + (state.showPhrase ? "🙈 隱藏例句文字" : "👁 顯示例句文字") + '</button></h3><div class="hint-s ph-tip">' + (state.showPhrase ? "點 🎬 / 🔊 / 🐢 播放；點句子播放並看 3D 動作" : "先用聽的：點 🎬 / 🔊 / 🐢 播放，想確認再點模糊的句子") + '</div><div class="card' + (state.showPhrase ? "" : " ph-listen") + '">' + o.ph.map((p, i) => { const t = p[state.lang] || { text: "—" }; const hid = !phShown(o.id, i); const gkey = o.id + "." + i; const gram = !hid && lg.code === "ja" && GRAMMAR[gkey];
         const gramBtn = gram ? '<button class="ph-gram' + (state.gOpen[gkey] ? " on" : "") + '" data-act="gram" data-i="' + i + '">📖 文法</button>' : "";
         const extra = hid ? "" : (gram && state.gOpen[gkey] ? gramHtml(gkey, p.en.text) : "") + xrefHtml(o, i);
         let h = '<div class="phrase" data-i="' + i + '"><button class="icon act" data-act="ph" data-i="' + i + '" title="播放＋3D 動作">🎬</button><div class="tx" data-act="ph" data-i="' + i + '">' + (lg.code === "ja" ? '<span class="form">ます形</span>' : "") + '<div class="t1">' + esc(t.text) + "</div>" + readingHtml(t) + "</div>" + '<div class="btns"><button class="icon" data-act="ph" data-i="' + i + '" title="播放（依語速設定）">🔊</button><button class="icon" data-act="phs" data-i="' + i + '" title="0.7× 慢速">🐢</button></div></div>';
         if (!hid && t.alt) h += t.alt.map((a, k) => '<div class="phrase alt"><span class="icon ghosticon"></span><div class="tx" data-act="alt" data-i="' + i + '" data-a="' + k + '"><span class="form altf">另說</span><div class="t1">' + esc(a.text) + "</div>" + readingHtml({ text: a.text, reading: a.kana, romaji: a.romaji }) + '</div><div class="btns"><button class="icon" data-act="alt" data-i="' + i + '" data-a="' + k + '" title="另說（依語速設定）">🔊</button><button class="icon" data-act="alts" data-i="' + i + '" data-a="' + k + '" title="另說 0.7× 慢速">🐢</button></div></div>').join("");
         if (lg.code === "ja" && t.dictText) h += '<div class="phrase dict"><span class="icon ghosticon"></span><div class="tx" data-act="dict" data-i="' + i + '"><span class="form dictf">辞書形</span><div class="t1">' + esc(t.dictText) + "</div>" + (t.dictReading !== t.dictText ? '<div class="t2">' + esc(t.dictReading) + "</div>" : "") + '<div class="t3">' + esc(t.dictRomaji) + '</div></div><div class="btns"><button class="icon" data-act="dict" data-i="' + i + '" title="辞書形（依語速設定）">🔊</button><button class="icon" data-act="dicts" data-i="' + i + '" title="辞書形 0.7× 慢速">🐢</button></div></div>';
-        return '<div class="ph-block' + (hid ? " hid" : "") + '" data-i="' + i + '">' + h + '<div class="ph-gl">' + gloss(p.en.text) + '<span class="ph-acts">' + gramBtn + (hid ? "" : '<button class="ph-copy" data-act="copyph" data-i="' + i + '" title="複製整段例句">📋</button>') + '<button class="ph-eye" data-act="pheye" data-i="' + i + '" title="顯示／隱藏這句文字">' + (hid ? "👁" : "🙈 收合") + '</button><button class="bm-btn" data-bm="' + bmKey("ph", o.id, i) + '"></button></span></div>' + extra + "</div>"; }).join("") + "</div>" +
+        return '<div class="ph-block' + (hid ? " hid" : "") + '" data-i="' + i + '">' + h + '<div class="ph-gl">' + gloss(p.en.text) + '<span class="ph-acts">' + gramBtn + (hid ? "" : '<button class="ph-copy" data-act="copyph" data-i="' + i + '" title="複製整段例句">📋</button>') + '<button class="ph-eye" data-act="pheye" data-i="' + i + '" title="顯示／隱藏這句文字">' + (hid ? "👁" : "🙈 收合") + '</button><button class="bm-btn" data-bm="' + bmKey("ph", o.id, i) + '"></button>' + rvBtnHtml("ph", o.id, i) + '</span></div>' + extra + "</div>"; }).join("") + "</div>" +
       '<h3 class="sec tri-sec">三語對照小卡（點一下聽發音） <button class="btn ghost ph-toggle tri-toggle" data-act="tri-toggle" title="顯示／收合三語單字">' + (state.triShow ? "🙈 收合" : "👁 顯示單字") + '</button></h3><div class="tri' + (state.triShow ? "" : " tri-hid") + '">' + LANGUAGES.map((l) => { const x = W(o, l.code); return '<div class="cell' + (l.code === state.lang ? " cur" : "") + '" data-act="tri" data-l="' + l.code + '"><small>' + l.flag + " " + esc(l.label) + " " + esc(lvl(o, l.code)) + "</small><b>" + esc(x.text) + "</b>" + (l.showReading && x.reading && x.reading !== x.text ? "<i>" + esc(x.reading) + "</i>" : l.showRomaji && x.romaji ? "<i>" + esc(x.romaji) + "</i>" : "") + "</div>"; }).join("") + "</div>";
     return;
   }
   const rooms = state.room ? [roomOf(state.room)] : floorRooms(state.floor);
   el.innerHTML = '<div class="room-head"><b>' + (state.room ? rooms[0].emoji + " " + esc(rooms[0].zh) : state.floor ? (state.floor === "G" ? "🌳 戶外" : "🏠 " + state.floor) : "🏠 全棟總覽") + "</b><span>" + esc(state.room ? rooms[0].name[state.lang]?.text : cat().name[state.lang]?.text) + "</span></div>" +
     '<p class="muted">點物品（或 3D 場景裡的物品）會飛過去並打開學習卡。目前語言：' + lg.flag + " " + esc(lg.label) + " " + esc(lg.levelName) + "</p>" +
-    rooms.map((r) => '<div class="room-group">' + (state.room ? "" : "<h4>" + r.emoji + " " + esc(r.zh) + "・" + esc(r.name[state.lang]?.text) + "</h4>") + '<div class="grid">' + objsIn(r.id).map((o) => { const w = W(o); return '<button class="obj-chip" data-obj="' + o.id + '"><span class="em">' + o.emoji + '</span><span class="t"><b>' + esc(w.text) + (o.isRoomWord ? '<i class="space-pill">空間</i>' : "") + "</b><small>" + (lg.showReading && w.reading !== w.text ? esc(w.reading) : lg.showRomaji ? esc(w.romaji) : "&nbsp;") + "</small>" + (state.lang !== "en" ? '<small class="en-hint">' + esc(o.w.en.text) + "</small>" : "") + "</span></button>"; }).join("") + "</div></div>").join("");
+    rooms.map((r) => '<div class="room-group">' + (state.room ? "" : "<h4>" + r.emoji + " " + esc(r.zh) + "・" + esc(r.name[state.lang]?.text) + "</h4>") + '<div class="grid">' + objsIn(r.id).map((o) => { const w = W(o); return '<button class="obj-chip' + (lnHas(state.lang, o.id) ? " learned" : "") + '" data-obj="' + o.id + '"><span class="em">' + o.emoji + '</span><span class="t"><b>' + esc(w.text) + (lnHas(state.lang, o.id) ? '<i class="learned-pill">已學習</i>' : "") + '</b>' + (o.isRoomWord ? '<i class="space-pill">空間</i>' : "") + "</b><small>" + (lg.showReading && w.reading !== w.text ? esc(w.reading) : lg.showRomaji ? esc(w.romaji) : "&nbsp;") + "</small>" + (state.lang !== "en" ? '<small class="en-hint">' + esc(o.w.en.text) + "</small>" : "") + "</span></button>"; }).join("") + "</div></div>").join("");
 }
 function gramHtml(key, en) { return '<div class="gram"><div class="gram-t">📖 文法</div><div class="gram-b">' + GRAMMAR[key].split(" · ").map((x) => "<span>" + esc(x) + "</span>").join("") + '</div><div class="gram-m">→ “' + esc(en) + "”</div></div>"; }
 function pickDiverse(links, n) { const by = {}; links.forEach((l) => (by[l.room] ||= []).push(l)); const out = []; const qs = Object.values(by); for (let r = 0; out.length < n && r < 50; r++) for (const q of qs) if (q[r] && out.length < n) out.push(q[r]); return out; }
@@ -171,7 +172,7 @@ $("#tab-vocab").addEventListener("click", (e) => {
   const xc = e.target.closest("[data-xref-obj]"); if (xc) { const blk = xc.closest(".ph-block"); return xrefGo(xc.dataset.xrefObj, +xc.dataset.xrefPh, blk ? +blk.dataset.i : -1); }
   if (window.getSelection && String(window.getSelection())) return;
   const hb = e.target.closest(".ph-block.hid");
-  if (hb && !e.target.closest("button.icon, .bm-btn, .ph-eye")) { e.stopPropagation(); state.phOv[state.obj + ":" + hb.dataset.i] = true; return renderVocab(); }
+  if (hb && !e.target.closest("button.icon, .bm-btn, .ph-eye, .rv-btn")) { e.stopPropagation(); state.phOv[state.obj + ":" + hb.dataset.i] = true; return renderVocab(); }
   const b = e.target.closest("[data-act],[data-obj]"); if (!b || b.dataset.act === "peek") return;
   if (b.dataset.obj) return selectObject(b.dataset.obj);
   const o = OBJ[state.obj], a = b.dataset.act, i = +b.dataset.i;
@@ -209,7 +210,7 @@ function renderDialog0() {
     '<div class="' + (state.listenOnly ? "listen-only" : "") + '">' +
     list.map((d) => { const r = roomOf(d.room); return '<div class="card dlg" data-d="' + d.id + '"><div class="dlg-head"><b>' + r.emoji + " " + esc(r.zh) + "｜" + esc(d.title) + '</b><button class="bm-btn" data-bm="' + bmKey("dlg", d.id) + '"></button><button class="btn sm warm" data-act="all">▶ 播放整段對話</button></div>' +
       '<div class="dlg-objs">' + d.objects.map((id) => '<button data-obj="' + id + '">' + OBJ[id].emoji + " " + esc(W(OBJ[id]).text) + "</button>").join("") + "</div>" +
-      d.lines.map((ln, i) => { const t = ln[state.lang] || { text: "—" }; return '<div class="line ' + ln.who + '" data-i="' + i + '"><div class="av">' + ln.who + '</div><div class="bub"><div class="t1">' + esc(t.text) + "</div>" + readingHtml(t) + '<div class="t4">' + gloss(ln.en.text) + '</div></div><span class="line-acts"><button class="icon" data-act="line" data-i="' + i + '">🔊</button><button class="icon line-copy" data-act="copyline" data-i="' + i + '" title="複製這句對話">📋</button></span></div>'; }).join("") + "</div>"; }).join("") + "</div>" +
+      d.lines.map((ln, i) => { const t = ln[state.lang] || { text: "—" }; return '<div class="line ' + ln.who + '" data-i="' + i + '"><div class="av">' + ln.who + '</div><div class="bub"><div class="t1">' + esc(t.text) + "</div>" + readingHtml(t) + '<div class="t4">' + gloss(ln.en.text) + '</div></div><span class="line-acts"><button class="icon" data-act="line" data-i="' + i + '">🔊</button><button class="icon line-copy" data-act="copyline" data-i="' + i + '" title="複製這句對話">📋</button>' + rvBtnHtml("dl", d.id, i) + '</span></div>'; }).join("") + "</div>"; }).join("") + "</div>" +
     '<p class="muted">A＝女聲、B＝男聲。點對話卡會在 3D 場景用藍光標出相關物品；「只聽不看」預設開啟，點對話泡泡可單獨顯示該句原文。</p>';
 }
 $("#tab-dialog").addEventListener("click", (e) => {
@@ -267,7 +268,7 @@ function renderAll() {
   $("#subtitle").textContent = cat().emoji + " " + cat().zh + "（B1～3F＋陽台＋電梯＋前院＋停車場）・正在學 " + lg.flag + " " + lg.label + "（" + lg.levelName + "）";
   renderNav(); renderLabels(); renderTopBtns();
   if (state.tab === "vocab") renderVocab(); else if (state.tab === "dialog") renderDialog(); else renderQuiz();
-  bmPaint(); syncInteriorFab(); syncPanelHint();
+  bmPaint(); syncInteriorFab(); syncPanelHint(); rvCountBadge();
 }
 if (innerWidth <= 860) document.body.classList.add("panel-min");
 renderAll();
@@ -380,9 +381,91 @@ bmOnChange(() => notifyLocalChange());
 initSync({
   getStore: () => ({ items: { ...BM.items }, tomb: { ...BM.tomb } }),
   applyStore: (st) => { bmReplace(st); bmPaint(); },
+  getStudy: () => ({ review: { items: { ...ST.review.items }, tomb: { ...ST.review.tomb } }, learned: { items: { ...ST.learned.items }, tomb: { ...ST.learned.tomb } } }),
+  applyStudy: (kind, st) => { stReplace(kind, st); renderAll(); if (!$("#rv-modal").hidden) renderRvModal(); },
   onStatus: (st) => { syncSt = st; renderSync(); const em = st.user ? st.user.email : ""; if (syncWasUser !== null && em && em !== syncWasUser) bmToast("已登入，時間註記開始同步・" + em); syncWasUser = em; },
 });
+// ---------- v10：不熟句子複習清單 ⭐ ＋ 已學習單字 ✅（皆依語言 ja / id / en 分開記錄，雲端同步於 users/{uid}/apps/lang-scene-3d） ----------
+function learnedBtnHtml(id) { const on = lnHas(state.lang, id); return '<button class="btn learned-toggle' + (on ? " on" : "") + '" data-learned="' + id + '" aria-pressed="' + on + '" title="' + (on ? "已學習（再按一次取消）・只記錄目前語言" : "標記為已學習（只記錄目前語言）") + '">' + (on ? "✅ 已學習" : "✓ 標記已學習") + "</button>"; }
+function rvBtnHtml(kind, id, i) { const on = rvHas(rvKey(state.lang, kind, id, i)); return '<button class="rv-btn' + (on ? " on" : "") + '" data-rv="' + kind + '" data-id="' + id + '" data-i="' + i + '" aria-pressed="' + on + '" title="' + (on ? "已存到複習清單（再按一次移除）・只存目前語言" : "存到複習清單（只存目前語言）") + '">' + (on ? "★ 已存複習" : "☆ 複習") + "</button>"; }
+let rvLang = null, rvShowAll = false, rvReveal = new Set(), rvPlayTok = 0;
+const rvItem = (lang, kind, id, i) => kind === "dl" ? { src: audio.lineSrc(lang, id, i), text: DIALOGUES.find((d) => d.id === id)?.lines[i]?.[lang]?.text, speechLang: LANG[lang].speechLang } : { src: audio.phraseSrc(lang, id, i), text: OBJ[id]?.ph[i]?.[lang]?.text, speechLang: LANG[lang].speechLang };
+const rvDictItem = (lang, id, i) => ({ src: audio.dictSrc(lang, id, i), text: OBJ[id]?.ph[i]?.[lang]?.dictText, speechLang: LANG[lang].speechLang });
+function rvValid(key) { const p = rvParse(key); if (!LANG[p.lang]) return false; if (p.kind === "ph") return !!OBJ[p.id]?.ph[p.i]; if (p.kind === "dl") return !!DIALOGUES.find((d) => d.id === p.id)?.lines[p.i]; return false; }
+function rvCountBadge() { const n = rvKeys(state.lang).filter(rvValid).length; const c = $("#rv-count"); if (c) c.textContent = n ? String(n) : ""; const b = $("#rv-top"); if (b) b.title = "不熟句子複習清單（" + L().label + " " + n + " 句・依語言分開）"; }
+function openRvModal() { rvLang = state.lang; rvShowAll = false; rvReveal = new Set(); $("#rv-modal").hidden = false; renderRvModal(); }
+function closeRvModal() { $("#rv-modal").hidden = true; rvPlayTok++; audio.stop(); }
+function rvReadingHtml(t, lg) { let h = ""; if (lg.showReading && t.reading && t.reading !== t.text) h += '<div class="t2">' + esc(t.reading) + "</div>"; if (lg.showRomaji && t.romaji) h += '<div class="t3">' + esc(t.romaji) + "</div>"; return h; }
+function renderRvModal() {
+  const lang = rvLang || state.lang, lg = LANG[lang];
+  const keys = rvKeys(lang).filter(rvValid);
+  $("#rv-mtitle").textContent = "⭐ 不熟句子複習";
+  $("#rv-filter").innerHTML = LANGUAGES.map((l) => '<button class="chip' + (lang === l.code ? " on" : "") + '" data-rva="filter" data-k="' + l.code + '">' + l.flag + " " + esc(l.label) + " (" + rvKeys(l.code).filter(rvValid).length + ")</button>").join("");
+  $("#rv-tools").innerHTML = keys.length ? '<button class="btn sm warm" data-rva="playall">▶ 依序播放全部</button><button class="btn sm ghost" data-rva="showall">' + (rvShowAll ? "🙈 全部遮住" : "👁 顯示全部文字") + '</button><span class="muted">先聽：點模糊的句子可顯示文字</span>' : "";
+  $("#rv-list").innerHTML = keys.length ? keys.map((k, n) => {
+    const p = rvParse(k), it = ST.review.items[k]; const shown = rvShowAll || rvReveal.has(k);
+    let t, src;
+    if (p.kind === "dl") { const d = DIALOGUES.find((x) => x.id === p.id), r = roomOf(d.room); t = d.lines[p.i][lang] || { text: "—" }; src = lg.flag + " 💬 " + esc(r.zh) + "｜" + esc(d.title); }
+    else { const o = OBJ[p.id], r = roomOf(o.room), w = o.w[lang] || { text: "—" }; t = o.ph[p.i][lang] || { text: "—" }; src = lg.flag + " " + o.emoji + " " + esc(w.text) + (lg.showReading && w.reading && w.reading !== w.text ? "（" + esc(w.reading) + "）" : "") + "・" + esc(r.zh); }
+    const hid = shown ? "" : " rv-hid";
+    let h = '<div class="rv-item' + (shown ? " shown" : "") + '" data-k="' + esc(k) + '"><div class="rv-src"><span>' + (n + 1) + ". " + src + (p.kind === "dl" ? "・對話" : "") + '</span><small>⭐ ' + esc(bmTime(it.t)) + "</small></div>";
+    h += '<div class="rv-line' + hid + '"><button class="icon" data-rva="play" data-k="' + esc(k) + '" title="播放">🔊</button><button class="icon" data-rva="slow" data-k="' + esc(k) + '" title="0.7× 慢速">🐢</button><div class="rv-tx" data-rva="reveal" data-k="' + esc(k) + '" title="點一下顯示／遮住文字">' + (lang === "ja" && p.kind === "ph" ? '<span class="form">ます形</span>' : "") + '<div class="t1">' + esc(t.text) + "</div>" + rvReadingHtml(t, lg) + "</div></div>";
+    if (lang === "ja" && p.kind === "ph" && t.dictText) h += '<div class="rv-line dict' + hid + '"><button class="icon" data-rva="dplay" data-k="' + esc(k) + '" title="辞書形">🔊</button><button class="icon" data-rva="dslow" data-k="' + esc(k) + '" title="辞書形 0.7× 慢速">🐢</button><div class="rv-tx" data-rva="reveal" data-k="' + esc(k) + '"><span class="form dictf">辞書形</span><div class="t1">' + esc(t.dictText) + "</div>" + (t.dictReading && t.dictReading !== t.dictText ? '<div class="t2">' + esc(t.dictReading) + "</div>" : "") + (t.dictRomaji ? '<div class="t3">' + esc(t.dictRomaji) + "</div>" : "") + "</div></div>";
+    h += '<div class="rv-acts"><button class="btn sm ghost" data-rva="reveal" data-k="' + esc(k) + '">' + (shown ? "🙈 收合" : "👁 顯示") + '</button><button class="btn sm" data-rva="go3d" data-k="' + esc(k) + '">🎬 看 3D</button><button class="btn sm rv-done" data-rva="done" data-k="' + esc(k) + '">✓ 已熟練</button></div></div>';
+    return h;
+  }).join("") : '<div class="bm-empty"><div>⭐ ' + esc(lg.flag + " " + lg.label) + '還沒有存不熟的句子</div><div class="bm-hint">在短句或對話旁邊按 ☆ 複習，就會存到這個語言的複習清單（每個語言分開）。</div></div>';
+  $("#rv-foot").innerHTML = '<button class="btn sm ghost" data-rva="close">關閉</button>';
+}
+async function rvPlayAll() {
+  const lang = rvLang || state.lang, keys = rvKeys(lang).filter(rvValid).reverse(); const tok = ++rvPlayTok;
+  for (const k of keys) {
+    if (tok !== rvPlayTok || $("#rv-modal").hidden) return;
+    const p = rvParse(k); document.querySelectorAll(".rv-item.playing").forEach((e) => e.classList.remove("playing"));
+    const row = document.querySelector('.rv-item[data-k="' + CSS.escape(k) + '"]'); row?.classList.add("playing"); row?.scrollIntoView({ block: "nearest", behavior: "smooth" });
+    await audio.play(rvItem(lang, p.kind, p.id, p.i), audio.getSpeed());
+    if (tok !== rvPlayTok) return;
+    if (lang === "ja" && p.kind === "ph" && OBJ[p.id].ph[p.i].ja?.dictText) { await new Promise((r) => setTimeout(r, 350)); if (tok !== rvPlayTok) return; await audio.play(rvDictItem(lang, p.id, p.i), audio.getSpeed()); }
+    await new Promise((r) => setTimeout(r, 500));
+  }
+  document.querySelectorAll(".rv-item.playing").forEach((e) => e.classList.remove("playing"));
+}
+function rvGo3D(key) {
+  const p = rvParse(key); closeRvModal();
+  if (p.lang !== state.lang && LANG[p.lang]) setLang(p.lang);
+  state.isolate = true; sc.setIsolate(true);
+  if (innerWidth <= 860) document.body.classList.remove("panel-min", "panel-max");
+  if (p.kind === "dl") { const d = DIALOGUES.find((x) => x.id === p.id); if (!d) return; setRoom(d.room); state.tab = "dialog"; setTab("dialog"); sc.mark(d.objects); setTimeout(() => flashEl(document.querySelector('.dlg[data-d="' + d.id + '"] .line[data-i="' + p.i + '"]')), 150); return; }
+  const o = OBJ[p.id]; if (!o) return; xrefStack.length = 0;
+  state.tab = "vocab"; document.querySelectorAll(".tab").forEach((b) => b.classList.toggle("active", b.dataset.tab === "vocab")); for (const k of ["vocab", "dialog", "quiz"]) $("#tab-" + k).hidden = k !== "vocab";
+  selectObject(o.id, true, true);
+  setTimeout(() => { const ph = o.ph[p.i]; if (ph?.anim) act(o, p.i); flashEl(document.querySelector('.ph-block[data-i="' + p.i + '"]')); }, 250);
+}
+document.addEventListener("click", (e) => {
+  const rb = e.target.closest("[data-rv]");
+  if (rb) { const kind = rb.dataset.rv, id = rb.dataset.id, i = +rb.dataset.i, key = rvKey(state.lang, kind, id, i); const on = rvToggle(key, { lang: state.lang, kind, id, i }); bmToast(on ? "⭐ 已存到" + L().label + "複習清單" : "⭐ 已從" + L().label + "複習清單移除"); renderAll(); return; }
+  const lb = e.target.closest("[data-learned]");
+  if (lb) { const id = lb.dataset.learned; const on = lnToggle(state.lang, id); bmToast(on ? "✅ 已標記為" + L().label + "已學習" : "已取消" + L().label + "已學習"); renderAll(); return; }
+  const a = e.target.closest("[data-rva]");
+  if (a) {
+    const act2 = a.dataset.rva, k = a.dataset.k, lang = rvLang || state.lang;
+    if (act2 === "all") openRvModal();
+    else if (act2 === "close") closeRvModal();
+    else if (act2 === "filter") { rvLang = k; rvReveal = new Set(); rvPlayTok++; audio.stop(); renderRvModal(); }
+    else if (act2 === "showall") { rvShowAll = !rvShowAll; rvReveal = new Set(); renderRvModal(); }
+    else if (act2 === "reveal") { if (rvShowAll) { rvShowAll = false; rvReveal = new Set(rvKeys(lang)); } if (rvReveal.has(k)) rvReveal.delete(k); else rvReveal.add(k); renderRvModal(); }
+    else if (act2 === "play" || act2 === "slow") { rvPlayTok++; const p = rvParse(k); audio.play(rvItem(lang, p.kind, p.id, p.i), act2 === "slow" ? 0.7 : audio.getSpeed()); }
+    else if (act2 === "dplay" || act2 === "dslow") { rvPlayTok++; const p = rvParse(k); audio.play(rvDictItem(lang, p.id, p.i), act2 === "dslow" ? 0.7 : audio.getSpeed()); }
+    else if (act2 === "playall") rvPlayAll();
+    else if (act2 === "go3d") rvGo3D(k);
+    else if (act2 === "done") { rvDel(k); rvReveal.delete(k); bmToast("✓ 已熟練，從" + LANG[lang].label + "複習清單移除"); renderRvModal(); rvCountBadge(); }
+    return;
+  }
+  if (e.target.id === "rv-modal") closeRvModal();
+});
+document.addEventListener("keydown", (e) => { if (e.key === "Escape" && !$("#rv-modal").hidden) closeRvModal(); });
+stOnChange(() => { notifyLocalChange(); rvCountBadge(); });
 window.__lang.bm = () => ({ keys: bmNewest(), items: BM.items });
+window.__lang.study = () => JSON.parse(JSON.stringify(ST));
 window.__lang.syncState = syncState;
 
 // ---------- 全域語速 0.7× / 0.85× / 1×（所有語言、所有正常 🔊 播放；🐢 固定 0.7×） ----------

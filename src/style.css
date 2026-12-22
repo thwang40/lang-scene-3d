@@ -270,3 +270,28 @@ h3.sec{margin:16px 0 8px;font-size:11.5px;letter-spacing:.09em;color:var(--acc);
   body.nav-open .floors,body.nav-open .rooms{display:flex}
   body.nav-open .nav-close{display:flex;position:absolute;left:5px;top:50%;transform:translateY(-50%);width:26px;height:26px;align-items:center;justify-content:center;border-radius:50%;background:rgba(255,255,255,.08);border:1px solid var(--line);color:#cdd8ea;font-size:12px;cursor:pointer;padding:0}
 }
+
+/* v10：不熟句子複習清單 ⭐ ＋ 已學習單字 ✅ */
+.rv-top #rv-count{font-size:11px;margin-left:2px;color:#ffd28a}
+.rv-btn{background:rgba(255,255,255,.05);border:1px solid var(--line);border-radius:999px;color:#cdd8ea;cursor:pointer;font-size:12px;line-height:1;padding:4px 9px;white-space:nowrap;display:inline-flex;align-items:center;gap:4px;flex:none}
+.rv-btn.on{border-color:rgba(255,195,90,.7);background:rgba(255,180,80,.2);color:#ffd88a;font-weight:600}
+.line-acts .rv-btn{padding:3px 7px;font-size:11px}
+.btn.learned-toggle{background:rgba(255,255,255,.05);border-color:var(--line);border-radius:999px;white-space:nowrap}
+.btn.learned-toggle.on{background:linear-gradient(180deg,#5d6b7d,#46525f);border-color:#9fb0c3;color:#eef3f8}
+.obj-chip.learned{background:#3a414c;border-color:#5a6472;opacity:.78}
+.obj-chip.learned:hover{background:#454d59;border-color:#7a8696}
+.obj-chip.learned .t b{color:#c3cbd6}.obj-chip.learned .em{filter:grayscale(.7)}
+.learned-pill{display:inline-block;margin-left:6px;font-style:normal;font-size:10px;font-weight:600;line-height:15px;padding:0 6px;border-radius:999px;background:rgba(200,212,226,.18);border:1px solid rgba(200,212,226,.4);color:#e3e9f0;vertical-align:middle;white-space:nowrap}
+#rv-modal{position:fixed;inset:0;background:rgba(3,6,12,.62);z-index:60;display:grid;place-items:center}#rv-modal[hidden]{display:none}
+.rv-dlg{max-height:min(86vh,780px)}
+.rv-tools{display:flex;gap:8px;align-items:center;flex-wrap:wrap;padding:10px 12px 0}.rv-tools:empty{display:none}.rv-tools .muted{font-size:12px}
+.rv-list{overflow:auto;padding:10px 12px;display:flex;flex-direction:column;gap:8px}
+.rv-item{border:1px solid var(--line);border-radius:12px;padding:8px 10px;background:rgba(255,255,255,.03)}
+.rv-item.playing{border-color:rgba(255,195,90,.7);box-shadow:0 0 0 1px rgba(255,195,90,.35) inset}
+.rv-src{display:flex;justify-content:space-between;gap:8px;font-size:12px;color:#9fd3ff;margin-bottom:4px}.rv-src small{color:var(--mut);white-space:nowrap}
+.rv-line{display:flex;align-items:flex-start;gap:6px;padding:3px 0}.rv-line.dict{padding-left:0}
+.rv-line .icon{flex:none}
+.rv-tx{flex:1;min-width:0;cursor:pointer}.rv-tx .t1{font-size:15.5px}.rv-tx .t2{font-size:12.5px;color:#9fd3ff;margin-top:2px}.rv-tx .t3{font-size:12px;color:var(--mut);font-style:italic}
+.rv-line.rv-hid .rv-tx .t1,.rv-line.rv-hid .rv-tx .t2,.rv-line.rv-hid .rv-tx .t3{filter:blur(7px);opacity:.55;user-select:none;-webkit-user-select:none}
+.rv-acts{display:flex;gap:6px;justify-content:flex-end;flex-wrap:wrap;margin-top:4px}
+.btn.rv-done{background:linear-gradient(180deg,#2f9e6b,#1f7a50);border-color:rgba(140,240,190,.45)}
