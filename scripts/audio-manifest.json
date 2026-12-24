@@ -9121,7 +9121,7 @@
  },
  {
   "file": "id/p_table_2.mp3",
-  "text": "Aku lap atas meja.",
+  "text": "Aku lap bagian atas meja.",
   "voice": "id-ID-GadisNeural"
  },
  {
@@ -10026,12 +10026,12 @@
  },
  {
   "file": "id/a_car_3.mp3",
-  "text": "Aku mundurin mobil sedikit.",
+  "text": "Aku mundur sedikit.",
   "voice": "id-ID-GadisNeural"
  },
  {
   "file": "id/p_car_3.mp3",
-  "text": "Aku mundur sedikit.",
+  "text": "Aku mundurin mobil sedikit.",
   "voice": "id-ID-GadisNeural"
  },
  {
@@ -10046,12 +10046,12 @@
  },
  {
   "file": "id/a_car_5.mp3",
-  "text": "Aku majuin mobil sedikit.",
+  "text": "Aku maju sedikit.",
   "voice": "id-ID-GadisNeural"
  },
  {
   "file": "id/p_car_5.mp3",
-  "text": "Aku maju sedikit.",
+  "text": "Aku majuin mobil sedikit.",
   "voice": "id-ID-GadisNeural"
  },
  {
@@ -11186,7 +11186,7 @@
  },
  {
   "file": "id/p_soap_0.mp3",
-  "text": "Aku ambil sabun di tangan.",
+  "text": "Aku ambil sabun dengan tangan.",
   "voice": "id-ID-GadisNeural"
  },
  {
@@ -12441,7 +12441,7 @@
  },
  {
   "file": "id/p_laundry_1.mp3",
-  "text": "Aku cek hari selesai di laundry.",
+  "text": "Aku cek tanggal selesai di laundry.",
   "voice": "id-ID-GadisNeural"
  },
  {
@@ -12736,7 +12736,7 @@
  },
  {
   "file": "id/p_bread_0.mp3",
-  "text": "Aku ambil roti hangat ke atas nampan.",
+  "text": "Aku taruh roti hangat di atas nampan.",
   "voice": "id-ID-GadisNeural"
  },
  {
@@ -13071,7 +13071,7 @@
  },
  {
   "file": "id/p_swing_2.mp3",
-  "text": "Aku dorong kaki supaya ayunan melambung tinggi.",
+  "text": "Aku ayun kaki supaya ayunan melambung tinggi.",
   "voice": "id-ID-GadisNeural"
  },
  {

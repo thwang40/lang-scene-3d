@@ -60,7 +60,7 @@ npm run dev                    # 本機開發（Vite）
 npm run build                  # 產生 dist/（dist 已在 .gitignore）
 npx vite preview --port 4317 --strictPort   # 預覽 build，網址 http://localhost:4317/lang-scene-3d/
 node scripts/stats.mjs         # 目前統計 + 學習內容守則自動檢查（見 §10）
-node scripts/audit-own-word.mjs   # 稽核：每句是否含該物品自己的單字（有 24 個已知的同義詞誤報，見 §7）
+node scripts/audit-own-word.mjs   # 稽核：每句是否含該物品自己的單字（有 22 個已知的同義詞誤報，見 §7）
 node scripts/xref-audit.mjs [ja|id|en] [per]  # 跨情境連結稽核；加 per 會逐句列出詞條
 node scripts/manifest.mjs      # 由資料檔產生 scripts/audio-manifest.json
 node scripts/audio-diff.mjs [--delete]  # 對照 git HEAD，列出新增／改過的 MP3；--delete 刪掉改過的舊檔
@@ -170,7 +170,7 @@ O("shoes", "entrance", "👟", "N5", J("靴", "くつ", "kutsu"), "sepatu", "sho
 ```js
 ALT(P(J("車を降ります。", ...), J("車を降りる。", ...), "Aku turun dari mobil.", "I get out of the car.", "car_exit"),
     [{ text: "車から降ります。", kana: "くるまから おります。", romaji: "kuruma kara orimasu.", audio: "a_car_2" }])          // ja：text/kana/romaji/audio
-ALT(P(...), [{ text: "Aku mundurin mobil sedikit.", audio: "a_car_3" }], "id")                                              // id：text/audio
+ALT(P(...), [{ text: "Aku mundur sedikit.", audio: "a_car_3" }], "id")                                              // id：text/audio
 ```
 `audio` 是 MP3 檔名（不含 .mp3），慣例 `a_<物品>_<句序>[a|b]`。
 
@@ -384,12 +384,12 @@ gh run list --limit 3                       # 等 "Deploy GitHub Pages" complete
 - **三語對照小卡的單字預設模糊**（2026-12-15 新增）：物品詳情面板底部「三語對照小卡（點一下聽發音）」的三張卡，單字與讀音／羅馬拼音**預設模糊**（`.tri.tri-hid .cell b/i`，blur(7px)，與短句相同樣式），語言標籤（🇯🇵 日文 N5+ 等）保持顯示。點卡片仍然只播放該語言的單字發音，**不會**因此顯示文字；標題右側的 `👁 顯示單字` / `🙈 收合` 按鈕（`data-act="tri-toggle"`，`state.triShow`）負責顯示與收合。切換到另一個物品時自動回到模糊（`selectObject` 內 `state.obj !== id` 時重設）。
 
 ### 7.4 印尼文
-- 口語：代名詞一律 **aku / kamu**，**絕不用 Saya / Anda**（stats.mjs 會檢查）；用日常說法，避免僵硬書面動詞：例如 `mundur sedikit`、`maju sedikit`、`berhenti di pinggir`、`minggir dulu`，而不是 menepikan / memundurkan / memajukan。口語動詞可用 `-in`（keluarin、mundurin、beresin）。
+- 口語：代名詞一律 **aku / kamu**，**絕不用 Saya / Anda**（stats.mjs 會檢查）；用日常說法，避免僵硬書面動詞：例如 `mundur sedikit`、`maju sedikit`、`berhenti di pinggir`、`minggir dulu`，而不是 menepikan / memundurkan / memajukan。（2026-12-24 起 car.3／car.5 主句改為帶 mobil 的 `Aku mundurin mobil sedikit.`／`Aku majuin mobil sedikit.`，`mundur sedikit`／`maju sedikit` 改放另說：mundur／maju 是不及物動詞，後面不能直接接受詞 mobil，要接 mobil 就用口語 -in 形 mundurin／majuin。）口語動詞可用 `-in`（keluarin、mundurin、beresin）。
 
 ### 7.5 每句都要用到「自己物品的單字」
 - はしご 事件：`ladder.1` 原本是「電球を替えます」，第二句沒有用到はしご。v6.2 全站稽核後修了 42 句。**規則：物品卡的每一句，JA／ID／EN 都要包含該物品自己的單字**（同義詞、縮寫可：bike/bicycle、AC、TV、toilet/bathroom；日文 `洗濯かご` 用 `かご` 也可）。
 - 空間卡的每一句要含該空間名稱（JA/ID/EN）。
-- `node scripts/audit-own-word.mjs`：目前 24 筆提示都是已確認可接受的同義詞／縮寫誤報（bicycle×2、mirror.0、tv×2、toilet×2、shower.0/1、air_conditioner×2、car×3、garage_gate×2、vacuum×2、broom.0、laundry_basket×2、altar_table×2、freezer.0）。新增內容後若出現**新的**提示就要判斷。
+- `node scripts/audit-own-word.mjs`：目前 22 筆提示都是已確認可接受的同義詞／縮寫誤報（bicycle×2、mirror.0、tv×2、toilet×2、shower.0/1、air_conditioner×2、car×1（car.4）、garage_gate×2、vacuum×2、broom.0、laundry_basket×2、altar_table×2、freezer.0）。新增內容後若出現**新的**提示就要判斷。
 
 ### 7.6 動詞重複使用與跨情境
 - 盡量在不同房間、不同情境重複使用高頻動詞（止める、出す、入る／入れる、掃除する、休む、片付ける、遊ぶ、干す、洗う、見る、つける、開ける、行く、上る／降りる、手を合わせる …），並在句子中也重複使用名詞。展開後的句子要顯示可點的 **動詞／名詞 chip**，連到其他出現同詞的物品／情境（每列先顯示 5 個、其餘 `+N` 展開；依房間輪流挑選）。
@@ -563,3 +563,4 @@ curl -s -o /dev/null -w "%{http_code}\n" https://thwang40.github.io/lang-scene-3
 - 自動開屋頂慣例（街區室內建築）：建築群組把屋頂放在 `g.userData.roofGroup`、正面招牌留在外牆女兒牆上；室內物品於 `src/data/vocab.js` 的 `TOWN_HOST` 註冊所屬建築並標記 `g.userData.host`。`scene.js` 的 `setOpenBuilding(bid)` 切換屋頂可見度時須設 `shadowDirty = true; labelVer++;`，回全棟總覽須呼叫 `setOpenBuilding(null)` 蓋回屋頂。
 - 量測：`/tmp/perf4.mjs` 類型的 Playwright 腳本可比較拖曳時的 frame time 與 `renderer.render` 耗時（headless 使用 SwiftShader，絕對值偏慢，只看前後比較）。
 | 2026-12-23 | Grok Bot | v10.1：3D 畫面左上角新增浮動計數膠囊 `#learned-count`，顯示 `✅ 已學習 X / Y`（X＝目前語言 state.lang 的已學習單字數，Y＝OBJECTS.length＝178），pointer-events:none、半透明深色底。桌機 left 16px／top 72px（頂列下方）；手機 left 10px／top 92px（頂列下方），手機的 🚪 進入室內／🏠 看外觀 浮動鈕 `#interior-fab` 往下移到 top 128px，排在計數膠囊下方，不重疊。更新時機：`renderAll()` 結尾呼叫 `learnedCountPaint()`，所以標記／取消已學習、切換語言、Firebase 雲端同步套用（applyStudy → renderAll）都會立即更新。另外修正：物品格線改 `repeat(2,minmax(0,1fr))`、`.obj-chip{min-width:0}`，已學習物品卡的「已學習」徽章改到單字下方一行，避免徽章把格線撐寬、右側被面板裁掉。驗證：桌機 1440×900、手機 390×844，標記／取消、切 ja／id／en 計數正確且各語言分開；診所／超市／車站的外觀與室內狀態下，計數膠囊與頂列、室內切換鈕、導覽皆 0 重疊；0 console 錯誤、0 橫向溢出。未改單字、例句與 MP3 | 見 git log（本次 commit） |
+| 2026-12-24 | Grok Bot | 印尼文例句全面稽核（使用者：「修正此問題，並檢查其他例句是否有一樣問題」，起因是 car 的 mundur／mundurin）：逐句檢查全部 714 句物品短句、3 句印尼文另說（alt）、142 句情境對話，共 859 句，並看過 grammar.js 的 car 條目（grammar.js 只解說日文，沒有印尼文內容，不需改）。找出的問題：(1) car.3 主句 `Aku mundur sedikit.`、car.5 主句 `Aku maju sedikit.` 沒有物品自己的單字 mobil；改為主句 `Aku mundurin mobil sedikit.`／`Aku majuin mobil sedikit.`（mundur／maju 不及物，接 mobil 要用口語 -in），原本的 `Aku mundur sedikit.`／`Aku maju sedikit.` 改放另說。全站沒有「mundur mobil」「maju mobil」這種不及物動詞直接接受詞的錯句，也沒有其他同類 -in 缺漏。(2) 其他用字不自然的句子：table.2 `Aku lap atas meja.` → `Aku lap bagian atas meja.`；soap.0 `Aku ambil sabun di tangan.` → `Aku ambil sabun dengan tangan.`（日文「手に取る」；di tangan 會被理解成「拿在手上的肥皂」）；bread.0 `Aku ambil roti hangat ke atas nampan.` → `Aku taruh roti hangat di atas nampan.`（放到托盤上）；laundry.1 `Aku cek hari selesai di laundry.` → `Aku cek tanggal selesai di laundry.`；swing.2 `Aku dorong kaki supaya ayunan melambung tinggi.` → `Aku ayun kaki supaya ayunan melambung tinggi.`（盪鞦韆是擺動雙腳）。dialogues.js、grammar.js 未改。音檔：只重新產生 9 個印尼文 MP3（Pocket TTS，音色沿用 id-voice-map.json）：id/p_car_3、id/a_car_3、id/p_car_5、id/a_car_5、id/p_table_2、id/p_soap_0、id/p_bread_0、id/p_laundry_1、id/p_swing_2；旁檔 .json 已刪除。stats：MP3 missing/empty 0；Chinese in ID/EN 0；Saya/Anda 0。audit-own-word 提示由 24 降為 22（car.3、car.5 不再缺 mobil）。統計不變：18 空間、178 單詞、714 句、35 對話、3,822 MP3 | 見 git log（本次 commit） |

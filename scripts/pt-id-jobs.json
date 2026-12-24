@@ -513,7 +513,7 @@
  {
   "out": "id/p_table_2",
   "segs": [
-   "Aku lap atas meja."
+   "Aku lap bagian atas meja."
   ],
   "voice": 3
  },
@@ -1780,14 +1780,14 @@
  {
   "out": "id/a_car_3",
   "segs": [
-   "Aku mundurin mobil sedikit."
+   "Aku mundur sedikit."
   ],
   "voice": 3
  },
  {
   "out": "id/p_car_3",
   "segs": [
-   "Aku mundur sedikit."
+   "Aku mundurin mobil sedikit."
   ],
   "voice": 0
  },
@@ -1808,14 +1808,14 @@
  {
   "out": "id/a_car_5",
   "segs": [
-   "Aku majuin mobil sedikit."
+   "Aku maju sedikit."
   ],
   "voice": 3
  },
  {
   "out": "id/p_car_5",
   "segs": [
-   "Aku maju sedikit."
+   "Aku majuin mobil sedikit."
   ],
   "voice": 0
  },
@@ -3404,7 +3404,7 @@
  {
   "out": "id/p_soap_0",
   "segs": [
-   "Aku ambil sabun di tangan."
+   "Aku ambil sabun dengan tangan."
   ],
   "voice": 3
  },
@@ -5161,7 +5161,7 @@
  {
   "out": "id/p_laundry_1",
   "segs": [
-   "Aku cek hari selesai di laundry."
+   "Aku cek tanggal selesai di laundry."
   ],
   "voice": 1
  },
@@ -5574,7 +5574,7 @@
  {
   "out": "id/p_bread_0",
   "segs": [
-   "Aku ambil roti hangat ke atas nampan."
+   "Aku taruh roti hangat di atas nampan."
   ],
   "voice": 0
  },
@@ -6043,7 +6043,7 @@
  {
   "out": "id/p_swing_2",
   "segs": [
-   "Aku dorong kaki supaya ayunan melambung tinggi."
+   "Aku ayun kaki supaya ayunan melambung tinggi."
   ],
   "voice": 3
  },
