@@ -494,4 +494,20 @@ function paintSpeed() { document.querySelectorAll("#speed-seg [data-speed]").for
 paintSpeed();
 $("#speed-seg")?.addEventListener("click", (e) => { const b = e.target.closest("[data-speed]"); if (!b) return; audio.setSpeed(+b.dataset.speed); paintSpeed(); });
 
+// v17：#learned-count 永遠放在 .topbar 下緣 +8px（頂列換行變兩排時也不會被蓋住）；#interior-fab 在計數下方
+function placeLearnedCount() {
+  const tb = document.querySelector(".topbar"), lc = $("#learned-count"); if (!tb || !lc) return;
+  const bottom = tb.getBoundingClientRect().bottom;
+  lc.style.top = Math.round(bottom + 8) + "px";
+  const fab = $("#interior-fab"); if (fab) fab.style.top = Math.round(bottom + 8 + lc.offsetHeight + 8) + "px";
+}
+{
+  const tb = document.querySelector(".topbar");
+  if (tb && window.ResizeObserver) new ResizeObserver(placeLearnedCount).observe(tb);
+  window.addEventListener("resize", placeLearnedCount);
+  window.addEventListener("orientationchange", placeLearnedCount);
+  document.fonts?.ready?.then(placeLearnedCount);
+  placeLearnedCount();
+}
+
 $("#interior-fab")?.addEventListener("click", (e) => toggleInterior(e.currentTarget.dataset.bid));

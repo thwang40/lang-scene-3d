@@ -15875,6 +15875,546 @@
   "voice": "ja-JP-NanamiNeural"
  },
  {
+  "file": "ja/w_indo_promo.mp3",
+  "text": "プロモかんばん",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_indo_promo_0.mp3",
+  "text": "入口の横のプロモ看板を見ます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_indo_promo_0.mp3",
+  "text": "入口の横のプロモ看板を見る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_indo_promo_1.mp3",
+  "text": "プロモ看板に今週の割引が書いてあります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_indo_promo_1.mp3",
+  "text": "プロモ看板に今週の割引が書いてある。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_indo_promo_2.mp3",
+  "text": "プロモ看板の商品を買いに店に入ります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_indo_promo_2.mp3",
+  "text": "プロモ看板の商品を買いに店に入る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_indo_promo_3.mp3",
+  "text": "帰るとき、またプロモ看板を見て新しい割引を確かめます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_indo_promo_3.mp3",
+  "text": "帰るとき、またプロモ看板を見て新しい割引を確かめる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_indo_coffee.mp3",
+  "text": "ポイントコーヒー",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_indo_coffee_0.mp3",
+  "text": "入口の近くのポイントコーヒーに行きます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_indo_coffee_0.mp3",
+  "text": "入口の近くのポイントコーヒーに行く。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_indo_coffee_1.mp3",
+  "text": "ポイントコーヒーでアイスコーヒーを注文します。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_indo_coffee_1.mp3",
+  "text": "ポイントコーヒーでアイスコーヒーを注文する。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_indo_coffee_2.mp3",
+  "text": "ポイントコーヒーで名前を呼ばれるまで待ちます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_indo_coffee_2.mp3",
+  "text": "ポイントコーヒーで名前を呼ばれるまで待つ。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_indo_coffee_3.mp3",
+  "text": "ポイントコーヒーのアイスコーヒーを受け取って飲みます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_indo_coffee_3.mp3",
+  "text": "ポイントコーヒーのアイスコーヒーを受け取って飲む。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_indo_atm.mp3",
+  "text": "エーティーエム",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_indo_atm_0.mp3",
+  "text": "入口の右側のATMに行きます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_indo_atm_0.mp3",
+  "text": "入口の右側のATMに行く。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_indo_atm_1.mp3",
+  "text": "ATMにカードを入れます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_indo_atm_1.mp3",
+  "text": "ATMにカードを入れる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_indo_atm_2.mp3",
+  "text": "ATMでお金をおろします。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_indo_atm_2.mp3",
+  "text": "ATMでお金をおろす。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_indo_atm_3.mp3",
+  "text": "ATMからカードとお金を受け取ってしまいます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_indo_atm_3.mp3",
+  "text": "ATMからカードとお金を受け取ってしまう。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_indo_galon.mp3",
+  "text": "ガロンすい",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_indo_galon_0.mp3",
+  "text": "入口の横のガロン水の棚を見ます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_indo_galon_0.mp3",
+  "text": "入口の横のガロン水の棚を見る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_indo_galon_1.mp3",
+  "text": "ガロン水を一つ買います。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_indo_galon_1.mp3",
+  "text": "ガロン水を一つ買う。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_indo_galon_2.mp3",
+  "text": "重いガロン水を持ち上げてレジへ運びます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_indo_galon_2.mp3",
+  "text": "重いガロン水を持ち上げてレジへ運ぶ。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_indo_galon_3.mp3",
+  "text": "ガロン水を家に持って帰って水のサーバーに付けます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_indo_galon_3.mp3",
+  "text": "ガロン水を家に持って帰って水のサーバーに付ける。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_indo_noodle.mp3",
+  "text": "インスタントめん",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_indo_noodle_0.mp3",
+  "text": "棚のインスタント麺を見ます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_indo_noodle_0.mp3",
+  "text": "棚のインスタント麺を見る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_indo_noodle_1.mp3",
+  "text": "好きな味のインスタント麺を選びます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_indo_noodle_1.mp3",
+  "text": "好きな味のインスタント麺を選ぶ。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_indo_noodle_2.mp3",
+  "text": "インスタント麺を五つ取って買い物かごに入れます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_indo_noodle_2.mp3",
+  "text": "インスタント麺を五つ取って買い物かごに入れる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_indo_noodle_3.mp3",
+  "text": "家でインスタント麺をゆでて食べます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_indo_noodle_3.mp3",
+  "text": "家でインスタント麺をゆでて食べる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_indo_snack.mp3",
+  "text": "スナックがし",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_indo_snack_0.mp3",
+  "text": "お菓子の棚でスナック菓子を探します。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_indo_snack_0.mp3",
+  "text": "お菓子の棚でスナック菓子を探す。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_indo_snack_1.mp3",
+  "text": "スナック菓子の袋を手に取って値段を見ます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_indo_snack_1.mp3",
+  "text": "スナック菓子の袋を手に取って値段を見る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_indo_snack_2.mp3",
+  "text": "スナック菓子とビスケットを買い物かごに入れます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_indo_snack_2.mp3",
+  "text": "スナック菓子とビスケットを買い物かごに入れる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_indo_snack_3.mp3",
+  "text": "家でテレビを見ながらスナック菓子を食べます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_indo_snack_3.mp3",
+  "text": "家でテレビを見ながらスナック菓子を食べる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_indo_chiller.mp3",
+  "text": "つめたいのみもの",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_indo_chiller_0.mp3",
+  "text": "奥の冷たい飲み物の冷蔵庫を開けます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_indo_chiller_0.mp3",
+  "text": "奥の冷たい飲み物の冷蔵庫を開ける。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_indo_chiller_1.mp3",
+  "text": "冷たい飲み物の中からボトルのお茶を取ります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_indo_chiller_1.mp3",
+  "text": "冷たい飲み物の中からボトルのお茶を取る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_indo_chiller_2.mp3",
+  "text": "冷たい飲み物の冷蔵庫のドアを閉めます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_indo_chiller_2.mp3",
+  "text": "冷たい飲み物の冷蔵庫のドアを閉める。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_indo_chiller_3.mp3",
+  "text": "暑い日に冷たい飲み物を飲むと気持ちいいです。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_indo_chiller_3.mp3",
+  "text": "暑い日に冷たい飲み物を飲むと気持ちいい。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_indo_bread.mp3",
+  "text": "パンだな",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_indo_bread_0.mp3",
+  "text": "左側のパン棚に行きます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_indo_bread_0.mp3",
+  "text": "左側のパン棚に行く。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_indo_bread_1.mp3",
+  "text": "パン棚から柔らかいパンを選びます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_indo_bread_1.mp3",
+  "text": "パン棚から柔らかいパンを選ぶ。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_indo_bread_2.mp3",
+  "text": "パン棚のパンの賞味期限を確かめます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_indo_bread_2.mp3",
+  "text": "パン棚のパンの賞味期限を確かめる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_indo_bread_3.mp3",
+  "text": "パン棚からパンを取って買い物かごに入れます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_indo_bread_3.mp3",
+  "text": "パン棚からパンを取って買い物かごに入れる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_indo_register.mp3",
+  "text": "レジ",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_indo_register_0.mp3",
+  "text": "買い物かごを持ってレジに並びます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_indo_register_0.mp3",
+  "text": "買い物かごを持ってレジに並ぶ。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_indo_register_1.mp3",
+  "text": "レジに商品を出します。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_indo_register_1.mp3",
+  "text": "レジに商品を出す。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_indo_register_2.mp3",
+  "text": "レジで店員さんが商品をスキャンします。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_indo_register_2.mp3",
+  "text": "レジで店員さんが商品をスキャンする。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_indo_register_3.mp3",
+  "text": "レジで払ってレシートを受け取ります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_indo_register_3.mp3",
+  "text": "レジで払ってレシートを受け取る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_indo_qris.mp3",
+  "text": "キューアールけっさい",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_indo_qris_0.mp3",
+  "text": "レジの上のQR決済のQRコードを見ます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_indo_qris_0.mp3",
+  "text": "レジの上のQR決済のQRコードを見る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_indo_qris_1.mp3",
+  "text": "スマホでQR決済のQRコードを読み取ります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_indo_qris_1.mp3",
+  "text": "スマホでQR決済のQRコードを読み取る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_indo_qris_2.mp3",
+  "text": "QR決済で金額を確かめて払います。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_indo_qris_2.mp3",
+  "text": "QR決済で金額を確かめて払う。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_indo_qris_3.mp3",
+  "text": "QR決済が終わったら店員さんに画面を見せます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_indo_qris_3.mp3",
+  "text": "QR決済が終わったら店員さんに画面を見せる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_indo_pulsa.mp3",
+  "text": "チャージたんまつ",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_indo_pulsa_0.mp3",
+  "text": "レジでチャージ端末のことを店員さんに聞きます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_indo_pulsa_0.mp3",
+  "text": "レジでチャージ端末のことを店員さんに聞く。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_indo_pulsa_1.mp3",
+  "text": "チャージ端末で電話番号と金額を伝えます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_indo_pulsa_1.mp3",
+  "text": "チャージ端末で電話番号と金額を伝える。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_indo_pulsa_2.mp3",
+  "text": "チャージ端末で携帯の料金をチャージします。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_indo_pulsa_2.mp3",
+  "text": "チャージ端末で携帯の料金をチャージする。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_indo_pulsa_3.mp3",
+  "text": "チャージ端末でチャージしたあと、スマホに確認のメッセージが来ます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_indo_pulsa_3.mp3",
+  "text": "チャージ端末でチャージしたあと、スマホに確認のメッセージが来る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_indo_bag.mp3",
+  "text": "エコバッグ",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_indo_bag_0.mp3",
+  "text": "レジで店員さんがエコバッグを使いますかと聞きます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_indo_bag_0.mp3",
+  "text": "レジで店員さんがエコバッグを使いますかと聞く。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_indo_bag_1.mp3",
+  "text": "エコバッグを買って商品を入れてもらいます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_indo_bag_1.mp3",
+  "text": "エコバッグを買って商品を入れてもらう。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_indo_bag_2.mp3",
+  "text": "エコバッグに商品を入れて持ちます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_indo_bag_2.mp3",
+  "text": "エコバッグに商品を入れて持つ。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_indo_bag_3.mp3",
+  "text": "次に来るときもエコバッグを持って行きます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_indo_bag_3.mp3",
+  "text": "次に来るときもエコバッグを持って行く。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
   "file": "ja/w_room_lawson_entry.mp3",
   "text": "いりぐち・ざっし・エーティーエム",
   "voice": "ja-JP-NanamiNeural"
@@ -16142,6 +16682,141 @@
  {
   "file": "ja/x_room_seven_checkout_3.mp3",
   "text": "レジ・セルフレジ・ごみ箱のゴミ箱にごみを捨てる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_room_indo_entry.mp3",
+  "text": "いりぐち・エーティーエム・コーヒー",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_indo_entry_0.mp3",
+  "text": "入口・ATM・コーヒーのプロモ看板を見ます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_indo_entry_0.mp3",
+  "text": "入口・ATM・コーヒーのプロモ看板を見る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_indo_entry_1.mp3",
+  "text": "入口・ATM・コーヒーのポイントコーヒーでアイスコーヒーを注文します。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_indo_entry_1.mp3",
+  "text": "入口・ATM・コーヒーのポイントコーヒーでアイスコーヒーを注文する。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_indo_entry_2.mp3",
+  "text": "入口・ATM・コーヒーのATMでお金をおろします。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_indo_entry_2.mp3",
+  "text": "入口・ATM・コーヒーのATMでお金をおろす。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_indo_entry_3.mp3",
+  "text": "入口・ATM・コーヒーでガロン水を買います。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_indo_entry_3.mp3",
+  "text": "入口・ATM・コーヒーでガロン水を買う。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_room_indo_aisle.mp3",
+  "text": "たな・つめたいのみもの",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_indo_aisle_0.mp3",
+  "text": "棚・冷たい飲み物でインスタント麺を選びます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_indo_aisle_0.mp3",
+  "text": "棚・冷たい飲み物でインスタント麺を選ぶ。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_indo_aisle_1.mp3",
+  "text": "棚・冷たい飲み物でスナック菓子を取ります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_indo_aisle_1.mp3",
+  "text": "棚・冷たい飲み物でスナック菓子を取る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_indo_aisle_2.mp3",
+  "text": "棚・冷たい飲み物の冷蔵庫から冷たい飲み物を出します。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_indo_aisle_2.mp3",
+  "text": "棚・冷たい飲み物の冷蔵庫から冷たい飲み物を出す。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_indo_aisle_3.mp3",
+  "text": "棚・冷たい飲み物のパン棚からパンを選びます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_indo_aisle_3.mp3",
+  "text": "棚・冷たい飲み物のパン棚からパンを選ぶ。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_room_indo_checkout.mp3",
+  "text": "レジ・キューアールアイエス・チャージ",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_indo_checkout_0.mp3",
+  "text": "レジ・QRIS・チャージのレジで商品を出します。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_indo_checkout_0.mp3",
+  "text": "レジ・QRIS・チャージのレジで商品を出す。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_indo_checkout_1.mp3",
+  "text": "レジ・QRIS・チャージでQR決済で払います。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_indo_checkout_1.mp3",
+  "text": "レジ・QRIS・チャージでQR決済で払う。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_indo_checkout_2.mp3",
+  "text": "レジ・QRIS・チャージのチャージ端末で携帯の料金をチャージします。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_indo_checkout_2.mp3",
+  "text": "レジ・QRIS・チャージのチャージ端末で携帯の料金をチャージする。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_indo_checkout_3.mp3",
+  "text": "レジ・QRIS・チャージでエコバッグを買います。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_indo_checkout_3.mp3",
+  "text": "レジ・QRIS・チャージでエコバッグを買う。",
   "voice": "ja-JP-NanamiNeural"
  },
  {
@@ -17392,6 +18067,46 @@
  {
   "file": "ja/d_seven_checkout_1_3.mp3",
   "text": "ありがとうございました。ごみは出口の近くのゴミ箱にお捨てください。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/d_indomaret_checkout_1_0.mp3",
+  "text": "いらっしゃいませ。お会計は三万二千五百ルピアです。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/d_indomaret_checkout_1_1.mp3",
+  "text": "QR決済で払ってもいいですか。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ {
+  "file": "ja/d_indomaret_checkout_1_2.mp3",
+  "text": "はい、こちらのQRコードを読み取ってください。エコバッグは使いますか。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/d_indomaret_checkout_1_3.mp3",
+  "text": "はい、エコバッグを一枚ください。それから、携帯の料金もチャージしたいです。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ {
+  "file": "ja/d_indomaret_coffee_1_0.mp3",
+  "text": "すみません、ポイントコーヒーでアイスコーヒーを一つください。砂糖は少なめでお願いします。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ {
+  "file": "ja/d_indomaret_coffee_1_1.mp3",
+  "text": "かしこまりました。少々お待ちください。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/d_indomaret_coffee_1_2.mp3",
+  "text": "待っている間に、インスタント麺と冷たい飲み物のお茶を取ってきます。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ {
+  "file": "ja/d_indomaret_coffee_1_3.mp3",
+  "text": "はい、どうぞ。ガロン水もいかがですか。入口の横にありますよ。",
   "voice": "ja-JP-NanamiNeural"
  },
  {
@@ -26220,6 +26935,306 @@
   "voice": "id-ID-GadisNeural"
  },
  {
+  "file": "id/w_indo_promo.mp3",
+  "text": "papan promo",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_indo_promo_0.mp3",
+  "text": "Aku lihat papan promo di samping pintu masuk.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_indo_promo_1.mp3",
+  "text": "Di papan promo tertulis diskon minggu ini.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_indo_promo_2.mp3",
+  "text": "Aku masuk toko buat beli barang di papan promo.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_indo_promo_3.mp3",
+  "text": "Waktu pulang, aku lihat papan promo lagi dan cek diskon baru.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_indo_coffee.mp3",
+  "text": "Point Coffee",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_indo_coffee_0.mp3",
+  "text": "Aku pergi ke Point Coffee dekat pintu masuk.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_indo_coffee_1.mp3",
+  "text": "Aku pesan es kopi di Point Coffee.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_indo_coffee_2.mp3",
+  "text": "Aku tunggu di Point Coffee sampai namaku dipanggil.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_indo_coffee_3.mp3",
+  "text": "Aku terima es kopi dari Point Coffee lalu minum.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_indo_atm.mp3",
+  "text": "mesin ATM",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_indo_atm_0.mp3",
+  "text": "Aku pergi ke mesin ATM di sebelah kanan pintu masuk.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_indo_atm_1.mp3",
+  "text": "Aku masukkan kartu ke mesin ATM.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_indo_atm_2.mp3",
+  "text": "Aku tarik uang di mesin ATM.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_indo_atm_3.mp3",
+  "text": "Aku ambil kartu dan uang dari mesin ATM lalu simpan.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_indo_galon.mp3",
+  "text": "galon air",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_indo_galon_0.mp3",
+  "text": "Aku lihat rak galon air di samping pintu masuk.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_indo_galon_1.mp3",
+  "text": "Aku beli satu galon air.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_indo_galon_2.mp3",
+  "text": "Aku angkat galon air yang berat lalu bawa ke kasir.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_indo_galon_3.mp3",
+  "text": "Aku bawa pulang galon air ke rumah lalu pasang di dispenser.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_indo_noodle.mp3",
+  "text": "mi instan",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_indo_noodle_0.mp3",
+  "text": "Aku lihat mi instan di rak.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_indo_noodle_1.mp3",
+  "text": "Aku pilih mi instan rasa yang aku suka.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_indo_noodle_2.mp3",
+  "text": "Aku ambil lima mi instan lalu taruh di keranjang belanja.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_indo_noodle_3.mp3",
+  "text": "Di rumah, aku rebus mi instan lalu makan.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_indo_snack.mp3",
+  "text": "camilan",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_indo_snack_0.mp3",
+  "text": "Aku cari camilan di rak makanan ringan.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_indo_snack_1.mp3",
+  "text": "Aku ambil bungkus camilan lalu lihat harganya.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_indo_snack_2.mp3",
+  "text": "Aku taruh camilan dan biskuit di keranjang belanja.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_indo_snack_3.mp3",
+  "text": "Di rumah, aku makan camilan sambil nonton TV.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_indo_chiller.mp3",
+  "text": "minuman dingin",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_indo_chiller_0.mp3",
+  "text": "Aku buka kulkas minuman dingin di bagian belakang.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_indo_chiller_1.mp3",
+  "text": "Aku ambil teh botol dari minuman dingin.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_indo_chiller_2.mp3",
+  "text": "Aku tutup pintu kulkas minuman dingin.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_indo_chiller_3.mp3",
+  "text": "Di hari panas, minum minuman dingin rasanya enak.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_indo_bread.mp3",
+  "text": "rak roti",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_indo_bread_0.mp3",
+  "text": "Aku pergi ke rak roti di sebelah kiri.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_indo_bread_1.mp3",
+  "text": "Aku pilih roti yang lembut dari rak roti.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_indo_bread_2.mp3",
+  "text": "Aku cek tanggal kedaluwarsa roti di rak roti.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_indo_bread_3.mp3",
+  "text": "Aku ambil roti dari rak roti lalu taruh di keranjang belanja.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_indo_register.mp3",
+  "text": "kasir",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_indo_register_0.mp3",
+  "text": "Aku bawa keranjang belanja lalu antre di kasir.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_indo_register_1.mp3",
+  "text": "Aku taruh barang belanjaan di kasir.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_indo_register_2.mp3",
+  "text": "Di kasir, mbak kasir scan barang belanjaanku.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_indo_register_3.mp3",
+  "text": "Aku bayar di kasir lalu terima struk.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_indo_qris.mp3",
+  "text": "QRIS",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_indo_qris_0.mp3",
+  "text": "Aku lihat kode QR QRIS di atas meja kasir.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_indo_qris_1.mp3",
+  "text": "Aku scan kode QR QRIS pakai HP.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_indo_qris_2.mp3",
+  "text": "Aku cek jumlahnya lalu bayar pakai QRIS.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_indo_qris_3.mp3",
+  "text": "Setelah bayar pakai QRIS, aku tunjukkan layar HP ke kasir.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_indo_pulsa.mp3",
+  "text": "isi pulsa",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_indo_pulsa_0.mp3",
+  "text": "Di kasir, aku tanya ke kasir soal isi pulsa.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_indo_pulsa_1.mp3",
+  "text": "Untuk isi pulsa, aku kasih nomor HP dan jumlahnya ke kasir.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_indo_pulsa_2.mp3",
+  "text": "Aku isi pulsa HP di kasir Indomaret.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_indo_pulsa_3.mp3",
+  "text": "Setelah isi pulsa, ada pesan konfirmasi masuk ke HP.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_indo_bag.mp3",
+  "text": "tas belanja",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_indo_bag_0.mp3",
+  "text": "Di kasir, kasir tanya aku mau pakai tas belanja atau tidak.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_indo_bag_1.mp3",
+  "text": "Aku beli tas belanja lalu minta barangnya dimasukkan ke situ.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_indo_bag_2.mp3",
+  "text": "Aku masukkan belanjaan ke tas belanja lalu bawa.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_indo_bag_3.mp3",
+  "text": "Lain kali ke sini, aku bawa tas belanja lagi.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
   "file": "id/w_room_lawson_entry.mp3",
   "text": "pintu masuk, majalah & ATM",
   "voice": "id-ID-GadisNeural"
@@ -26367,6 +27382,81 @@
  {
   "file": "id/p_room_seven_checkout_3.mp3",
   "text": "Aku buang sampah di tempat sampah area kasir, bayar mandiri & tempat sampah.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_room_indo_entry.mp3",
+  "text": "pintu masuk, ATM & Point Coffee",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_indo_entry_0.mp3",
+  "text": "Aku lihat papan promo di area pintu masuk, ATM & Point Coffee.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_indo_entry_1.mp3",
+  "text": "Aku pesan es kopi di Point Coffee area pintu masuk, ATM & Point Coffee.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_indo_entry_2.mp3",
+  "text": "Aku tarik uang di mesin ATM area pintu masuk, ATM & Point Coffee.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_indo_entry_3.mp3",
+  "text": "Aku beli galon air di area pintu masuk, ATM & Point Coffee.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_room_indo_aisle.mp3",
+  "text": "rak & minuman dingin",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_indo_aisle_0.mp3",
+  "text": "Aku pilih mi instan di area rak & minuman dingin.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_indo_aisle_1.mp3",
+  "text": "Aku ambil camilan di area rak & minuman dingin.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_indo_aisle_2.mp3",
+  "text": "Aku keluarkan minuman dingin dari kulkas di area rak & minuman dingin.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_indo_aisle_3.mp3",
+  "text": "Aku pilih roti dari rak roti di area rak & minuman dingin.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_room_indo_checkout.mp3",
+  "text": "kasir, QRIS & isi pulsa",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_indo_checkout_0.mp3",
+  "text": "Aku taruh barang belanjaan di kasir area kasir, QRIS & isi pulsa.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_indo_checkout_1.mp3",
+  "text": "Aku bayar pakai QRIS di area kasir, QRIS & isi pulsa.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_indo_checkout_2.mp3",
+  "text": "Aku isi pulsa di area kasir, QRIS & isi pulsa.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_indo_checkout_3.mp3",
+  "text": "Aku beli tas belanja di area kasir, QRIS & isi pulsa.",
   "voice": "id-ID-GadisNeural"
  },
  {
@@ -27617,6 +28707,46 @@
  {
   "file": "id/d_seven_checkout_1_3.mp3",
   "text": "Terima kasih. Tolong buang sampah di tempat sampah dekat pintu keluar.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/d_indomaret_checkout_1_0.mp3",
+  "text": "Selamat datang. Totalnya tiga puluh dua ribu lima ratus rupiah.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/d_indomaret_checkout_1_1.mp3",
+  "text": "Boleh bayar pakai QRIS?",
+  "voice": "id-ID-ArdiNeural"
+ },
+ {
+  "file": "id/d_indomaret_checkout_1_2.mp3",
+  "text": "Boleh, silakan scan kode QR ini. Mau pakai tas belanja?",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/d_indomaret_checkout_1_3.mp3",
+  "text": "Iya, tas belanja satu, ya. Terus, aku juga mau isi pulsa.",
+  "voice": "id-ID-ArdiNeural"
+ },
+ {
+  "file": "id/d_indomaret_coffee_1_0.mp3",
+  "text": "Permisi, aku mau pesan es kopi satu di Point Coffee. Gulanya sedikit aja, ya.",
+  "voice": "id-ID-ArdiNeural"
+ },
+ {
+  "file": "id/d_indomaret_coffee_1_1.mp3",
+  "text": "Baik, tunggu sebentar, ya.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/d_indomaret_coffee_1_2.mp3",
+  "text": "Sambil nunggu, aku ambil mi instan sama teh botol dari kulkas minuman dingin dulu.",
+  "voice": "id-ID-ArdiNeural"
+ },
+ {
+  "file": "id/d_indomaret_coffee_1_3.mp3",
+  "text": "Silakan. Mau beli galon air juga? Ada di samping pintu masuk.",
   "voice": "id-ID-GadisNeural"
  },
  {
@@ -36430,6 +37560,306 @@
   "voice": "en-US-JennyNeural"
  },
  {
+  "file": "en/w_indo_promo.mp3",
+  "text": "promo sign",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_indo_promo_0.mp3",
+  "text": "I look at the promo sign next to the entrance.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_indo_promo_1.mp3",
+  "text": "This week's discount is written on the promo sign.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_indo_promo_2.mp3",
+  "text": "I go into the store to buy the item on the promo sign.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_indo_promo_3.mp3",
+  "text": "When I leave, I look at the promo sign again and check the new discount.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_indo_coffee.mp3",
+  "text": "Point Coffee",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_indo_coffee_0.mp3",
+  "text": "I go to Point Coffee near the entrance.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_indo_coffee_1.mp3",
+  "text": "I order an iced coffee at Point Coffee.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_indo_coffee_2.mp3",
+  "text": "I wait at Point Coffee until my name is called.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_indo_coffee_3.mp3",
+  "text": "I receive the iced coffee from Point Coffee and drink it.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_indo_atm.mp3",
+  "text": "ATM",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_indo_atm_0.mp3",
+  "text": "I go to the ATM on the right side of the entrance.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_indo_atm_1.mp3",
+  "text": "I insert my card into the ATM.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_indo_atm_2.mp3",
+  "text": "I withdraw money at the ATM.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_indo_atm_3.mp3",
+  "text": "I take my card and cash from the ATM and put them away.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_indo_galon.mp3",
+  "text": "water gallon",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_indo_galon_0.mp3",
+  "text": "I look at the water gallon rack next to the entrance.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_indo_galon_1.mp3",
+  "text": "I buy one water gallon.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_indo_galon_2.mp3",
+  "text": "I lift the heavy water gallon and carry it to the checkout.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_indo_galon_3.mp3",
+  "text": "I take the water gallon home and put it on the water dispenser.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_indo_noodle.mp3",
+  "text": "instant noodles",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_indo_noodle_0.mp3",
+  "text": "I look at the instant noodles on the shelf.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_indo_noodle_1.mp3",
+  "text": "I choose the instant noodles in the flavor I like.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_indo_noodle_2.mp3",
+  "text": "I take five instant noodles and put them in the shopping basket.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_indo_noodle_3.mp3",
+  "text": "At home, I boil the instant noodles and eat them.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_indo_snack.mp3",
+  "text": "snacks",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_indo_snack_0.mp3",
+  "text": "I look for snacks on the snack shelf.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_indo_snack_1.mp3",
+  "text": "I pick up a bag of snacks and check the price.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_indo_snack_2.mp3",
+  "text": "I put the snacks and biscuits in the shopping basket.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_indo_snack_3.mp3",
+  "text": "At home, I eat snacks while watching TV.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_indo_chiller.mp3",
+  "text": "cold drinks",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_indo_chiller_0.mp3",
+  "text": "I open the cold drinks fridge at the back.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_indo_chiller_1.mp3",
+  "text": "I take a bottle of tea from the cold drinks.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_indo_chiller_2.mp3",
+  "text": "I close the door of the cold drinks fridge.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_indo_chiller_3.mp3",
+  "text": "On a hot day, drinking cold drinks feels good.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_indo_bread.mp3",
+  "text": "bread rack",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_indo_bread_0.mp3",
+  "text": "I go to the bread rack on the left side.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_indo_bread_1.mp3",
+  "text": "I choose a soft bread from the bread rack.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_indo_bread_2.mp3",
+  "text": "I check the best-before date of the bread on the bread rack.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_indo_bread_3.mp3",
+  "text": "I take bread from the bread rack and put it in the shopping basket.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_indo_register.mp3",
+  "text": "checkout counter",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_indo_register_0.mp3",
+  "text": "I carry the shopping basket and line up at the checkout counter.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_indo_register_1.mp3",
+  "text": "I put my items on the checkout counter.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_indo_register_2.mp3",
+  "text": "At the checkout counter, the clerk scans my items.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_indo_register_3.mp3",
+  "text": "I pay at the checkout counter and receive the receipt.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_indo_qris.mp3",
+  "text": "QRIS payment",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_indo_qris_0.mp3",
+  "text": "I look at the QR code for QRIS payment on the counter.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_indo_qris_1.mp3",
+  "text": "I scan the QR code for QRIS payment with my phone.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_indo_qris_2.mp3",
+  "text": "I check the amount and pay with QRIS payment.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_indo_qris_3.mp3",
+  "text": "When the QRIS payment is done, I show the screen to the clerk.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_indo_pulsa.mp3",
+  "text": "top-up terminal",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_indo_pulsa_0.mp3",
+  "text": "At the checkout, I ask the clerk about the top-up terminal.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_indo_pulsa_1.mp3",
+  "text": "For the top-up terminal, I tell the clerk my phone number and the amount.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_indo_pulsa_2.mp3",
+  "text": "I top up my phone credit at the top-up terminal.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_indo_pulsa_3.mp3",
+  "text": "After topping up at the top-up terminal, a confirmation message comes to my phone.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_indo_bag.mp3",
+  "text": "shopping bag",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_indo_bag_0.mp3",
+  "text": "At the checkout, the clerk asks if I want to use a shopping bag.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_indo_bag_1.mp3",
+  "text": "I buy a shopping bag and have my items put into it.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_indo_bag_2.mp3",
+  "text": "I put my items in the shopping bag and carry it.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_indo_bag_3.mp3",
+  "text": "Next time I come, I bring my shopping bag again.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
   "file": "en/w_room_lawson_entry.mp3",
   "text": "entrance, magazines & ATM",
   "voice": "en-US-JennyNeural"
@@ -36577,6 +38007,81 @@
  {
   "file": "en/p_room_seven_checkout_3.mp3",
   "text": "I throw trash into the trash bin in the checkout, self-payment & trash bins area.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_room_indo_entry.mp3",
+  "text": "entrance, ATM & Point Coffee",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_indo_entry_0.mp3",
+  "text": "I look at the promo sign in the entrance, ATM & Point Coffee area.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_indo_entry_1.mp3",
+  "text": "I order an iced coffee at Point Coffee in the entrance, ATM & Point Coffee area.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_indo_entry_2.mp3",
+  "text": "I withdraw money at the ATM in the entrance, ATM & Point Coffee area.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_indo_entry_3.mp3",
+  "text": "I buy a water gallon in the entrance, ATM & Point Coffee area.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_room_indo_aisle.mp3",
+  "text": "shelves & cold drinks",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_indo_aisle_0.mp3",
+  "text": "I choose instant noodles in the shelves & cold drinks area.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_indo_aisle_1.mp3",
+  "text": "I take snacks in the shelves & cold drinks area.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_indo_aisle_2.mp3",
+  "text": "I take cold drinks out of the fridge in the shelves & cold drinks area.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_indo_aisle_3.mp3",
+  "text": "I choose bread from the bread rack in the shelves & cold drinks area.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_room_indo_checkout.mp3",
+  "text": "checkout, QRIS & top-up",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_indo_checkout_0.mp3",
+  "text": "I put my items on the checkout counter in the checkout, QRIS & top-up area.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_indo_checkout_1.mp3",
+  "text": "I pay with QRIS payment in the checkout, QRIS & top-up area.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_indo_checkout_2.mp3",
+  "text": "I top up my phone credit at the top-up terminal in the checkout, QRIS & top-up area.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_indo_checkout_3.mp3",
+  "text": "I buy a shopping bag in the checkout, QRIS & top-up area.",
   "voice": "en-US-JennyNeural"
  },
  {
@@ -37827,6 +39332,46 @@
  {
   "file": "en/d_seven_checkout_1_3.mp3",
   "text": "Thank you very much. Please put your trash in the trash bins near the exit.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/d_indomaret_checkout_1_0.mp3",
+  "text": "Welcome. Your total is thirty-two thousand five hundred rupiah.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/d_indomaret_checkout_1_1.mp3",
+  "text": "Can I pay with QRIS?",
+  "voice": "en-US-GuyNeural"
+ },
+ {
+  "file": "en/d_indomaret_checkout_1_2.mp3",
+  "text": "Yes, please scan this QR code. Would you like a shopping bag?",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/d_indomaret_checkout_1_3.mp3",
+  "text": "Yes, one shopping bag, please. Also, I'd like to top up my phone credit.",
+  "voice": "en-US-GuyNeural"
+ },
+ {
+  "file": "en/d_indomaret_coffee_1_0.mp3",
+  "text": "Excuse me, one iced coffee at Point Coffee, please. Less sugar, please.",
+  "voice": "en-US-GuyNeural"
+ },
+ {
+  "file": "en/d_indomaret_coffee_1_1.mp3",
+  "text": "Certainly. Please wait a moment.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/d_indomaret_coffee_1_2.mp3",
+  "text": "While I wait, I'll go grab some instant noodles and a tea from the cold drinks.",
+  "voice": "en-US-GuyNeural"
+ },
+ {
+  "file": "en/d_indomaret_coffee_1_3.mp3",
+  "text": "Sure, go ahead. Would you like a water gallon too? They're next to the entrance.",
   "voice": "en-US-JennyNeural"
  }
 ]

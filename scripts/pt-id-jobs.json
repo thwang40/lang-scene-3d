@@ -12355,6 +12355,426 @@
   "voice": 0
  },
  {
+  "out": "id/w_indo_promo",
+  "segs": [
+   "papan promo"
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_indo_promo_0",
+  "segs": [
+   "Aku lihat papan promo di samping pintu masuk."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_indo_promo_1",
+  "segs": [
+   "Di papan promo tertulis diskon minggu ini."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_indo_promo_2",
+  "segs": [
+   "Aku masuk toko buat beli barang di papan promo."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_indo_promo_3",
+  "segs": [
+   "Waktu pulang, aku lihat papan promo lagi dan cek diskon baru."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/w_indo_coffee",
+  "segs": [
+   "Point Coffee"
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_indo_coffee_0",
+  "segs": [
+   "Aku pergi ke Point Coffee dekat pintu masuk."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_indo_coffee_1",
+  "segs": [
+   "Aku pesan es kopi di Point Coffee."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_indo_coffee_2",
+  "segs": [
+   "Aku tunggu di Point Coffee sampai namaku dipanggil."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_indo_coffee_3",
+  "segs": [
+   "Aku terima es kopi dari Point Coffee lalu minum."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/w_indo_atm",
+  "segs": [
+   "mesin ATM"
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_indo_atm_0",
+  "segs": [
+   "Aku pergi ke mesin ATM di sebelah kanan pintu masuk."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_indo_atm_1",
+  "segs": [
+   "Aku masukkan kartu ke mesin ATM."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_indo_atm_2",
+  "segs": [
+   "Aku tarik uang di mesin ATM."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_indo_atm_3",
+  "segs": [
+   "Aku ambil kartu dan uang dari mesin ATM lalu simpan."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/w_indo_galon",
+  "segs": [
+   "galon air"
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_indo_galon_0",
+  "segs": [
+   "Aku lihat rak galon air di samping pintu masuk."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_indo_galon_1",
+  "segs": [
+   "Aku beli satu galon air."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_indo_galon_2",
+  "segs": [
+   "Aku angkat galon air yang berat lalu bawa ke kasir."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_indo_galon_3",
+  "segs": [
+   "Aku bawa pulang galon air ke rumah lalu pasang di dispenser."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/w_indo_noodle",
+  "segs": [
+   "mi instan"
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_indo_noodle_0",
+  "segs": [
+   "Aku lihat mi instan di rak."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_indo_noodle_1",
+  "segs": [
+   "Aku pilih mi instan rasa yang aku suka."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_indo_noodle_2",
+  "segs": [
+   "Aku ambil lima mi instan lalu taruh di keranjang belanja."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_indo_noodle_3",
+  "segs": [
+   "Di rumah, aku rebus mi instan lalu makan."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/w_indo_snack",
+  "segs": [
+   "camilan"
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_indo_snack_0",
+  "segs": [
+   "Aku cari camilan di rak makanan ringan."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_indo_snack_1",
+  "segs": [
+   "Aku ambil bungkus camilan lalu lihat harganya."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_indo_snack_2",
+  "segs": [
+   "Aku taruh camilan dan biskuit di keranjang belanja."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_indo_snack_3",
+  "segs": [
+   "Di rumah, aku makan camilan sambil nonton TV."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/w_indo_chiller",
+  "segs": [
+   "minuman dingin"
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_indo_chiller_0",
+  "segs": [
+   "Aku buka kulkas minuman dingin di bagian belakang."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_indo_chiller_1",
+  "segs": [
+   "Aku ambil teh botol dari minuman dingin."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_indo_chiller_2",
+  "segs": [
+   "Aku tutup pintu kulkas minuman dingin."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_indo_chiller_3",
+  "segs": [
+   "Di hari panas, minum minuman dingin rasanya enak."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/w_indo_bread",
+  "segs": [
+   "rak roti"
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_indo_bread_0",
+  "segs": [
+   "Aku pergi ke rak roti di sebelah kiri."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_indo_bread_1",
+  "segs": [
+   "Aku pilih roti yang lembut dari rak roti."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_indo_bread_2",
+  "segs": [
+   "Aku cek tanggal kedaluwarsa roti di rak roti."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_indo_bread_3",
+  "segs": [
+   "Aku ambil roti dari rak roti lalu taruh di keranjang belanja."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/w_indo_register",
+  "segs": [
+   "kasir"
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_indo_register_0",
+  "segs": [
+   "Aku bawa keranjang belanja lalu antre di kasir."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_indo_register_1",
+  "segs": [
+   "Aku taruh barang belanjaan di kasir."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_indo_register_2",
+  "segs": [
+   "Di kasir, mbak kasir scan barang belanjaanku."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_indo_register_3",
+  "segs": [
+   "Aku bayar di kasir lalu terima struk."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/w_indo_qris",
+  "segs": [
+   "QRIS"
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_indo_qris_0",
+  "segs": [
+   "Aku lihat kode QR QRIS di atas meja kasir."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_indo_qris_1",
+  "segs": [
+   "Aku scan kode QR QRIS pakai HP."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_indo_qris_2",
+  "segs": [
+   "Aku cek jumlahnya lalu bayar pakai QRIS."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_indo_qris_3",
+  "segs": [
+   "Setelah bayar pakai QRIS, aku tunjukkan layar HP ke kasir."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/w_indo_pulsa",
+  "segs": [
+   "isi pulsa"
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_indo_pulsa_0",
+  "segs": [
+   "Di kasir, aku tanya ke kasir soal isi pulsa."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_indo_pulsa_1",
+  "segs": [
+   "Untuk isi pulsa, aku kasih nomor HP dan jumlahnya ke kasir."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_indo_pulsa_2",
+  "segs": [
+   "Aku isi pulsa HP di kasir Indomaret."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_indo_pulsa_3",
+  "segs": [
+   "Setelah isi pulsa, ada pesan konfirmasi masuk ke HP."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/w_indo_bag",
+  "segs": [
+   "tas belanja"
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_indo_bag_0",
+  "segs": [
+   "Di kasir, kasir tanya aku mau pakai tas belanja atau tidak."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_indo_bag_1",
+  "segs": [
+   "Aku beli tas belanja lalu minta barangnya dimasukkan ke situ."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_indo_bag_2",
+  "segs": [
+   "Aku masukkan belanjaan ke tas belanja lalu bawa."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_indo_bag_3",
+  "segs": [
+   "Lain kali ke sini, aku bawa tas belanja lagi."
+  ],
+  "voice": 2
+ },
+ {
   "out": "id/w_room_lawson_entry",
   "segs": [
    "pintu masuk, majalah & ATM"
@@ -12563,6 +12983,111 @@
    "Aku buang sampah di tempat sampah area kasir, bayar mandiri & tempat sampah."
   ],
   "voice": 2
+ },
+ {
+  "out": "id/w_room_indo_entry",
+  "segs": [
+   "pintu masuk, ATM & Point Coffee"
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_room_indo_entry_0",
+  "segs": [
+   "Aku lihat papan promo di area pintu masuk, ATM & Point Coffee."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_room_indo_entry_1",
+  "segs": [
+   "Aku pesan es kopi di Point Coffee area pintu masuk, ATM & Point Coffee."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_room_indo_entry_2",
+  "segs": [
+   "Aku tarik uang di mesin ATM area pintu masuk, ATM & Point Coffee."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_room_indo_entry_3",
+  "segs": [
+   "Aku beli galon air di area pintu masuk, ATM & Point Coffee."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/w_room_indo_aisle",
+  "segs": [
+   "rak & minuman dingin"
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_room_indo_aisle_0",
+  "segs": [
+   "Aku pilih mi instan di area rak & minuman dingin."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_room_indo_aisle_1",
+  "segs": [
+   "Aku ambil camilan di area rak & minuman dingin."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_room_indo_aisle_2",
+  "segs": [
+   "Aku keluarkan minuman dingin dari kulkas di area rak & minuman dingin."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_room_indo_aisle_3",
+  "segs": [
+   "Aku pilih roti dari rak roti di area rak & minuman dingin."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/w_room_indo_checkout",
+  "segs": [
+   "kasir, QRIS & isi pulsa"
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_room_indo_checkout_0",
+  "segs": [
+   "Aku taruh barang belanjaan di kasir area kasir, QRIS & isi pulsa."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_room_indo_checkout_1",
+  "segs": [
+   "Aku bayar pakai QRIS di area kasir, QRIS & isi pulsa."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_room_indo_checkout_2",
+  "segs": [
+   "Aku isi pulsa di area kasir, QRIS & isi pulsa."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_room_indo_checkout_3",
+  "segs": [
+   "Aku beli tas belanja di area kasir, QRIS & isi pulsa."
+  ],
+  "voice": 1
  },
  {
   "out": "id/d_garden_1_0",
@@ -14311,6 +14836,62 @@
   "out": "id/d_seven_checkout_1_3",
   "segs": [
    "Terima kasih. Tolong buang sampah di tempat sampah dekat pintu keluar."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/d_indomaret_checkout_1_0",
+  "segs": [
+   "Selamat datang. Totalnya tiga puluh dua ribu lima ratus rupiah."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/d_indomaret_checkout_1_1",
+  "segs": [
+   "Boleh bayar pakai QRIS?"
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/d_indomaret_checkout_1_2",
+  "segs": [
+   "Boleh, silakan scan kode QR ini. Mau pakai tas belanja?"
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/d_indomaret_checkout_1_3",
+  "segs": [
+   "Iya, tas belanja satu, ya. Terus, aku juga mau isi pulsa."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/d_indomaret_coffee_1_0",
+  "segs": [
+   "Permisi, aku mau pesan es kopi satu di Point Coffee. Gulanya sedikit aja, ya."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/d_indomaret_coffee_1_1",
+  "segs": [
+   "Baik, tunggu sebentar, ya."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/d_indomaret_coffee_1_2",
+  "segs": [
+   "Sambil nunggu, aku ambil mi instan sama teh botol dari kulkas minuman dingin dulu."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/d_indomaret_coffee_1_3",
+  "segs": [
+   "Silakan. Mau beli galon air juga? Ada di samping pintu masuk."
   ],
   "voice": 2
  }

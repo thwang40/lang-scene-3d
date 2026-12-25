@@ -167,6 +167,18 @@ export const CATEGORIES = [
       { id: "seven_checkout", floor: "V", zh: "結帳・自助服務區", emoji: "🧾", bounds: [-6.3, 2.6, 6.3, 5.0], view: { pos: [0.6, 4.6, 0.2], target: [-0.4, 0.8, 4.0] }, name: { ja: J("レジ・セルフレジ・ごみ箱", "レジ・セルフレジ・ごみばこ", "reji serufu reji gomibako"), id: { text: "Kasir & Layanan Mandiri" }, en: { text: "Checkout & Self-Service" } } },
     ],
   },
+  {
+    id: "indomaret", parent: "convenience", zh: "Indomaret", emoji: "🏪", switchZh: "🏪 Indomaret", builder: "indomaret", singleFloor: true, overviewZh: "全店總覽",
+    subtitle: "Selamat Datang 入口・Point Coffee・ATM・ガロン水＋インスタント麺・スナック・冷たい飲み物・パン棚＋レジ・QRIS・チャージ端末・エコバッグ",
+    name: { ja: J("インドマレット", "インドマレット", "indomaretto"), id: { text: "Indomaret" }, en: { text: "Indomaret" } },
+    views: { all: { pos: [8.8, 11.0, 15.5], target: [1.6, 0.6, -0.3] }, I: { pos: [8.8, 11.0, 15.5], target: [1.6, 0.6, -0.3] } },
+    floors: [{ id: "I", zh: "Indomaret", emoji: "🏪", level: 0 }],
+    rooms: [
+      { id: "indo_entry", floor: "I", zh: "入口・ATM・咖啡區", emoji: "☕", bounds: [-6.3, 2.6, 6.3, 5.0], view: { pos: [0.6, 4.6, 0.4], target: [-0.4, 0.8, 4.0] }, name: { ja: J("入口・ATM・コーヒー", "いりぐち・エーティーエム・コーヒー", "iriguchi eetiiemu koohii"), id: { text: "Pintu Masuk, ATM & Point Coffee" }, en: { text: "Entrance, ATM & Point Coffee" } } },
+      { id: "indo_aisle", floor: "I", zh: "貨架・冷飲區", emoji: "🍜", bounds: [-6.3, -4.8, 0.9, 2.6], view: { pos: [1.2, 4.4, 3.6], target: [-2.4, 1.0, -2.2] }, name: { ja: J("棚・冷たい飲み物", "たな・つめたいのみもの", "tana tsumetai nomimono"), id: { text: "Rak & Minuman Dingin" }, en: { text: "Shelves & Cold Drinks" } } },
+      { id: "indo_checkout", floor: "I", zh: "結帳・QRIS・儲值區", emoji: "🧾", bounds: [0.9, -4.8, 6.3, 2.6], view: { pos: [1.6, 3.8, 1.2], target: [4.2, 1.1, -3.6] }, name: { ja: J("レジ・QRIS・チャージ", "レジ・キューアールアイエス・チャージ", "reji kyuu aaru ai esu chaaji"), id: { text: "Kasir, QRIS & Isi Pulsa" }, en: { text: "Checkout, QRIS & Top-up" } } },
+    ],
+  },
 ];
 export const CATEGORY = Object.fromEntries(CATEGORIES.map((c) => [c.id, c]));
 // 🍜 餐廳的店型（拉麵食堂／藏壽司／すき家…）。新店型：加一個 parent: "restaurant" 的分類＋場景建構器即可。

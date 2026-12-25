@@ -47,14 +47,14 @@ for (const [name, w, h] of [["desktop", 1440, 900], ["m375", 375, 667], ["m390",
     ok(pins.length > 0 && await p.evaluate(([ids, pre]) => ids.every((id) => (window.__lang.OBJECTS.find((o) => o.id === id)?.room || "").startsWith(pre)), [pins, prefix]), name + ": " + tid + " labels only (" + pins.length + ")");
     if (w <= 860) ok(/藏壽司|すき家|一蘭|居酒屋|燒肉店|家庭餐廳|丸龜製麵|客美多咖啡/.test(st.pill), name + ": mobile pill shows restaurant type (" + st.pill + ")");
   }
-  // v16：大分類 🏪 超商・超市 → 🏪 LAWSON（convenience）→ 🏪 7-Eleven（seven）
+  // v16/v17：大分類 🏪 超商・超市 → 🏪 LAWSON（convenience）→ 🏪 7-Eleven（seven）→ 🏪 Indomaret（indomaret）
   const topOpts = await p.evaluate(() => [...document.querySelectorAll("#cat option")].map((o) => o.value + ":" + o.textContent.trim()));
   ok(topOpts.some((o) => o.startsWith("convenience:")) && topOpts.some((o) => o.includes("超商・超市")) && !topOpts.some((o) => o.includes("超市（即將推出）")), name + ": 大分類 lists 🏪 超商・超市 (" + topOpts.join(" | ") + ")");
   await p.selectOption("#cat", "convenience"); await p.waitForTimeout(2200);
   const convTypes = await p.evaluate(() => [...document.querySelectorAll("#rtypes [data-rtype]")].map((b) => b.dataset.rtype));
   const convHidden = await p.evaluate(() => document.querySelector("#rtypes")?.hidden);
-  ok(convTypes.join(",") === "convenience,seven" && convHidden === false, name + ": 超商・超市 sub-type switcher lists convenience,seven (" + convTypes.join(",") + ")");
-  for (const [tid, prefixes, total] of [["convenience", ["lawson_"], 16], ["seven", ["seven_"], 15]]) {
+  ok(convTypes.join(",") === "convenience,seven,indomaret" && convHidden === false, name + ": 超商・超市 sub-type switcher lists convenience,seven,indomaret (" + convTypes.join(",") + ")");
+  for (const [tid, prefixes, total] of [["convenience", ["lawson_"], 16], ["seven", ["seven_"], 15], ["indomaret", ["indo_"], 15]]) {
     if (tid !== "convenience") { await p.$eval('[data-rtype="' + tid + '"]', (e) => e.click()); await p.waitForTimeout(2200); }
     const st = await p.evaluate(() => ({ cat: window.__lang.state.cat, sel: document.querySelector("#cat")?.value, learned: document.querySelector("#learned-count")?.textContent || "", roots: Object.fromEntries(Object.entries(window.__lang.sc.roots).map(([k, v]) => [k, v.visible])), pill: document.querySelector("#nav-toggle")?.innerText || "", rooms: document.querySelectorAll("#rooms .view-btn").length }));
     const pins = await visPins();
@@ -62,23 +62,30 @@ for (const [name, w, h] of [["desktop", 1440, 900], ["m375", 375, 667], ["m390",
     ok(new RegExp("/ " + total + "$").test(st.learned.trim()), name + ": " + tid + " learned counter is out of " + total + " (" + st.learned + ")");
     ok(st.rooms === 3, name + ": " + tid + " nav shows 3 zones (" + st.rooms + ")");
     ok(pins.length > 0 && await p.evaluate(([ids, pre]) => ids.every((id) => pre.some((x) => (window.__lang.OBJECTS.find((o) => o.id === id)?.room || "").startsWith(x))), [pins, prefixes]), name + ": " + tid + " labels only (" + pins.length + ")");
-    if (w <= 860) ok(/LAWSON|7-Eleven|超商・超市/.test(st.pill), name + ": mobile pill shows convenience store type (" + st.pill + ")");
+    if (w <= 860) ok(/LAWSON|7-Eleven|Indomaret|超商・超市/.test(st.pill), name + ": mobile pill shows convenience store type (" + st.pill + ")");
     await p.screenshot({ path: out + "/" + name + "-" + tid + ".png" });
   }
   // 再選一次 🏪 超商・超市 會留在目前店型；🏷️ 註記／⭐ 複習跳轉會自動切到正確的大分類與店型
   await p.selectOption("#cat", "convenience"); await p.waitForTimeout(800);
-  ok(await p.evaluate(() => window.__lang.state.cat === "seven"), name + ": re-selecting 超商・超市 keeps the current store (seven)");
+  ok(await p.evaluate(() => window.__lang.state.cat === "indomaret"), name + ": re-selecting 超商・超市 keeps the current store (indomaret)");
   await p.evaluate(() => window.__lang.setRoom("lawson_shelves")); await p.waitForTimeout(1500);
   const jump = await p.evaluate(() => ({ cat: window.__lang.state.cat, sel: document.querySelector("#cat")?.value, room: window.__lang.state.room, types: [...document.querySelectorAll("#rtypes [data-rtype]")].map((b) => b.dataset.rtype).join(",") }));
-  ok(jump.cat === "convenience" && jump.sel === "convenience" && jump.room === "lawson_shelves" && jump.types === "convenience,seven", name + ": jumping to a LAWSON zone from 7-Eleven switches store, 大分類 and switcher (" + JSON.stringify(jump) + ")");
+  ok(jump.cat === "convenience" && jump.sel === "convenience" && jump.room === "lawson_shelves" && jump.types === "convenience,seven,indomaret", name + ": jumping to a LAWSON zone from Indomaret switches store, 大分類 and switcher (" + JSON.stringify(jump) + ")");
   await p.evaluate(() => window.__lang.setRoom("kura_belt")); await p.waitForTimeout(1500);
   const jump2 = await p.evaluate(() => ({ cat: window.__lang.state.cat, sel: document.querySelector("#cat")?.value, types: [...document.querySelectorAll("#rtypes [data-rtype]")].map((b) => b.dataset.rtype).join(",") }));
   ok(jump2.cat === "kurasushi" && jump2.sel === "restaurant" && jump2.types.startsWith("restaurant,kurasushi"), name + ": jumping to a 藏壽司 zone switches to 餐廳 and its switcher (" + JSON.stringify(jump2) + ")");
 
+  // v17：#learned-count 永遠在 .topbar 下緣之下（頂列換行時也不重疊）
+  for (const ww of [1024, 1440]) {
+    await p.setViewportSize({ width: ww, height: 800 }); await p.selectOption("#cat", "convenience"); await p.waitForTimeout(1500);
+    const lc = await p.evaluate(() => { const tb = document.querySelector(".topbar").getBoundingClientRect(), c = document.querySelector("#learned-count").getBoundingClientRect(); return { tb: Math.round(tb.bottom), top: Math.round(c.top) }; });
+    ok(lc.top >= lc.tb, name + ": #learned-count sits below .topbar at " + ww + "px (" + JSON.stringify(lc) + ")");
+  }
+  await p.setViewportSize({ width: w, height: h }); await p.waitForTimeout(500);
   await p.selectOption("#cat", "home"); await p.waitForTimeout(2000);
   const home = await p.evaluate(() => ({ rtypesHidden: document.querySelector("#rtypes")?.hidden, cat: window.__lang.state.cat, learned: document.querySelector("#learned-count")?.textContent || "", floors: document.querySelector("#floors")?.innerText || "", roots: Object.fromEntries(Object.entries(window.__lang.sc.roots).map(([k, v]) => [k, v.visible])) }));
   const homePins = await visPins();
-  ok(home.cat === "home" && home.roots.home === true && home.roots.restaurant === false && !home.roots.convenience && !home.roots.seven && home.rtypesHidden, name + ": switch back to 🏠 家裡 (no store switcher)");
+  ok(home.cat === "home" && home.roots.home === true && home.roots.restaurant === false && !home.roots.convenience && !home.roots.seven && !home.roots.indomaret && home.rtypesHidden, name + ": switch back to 🏠 家裡 (no store switcher)");
   ok(/\/ 178$/.test(home.learned.trim()) && /B1/.test(home.floors) && /3F/.test(home.floors), name + ": 家裡 counter /178 and floor bar restored (" + home.learned + ")");
   ok(homePins.length > 0 && !homePins.some((id) => restPins.includes(id)), name + ": no leftover 餐廳 labels in 家裡 (" + homePins.length + ")");
   await p.screenshot({ path: out + "/" + name + ".png" }); ok(errs.length === 0, name + ": 0 console/page errors" + (errs.length ? " -> " + errs.slice(0, 3).join(" | ") : ""));
