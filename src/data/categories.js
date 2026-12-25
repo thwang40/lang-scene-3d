@@ -143,8 +143,36 @@ export const CATEGORIES = [
       { id: "komeda_service", floor: "K", zh: "櫃台・雜誌結帳區", emoji: "🧾", bounds: [2.6, -4.8, 6.3, 5.0], view: { pos: [1.4, 3.6, 1.4], target: [4.6, 1.2, -3.8] }, name: { ja: J("カウンター・雑誌・会計", "カウンター・ざっし・かいけい", "kauntaa zasshi kaikei"), id: { text: "Konter, Majalah & Bayar" }, en: { text: "Counter, Magazines & Checkout" } } },
     ],
   },
+  {
+    id: "convenience", zh: "超商・超市", emoji: "🏪", parent: "convenience", switchZh: "🏪 LAWSON", builder: "lawson", singleFloor: true, overviewZh: "全店總覽",
+    subtitle: "入口雜誌・ATM・影印機＋冷藏便當飯糰・飲料・零食貨架＋熱食咖啡結帳",
+    name: { ja: J("ローソン", "ローソン", "rooson"), id: { text: "Lawson" }, en: { text: "Lawson" } },
+    views: { all: { pos: [8.8, 11.0, 15.5], target: [1.6, 0.6, -0.3] }, L: { pos: [8.8, 11.0, 15.5], target: [1.6, 0.6, -0.3] } },
+    floors: [{ id: "L", zh: "LAWSON", emoji: "🏪", level: 0 }],
+    rooms: [
+      { id: "lawson_entry", floor: "L", zh: "入口・雜誌・機台區", emoji: "🚪", bounds: [-6.3, 2.6, 6.3, 5.0], view: { pos: [0.6, 4.6, 0.4], target: [-0.4, 0.8, 4.0] }, name: { ja: J("入口・雑誌・ATM", "いりぐち・ざっし・エーティーエム", "iriguchi zasshi eetiiemu"), id: { text: "Pintu Masuk, Majalah & ATM" }, en: { text: "Entrance, Magazines & Machines" } } },
+      { id: "lawson_shelves", floor: "L", zh: "冷藏・貨架區", emoji: "🍙", bounds: [-6.3, -3.4, 0.9, 2.6], view: { pos: [1.2, 4.4, 3.6], target: [-2.4, 1.0, -2.2] }, name: { ja: J("冷蔵ケース・棚", "れいぞうケース・たな", "reizou keesu tana"), id: { text: "Kulkas & Rak" }, en: { text: "Chillers & Shelves" } } },
+      { id: "lawson_counter", floor: "L", zh: "櫃檯・熱食結帳區", emoji: "🧾", bounds: [0.9, -4.8, 6.3, -3.4], view: { pos: [3.6, 3.8, 0.6], target: [3.6, 1.2, -4.2] }, name: { ja: J("カウンター・ホットスナック・レジ", "カウンター・ホットスナック・レジ", "kauntaa hotto sunakku reji"), id: { text: "Konter, Camilan Panas & Kasir" }, en: { text: "Counter, Hot Snacks & Checkout" } } },
+    ],
+  },
+  {
+    id: "seven", parent: "convenience", zh: "7-Eleven", emoji: "🏪", switchZh: "🏪 7-Eleven", builder: "seven", singleFloor: true, overviewZh: "全店總覽",
+    subtitle: "セブンカフェ・おでん・肉まん熱食＋冷凍食品・飲品・三明治・日用品貨架＋結帳自助服務",
+    name: { ja: J("セブン-イレブン", "セブン-イレブン", "sebun irebun"), id: { text: "Seven Eleven" }, en: { text: "7-Eleven" } },
+    views: { all: { pos: [8.8, 11.0, 15.5], target: [1.6, 0.6, -0.3] }, V: { pos: [8.8, 11.0, 15.5], target: [1.6, 0.6, -0.3] } },
+    floors: [{ id: "V", zh: "7-Eleven", emoji: "🏪", level: 0 }],
+    rooms: [
+      { id: "seven_hot", floor: "V", zh: "熱食・咖啡區", emoji: "🍢", bounds: [0.8, -4.8, 6.3, -3.4], view: { pos: [3.5, 3.8, 0.6], target: [3.5, 1.2, -4.2] }, name: { ja: J("ホットスナック・コーヒー", "ホットスナック・コーヒー", "hotto sunakku koohii"), id: { text: "Camilan Panas & Kopi" }, en: { text: "Hot Snacks & Coffee" } } },
+      { id: "seven_aisle", floor: "V", zh: "冷凍・飲品貨架區", emoji: "🥪", bounds: [-6.3, -4.8, 2.2, 2.6], view: { pos: [1.2, 4.4, 3.6], target: [-2.4, 1.0, -2.2] }, name: { ja: J("冷凍食品・飲み物・棚", "れいとうしょくひん・のみもの・たな", "reitou shokuhin nomimono tana"), id: { text: "Makanan Beku, Minuman & Rak" }, en: { text: "Frozen Food, Drinks & Shelves" } } },
+      { id: "seven_checkout", floor: "V", zh: "結帳・自助服務區", emoji: "🧾", bounds: [-6.3, 2.6, 6.3, 5.0], view: { pos: [0.6, 4.6, 0.2], target: [-0.4, 0.8, 4.0] }, name: { ja: J("レジ・セルフレジ・ごみ箱", "レジ・セルフレジ・ごみばこ", "reji serufu reji gomibako"), id: { text: "Kasir & Layanan Mandiri" }, en: { text: "Checkout & Self-Service" } } },
+    ],
+  },
 ];
 export const CATEGORY = Object.fromEntries(CATEGORIES.map((c) => [c.id, c]));
 // 🍜 餐廳的店型（拉麵食堂／藏壽司／すき家…）。新店型：加一個 parent: "restaurant" 的分類＋場景建構器即可。
 export const RESTAURANT_TYPES = CATEGORIES.filter((c) => c.parent === "restaurant");
+// 任何大分類底下的子店型（parent 指向大分類 id；大分類本身 parent === id 也算一個子店型）。
+export const subtypesOf = (parentId) => CATEGORIES.filter((c) => c.parent === parentId);
+// 子分類 → 所屬大分類 id
+export const topOf = (cid) => CATEGORY[cid]?.parent || cid;
 export const TOP_CATEGORIES = CATEGORIES.filter((c) => !c.parent || c.parent === c.id);

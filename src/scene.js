@@ -12,9 +12,11 @@ import { buildYakiniku } from "./models/yakiniku.js";
 import { buildFamires } from "./models/famires.js";
 import { buildMarugame } from "./models/marugame.js";
 import { buildKomeda } from "./models/komeda.js";
+import { buildLawson } from "./models/lawson.js";
+import { buildSeven } from "./models/seven.js";
 import { CATEGORY } from "./data/categories.js";
 import { createAnimator } from "./animations.js";
-const BUILDERS = { home: buildHome, restaurant: buildRestaurant, kurasushi: buildKurasushi, sukiya: buildSukiya, ichiran: buildIchiran, izakaya: buildIzakaya, yakiniku: buildYakiniku, famires: buildFamires, marugame: buildMarugame, komeda: buildKomeda }; // 新的大分類場景在這裡登錄
+const BUILDERS = { home: buildHome, restaurant: buildRestaurant, kurasushi: buildKurasushi, sukiya: buildSukiya, ichiran: buildIchiran, izakaya: buildIzakaya, yakiniku: buildYakiniku, famires: buildFamires, marugame: buildMarugame, komeda: buildKomeda, lawson: buildLawson, seven: buildSeven }; // 新的大分類場景在這裡登錄
 
 export function createScene(canvas, category, { onPick, onHover } = {}) {
   const renderer = new THREE.WebGLRenderer({ canvas, antialias: true, alpha: true, preserveDrawingBuffer: false });
@@ -183,7 +185,7 @@ export function createScene(canvas, category, { onPick, onHover } = {}) {
     outline.visible = false; hoverId = null;
     for (const [id, el] of Object.entries(pins)) { el.style.display = "none"; pinState[id].disp = "none"; }
     labelVer++; shadowDirty = true; renderer.shadowMap.needsUpdate = true;
-    const v = viewsOf().all; const pos = v.pos.clone(), tgt = v.target.clone(); if (innerWidth <= 860 && (cid === "kurasushi" || cid === "sukiya" || cid === "ichiran" || cid === "izakaya" || cid === "yakiniku" || cid === "famires" || cid === "marugame" || cid === "komeda")) pos.sub(tgt).multiplyScalar(1.45).add(tgt); camera.position.copy(pos); controls.target.copy(tgt); controls.update();
+    const v = viewsOf().all; const pos = v.pos.clone(), tgt = v.target.clone(); if (innerWidth <= 860 && (cid === "kurasushi" || cid === "sukiya" || cid === "ichiran" || cid === "izakaya" || cid === "yakiniku" || cid === "famires" || cid === "marugame" || cid === "komeda" || cid === "convenience" || cid === "seven")) pos.sub(tgt).multiplyScalar(1.45).add(tgt); camera.position.copy(pos); controls.target.copy(tgt); controls.update();
   }
   let curLang = null;
   return { setCategory, get category() { return catId; }, get roots() { return roots; }, setView, setIsolate, setLang, get isolate() { return isolate; }, focusObject, clearSelection, highlightRoom, mark, flash, setLabels, setLabelsVisible, setLabelFilter, objects, floors, anim, roomFloor, get activeRoom() { return activeRoom; }, get activeFloor() { return activeFloor; }, get openBuilding() { return openBuilding; }, updateMobileOffset, get viewShift() { return viewShift; }, setOpenBuilding, enterBuilding, exitBuilding, camera, controls, renderer };

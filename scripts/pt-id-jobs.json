@@ -11480,6 +11480,1091 @@
   "voice": 2
  },
  {
+  "out": "id/w_lawson_door",
+  "segs": [
+   "pintu otomatis"
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_lawson_door_0",
+  "segs": [
+   "Aku berdiri di depan pintu otomatis minimarket."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_lawson_door_1",
+  "segs": [
+   "Kalau pintu otomatis terbuka, aku masuk toko."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_lawson_door_2",
+  "segs": [
+   "Di samping pintu otomatis ada keranjang belanja."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_lawson_door_3",
+  "segs": [
+   "Waktu pulang juga aku lewat pintu otomatis dan keluar toko."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/w_lawson_magazine",
+  "segs": [
+   "rak majalah"
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_lawson_magazine_0",
+  "segs": [
+   "Aku lihat rak majalah di dekat jendela."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_lawson_magazine_1",
+  "segs": [
+   "Aku ambil majalah yang aku suka dari rak majalah."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_lawson_magazine_2",
+  "segs": [
+   "Di depan rak majalah, aku baca sampul majalah."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_lawson_magazine_3",
+  "segs": [
+   "Aku kembalikan majalah yang sudah selesai dibaca ke rak majalah."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/w_lawson_atm",
+  "segs": [
+   "ATM"
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_lawson_atm_0",
+  "segs": [
+   "Aku pergi ke ATM dekat pintu masuk."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_lawson_atm_1",
+  "segs": [
+   "Aku masukkan kartu ATM ke ATM."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_lawson_atm_2",
+  "segs": [
+   "Aku tarik uang di ATM."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_lawson_atm_3",
+  "segs": [
+   "Aku ambil kartu dan uang dari ATM."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/w_lawson_copier",
+  "segs": [
+   "mesin fotokopi"
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_lawson_copier_0",
+  "segs": [
+   "Aku lihat mesin fotokopi di samping ATM."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_lawson_copier_1",
+  "segs": [
+   "Aku taruh dokumen di mesin fotokopi."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_lawson_copier_2",
+  "segs": [
+   "Aku fotokopi dokumen dengan mesin fotokopi."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_lawson_copier_3",
+  "segs": [
+   "Aku ambil kertas hasil fotokopi dari mesin fotokopi."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/w_lawson_basket",
+  "segs": [
+   "keranjang belanja"
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_lawson_basket_0",
+  "segs": [
+   "Aku ambil keranjang belanja di pintu masuk."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_lawson_basket_1",
+  "segs": [
+   "Aku bawa keranjang belanja dan keliling area jualan."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_lawson_basket_2",
+  "segs": [
+   "Aku masukkan barang yang dipilih ke keranjang belanja."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_lawson_basket_3",
+  "segs": [
+   "Aku taruh keranjang belanja di kasir lalu bayar."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/w_lawson_bento",
+  "segs": [
+   "bento & onigiri"
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_lawson_bento_0",
+  "segs": [
+   "Aku lihat bento & onigiri di lemari pendingin."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_lawson_bento_1",
+  "segs": [
+   "Aku pilih onigiri salmon dari rak bento & onigiri."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_lawson_bento_2",
+  "segs": [
+   "Dari bento & onigiri, aku juga ambil satu bento."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_lawson_bento_3",
+  "segs": [
+   "Aku masukkan bento & onigiri ke keranjang belanja."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/w_lawson_drinks",
+  "segs": [
+   "minuman"
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_lawson_drinks_0",
+  "segs": [
+   "Aku buka pintu kaca lemari minuman."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_lawson_drinks_1",
+  "segs": [
+   "Aku pilih minuman dingin."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_lawson_drinks_2",
+  "segs": [
+   "Aku ambil satu botol minuman teh."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_lawson_drinks_3",
+  "segs": [
+   "Aku bawa minuman dan pergi ke kasir."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/w_lawson_snacks",
+  "segs": [
+   "camilan"
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_lawson_snacks_0",
+  "segs": [
+   "Aku berhenti di depan rak camilan."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_lawson_snacks_1",
+  "segs": [
+   "Aku pilih keripik kentang dari rak camilan."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_lawson_snacks_2",
+  "segs": [
+   "Aku juga lihat mi instan cup di samping camilan."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_lawson_snacks_3",
+  "segs": [
+   "Aku ambil satu camilan lalu masukkan ke keranjang."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/w_lawson_karaage",
+  "segs": [
+   "Karaage Kun"
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_lawson_karaage_0",
+  "segs": [
+   "Aku lihat etalase Karaage-kun di samping kasir."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_lawson_karaage_1",
+  "segs": [
+   "Aku pesan lima Karaage-kun ke pegawai."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_lawson_karaage_2",
+  "segs": [
+   "Pegawai memasukkan Karaage-kun ke kantong."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_lawson_karaage_3",
+  "segs": [
+   "Aku terima Karaage-kun yang panas."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/w_lawson_coffee",
+  "segs": [
+   "mesin kopi"
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_lawson_coffee_0",
+  "segs": [
+   "Aku pergi ke mesin kopi di konter."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_lawson_coffee_1",
+  "segs": [
+   "Aku ambil cangkir di samping mesin kopi."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_lawson_coffee_2",
+  "segs": [
+   "Aku tekan tombol mesin kopi untuk membuat kopi."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_lawson_coffee_3",
+  "segs": [
+   "Aku ambil kopi panas dari mesin kopi."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/w_lawson_microwave",
+  "segs": [
+   "microwave"
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_lawson_microwave_0",
+  "segs": [
+   "Aku taruh bento di depan microwave kasir."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_lawson_microwave_1",
+  "segs": [
+   "Aku minta pegawai memanaskan dengan microwave."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_lawson_microwave_2",
+  "segs": [
+   "Bento jadi hangat di microwave."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_lawson_microwave_3",
+  "segs": [
+   "Aku terima bento hangat dari microwave."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/w_lawson_bag",
+  "segs": [
+   "kantong plastik"
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_lawson_bag_0",
+  "segs": [
+   "Aku ditanya pegawai apakah perlu kantong plastik."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_lawson_bag_1",
+  "segs": [
+   "Aku minta satu kantong plastik."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_lawson_bag_2",
+  "segs": [
+   "Pegawai memasukkan barang ke kantong plastik."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_lawson_bag_3",
+  "segs": [
+   "Aku bawa kantong plastik dan keluar toko."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/w_lawson_register",
+  "segs": [
+   "kasir"
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_lawson_register_0",
+  "segs": [
+   "Aku bawa keranjang belanja ke kasir."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_lawson_register_1",
+  "segs": [
+   "Di kasir, pegawai memindai barang."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_lawson_register_2",
+  "segs": [
+   "Di kasir, aku tempel uang elektronik untuk bayar."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_lawson_register_3",
+  "segs": [
+   "Di kasir, aku terima struk lalu keluar toko."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/w_seven_cafe",
+  "segs": [
+   "Seven Cafe"
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_seven_cafe_0",
+  "segs": [
+   "Aku lihat mesin Seven Cafe di konter."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_seven_cafe_1",
+  "segs": [
+   "Aku ambil cangkir di Seven Cafe."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_seven_cafe_2",
+  "segs": [
+   "Aku tekan tombol Seven Cafe untuk membuat kopi."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_seven_cafe_3",
+  "segs": [
+   "Aku ambil kopi yang baru dibuat dari Seven Cafe."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/w_seven_oden",
+  "segs": [
+   "oden"
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_seven_oden_0",
+  "segs": [
+   "Aku lihat panci oden di konter."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_seven_oden_1",
+  "segs": [
+   "Aku pilih lobak dan telur dari oden."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_seven_oden_2",
+  "segs": [
+   "Aku minta pegawai memasukkan oden ke wadah."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_seven_oden_3",
+  "segs": [
+   "Aku terima oden hangat lalu pergi ke kasir."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/w_seven_nikuman",
+  "segs": [
+   "bakpao daging"
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_seven_nikuman_0",
+  "segs": [
+   "Aku lihat kukusan bakpao daging di samping oden."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_seven_nikuman_1",
+  "segs": [
+   "Aku pesan satu bakpao daging ke pegawai."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_seven_nikuman_2",
+  "segs": [
+   "Pegawai memasukkan bakpao daging ke kantong."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_seven_nikuman_3",
+  "segs": [
+   "Aku terima bakpao daging yang panas."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/w_seven_fried",
+  "segs": [
+   "gorengan"
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_seven_fried_0",
+  "segs": [
+   "Aku lihat etalase gorengan di samping bakpao daging."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_seven_fried_1",
+  "segs": [
+   "Aku pilih ayam goreng dari etalase gorengan."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_seven_fried_2",
+  "segs": [
+   "Aku pesan dua gorengan ke pegawai."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_seven_fried_3",
+  "segs": [
+   "Aku terima gorengan lalu bayar di kasir."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/w_seven_frozen",
+  "segs": [
+   "makanan beku & es krim"
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_seven_frozen_0",
+  "segs": [
+   "Aku pergi ke lemari makanan beku & es krim di lorong."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_seven_frozen_1",
+  "segs": [
+   "Aku buka tutup lemari makanan beku & es krim."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_seven_frozen_2",
+  "segs": [
+   "Aku pilih satu es krim dari makanan beku & es krim."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_seven_frozen_3",
+  "segs": [
+   "Aku tutup lemari makanan beku & es krim lalu pergi ke kasir."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/w_seven_bottle",
+  "segs": [
+   "botol plastik"
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_seven_bottle_0",
+  "segs": [
+   "Aku lihat botol plastik di lemari pendingin."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_seven_bottle_1",
+  "segs": [
+   "Aku buka pintu lemari pendingin dan pilih botol plastik."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_seven_bottle_2",
+  "segs": [
+   "Aku ambil satu botol plastik teh."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_seven_bottle_3",
+  "segs": [
+   "Aku bawa botol plastik dan pergi ke kasir."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/w_seven_sandwich",
+  "segs": [
+   "roti lapis"
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_seven_sandwich_0",
+  "segs": [
+   "Aku lihat rak roti lapis."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_seven_sandwich_1",
+  "segs": [
+   "Aku pilih roti lapis telur."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_seven_sandwich_2",
+  "segs": [
+   "Aku ambil satu roti lapis."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_seven_sandwich_3",
+  "segs": [
+   "Aku bawa roti lapis dan pergi ke kasir."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/w_seven_daily",
+  "segs": [
+   "barang kebutuhan harian"
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_seven_daily_0",
+  "segs": [
+   "Aku lihat barang kebutuhan harian di rak tengah."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_seven_daily_1",
+  "segs": [
+   "Aku pilih tisu dari rak barang kebutuhan harian."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_seven_daily_2",
+  "segs": [
+   "Aku juga ambil sikat gigi dari barang kebutuhan harian."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_seven_daily_3",
+  "segs": [
+   "Aku bawa barang kebutuhan harian dan pergi ke kasir."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/w_seven_register",
+  "segs": [
+   "kasir"
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_seven_register_0",
+  "segs": [
+   "Aku bawa barang ke kasir."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_seven_register_1",
+  "segs": [
+   "Di kasir, pegawai memindai barang."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_seven_register_2",
+  "segs": [
+   "Aku masukkan uang ke mesin bayar mandiri di kasir."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_seven_register_3",
+  "segs": [
+   "Di kasir, aku terima kembalian dan struk."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/w_seven_microwave",
+  "segs": [
+   "microwave"
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_seven_microwave_0",
+  "segs": [
+   "Aku lihat microwave di samping kasir."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_seven_microwave_1",
+  "segs": [
+   "Aku minta pegawai memanaskan bento dengan microwave."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_seven_microwave_2",
+  "segs": [
+   "Bento jadi hangat di microwave."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_seven_microwave_3",
+  "segs": [
+   "Aku terima bento hangat dari microwave."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/w_seven_emoney",
+  "segs": [
+   "uang elektronik"
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_seven_emoney_0",
+  "segs": [
+   "Aku lihat mesin uang elektronik di kasir."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_seven_emoney_1",
+  "segs": [
+   "Aku keluarkan kartu uang elektronik."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_seven_emoney_2",
+  "segs": [
+   "Aku tempel uang elektronik ke mesin."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_seven_emoney_3",
+  "segs": [
+   "Aku bayar dengan uang elektronik lalu terima struk."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/w_seven_trash",
+  "segs": [
+   "tempat sampah"
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_seven_trash_0",
+  "segs": [
+   "Aku lihat tempat sampah dekat pintu keluar."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_seven_trash_1",
+  "segs": [
+   "Di depan tempat sampah, aku pilah sampah."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_seven_trash_2",
+  "segs": [
+   "Aku masukkan botol plastik ke tempat sampah botol plastik."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_seven_trash_3",
+  "segs": [
+   "Setelah buang sampah, aku keluar lewat pintu keluar di samping tempat sampah."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/w_room_lawson_entry",
+  "segs": [
+   "pintu masuk, majalah & ATM"
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_room_lawson_entry_0",
+  "segs": [
+   "Aku masuk toko lewat pintu otomatis area pintu masuk, majalah & ATM."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_room_lawson_entry_1",
+  "segs": [
+   "Aku ambil keranjang belanja di area pintu masuk, majalah & ATM."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_room_lawson_entry_2",
+  "segs": [
+   "Aku lihat majalah di rak majalah area pintu masuk, majalah & ATM."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_room_lawson_entry_3",
+  "segs": [
+   "Aku tarik uang di ATM area pintu masuk, majalah & ATM."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/w_room_lawson_shelves",
+  "segs": [
+   "lemari pendingin & rak"
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_room_lawson_shelves_0",
+  "segs": [
+   "Aku pilih bento & onigiri di area lemari pendingin & rak."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_room_lawson_shelves_1",
+  "segs": [
+   "Aku ambil minuman di area lemari pendingin & rak."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_room_lawson_shelves_2",
+  "segs": [
+   "Aku lihat camilan di area lemari pendingin & rak."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_room_lawson_shelves_3",
+  "segs": [
+   "Aku masukkan barang yang dipilih di area lemari pendingin & rak ke keranjang."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/w_room_lawson_counter",
+  "segs": [
+   "konter, camilan panas & kasir"
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_room_lawson_counter_0",
+  "segs": [
+   "Aku pesan Karaage-kun di area konter, camilan panas & kasir."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_room_lawson_counter_1",
+  "segs": [
+   "Aku buat kopi dengan mesin kopi di area konter, camilan panas & kasir."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_room_lawson_counter_2",
+  "segs": [
+   "Aku bayar di kasir area konter, camilan panas & kasir."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_room_lawson_counter_3",
+  "segs": [
+   "Aku terima kantong plastik di area konter, camilan panas & kasir."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/w_room_seven_hot",
+  "segs": [
+   "camilan panas & kopi"
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_room_seven_hot_0",
+  "segs": [
+   "Aku buat kopi di Seven Cafe area camilan panas & kopi."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_room_seven_hot_1",
+  "segs": [
+   "Aku pilih oden di area camilan panas & kopi."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_room_seven_hot_2",
+  "segs": [
+   "Aku pesan bakpao daging di area camilan panas & kopi."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_room_seven_hot_3",
+  "segs": [
+   "Aku terima gorengan dari area camilan panas & kopi."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/w_room_seven_aisle",
+  "segs": [
+   "makanan beku, minuman & rak"
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_room_seven_aisle_0",
+  "segs": [
+   "Aku pilih makanan beku & es krim di area makanan beku, minuman & rak."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_room_seven_aisle_1",
+  "segs": [
+   "Aku ambil botol plastik dari area makanan beku, minuman & rak."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_room_seven_aisle_2",
+  "segs": [
+   "Aku lihat roti lapis di area makanan beku, minuman & rak."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_room_seven_aisle_3",
+  "segs": [
+   "Aku pilih barang kebutuhan harian di area makanan beku, minuman & rak."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/w_room_seven_checkout",
+  "segs": [
+   "kasir, bayar mandiri & tempat sampah"
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_room_seven_checkout_0",
+  "segs": [
+   "Aku keluarkan barang di kasir area kasir, bayar mandiri & tempat sampah."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_room_seven_checkout_1",
+  "segs": [
+   "Bento dipanaskan di microwave area kasir, bayar mandiri & tempat sampah."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_room_seven_checkout_2",
+  "segs": [
+   "Aku bayar dengan uang elektronik di area kasir, bayar mandiri & tempat sampah."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_room_seven_checkout_3",
+  "segs": [
+   "Aku buang sampah di tempat sampah area kasir, bayar mandiri & tempat sampah."
+  ],
+  "voice": 2
+ },
+ {
   "out": "id/d_garden_1_0",
   "segs": [
    "Bunganya cantik, ya."
@@ -13114,6 +14199,118 @@
   "out": "id/d_komeda_dessert_1_3",
   "segs": [
    "Untuk pembayaran, silakan ke kasir. Tolong bawa bon tagihannya."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/d_lawson_checkout_1_0",
+  "segs": [
+   "Selamat datang. Bentonya mau dihangatkan?"
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/d_lawson_checkout_1_1",
+  "segs": [
+   "Iya, tolong pakai microwave."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/d_lawson_checkout_1_2",
+  "segs": [
+   "Mau pakai kantong plastik?"
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/d_lawson_checkout_1_3",
+  "segs": [
+   "Iya, satu, ya. Aku bayar pakai uang elektronik."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/d_lawson_service_1_0",
+  "segs": [
+   "Permisi, ATM dan mesin fotokopi di mana?"
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/d_lawson_service_1_1",
+  "segs": [
+   "Ada di sebelah kanan pintu masuk. Setelah tarik uang di ATM, kamu bisa fotokopi di mesin fotokopi."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/d_lawson_service_1_2",
+  "segs": [
+   "Makasih. Terus, aku mau beli kopi di mesin kopi."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/d_lawson_service_1_3",
+  "segs": [
+   "Mesin kopinya di samping kasir. Mau Karaage Kun juga?"
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/d_seven_hot_1_0",
+  "segs": [
+   "Selamat datang."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/d_seven_hot_1_1",
+  "segs": [
+   "Aku mau oden. Tolong lobak dan telur."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/d_seven_hot_1_2",
+  "segs": [
+   "Baik. Mau bakpao daging juga?"
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/d_seven_hot_1_3",
+  "segs": [
+   "Iya, satu bakpao daging. Terus, aku mau bikin kopi di Seven Cafe."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/d_seven_checkout_1_0",
+  "segs": [
+   "Aku mau roti lapis ini dan botol plastik ini. Bentonya bisa dihangatkan di microwave?"
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/d_seven_checkout_1_1",
+  "segs": [
+   "Iya, aku hangatkan, ya. Mau bayar pakai apa?"
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/d_seven_checkout_1_2",
+  "segs": [
+   "Aku bayar pakai uang elektronik."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/d_seven_checkout_1_3",
+  "segs": [
+   "Terima kasih. Tolong buang sampah di tempat sampah dekat pintu keluar."
   ],
   "voice": 2
  }

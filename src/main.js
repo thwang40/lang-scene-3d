@@ -1,6 +1,6 @@
 import "./style.css";
 import { LANGUAGES, LANG, DEFAULT_LANG } from "./data/languages.js";
-import { CATEGORIES, CATEGORY, RESTAURANT_TYPES, TOP_CATEGORIES } from "./data/categories.js";
+import { CATEGORIES, CATEGORY, TOP_CATEGORIES, subtypesOf, topOf } from "./data/categories.js";
 import { OBJECTS, OBJ, TOWN_HOST } from "./data/vocab.js";
 import { DIALOGUES } from "./data/dialogues.js";
 import { createScene } from "./scene.js";
@@ -28,7 +28,7 @@ function switchCategory(cid, reset = true) {
   if (!CATEGORY[cid] || cid === state.cat) return;
   state.cat = cid; sc.setCategory(cid); audio.stop(); xrefStack.length = 0;
   if (reset) { state.floor = null; state.room = null; state.obj = null; state.quiz.target = null; sc.clearSelection(); sc.mark([]); }
-  const sel = $("#cat"); const top = CATEGORY[cid].parent || cid; if (sel && sel.value !== top) sel.value = top;
+  const sel = $("#cat"); const top = topOf(cid); if (sel && sel.value !== top) sel.value = top;
   document.body.classList.toggle("cat-single", !!cat().singleFloor);
   renderAll();
 }
@@ -73,8 +73,8 @@ function setRoom(id) { setNavOpen(false); xrefStack.length = 0; ensureCatOfRoom(
 function hideTip() { $("#tooltip").hidden = true; }
 
 // ---------- 頂部 ----------
-$("#cat").innerHTML = TOP_CATEGORIES.map((c) => '<option value="' + c.id + '">' + c.emoji + " " + esc(c.zh) + "</option>").join("") + '<option disabled>🚉 車站（即將推出）</option><option disabled>🛒 超市（即將推出）</option><option disabled>🏢 辦公室（即將推出）</option>';
-$("#cat").addEventListener("change", (e) => { const v = e.target.value; if (CATEGORY[v]) { const inRest = CATEGORY[state.cat].parent === "restaurant"; switchCategory(v === "restaurant" && inRest ? state.cat : v); } else e.target.value = state.cat; });
+$("#cat").innerHTML = TOP_CATEGORIES.map((c) => '<option value="' + c.id + '">' + c.emoji + " " + esc(c.zh) + "</option>").join("") + '<option disabled>🚉 車站（即將推出）</option><option disabled>🏢 辦公室（即將推出）</option>';
+$("#cat").addEventListener("change", (e) => { const v = e.target.value; if (CATEGORY[v]) { switchCategory(topOf(state.cat) === v ? state.cat : v); } else e.target.value = state.cat; }); // 再選同一個大分類時留在目前的子店型
 $("#langs").innerHTML = LANGUAGES.map((l) => '<button class="lang-btn" role="tab" data-lang="' + l.code + '" title="' + esc(l.label + "（" + l.levelName + "）") + '">' + l.flag + ' <span class="nm">' + esc(l.label) + '</span><span class="lv">' + esc(l.badge) + "</span></button>").join("");
 $("#langs").addEventListener("click", (e) => { const b = e.target.closest(".lang-btn"); if (b) setLang(b.dataset.lang); });
 function setLang(code) { xrefStack.length = 0; state.lang = code; sc.setLang(code); persist(); audio.stop(); state.quiz.target = null; renderAll(); }
@@ -86,7 +86,7 @@ document.addEventListener("click", (e) => { const p = e.target.closest('[data-ac
 
 function renderNavPill() { const t = $("#nav-toggle"); if (!t) return; const r = state.room ? roomOf(state.room) : null; const f = cat().floors.find((x) => x.id === state.floor);
   const single = !!cat().singleFloor;
-  const rtype = cat().parent === "restaurant" ? cat().emoji + " " + cat().zh + "・" : "";
+  const rtype = subtypesOf(topOf(state.cat)).length > 1 ? cat().emoji + " " + cat().zh + "・" : "";
   const txt = r ? (single ? rtype : r.floor === "G" ? "🌳 " : "🏠 " + r.floor + "・") + r.zh : state.floor && !single ? (f ? f.emoji + " " : "") + (f ? f.zh : state.floor) : rtype + (rtype ? "" : cat().emoji + " ") + (cat().overviewZh || "全棟總覽");
   t.textContent = txt + " ▾"; t.setAttribute("aria-expanded", String(document.body.classList.contains("nav-open"))); }
 function setNavOpen(b) { document.body.classList.toggle("nav-open", !!b); renderNavPill(); sc.updateMobileOffset?.(); }
@@ -96,7 +96,7 @@ function renderNav() {
   $("#floors").innerHTML = fl.map((f) => '<button class="floor-btn' + (state.floor === f.id ? " active" : "") + '" data-floor="' + (f.id || "") + '">' + (f.id === null ? cat().emoji + " " : f.id === "G" ? "🌳 " : "") + esc(f.zh) + "</button>").join("") +
     (state.floor && !single ? '<button class="floor-btn iso' + (state.isolate ? " on" : "") + '" id="iso-btn" title="只顯示選取的樓層／疊層顯示">' + (state.isolate ? "🔲 只看單層" : "🧱 疊層顯示") + "</button>" : "");
   const rt = $("#rtypes");
-  if (rt) { const show = cat().parent === "restaurant"; rt.hidden = !show; rt.innerHTML = show ? '<span class="rtype-label">店型</span>' + RESTAURANT_TYPES.map((t) => '<button class="floor-btn rtype' + (state.cat === t.id ? " active" : "") + '" data-rtype="' + t.id + '">' + esc(t.switchZh || t.emoji + " " + t.zh) + "</button>").join("") : ""; }
+  if (rt) { const subs = subtypesOf(topOf(state.cat)); const show = subs.length > 1; rt.hidden = !show; rt.innerHTML = show ? '<span class="rtype-label">店型</span>' + subs.map((t) => '<button class="floor-btn rtype' + (state.cat === t.id ? " active" : "") + '" data-rtype="' + t.id + '">' + esc(t.switchZh || t.emoji + " " + t.zh) + "</button>").join("") : ""; }
   $("#rooms").innerHTML = floorRooms(single ? null : state.floor).map((r) => '<button class="view-btn' + (state.room === r.id ? " active" : "") + '" data-room="' + r.id + '">' + r.emoji + " " + esc(r.zh) + "<small>" + esc(r.name[state.lang]?.text || "") + "</small></button>").join("");
   renderNavPill();
 }

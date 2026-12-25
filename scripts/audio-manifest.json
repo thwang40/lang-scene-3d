@@ -14750,6 +14750,1401 @@
   "voice": "ja-JP-NanamiNeural"
  },
  {
+  "file": "ja/w_lawson_door.mp3",
+  "text": "じどうドア",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_lawson_door_0.mp3",
+  "text": "コンビニの自動ドアの前に立ちます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_lawson_door_0.mp3",
+  "text": "コンビニの自動ドアの前に立つ。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_lawson_door_1.mp3",
+  "text": "自動ドアが開いたら店に入ります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_lawson_door_1.mp3",
+  "text": "自動ドアが開いたら店に入る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_lawson_door_2.mp3",
+  "text": "自動ドアの横に買い物かごがあります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_lawson_door_2.mp3",
+  "text": "自動ドアの横に買い物かごがある。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_lawson_door_3.mp3",
+  "text": "帰るときも自動ドアを通って店を出ます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_lawson_door_3.mp3",
+  "text": "帰るときも自動ドアを通って店を出る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_lawson_magazine.mp3",
+  "text": "ざっしラック",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_lawson_magazine_0.mp3",
+  "text": "窓ぎわの雑誌ラックを見ます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_lawson_magazine_0.mp3",
+  "text": "窓ぎわの雑誌ラックを見る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_lawson_magazine_1.mp3",
+  "text": "雑誌ラックから好きな雑誌を取ります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_lawson_magazine_1.mp3",
+  "text": "雑誌ラックから好きな雑誌を取る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_lawson_magazine_2.mp3",
+  "text": "雑誌ラックの前で雑誌の表紙を読みます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_lawson_magazine_2.mp3",
+  "text": "雑誌ラックの前で雑誌の表紙を読む。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_lawson_magazine_3.mp3",
+  "text": "読み終わった雑誌を雑誌ラックに戻します。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_lawson_magazine_3.mp3",
+  "text": "読み終わった雑誌を雑誌ラックに戻す。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_lawson_atm.mp3",
+  "text": "エーティーエム",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_lawson_atm_0.mp3",
+  "text": "入口の近くのATMへ行きます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_lawson_atm_0.mp3",
+  "text": "入口の近くのATMへ行く。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_lawson_atm_1.mp3",
+  "text": "ATMにキャッシュカードを入れます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_lawson_atm_1.mp3",
+  "text": "ATMにキャッシュカードを入れる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_lawson_atm_2.mp3",
+  "text": "ATMでお金をおろします。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_lawson_atm_2.mp3",
+  "text": "ATMでお金をおろす。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_lawson_atm_3.mp3",
+  "text": "ATMからカードとお金を受け取ります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_lawson_atm_3.mp3",
+  "text": "ATMからカードとお金を受け取る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_lawson_copier.mp3",
+  "text": "コピーき",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_lawson_copier_0.mp3",
+  "text": "ATMの横のコピー機を見ます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_lawson_copier_0.mp3",
+  "text": "ATMの横のコピー機を見る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_lawson_copier_1.mp3",
+  "text": "コピー機に書類を置きます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_lawson_copier_1.mp3",
+  "text": "コピー機に書類を置く。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_lawson_copier_2.mp3",
+  "text": "コピー機で書類をコピーします。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_lawson_copier_2.mp3",
+  "text": "コピー機で書類をコピーする。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_lawson_copier_3.mp3",
+  "text": "コピー機からコピーした紙を取ります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_lawson_copier_3.mp3",
+  "text": "コピー機からコピーした紙を取る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_lawson_basket.mp3",
+  "text": "かいものかご",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_lawson_basket_0.mp3",
+  "text": "入口で買い物かごを取ります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_lawson_basket_0.mp3",
+  "text": "入口で買い物かごを取る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_lawson_basket_1.mp3",
+  "text": "買い物かごを持って売り場を回ります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_lawson_basket_1.mp3",
+  "text": "買い物かごを持って売り場を回る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_lawson_basket_2.mp3",
+  "text": "選んだ商品を買い物かごに入れます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_lawson_basket_2.mp3",
+  "text": "選んだ商品を買い物かごに入れる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_lawson_basket_3.mp3",
+  "text": "買い物かごをレジに置いて会計します。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_lawson_basket_3.mp3",
+  "text": "買い物かごをレジに置いて会計する。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_lawson_bento.mp3",
+  "text": "べんとう・おにぎり",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_lawson_bento_0.mp3",
+  "text": "冷蔵ケースの弁当・おにぎりを見ます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_lawson_bento_0.mp3",
+  "text": "冷蔵ケースの弁当・おにぎりを見る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_lawson_bento_1.mp3",
+  "text": "弁当・おにぎりの棚から鮭のおにぎりを選びます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_lawson_bento_1.mp3",
+  "text": "弁当・おにぎりの棚から鮭のおにぎりを選ぶ。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_lawson_bento_2.mp3",
+  "text": "弁当・おにぎりからお弁当も一つ取ります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_lawson_bento_2.mp3",
+  "text": "弁当・おにぎりからお弁当も一つ取る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_lawson_bento_3.mp3",
+  "text": "弁当・おにぎりを買い物かごに入れます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_lawson_bento_3.mp3",
+  "text": "弁当・おにぎりを買い物かごに入れる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_lawson_drinks.mp3",
+  "text": "のみもの",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_lawson_drinks_0.mp3",
+  "text": "ガラス扉の飲み物のケースを開けます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_lawson_drinks_0.mp3",
+  "text": "ガラス扉の飲み物のケースを開ける。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_lawson_drinks_1.mp3",
+  "text": "冷たい飲み物を選びます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_lawson_drinks_1.mp3",
+  "text": "冷たい飲み物を選ぶ。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_lawson_drinks_2.mp3",
+  "text": "お茶の飲み物を一本取ります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_lawson_drinks_2.mp3",
+  "text": "お茶の飲み物を一本取る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_lawson_drinks_3.mp3",
+  "text": "飲み物を持ってレジへ行きます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_lawson_drinks_3.mp3",
+  "text": "飲み物を持ってレジへ行く。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_lawson_snacks.mp3",
+  "text": "おかし",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_lawson_snacks_0.mp3",
+  "text": "お菓子の棚の前で立ち止まります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_lawson_snacks_0.mp3",
+  "text": "お菓子の棚の前で立ち止まる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_lawson_snacks_1.mp3",
+  "text": "お菓子の棚からポテトチップスを選びます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_lawson_snacks_1.mp3",
+  "text": "お菓子の棚からポテトチップスを選ぶ。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_lawson_snacks_2.mp3",
+  "text": "お菓子の横のカップめんも見ます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_lawson_snacks_2.mp3",
+  "text": "お菓子の横のカップめんも見る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_lawson_snacks_3.mp3",
+  "text": "お菓子を一つ取ってかごに入れます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_lawson_snacks_3.mp3",
+  "text": "お菓子を一つ取ってかごに入れる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_lawson_karaage.mp3",
+  "text": "からあげクン",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_lawson_karaage_0.mp3",
+  "text": "レジの横のからあげクンのケースを見ます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_lawson_karaage_0.mp3",
+  "text": "レジの横のからあげクンのケースを見る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_lawson_karaage_1.mp3",
+  "text": "店員さんにからあげクンを五つ頼みます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_lawson_karaage_1.mp3",
+  "text": "店員さんにからあげクンを五つ頼む。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_lawson_karaage_2.mp3",
+  "text": "店員さんがからあげクンを袋に入れます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_lawson_karaage_2.mp3",
+  "text": "店員さんがからあげクンを袋に入れる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_lawson_karaage_3.mp3",
+  "text": "熱いからあげクンを受け取ります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_lawson_karaage_3.mp3",
+  "text": "熱いからあげクンを受け取る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_lawson_coffee.mp3",
+  "text": "コーヒーマシン",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_lawson_coffee_0.mp3",
+  "text": "カウンターのコーヒーマシンへ行きます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_lawson_coffee_0.mp3",
+  "text": "カウンターのコーヒーマシンへ行く。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_lawson_coffee_1.mp3",
+  "text": "コーヒーマシンの横でカップを取ります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_lawson_coffee_1.mp3",
+  "text": "コーヒーマシンの横でカップを取る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_lawson_coffee_2.mp3",
+  "text": "コーヒーマシンのボタンを押してコーヒーをいれます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_lawson_coffee_2.mp3",
+  "text": "コーヒーマシンのボタンを押してコーヒーをいれる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_lawson_coffee_3.mp3",
+  "text": "コーヒーマシンからホットコーヒーを取ります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_lawson_coffee_3.mp3",
+  "text": "コーヒーマシンからホットコーヒーを取る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_lawson_microwave.mp3",
+  "text": "でんしレンジ",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_lawson_microwave_0.mp3",
+  "text": "レジの電子レンジの前に弁当を置きます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_lawson_microwave_0.mp3",
+  "text": "レジの電子レンジの前に弁当を置く。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_lawson_microwave_1.mp3",
+  "text": "店員さんに電子レンジで温めてもらいます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_lawson_microwave_1.mp3",
+  "text": "店員さんに電子レンジで温めてもらう。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_lawson_microwave_2.mp3",
+  "text": "電子レンジで弁当が温まります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_lawson_microwave_2.mp3",
+  "text": "電子レンジで弁当が温まる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_lawson_microwave_3.mp3",
+  "text": "電子レンジから温かい弁当を受け取ります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_lawson_microwave_3.mp3",
+  "text": "電子レンジから温かい弁当を受け取る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_lawson_bag.mp3",
+  "text": "レジぶくろ",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_lawson_bag_0.mp3",
+  "text": "店員さんにレジ袋がいるか聞かれます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_lawson_bag_0.mp3",
+  "text": "店員さんにレジ袋がいるか聞かれる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_lawson_bag_1.mp3",
+  "text": "レジ袋を一枚お願いします。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_lawson_bag_1.mp3",
+  "text": "レジ袋を一枚お願いする。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_lawson_bag_2.mp3",
+  "text": "店員さんがレジ袋に商品を入れます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_lawson_bag_2.mp3",
+  "text": "店員さんがレジ袋に商品を入れる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_lawson_bag_3.mp3",
+  "text": "レジ袋を持って店を出ます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_lawson_bag_3.mp3",
+  "text": "レジ袋を持って店を出る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_lawson_register.mp3",
+  "text": "レジ",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_lawson_register_0.mp3",
+  "text": "買い物かごを持ってレジへ行きます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_lawson_register_0.mp3",
+  "text": "買い物かごを持ってレジへ行く。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_lawson_register_1.mp3",
+  "text": "レジで店員さんが商品をスキャンします。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_lawson_register_1.mp3",
+  "text": "レジで店員さんが商品をスキャンする。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_lawson_register_2.mp3",
+  "text": "レジで電子マネーをタッチして払います。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_lawson_register_2.mp3",
+  "text": "レジで電子マネーをタッチして払う。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_lawson_register_3.mp3",
+  "text": "レジでレシートを受け取って店を出ます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_lawson_register_3.mp3",
+  "text": "レジでレシートを受け取って店を出る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_seven_cafe.mp3",
+  "text": "セブンカフェ",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_seven_cafe_0.mp3",
+  "text": "カウンターのセブンカフェの機械を見ます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_seven_cafe_0.mp3",
+  "text": "カウンターのセブンカフェの機械を見る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_seven_cafe_1.mp3",
+  "text": "セブンカフェでカップを取ります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_seven_cafe_1.mp3",
+  "text": "セブンカフェでカップを取る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_seven_cafe_2.mp3",
+  "text": "セブンカフェのボタンを押してコーヒーをいれます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_seven_cafe_2.mp3",
+  "text": "セブンカフェのボタンを押してコーヒーをいれる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_seven_cafe_3.mp3",
+  "text": "セブンカフェから入れたてのコーヒーを取ります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_seven_cafe_3.mp3",
+  "text": "セブンカフェから入れたてのコーヒーを取る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_seven_oden.mp3",
+  "text": "おでん",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_seven_oden_0.mp3",
+  "text": "カウンターのおでんの鍋を見ます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_seven_oden_0.mp3",
+  "text": "カウンターのおでんの鍋を見る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_seven_oden_1.mp3",
+  "text": "おでんの大根と卵を選びます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_seven_oden_1.mp3",
+  "text": "おでんの大根と卵を選ぶ。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_seven_oden_2.mp3",
+  "text": "店員さんにおでんを入れてもらいます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_seven_oden_2.mp3",
+  "text": "店員さんにおでんを入れてもらう。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_seven_oden_3.mp3",
+  "text": "温かいおでんを受け取ってレジへ行きます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_seven_oden_3.mp3",
+  "text": "温かいおでんを受け取ってレジへ行く。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_seven_nikuman.mp3",
+  "text": "にくまん",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_seven_nikuman_0.mp3",
+  "text": "おでんの横の肉まんの蒸し器を見ます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_seven_nikuman_0.mp3",
+  "text": "おでんの横の肉まんの蒸し器を見る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_seven_nikuman_1.mp3",
+  "text": "店員さんに肉まんを一つ頼みます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_seven_nikuman_1.mp3",
+  "text": "店員さんに肉まんを一つ頼む。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_seven_nikuman_2.mp3",
+  "text": "店員さんが肉まんを袋に入れます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_seven_nikuman_2.mp3",
+  "text": "店員さんが肉まんを袋に入れる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_seven_nikuman_3.mp3",
+  "text": "熱い肉まんを受け取ります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_seven_nikuman_3.mp3",
+  "text": "熱い肉まんを受け取る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_seven_fried.mp3",
+  "text": "あげもの",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_seven_fried_0.mp3",
+  "text": "肉まんの横の揚げ物のケースを見ます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_seven_fried_0.mp3",
+  "text": "肉まんの横の揚げ物のケースを見る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_seven_fried_1.mp3",
+  "text": "揚げ物のケースからフライドチキンを選びます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_seven_fried_1.mp3",
+  "text": "揚げ物のケースからフライドチキンを選ぶ。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_seven_fried_2.mp3",
+  "text": "店員さんに揚げ物を二つ頼みます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_seven_fried_2.mp3",
+  "text": "店員さんに揚げ物を二つ頼む。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_seven_fried_3.mp3",
+  "text": "揚げ物を受け取ってレジで払います。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_seven_fried_3.mp3",
+  "text": "揚げ物を受け取ってレジで払う。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_seven_frozen.mp3",
+  "text": "れいとうしょくひん・アイス",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_seven_frozen_0.mp3",
+  "text": "通路の冷凍食品・アイスのケースへ行きます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_seven_frozen_0.mp3",
+  "text": "通路の冷凍食品・アイスのケースへ行く。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_seven_frozen_1.mp3",
+  "text": "冷凍食品・アイスのケースのふたを開けます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_seven_frozen_1.mp3",
+  "text": "冷凍食品・アイスのケースのふたを開ける。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_seven_frozen_2.mp3",
+  "text": "冷凍食品・アイスからアイスを一つ選びます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_seven_frozen_2.mp3",
+  "text": "冷凍食品・アイスからアイスを一つ選ぶ。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_seven_frozen_3.mp3",
+  "text": "冷凍食品・アイスのふたを閉めてレジへ行きます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_seven_frozen_3.mp3",
+  "text": "冷凍食品・アイスのふたを閉めてレジへ行く。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_seven_bottle.mp3",
+  "text": "ペットボトル",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_seven_bottle_0.mp3",
+  "text": "冷蔵ケースのペットボトルを見ます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_seven_bottle_0.mp3",
+  "text": "冷蔵ケースのペットボトルを見る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_seven_bottle_1.mp3",
+  "text": "冷蔵ケースの扉を開けてペットボトルを選びます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_seven_bottle_1.mp3",
+  "text": "冷蔵ケースの扉を開けてペットボトルを選ぶ。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_seven_bottle_2.mp3",
+  "text": "お茶のペットボトルを一本取ります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_seven_bottle_2.mp3",
+  "text": "お茶のペットボトルを一本取る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_seven_bottle_3.mp3",
+  "text": "ペットボトルを持ってレジへ行きます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_seven_bottle_3.mp3",
+  "text": "ペットボトルを持ってレジへ行く。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_seven_sandwich.mp3",
+  "text": "サンドイッチ",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_seven_sandwich_0.mp3",
+  "text": "サンドイッチの棚を見ます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_seven_sandwich_0.mp3",
+  "text": "サンドイッチの棚を見る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_seven_sandwich_1.mp3",
+  "text": "たまごのサンドイッチを選びます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_seven_sandwich_1.mp3",
+  "text": "たまごのサンドイッチを選ぶ。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_seven_sandwich_2.mp3",
+  "text": "サンドイッチを一つ取ります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_seven_sandwich_2.mp3",
+  "text": "サンドイッチを一つ取る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_seven_sandwich_3.mp3",
+  "text": "サンドイッチを持ってレジへ行きます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_seven_sandwich_3.mp3",
+  "text": "サンドイッチを持ってレジへ行く。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_seven_daily.mp3",
+  "text": "にちようひん",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_seven_daily_0.mp3",
+  "text": "真ん中の棚の日用品を見ます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_seven_daily_0.mp3",
+  "text": "真ん中の棚の日用品を見る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_seven_daily_1.mp3",
+  "text": "日用品の棚からティッシュを選びます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_seven_daily_1.mp3",
+  "text": "日用品の棚からティッシュを選ぶ。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_seven_daily_2.mp3",
+  "text": "日用品の歯ブラシも取ります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_seven_daily_2.mp3",
+  "text": "日用品の歯ブラシも取る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_seven_daily_3.mp3",
+  "text": "日用品を持ってレジへ行きます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_seven_daily_3.mp3",
+  "text": "日用品を持ってレジへ行く。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_seven_register.mp3",
+  "text": "レジ",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_seven_register_0.mp3",
+  "text": "商品を持ってレジへ行きます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_seven_register_0.mp3",
+  "text": "商品を持ってレジへ行く。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_seven_register_1.mp3",
+  "text": "レジで店員さんが商品をスキャンします。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_seven_register_1.mp3",
+  "text": "レジで店員さんが商品をスキャンする。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_seven_register_2.mp3",
+  "text": "レジのセルフレジにお金を入れます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_seven_register_2.mp3",
+  "text": "レジのセルフレジにお金を入れる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_seven_register_3.mp3",
+  "text": "レジでおつりとレシートを受け取ります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_seven_register_3.mp3",
+  "text": "レジでおつりとレシートを受け取る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_seven_microwave.mp3",
+  "text": "でんしレンジ",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_seven_microwave_0.mp3",
+  "text": "レジの横の電子レンジを見ます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_seven_microwave_0.mp3",
+  "text": "レジの横の電子レンジを見る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_seven_microwave_1.mp3",
+  "text": "店員さんに弁当を電子レンジで温めてもらいます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_seven_microwave_1.mp3",
+  "text": "店員さんに弁当を電子レンジで温めてもらう。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_seven_microwave_2.mp3",
+  "text": "電子レンジで弁当が温まります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_seven_microwave_2.mp3",
+  "text": "電子レンジで弁当が温まる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_seven_microwave_3.mp3",
+  "text": "電子レンジから温かい弁当を受け取ります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_seven_microwave_3.mp3",
+  "text": "電子レンジから温かい弁当を受け取る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_seven_emoney.mp3",
+  "text": "でんしマネー",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_seven_emoney_0.mp3",
+  "text": "レジの電子マネーの端末を見ます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_seven_emoney_0.mp3",
+  "text": "レジの電子マネーの端末を見る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_seven_emoney_1.mp3",
+  "text": "電子マネーのカードを出します。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_seven_emoney_1.mp3",
+  "text": "電子マネーのカードを出す。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_seven_emoney_2.mp3",
+  "text": "電子マネーを端末にタッチします。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_seven_emoney_2.mp3",
+  "text": "電子マネーを端末にタッチする。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_seven_emoney_3.mp3",
+  "text": "電子マネーで払ってレシートを受け取ります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_seven_emoney_3.mp3",
+  "text": "電子マネーで払ってレシートを受け取る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_seven_trash.mp3",
+  "text": "ごみばこ",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_seven_trash_0.mp3",
+  "text": "出口の近くのゴミ箱を見ます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_seven_trash_0.mp3",
+  "text": "出口の近くのゴミ箱を見る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_seven_trash_1.mp3",
+  "text": "ゴミ箱の前でごみを分けます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_seven_trash_1.mp3",
+  "text": "ゴミ箱の前でごみを分ける。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_seven_trash_2.mp3",
+  "text": "ペットボトルをペットボトルのゴミ箱に入れます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_seven_trash_2.mp3",
+  "text": "ペットボトルをペットボトルのゴミ箱に入れる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_seven_trash_3.mp3",
+  "text": "ごみを捨ててからゴミ箱の横の出口を出ます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_seven_trash_3.mp3",
+  "text": "ごみを捨ててからゴミ箱の横の出口を出る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_room_lawson_entry.mp3",
+  "text": "いりぐち・ざっし・エーティーエム",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_lawson_entry_0.mp3",
+  "text": "入口・雑誌・ATMの自動ドアから店に入ります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_lawson_entry_0.mp3",
+  "text": "入口・雑誌・ATMの自動ドアから店に入る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_lawson_entry_1.mp3",
+  "text": "入口・雑誌・ATMで買い物かごを取ります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_lawson_entry_1.mp3",
+  "text": "入口・雑誌・ATMで買い物かごを取る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_lawson_entry_2.mp3",
+  "text": "入口・雑誌・ATMの雑誌ラックで雑誌を見ます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_lawson_entry_2.mp3",
+  "text": "入口・雑誌・ATMの雑誌ラックで雑誌を見る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_lawson_entry_3.mp3",
+  "text": "入口・雑誌・ATMのATMでお金をおろします。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_lawson_entry_3.mp3",
+  "text": "入口・雑誌・ATMのATMでお金をおろす。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_room_lawson_shelves.mp3",
+  "text": "れいぞうケース・たな",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_lawson_shelves_0.mp3",
+  "text": "冷蔵ケース・棚の弁当・おにぎりを選びます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_lawson_shelves_0.mp3",
+  "text": "冷蔵ケース・棚の弁当・おにぎりを選ぶ。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_lawson_shelves_1.mp3",
+  "text": "冷蔵ケース・棚で飲み物を取ります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_lawson_shelves_1.mp3",
+  "text": "冷蔵ケース・棚で飲み物を取る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_lawson_shelves_2.mp3",
+  "text": "冷蔵ケース・棚のお菓子を見ます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_lawson_shelves_2.mp3",
+  "text": "冷蔵ケース・棚のお菓子を見る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_lawson_shelves_3.mp3",
+  "text": "冷蔵ケース・棚で選んだ商品をかごに入れます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_lawson_shelves_3.mp3",
+  "text": "冷蔵ケース・棚で選んだ商品をかごに入れる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_room_lawson_counter.mp3",
+  "text": "カウンター・ホットスナック・レジ",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_lawson_counter_0.mp3",
+  "text": "カウンター・ホットスナック・レジでからあげクンを頼みます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_lawson_counter_0.mp3",
+  "text": "カウンター・ホットスナック・レジでからあげクンを頼む。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_lawson_counter_1.mp3",
+  "text": "カウンター・ホットスナック・レジのコーヒーマシンでコーヒーをいれます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_lawson_counter_1.mp3",
+  "text": "カウンター・ホットスナック・レジのコーヒーマシンでコーヒーをいれる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_lawson_counter_2.mp3",
+  "text": "カウンター・ホットスナック・レジのレジで払います。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_lawson_counter_2.mp3",
+  "text": "カウンター・ホットスナック・レジのレジで払う。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_lawson_counter_3.mp3",
+  "text": "カウンター・ホットスナック・レジでレジ袋を受け取ります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_lawson_counter_3.mp3",
+  "text": "カウンター・ホットスナック・レジでレジ袋を受け取る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_room_seven_hot.mp3",
+  "text": "ホットスナック・コーヒー",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_seven_hot_0.mp3",
+  "text": "ホットスナック・コーヒーのセブンカフェでコーヒーをいれます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_seven_hot_0.mp3",
+  "text": "ホットスナック・コーヒーのセブンカフェでコーヒーをいれる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_seven_hot_1.mp3",
+  "text": "ホットスナック・コーヒーでおでんを選びます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_seven_hot_1.mp3",
+  "text": "ホットスナック・コーヒーでおでんを選ぶ。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_seven_hot_2.mp3",
+  "text": "ホットスナック・コーヒーで肉まんを頼みます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_seven_hot_2.mp3",
+  "text": "ホットスナック・コーヒーで肉まんを頼む。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_seven_hot_3.mp3",
+  "text": "ホットスナック・コーヒーの揚げ物を受け取ります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_seven_hot_3.mp3",
+  "text": "ホットスナック・コーヒーの揚げ物を受け取る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_room_seven_aisle.mp3",
+  "text": "れいとうしょくひん・のみもの・たな",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_seven_aisle_0.mp3",
+  "text": "冷凍食品・飲み物・棚で冷凍食品・アイスを選びます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_seven_aisle_0.mp3",
+  "text": "冷凍食品・飲み物・棚で冷凍食品・アイスを選ぶ。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_seven_aisle_1.mp3",
+  "text": "冷凍食品・飲み物・棚からペットボトルを取ります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_seven_aisle_1.mp3",
+  "text": "冷凍食品・飲み物・棚からペットボトルを取る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_seven_aisle_2.mp3",
+  "text": "冷凍食品・飲み物・棚のサンドイッチを見ます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_seven_aisle_2.mp3",
+  "text": "冷凍食品・飲み物・棚のサンドイッチを見る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_seven_aisle_3.mp3",
+  "text": "冷凍食品・飲み物・棚で日用品を選びます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_seven_aisle_3.mp3",
+  "text": "冷凍食品・飲み物・棚で日用品を選ぶ。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_room_seven_checkout.mp3",
+  "text": "レジ・セルフレジ・ごみばこ",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_seven_checkout_0.mp3",
+  "text": "レジ・セルフレジ・ごみ箱のレジで商品を出します。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_seven_checkout_0.mp3",
+  "text": "レジ・セルフレジ・ごみ箱のレジで商品を出す。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_seven_checkout_1.mp3",
+  "text": "レジ・セルフレジ・ごみ箱の電子レンジで弁当を温めます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_seven_checkout_1.mp3",
+  "text": "レジ・セルフレジ・ごみ箱の電子レンジで弁当を温める。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_seven_checkout_2.mp3",
+  "text": "レジ・セルフレジ・ごみ箱の電子マネーで払います。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_seven_checkout_2.mp3",
+  "text": "レジ・セルフレジ・ごみ箱の電子マネーで払う。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_seven_checkout_3.mp3",
+  "text": "レジ・セルフレジ・ごみ箱のゴミ箱にごみを捨てます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_seven_checkout_3.mp3",
+  "text": "レジ・セルフレジ・ごみ箱のゴミ箱にごみを捨てる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
   "file": "ja/d_garden_1_0.mp3",
   "text": "きれいな花ですね。",
   "voice": "ja-JP-NanamiNeural"
@@ -15917,6 +17312,86 @@
  {
   "file": "ja/d_komeda_dessert_1_3.mp3",
   "text": "お会計はレジでお願いします。伝票をお持ちください。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/d_lawson_checkout_1_0.mp3",
+  "text": "いらっしゃいませ。お弁当は温めますか。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/d_lawson_checkout_1_1.mp3",
+  "text": "はい、電子レンジでお願いします。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ {
+  "file": "ja/d_lawson_checkout_1_2.mp3",
+  "text": "レジ袋はご利用ですか。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/d_lawson_checkout_1_3.mp3",
+  "text": "はい、一枚ください。支払いは電子マネーでします。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ {
+  "file": "ja/d_lawson_service_1_0.mp3",
+  "text": "すみません、ATMとコピー機はどこですか。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ {
+  "file": "ja/d_lawson_service_1_1.mp3",
+  "text": "入口の右側にあります。ATMでお金をおろしてから、コピー機でコピーできますよ。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/d_lawson_service_1_2.mp3",
+  "text": "ありがとう。それから、コーヒーマシンでコーヒーを買いたいです。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ {
+  "file": "ja/d_lawson_service_1_3.mp3",
+  "text": "コーヒーマシンはレジの横です。からあげクンもいかがですか。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/d_seven_hot_1_0.mp3",
+  "text": "いらっしゃいませ。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/d_seven_hot_1_1.mp3",
+  "text": "おでんをください。大根と卵をお願いします。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ {
+  "file": "ja/d_seven_hot_1_2.mp3",
+  "text": "かしこまりました。肉まんもいかがですか。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/d_seven_hot_1_3.mp3",
+  "text": "はい、肉まんを一つください。それから、セブンカフェでコーヒーをいれます。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ {
+  "file": "ja/d_seven_checkout_1_0.mp3",
+  "text": "このサンドイッチとペットボトルをお願いします。弁当は電子レンジで温めてもらえますか。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ {
+  "file": "ja/d_seven_checkout_1_1.mp3",
+  "text": "はい、温めますね。お支払いはどうされますか。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/d_seven_checkout_1_2.mp3",
+  "text": "電子マネーで払います。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ {
+  "file": "ja/d_seven_checkout_1_3.mp3",
+  "text": "ありがとうございました。ごみは出口の近くのゴミ箱にお捨てください。",
   "voice": "ja-JP-NanamiNeural"
  },
  {
@@ -24120,6 +25595,781 @@
   "voice": "id-ID-GadisNeural"
  },
  {
+  "file": "id/w_lawson_door.mp3",
+  "text": "pintu otomatis",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_lawson_door_0.mp3",
+  "text": "Aku berdiri di depan pintu otomatis minimarket.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_lawson_door_1.mp3",
+  "text": "Kalau pintu otomatis terbuka, aku masuk toko.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_lawson_door_2.mp3",
+  "text": "Di samping pintu otomatis ada keranjang belanja.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_lawson_door_3.mp3",
+  "text": "Waktu pulang juga aku lewat pintu otomatis dan keluar toko.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_lawson_magazine.mp3",
+  "text": "rak majalah",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_lawson_magazine_0.mp3",
+  "text": "Aku lihat rak majalah di dekat jendela.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_lawson_magazine_1.mp3",
+  "text": "Aku ambil majalah yang aku suka dari rak majalah.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_lawson_magazine_2.mp3",
+  "text": "Di depan rak majalah, aku baca sampul majalah.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_lawson_magazine_3.mp3",
+  "text": "Aku kembalikan majalah yang sudah selesai dibaca ke rak majalah.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_lawson_atm.mp3",
+  "text": "ATM",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_lawson_atm_0.mp3",
+  "text": "Aku pergi ke ATM dekat pintu masuk.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_lawson_atm_1.mp3",
+  "text": "Aku masukkan kartu ATM ke ATM.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_lawson_atm_2.mp3",
+  "text": "Aku tarik uang di ATM.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_lawson_atm_3.mp3",
+  "text": "Aku ambil kartu dan uang dari ATM.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_lawson_copier.mp3",
+  "text": "mesin fotokopi",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_lawson_copier_0.mp3",
+  "text": "Aku lihat mesin fotokopi di samping ATM.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_lawson_copier_1.mp3",
+  "text": "Aku taruh dokumen di mesin fotokopi.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_lawson_copier_2.mp3",
+  "text": "Aku fotokopi dokumen dengan mesin fotokopi.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_lawson_copier_3.mp3",
+  "text": "Aku ambil kertas hasil fotokopi dari mesin fotokopi.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_lawson_basket.mp3",
+  "text": "keranjang belanja",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_lawson_basket_0.mp3",
+  "text": "Aku ambil keranjang belanja di pintu masuk.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_lawson_basket_1.mp3",
+  "text": "Aku bawa keranjang belanja dan keliling area jualan.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_lawson_basket_2.mp3",
+  "text": "Aku masukkan barang yang dipilih ke keranjang belanja.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_lawson_basket_3.mp3",
+  "text": "Aku taruh keranjang belanja di kasir lalu bayar.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_lawson_bento.mp3",
+  "text": "bento & onigiri",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_lawson_bento_0.mp3",
+  "text": "Aku lihat bento & onigiri di lemari pendingin.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_lawson_bento_1.mp3",
+  "text": "Aku pilih onigiri salmon dari rak bento & onigiri.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_lawson_bento_2.mp3",
+  "text": "Dari bento & onigiri, aku juga ambil satu bento.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_lawson_bento_3.mp3",
+  "text": "Aku masukkan bento & onigiri ke keranjang belanja.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_lawson_drinks.mp3",
+  "text": "minuman",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_lawson_drinks_0.mp3",
+  "text": "Aku buka pintu kaca lemari minuman.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_lawson_drinks_1.mp3",
+  "text": "Aku pilih minuman dingin.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_lawson_drinks_2.mp3",
+  "text": "Aku ambil satu botol minuman teh.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_lawson_drinks_3.mp3",
+  "text": "Aku bawa minuman dan pergi ke kasir.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_lawson_snacks.mp3",
+  "text": "camilan",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_lawson_snacks_0.mp3",
+  "text": "Aku berhenti di depan rak camilan.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_lawson_snacks_1.mp3",
+  "text": "Aku pilih keripik kentang dari rak camilan.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_lawson_snacks_2.mp3",
+  "text": "Aku juga lihat mi instan cup di samping camilan.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_lawson_snacks_3.mp3",
+  "text": "Aku ambil satu camilan lalu masukkan ke keranjang.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_lawson_karaage.mp3",
+  "text": "Karaage Kun",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_lawson_karaage_0.mp3",
+  "text": "Aku lihat etalase Karaage-kun di samping kasir.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_lawson_karaage_1.mp3",
+  "text": "Aku pesan lima Karaage-kun ke pegawai.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_lawson_karaage_2.mp3",
+  "text": "Pegawai memasukkan Karaage-kun ke kantong.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_lawson_karaage_3.mp3",
+  "text": "Aku terima Karaage-kun yang panas.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_lawson_coffee.mp3",
+  "text": "mesin kopi",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_lawson_coffee_0.mp3",
+  "text": "Aku pergi ke mesin kopi di konter.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_lawson_coffee_1.mp3",
+  "text": "Aku ambil cangkir di samping mesin kopi.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_lawson_coffee_2.mp3",
+  "text": "Aku tekan tombol mesin kopi untuk membuat kopi.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_lawson_coffee_3.mp3",
+  "text": "Aku ambil kopi panas dari mesin kopi.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_lawson_microwave.mp3",
+  "text": "microwave",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_lawson_microwave_0.mp3",
+  "text": "Aku taruh bento di depan microwave kasir.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_lawson_microwave_1.mp3",
+  "text": "Aku minta pegawai memanaskan dengan microwave.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_lawson_microwave_2.mp3",
+  "text": "Bento jadi hangat di microwave.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_lawson_microwave_3.mp3",
+  "text": "Aku terima bento hangat dari microwave.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_lawson_bag.mp3",
+  "text": "kantong plastik",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_lawson_bag_0.mp3",
+  "text": "Aku ditanya pegawai apakah perlu kantong plastik.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_lawson_bag_1.mp3",
+  "text": "Aku minta satu kantong plastik.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_lawson_bag_2.mp3",
+  "text": "Pegawai memasukkan barang ke kantong plastik.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_lawson_bag_3.mp3",
+  "text": "Aku bawa kantong plastik dan keluar toko.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_lawson_register.mp3",
+  "text": "kasir",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_lawson_register_0.mp3",
+  "text": "Aku bawa keranjang belanja ke kasir.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_lawson_register_1.mp3",
+  "text": "Di kasir, pegawai memindai barang.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_lawson_register_2.mp3",
+  "text": "Di kasir, aku tempel uang elektronik untuk bayar.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_lawson_register_3.mp3",
+  "text": "Di kasir, aku terima struk lalu keluar toko.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_seven_cafe.mp3",
+  "text": "Seven Cafe",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_seven_cafe_0.mp3",
+  "text": "Aku lihat mesin Seven Cafe di konter.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_seven_cafe_1.mp3",
+  "text": "Aku ambil cangkir di Seven Cafe.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_seven_cafe_2.mp3",
+  "text": "Aku tekan tombol Seven Cafe untuk membuat kopi.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_seven_cafe_3.mp3",
+  "text": "Aku ambil kopi yang baru dibuat dari Seven Cafe.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_seven_oden.mp3",
+  "text": "oden",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_seven_oden_0.mp3",
+  "text": "Aku lihat panci oden di konter.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_seven_oden_1.mp3",
+  "text": "Aku pilih lobak dan telur dari oden.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_seven_oden_2.mp3",
+  "text": "Aku minta pegawai memasukkan oden ke wadah.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_seven_oden_3.mp3",
+  "text": "Aku terima oden hangat lalu pergi ke kasir.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_seven_nikuman.mp3",
+  "text": "bakpao daging",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_seven_nikuman_0.mp3",
+  "text": "Aku lihat kukusan bakpao daging di samping oden.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_seven_nikuman_1.mp3",
+  "text": "Aku pesan satu bakpao daging ke pegawai.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_seven_nikuman_2.mp3",
+  "text": "Pegawai memasukkan bakpao daging ke kantong.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_seven_nikuman_3.mp3",
+  "text": "Aku terima bakpao daging yang panas.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_seven_fried.mp3",
+  "text": "gorengan",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_seven_fried_0.mp3",
+  "text": "Aku lihat etalase gorengan di samping bakpao daging.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_seven_fried_1.mp3",
+  "text": "Aku pilih ayam goreng dari etalase gorengan.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_seven_fried_2.mp3",
+  "text": "Aku pesan dua gorengan ke pegawai.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_seven_fried_3.mp3",
+  "text": "Aku terima gorengan lalu bayar di kasir.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_seven_frozen.mp3",
+  "text": "makanan beku & es krim",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_seven_frozen_0.mp3",
+  "text": "Aku pergi ke lemari makanan beku & es krim di lorong.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_seven_frozen_1.mp3",
+  "text": "Aku buka tutup lemari makanan beku & es krim.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_seven_frozen_2.mp3",
+  "text": "Aku pilih satu es krim dari makanan beku & es krim.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_seven_frozen_3.mp3",
+  "text": "Aku tutup lemari makanan beku & es krim lalu pergi ke kasir.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_seven_bottle.mp3",
+  "text": "botol plastik",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_seven_bottle_0.mp3",
+  "text": "Aku lihat botol plastik di lemari pendingin.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_seven_bottle_1.mp3",
+  "text": "Aku buka pintu lemari pendingin dan pilih botol plastik.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_seven_bottle_2.mp3",
+  "text": "Aku ambil satu botol plastik teh.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_seven_bottle_3.mp3",
+  "text": "Aku bawa botol plastik dan pergi ke kasir.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_seven_sandwich.mp3",
+  "text": "roti lapis",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_seven_sandwich_0.mp3",
+  "text": "Aku lihat rak roti lapis.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_seven_sandwich_1.mp3",
+  "text": "Aku pilih roti lapis telur.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_seven_sandwich_2.mp3",
+  "text": "Aku ambil satu roti lapis.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_seven_sandwich_3.mp3",
+  "text": "Aku bawa roti lapis dan pergi ke kasir.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_seven_daily.mp3",
+  "text": "barang kebutuhan harian",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_seven_daily_0.mp3",
+  "text": "Aku lihat barang kebutuhan harian di rak tengah.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_seven_daily_1.mp3",
+  "text": "Aku pilih tisu dari rak barang kebutuhan harian.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_seven_daily_2.mp3",
+  "text": "Aku juga ambil sikat gigi dari barang kebutuhan harian.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_seven_daily_3.mp3",
+  "text": "Aku bawa barang kebutuhan harian dan pergi ke kasir.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_seven_register.mp3",
+  "text": "kasir",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_seven_register_0.mp3",
+  "text": "Aku bawa barang ke kasir.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_seven_register_1.mp3",
+  "text": "Di kasir, pegawai memindai barang.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_seven_register_2.mp3",
+  "text": "Aku masukkan uang ke mesin bayar mandiri di kasir.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_seven_register_3.mp3",
+  "text": "Di kasir, aku terima kembalian dan struk.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_seven_microwave.mp3",
+  "text": "microwave",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_seven_microwave_0.mp3",
+  "text": "Aku lihat microwave di samping kasir.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_seven_microwave_1.mp3",
+  "text": "Aku minta pegawai memanaskan bento dengan microwave.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_seven_microwave_2.mp3",
+  "text": "Bento jadi hangat di microwave.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_seven_microwave_3.mp3",
+  "text": "Aku terima bento hangat dari microwave.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_seven_emoney.mp3",
+  "text": "uang elektronik",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_seven_emoney_0.mp3",
+  "text": "Aku lihat mesin uang elektronik di kasir.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_seven_emoney_1.mp3",
+  "text": "Aku keluarkan kartu uang elektronik.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_seven_emoney_2.mp3",
+  "text": "Aku tempel uang elektronik ke mesin.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_seven_emoney_3.mp3",
+  "text": "Aku bayar dengan uang elektronik lalu terima struk.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_seven_trash.mp3",
+  "text": "tempat sampah",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_seven_trash_0.mp3",
+  "text": "Aku lihat tempat sampah dekat pintu keluar.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_seven_trash_1.mp3",
+  "text": "Di depan tempat sampah, aku pilah sampah.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_seven_trash_2.mp3",
+  "text": "Aku masukkan botol plastik ke tempat sampah botol plastik.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_seven_trash_3.mp3",
+  "text": "Setelah buang sampah, aku keluar lewat pintu keluar di samping tempat sampah.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_room_lawson_entry.mp3",
+  "text": "pintu masuk, majalah & ATM",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_lawson_entry_0.mp3",
+  "text": "Aku masuk toko lewat pintu otomatis area pintu masuk, majalah & ATM.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_lawson_entry_1.mp3",
+  "text": "Aku ambil keranjang belanja di area pintu masuk, majalah & ATM.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_lawson_entry_2.mp3",
+  "text": "Aku lihat majalah di rak majalah area pintu masuk, majalah & ATM.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_lawson_entry_3.mp3",
+  "text": "Aku tarik uang di ATM area pintu masuk, majalah & ATM.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_room_lawson_shelves.mp3",
+  "text": "lemari pendingin & rak",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_lawson_shelves_0.mp3",
+  "text": "Aku pilih bento & onigiri di area lemari pendingin & rak.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_lawson_shelves_1.mp3",
+  "text": "Aku ambil minuman di area lemari pendingin & rak.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_lawson_shelves_2.mp3",
+  "text": "Aku lihat camilan di area lemari pendingin & rak.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_lawson_shelves_3.mp3",
+  "text": "Aku masukkan barang yang dipilih di area lemari pendingin & rak ke keranjang.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_room_lawson_counter.mp3",
+  "text": "konter, camilan panas & kasir",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_lawson_counter_0.mp3",
+  "text": "Aku pesan Karaage-kun di area konter, camilan panas & kasir.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_lawson_counter_1.mp3",
+  "text": "Aku buat kopi dengan mesin kopi di area konter, camilan panas & kasir.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_lawson_counter_2.mp3",
+  "text": "Aku bayar di kasir area konter, camilan panas & kasir.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_lawson_counter_3.mp3",
+  "text": "Aku terima kantong plastik di area konter, camilan panas & kasir.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_room_seven_hot.mp3",
+  "text": "camilan panas & kopi",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_seven_hot_0.mp3",
+  "text": "Aku buat kopi di Seven Cafe area camilan panas & kopi.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_seven_hot_1.mp3",
+  "text": "Aku pilih oden di area camilan panas & kopi.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_seven_hot_2.mp3",
+  "text": "Aku pesan bakpao daging di area camilan panas & kopi.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_seven_hot_3.mp3",
+  "text": "Aku terima gorengan dari area camilan panas & kopi.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_room_seven_aisle.mp3",
+  "text": "makanan beku, minuman & rak",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_seven_aisle_0.mp3",
+  "text": "Aku pilih makanan beku & es krim di area makanan beku, minuman & rak.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_seven_aisle_1.mp3",
+  "text": "Aku ambil botol plastik dari area makanan beku, minuman & rak.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_seven_aisle_2.mp3",
+  "text": "Aku lihat roti lapis di area makanan beku, minuman & rak.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_seven_aisle_3.mp3",
+  "text": "Aku pilih barang kebutuhan harian di area makanan beku, minuman & rak.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_room_seven_checkout.mp3",
+  "text": "kasir, bayar mandiri & tempat sampah",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_seven_checkout_0.mp3",
+  "text": "Aku keluarkan barang di kasir area kasir, bayar mandiri & tempat sampah.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_seven_checkout_1.mp3",
+  "text": "Bento dipanaskan di microwave area kasir, bayar mandiri & tempat sampah.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_seven_checkout_2.mp3",
+  "text": "Aku bayar dengan uang elektronik di area kasir, bayar mandiri & tempat sampah.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_seven_checkout_3.mp3",
+  "text": "Aku buang sampah di tempat sampah area kasir, bayar mandiri & tempat sampah.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
   "file": "id/d_garden_1_0.mp3",
   "text": "Bunganya cantik, ya.",
   "voice": "id-ID-GadisNeural"
@@ -25287,6 +27537,86 @@
  {
   "file": "id/d_komeda_dessert_1_3.mp3",
   "text": "Untuk pembayaran, silakan ke kasir. Tolong bawa bon tagihannya.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/d_lawson_checkout_1_0.mp3",
+  "text": "Selamat datang. Bentonya mau dihangatkan?",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/d_lawson_checkout_1_1.mp3",
+  "text": "Iya, tolong pakai microwave.",
+  "voice": "id-ID-ArdiNeural"
+ },
+ {
+  "file": "id/d_lawson_checkout_1_2.mp3",
+  "text": "Mau pakai kantong plastik?",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/d_lawson_checkout_1_3.mp3",
+  "text": "Iya, satu, ya. Aku bayar pakai uang elektronik.",
+  "voice": "id-ID-ArdiNeural"
+ },
+ {
+  "file": "id/d_lawson_service_1_0.mp3",
+  "text": "Permisi, ATM dan mesin fotokopi di mana?",
+  "voice": "id-ID-ArdiNeural"
+ },
+ {
+  "file": "id/d_lawson_service_1_1.mp3",
+  "text": "Ada di sebelah kanan pintu masuk. Setelah tarik uang di ATM, kamu bisa fotokopi di mesin fotokopi.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/d_lawson_service_1_2.mp3",
+  "text": "Makasih. Terus, aku mau beli kopi di mesin kopi.",
+  "voice": "id-ID-ArdiNeural"
+ },
+ {
+  "file": "id/d_lawson_service_1_3.mp3",
+  "text": "Mesin kopinya di samping kasir. Mau Karaage Kun juga?",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/d_seven_hot_1_0.mp3",
+  "text": "Selamat datang.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/d_seven_hot_1_1.mp3",
+  "text": "Aku mau oden. Tolong lobak dan telur.",
+  "voice": "id-ID-ArdiNeural"
+ },
+ {
+  "file": "id/d_seven_hot_1_2.mp3",
+  "text": "Baik. Mau bakpao daging juga?",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/d_seven_hot_1_3.mp3",
+  "text": "Iya, satu bakpao daging. Terus, aku mau bikin kopi di Seven Cafe.",
+  "voice": "id-ID-ArdiNeural"
+ },
+ {
+  "file": "id/d_seven_checkout_1_0.mp3",
+  "text": "Aku mau roti lapis ini dan botol plastik ini. Bentonya bisa dihangatkan di microwave?",
+  "voice": "id-ID-ArdiNeural"
+ },
+ {
+  "file": "id/d_seven_checkout_1_1.mp3",
+  "text": "Iya, aku hangatkan, ya. Mau bayar pakai apa?",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/d_seven_checkout_1_2.mp3",
+  "text": "Aku bayar pakai uang elektronik.",
+  "voice": "id-ID-ArdiNeural"
+ },
+ {
+  "file": "id/d_seven_checkout_1_3.mp3",
+  "text": "Terima kasih. Tolong buang sampah di tempat sampah dekat pintu keluar.",
   "voice": "id-ID-GadisNeural"
  },
  {
@@ -33475,6 +35805,781 @@
   "voice": "en-US-JennyNeural"
  },
  {
+  "file": "en/w_lawson_door.mp3",
+  "text": "automatic door",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_lawson_door_0.mp3",
+  "text": "I stand in front of the automatic door of the convenience store.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_lawson_door_1.mp3",
+  "text": "When the automatic door opens, I go into the store.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_lawson_door_2.mp3",
+  "text": "There is a shopping basket next to the automatic door.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_lawson_door_3.mp3",
+  "text": "When I leave, I also go through the automatic door and exit the store.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_lawson_magazine.mp3",
+  "text": "magazine rack",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_lawson_magazine_0.mp3",
+  "text": "I look at the magazine rack by the window.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_lawson_magazine_1.mp3",
+  "text": "I take a magazine I like from the magazine rack.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_lawson_magazine_2.mp3",
+  "text": "In front of the magazine rack, I read the magazine cover.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_lawson_magazine_3.mp3",
+  "text": "I return the magazine I finished reading to the magazine rack.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_lawson_atm.mp3",
+  "text": "ATM",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_lawson_atm_0.mp3",
+  "text": "I go to the ATM near the entrance.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_lawson_atm_1.mp3",
+  "text": "I insert my cash card into the ATM.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_lawson_atm_2.mp3",
+  "text": "I withdraw money from the ATM.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_lawson_atm_3.mp3",
+  "text": "I take my card and cash from the ATM.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_lawson_copier.mp3",
+  "text": "copier",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_lawson_copier_0.mp3",
+  "text": "I look at the copier next to the ATM.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_lawson_copier_1.mp3",
+  "text": "I put the document on the copier.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_lawson_copier_2.mp3",
+  "text": "I copy the document with the copier.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_lawson_copier_3.mp3",
+  "text": "I take the copied paper from the copier.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_lawson_basket.mp3",
+  "text": "shopping basket",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_lawson_basket_0.mp3",
+  "text": "I take a shopping basket at the entrance.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_lawson_basket_1.mp3",
+  "text": "I carry the shopping basket and walk around the sales floor.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_lawson_basket_2.mp3",
+  "text": "I put the items I chose into the shopping basket.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_lawson_basket_3.mp3",
+  "text": "I put the shopping basket on the register and pay.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_lawson_bento.mp3",
+  "text": "bento & rice balls",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_lawson_bento_0.mp3",
+  "text": "I look at the bento & rice balls in the chilled case.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_lawson_bento_1.mp3",
+  "text": "I choose a salmon rice ball from the bento & rice ball shelf.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_lawson_bento_2.mp3",
+  "text": "From the bento & rice balls, I also take one bento.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_lawson_bento_3.mp3",
+  "text": "I put the bento & rice balls into the shopping basket.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_lawson_drinks.mp3",
+  "text": "drinks",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_lawson_drinks_0.mp3",
+  "text": "I open the glass door of the drinks case.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_lawson_drinks_1.mp3",
+  "text": "I choose a cold drink.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_lawson_drinks_2.mp3",
+  "text": "I take one bottle of tea drink.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_lawson_drinks_3.mp3",
+  "text": "I carry the drink and go to the register.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_lawson_snacks.mp3",
+  "text": "snacks",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_lawson_snacks_0.mp3",
+  "text": "I stop in front of the snack shelf.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_lawson_snacks_1.mp3",
+  "text": "I choose potato chips from the snack shelf.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_lawson_snacks_2.mp3",
+  "text": "I also look at the cup noodles next to the snacks.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_lawson_snacks_3.mp3",
+  "text": "I take one snack and put it in the basket.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_lawson_karaage.mp3",
+  "text": "Karaage Kun",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_lawson_karaage_0.mp3",
+  "text": "I look at the Karaage-kun case next to the register.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_lawson_karaage_1.mp3",
+  "text": "I ask the clerk for five Karaage-kun.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_lawson_karaage_2.mp3",
+  "text": "The clerk puts the Karaage-kun into a bag.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_lawson_karaage_3.mp3",
+  "text": "I receive the hot Karaage-kun.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_lawson_coffee.mp3",
+  "text": "coffee machine",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_lawson_coffee_0.mp3",
+  "text": "I go to the coffee machine at the counter.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_lawson_coffee_1.mp3",
+  "text": "I take a cup beside the coffee machine.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_lawson_coffee_2.mp3",
+  "text": "I press the button on the coffee machine to brew coffee.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_lawson_coffee_3.mp3",
+  "text": "I take the hot coffee from the coffee machine.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_lawson_microwave.mp3",
+  "text": "microwave",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_lawson_microwave_0.mp3",
+  "text": "I put the bento in front of the microwave at the register.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_lawson_microwave_1.mp3",
+  "text": "I have the clerk heat it in the microwave.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_lawson_microwave_2.mp3",
+  "text": "The bento gets warm in the microwave.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_lawson_microwave_3.mp3",
+  "text": "I receive the warm bento from the microwave.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_lawson_bag.mp3",
+  "text": "plastic bag",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_lawson_bag_0.mp3",
+  "text": "The clerk asks me if I need a plastic bag.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_lawson_bag_1.mp3",
+  "text": "I ask for one plastic bag.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_lawson_bag_2.mp3",
+  "text": "The clerk puts the items into the plastic bag.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_lawson_bag_3.mp3",
+  "text": "I carry the plastic bag and leave the store.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_lawson_register.mp3",
+  "text": "register",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_lawson_register_0.mp3",
+  "text": "I take the shopping basket to the register.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_lawson_register_1.mp3",
+  "text": "At the register, the clerk scans the items.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_lawson_register_2.mp3",
+  "text": "At the register, I tap my e-money to pay.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_lawson_register_3.mp3",
+  "text": "At the register, I take the receipt and leave the store.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_seven_cafe.mp3",
+  "text": "Seven Cafe",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_seven_cafe_0.mp3",
+  "text": "I look at the Seven Cafe machine on the counter.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_seven_cafe_1.mp3",
+  "text": "I take a cup at the Seven Cafe machine.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_seven_cafe_2.mp3",
+  "text": "I press the button on the Seven Cafe machine to brew coffee.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_seven_cafe_3.mp3",
+  "text": "I take the freshly brewed coffee from the Seven Cafe machine.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_seven_oden.mp3",
+  "text": "oden",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_seven_oden_0.mp3",
+  "text": "I look at the oden pot on the counter.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_seven_oden_1.mp3",
+  "text": "I choose daikon and egg from the oden.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_seven_oden_2.mp3",
+  "text": "I have the clerk put the oden into a container.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_seven_oden_3.mp3",
+  "text": "I receive the warm oden and go to the register.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_seven_nikuman.mp3",
+  "text": "steamed pork bun",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_seven_nikuman_0.mp3",
+  "text": "I look at the steamed pork bun warmer next to the oden.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_seven_nikuman_1.mp3",
+  "text": "I ask the clerk for one steamed pork bun.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_seven_nikuman_2.mp3",
+  "text": "The clerk puts the steamed pork bun into a bag.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_seven_nikuman_3.mp3",
+  "text": "I receive the hot steamed pork bun.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_seven_fried.mp3",
+  "text": "fried food",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_seven_fried_0.mp3",
+  "text": "I look at the fried food case next to the steamed pork buns.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_seven_fried_1.mp3",
+  "text": "I choose fried chicken from the fried food case.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_seven_fried_2.mp3",
+  "text": "I ask the clerk for two pieces of fried food.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_seven_fried_3.mp3",
+  "text": "I receive the fried food and pay at the register.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_seven_frozen.mp3",
+  "text": "frozen food & ice cream",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_seven_frozen_0.mp3",
+  "text": "I go to the frozen food & ice cream case in the aisle.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_seven_frozen_1.mp3",
+  "text": "I open the lid of the frozen food & ice cream case.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_seven_frozen_2.mp3",
+  "text": "I choose one ice cream from the frozen food & ice cream.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_seven_frozen_3.mp3",
+  "text": "I close the frozen food & ice cream case and go to the register.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_seven_bottle.mp3",
+  "text": "plastic bottle",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_seven_bottle_0.mp3",
+  "text": "I look at the plastic bottles in the chilled case.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_seven_bottle_1.mp3",
+  "text": "I open the chilled case door and choose a plastic bottle.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_seven_bottle_2.mp3",
+  "text": "I take one plastic bottle of tea.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_seven_bottle_3.mp3",
+  "text": "I carry the plastic bottle and go to the register.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_seven_sandwich.mp3",
+  "text": "sandwich",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_seven_sandwich_0.mp3",
+  "text": "I look at the sandwich shelf.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_seven_sandwich_1.mp3",
+  "text": "I choose an egg sandwich.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_seven_sandwich_2.mp3",
+  "text": "I take one sandwich.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_seven_sandwich_3.mp3",
+  "text": "I carry the sandwich and go to the register.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_seven_daily.mp3",
+  "text": "daily goods",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_seven_daily_0.mp3",
+  "text": "I look at the daily goods on the middle shelf.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_seven_daily_1.mp3",
+  "text": "I choose tissues from the daily goods shelf.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_seven_daily_2.mp3",
+  "text": "I also take a toothbrush from the daily goods.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_seven_daily_3.mp3",
+  "text": "I carry the daily goods and go to the register.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_seven_register.mp3",
+  "text": "register",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_seven_register_0.mp3",
+  "text": "I take my items to the register.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_seven_register_1.mp3",
+  "text": "At the register, the clerk scans the items.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_seven_register_2.mp3",
+  "text": "I put money into the self-payment machine at the register.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_seven_register_3.mp3",
+  "text": "At the register, I receive my change and the receipt.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_seven_microwave.mp3",
+  "text": "microwave",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_seven_microwave_0.mp3",
+  "text": "I look at the microwave beside the register.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_seven_microwave_1.mp3",
+  "text": "I have the clerk heat my bento in the microwave.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_seven_microwave_2.mp3",
+  "text": "The bento gets warm in the microwave.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_seven_microwave_3.mp3",
+  "text": "I receive the warm bento from the microwave.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_seven_emoney.mp3",
+  "text": "e-money",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_seven_emoney_0.mp3",
+  "text": "I look at the e-money terminal at the register.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_seven_emoney_1.mp3",
+  "text": "I take out my e-money card.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_seven_emoney_2.mp3",
+  "text": "I tap my e-money on the terminal.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_seven_emoney_3.mp3",
+  "text": "I pay with e-money and receive the receipt.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_seven_trash.mp3",
+  "text": "trash bin",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_seven_trash_0.mp3",
+  "text": "I look at the trash bins near the exit.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_seven_trash_1.mp3",
+  "text": "In front of the trash bins, I sort my trash.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_seven_trash_2.mp3",
+  "text": "I put the plastic bottle into the plastic bottle trash bin.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_seven_trash_3.mp3",
+  "text": "After throwing away the trash, I leave through the exit beside the trash bins.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_room_lawson_entry.mp3",
+  "text": "entrance, magazines & ATM",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_lawson_entry_0.mp3",
+  "text": "I enter the store through the automatic door in the entrance, magazines & ATM area.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_lawson_entry_1.mp3",
+  "text": "I take a shopping basket in the entrance, magazines & ATM area.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_lawson_entry_2.mp3",
+  "text": "I look at magazines on the magazine rack in the entrance, magazines & ATM area.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_lawson_entry_3.mp3",
+  "text": "I withdraw money at the ATM in the entrance, magazines & ATM area.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_room_lawson_shelves.mp3",
+  "text": "chillers & shelves",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_lawson_shelves_0.mp3",
+  "text": "I choose bento & rice balls in the chillers & shelves area.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_lawson_shelves_1.mp3",
+  "text": "I take a drink in the chillers & shelves area.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_lawson_shelves_2.mp3",
+  "text": "I look at the snacks in the chillers & shelves area.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_lawson_shelves_3.mp3",
+  "text": "I put the items chosen in the chillers & shelves area into the basket.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_room_lawson_counter.mp3",
+  "text": "counter, hot snacks & checkout",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_lawson_counter_0.mp3",
+  "text": "I order Karaage-kun at the counter, hot snacks & checkout area.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_lawson_counter_1.mp3",
+  "text": "I brew coffee with the coffee machine in the counter, hot snacks & checkout area.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_lawson_counter_2.mp3",
+  "text": "I pay at the register in the counter, hot snacks & checkout area.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_lawson_counter_3.mp3",
+  "text": "I receive a plastic bag in the counter, hot snacks & checkout area.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_room_seven_hot.mp3",
+  "text": "hot snacks & coffee",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_seven_hot_0.mp3",
+  "text": "I brew coffee at the Seven Cafe machine in the hot snacks & coffee area.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_seven_hot_1.mp3",
+  "text": "I choose oden in the hot snacks & coffee area.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_seven_hot_2.mp3",
+  "text": "I order a steamed pork bun in the hot snacks & coffee area.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_seven_hot_3.mp3",
+  "text": "I receive fried food from the hot snacks & coffee area.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_room_seven_aisle.mp3",
+  "text": "frozen food, drinks & shelves",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_seven_aisle_0.mp3",
+  "text": "I choose frozen food & ice cream in the frozen food, drinks & shelves area.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_seven_aisle_1.mp3",
+  "text": "I take a plastic bottle from the frozen food, drinks & shelves area.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_seven_aisle_2.mp3",
+  "text": "I look at the sandwiches in the frozen food, drinks & shelves area.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_seven_aisle_3.mp3",
+  "text": "I choose daily goods in the frozen food, drinks & shelves area.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_room_seven_checkout.mp3",
+  "text": "checkout, self-payment & trash bins",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_seven_checkout_0.mp3",
+  "text": "I put my items out at the register in the checkout, self-payment & trash bins area.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_seven_checkout_1.mp3",
+  "text": "The bento is heated in the microwave in the checkout, self-payment & trash bins area.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_seven_checkout_2.mp3",
+  "text": "I pay with e-money in the checkout, self-payment & trash bins area.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_seven_checkout_3.mp3",
+  "text": "I throw trash into the trash bin in the checkout, self-payment & trash bins area.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
   "file": "en/d_garden_1_0.mp3",
   "text": "What pretty flowers!",
   "voice": "en-US-JennyNeural"
@@ -34642,6 +37747,86 @@
  {
   "file": "en/d_komeda_dessert_1_3.mp3",
   "text": "Please pay at the register. Please bring your bill.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/d_lawson_checkout_1_0.mp3",
+  "text": "Welcome. Would you like your bento heated?",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/d_lawson_checkout_1_1.mp3",
+  "text": "Yes, in the microwave, please.",
+  "voice": "en-US-GuyNeural"
+ },
+ {
+  "file": "en/d_lawson_checkout_1_2.mp3",
+  "text": "Would you like a plastic bag?",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/d_lawson_checkout_1_3.mp3",
+  "text": "Yes, one, please. I'll pay with e-money.",
+  "voice": "en-US-GuyNeural"
+ },
+ {
+  "file": "en/d_lawson_service_1_0.mp3",
+  "text": "Excuse me, where are the ATM and the copier?",
+  "voice": "en-US-GuyNeural"
+ },
+ {
+  "file": "en/d_lawson_service_1_1.mp3",
+  "text": "They're on the right side of the entrance. After you withdraw money at the ATM, you can make copies at the copier.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/d_lawson_service_1_2.mp3",
+  "text": "Thanks. Also, I'd like to buy a coffee from the coffee machine.",
+  "voice": "en-US-GuyNeural"
+ },
+ {
+  "file": "en/d_lawson_service_1_3.mp3",
+  "text": "The coffee machine is next to the register. Would you like some Karaage Kun too?",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/d_seven_hot_1_0.mp3",
+  "text": "Welcome.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/d_seven_hot_1_1.mp3",
+  "text": "Oden, please. Daikon and egg, please.",
+  "voice": "en-US-GuyNeural"
+ },
+ {
+  "file": "en/d_seven_hot_1_2.mp3",
+  "text": "Certainly. Would you like a steamed pork bun too?",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/d_seven_hot_1_3.mp3",
+  "text": "Yes, one steamed pork bun, please. And I'll make a coffee at the Seven Cafe machine.",
+  "voice": "en-US-GuyNeural"
+ },
+ {
+  "file": "en/d_seven_checkout_1_0.mp3",
+  "text": "This sandwich and this plastic bottle, please. Could you heat the bento in the microwave?",
+  "voice": "en-US-GuyNeural"
+ },
+ {
+  "file": "en/d_seven_checkout_1_1.mp3",
+  "text": "Sure, I'll heat it. How would you like to pay?",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/d_seven_checkout_1_2.mp3",
+  "text": "I'll pay with e-money.",
+  "voice": "en-US-GuyNeural"
+ },
+ {
+  "file": "en/d_seven_checkout_1_3.mp3",
+  "text": "Thank you very much. Please put your trash in the trash bins near the exit.",
   "voice": "en-US-JennyNeural"
  }
 ]
