@@ -10325,6 +10325,741 @@
   "voice": 1
  },
  {
+  "out": "id/w_noodle_vat",
+  "segs": [
+   "panci besar"
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_noodle_vat_0",
+  "segs": [
+   "Aku lihat panci besar di dapur."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_noodle_vat_1",
+  "segs": [
+   "Air di panci besar mendidih."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_noodle_vat_2",
+  "segs": [
+   "Pegawai memasukkan udon ke panci besar."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_noodle_vat_3",
+  "segs": [
+   "Aku angkat udon yang sudah matang dari panci besar pakai saringan."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/w_noodle_prep",
+  "segs": [
+   "meja kerja"
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_noodle_prep_0",
+  "segs": [
+   "Aku lihat meja kerja di dapur."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_noodle_prep_1",
+  "segs": [
+   "Pegawai memipihkan adonan dengan penggiling di meja kerja."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_noodle_prep_2",
+  "segs": [
+   "Di meja kerja, adonan dipotong pakai pisau."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_noodle_prep_3",
+  "segs": [
+   "Udon yang sudah dipotong dibawa dari meja kerja ke panci besar."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/w_tray_rail",
+  "segs": [
+   "nampan"
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_tray_rail_0",
+  "segs": [
+   "Aku ambil nampan di pintu masuk."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_tray_rail_1",
+  "segs": [
+   "Aku taruh nampan di rel."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_tray_rail_2",
+  "segs": [
+   "Aku dorong nampan sampai ke tempat udon."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_tray_rail_3",
+  "segs": [
+   "Aku bawa nampan yang berisi makanan sampai ke kasir."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/w_udon_bowl",
+  "segs": [
+   "udon"
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_udon_bowl_0",
+  "segs": [
+   "Aku pesan udon ke pegawai."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_udon_bowl_1",
+  "segs": [
+   "Pegawai menuang kaldu dashi ke udon."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_udon_bowl_2",
+  "segs": [
+   "Aku taruh udon di nampan."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_udon_bowl_3",
+  "segs": [
+   "Aku makan udon di tempat duduk."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/w_tempura_shelf",
+  "segs": [
+   "tempura"
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_tempura_shelf_0",
+  "segs": [
+   "Aku lihat rak tempura."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_tempura_shelf_1",
+  "segs": [
+   "Aku pilih tempura udang."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_tempura_shelf_2",
+  "segs": [
+   "Aku ambil tempura pakai penjepit."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_tempura_shelf_3",
+  "segs": [
+   "Aku taruh tempura di nampan udon."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/w_onigiri_shelf",
+  "segs": [
+   "onigiri"
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_onigiri_shelf_0",
+  "segs": [
+   "Aku lihat rak onigiri."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_onigiri_shelf_1",
+  "segs": [
+   "Aku pilih onigiri salmon."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_onigiri_shelf_2",
+  "segs": [
+   "Aku ambil satu onigiri."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_onigiri_shelf_3",
+  "segs": [
+   "Aku taruh onigiri di nampan lalu pergi ke kasir."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/w_yakumi_corner",
+  "segs": [
+   "pojok bumbu"
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_yakumi_corner_0",
+  "segs": [
+   "Aku pergi ke pojok bumbu di sebelah kasir."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_yakumi_corner_1",
+  "segs": [
+   "Aku ambil daun bawang di pojok bumbu."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_yakumi_corner_2",
+  "segs": [
+   "Di pojok bumbu, aku tambahkan remah tempura juga."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_yakumi_corner_3",
+  "segs": [
+   "Aku tuang dashi dari keran dashi di pojok bumbu."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/w_negi_tub",
+  "segs": [
+   "daun bawang"
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_negi_tub_0",
+  "segs": [
+   "Aku lihat daun bawang di pojok bumbu."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_negi_tub_1",
+  "segs": [
+   "Aku ambil daun bawang pakai sendok."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_negi_tub_2",
+  "segs": [
+   "Aku taruh daun bawang di atas udon."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_negi_tub_3",
+  "segs": [
+   "Aku makan udon yang diberi banyak daun bawang."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/w_tenkasu_tub",
+  "segs": [
+   "remah tempura"
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_tenkasu_tub_0",
+  "segs": [
+   "Aku lihat wadah remah tempura."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_tenkasu_tub_1",
+  "segs": [
+   "Aku ambil remah tempura pakai sendok."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_tenkasu_tub_2",
+  "segs": [
+   "Aku masukkan remah tempura ke udon."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_tenkasu_tub_3",
+  "segs": [
+   "Remah tempura menyerap dashi dan jadi enak."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/w_marugame_register",
+  "segs": [
+   "kasir"
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_marugame_register_0",
+  "segs": [
+   "Aku bawa nampan dan pergi ke kasir."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_marugame_register_1",
+  "segs": [
+   "Di kasir, pegawai menyebutkan harga udon."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_marugame_register_2",
+  "segs": [
+   "Aku bayar di kasir."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_marugame_register_3",
+  "segs": [
+   "Aku terima struk di kasir."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/w_marugame_return",
+  "segs": [
+   "tempat pengembalian nampan"
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_marugame_return_0",
+  "segs": [
+   "Setelah selesai makan, aku bawa nampan ke tempat pengembalian nampan."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_marugame_return_1",
+  "segs": [
+   "Di tempat pengembalian nampan, aku pisahkan mangkuk dan nampan."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_marugame_return_2",
+  "segs": [
+   "Aku tumpuk nampan di tempat pengembalian nampan."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_marugame_return_3",
+  "segs": [
+   "Aku buang sampah di tempat sampah sebelah tempat pengembalian nampan."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/w_komeda_booth",
+  "segs": [
+   "kursi booth"
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_komeda_booth_0",
+  "segs": [
+   "Aku lihat kursi booth dengan sofa merah."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_komeda_booth_1",
+  "segs": [
+   "Aku duduk di sofa merah kursi booth."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_komeda_booth_2",
+  "segs": [
+   "Aku baca menu di kursi booth."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_komeda_booth_3",
+  "segs": [
+   "Aku minum kopi dengan santai di kursi booth."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/w_blend_coffee",
+  "segs": [
+   "kopi blend"
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_blend_coffee_0",
+  "segs": [
+   "Aku pesan kopi blend ke pegawai."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_blend_coffee_1",
+  "segs": [
+   "Pegawai membawakan kopi blend."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_blend_coffee_2",
+  "segs": [
+   "Aku tambahkan susu ke kopi blend."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_blend_coffee_3",
+  "segs": [
+   "Aku minum kopi blend yang hangat."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/w_shiro_noir",
+  "segs": [
+   "Shiro Noir"
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_shiro_noir_0",
+  "segs": [
+   "Aku lihat Shiro-Noir di menu."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_shiro_noir_1",
+  "segs": [
+   "Aku pesan Shiro-Noir untuk pencuci mulut."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_shiro_noir_2",
+  "segs": [
+   "Aku tuang sirup maple ke Shiro-Noir."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_shiro_noir_3",
+  "segs": [
+   "Aku makan Shiro-Noir bersama es krim lembutnya."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/w_morning_set",
+  "segs": [
+   "paket sarapan"
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_morning_set_0",
+  "segs": [
+   "Aku pesan paket sarapan di pagi hari."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_morning_set_1",
+  "segs": [
+   "Aku oleskan mentega di roti panggang paket sarapan."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_morning_set_2",
+  "segs": [
+   "Aku makan telur rebus dari paket sarapan."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_morning_set_3",
+  "segs": [
+   "Aku nikmati paket sarapan bersama kopi."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/w_ogura_an",
+  "segs": [
+   "selai kacang merah"
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_ogura_an_0",
+  "segs": [
+   "Aku lihat selai kacang merah untuk paket sarapan."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_ogura_an_1",
+  "segs": [
+   "Aku taruh selai kacang merah di roti panggang."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_ogura_an_2",
+  "segs": [
+   "Aku ratakan selai kacang merah pakai pisau."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_ogura_an_3",
+  "segs": [
+   "Aku makan roti panggang dengan selai kacang merah."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/w_iced_coffee",
+  "segs": [
+   "kopi es"
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_iced_coffee_0",
+  "segs": [
+   "Di hari yang panas, aku pesan kopi es."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_iced_coffee_1",
+  "segs": [
+   "Kopi es datang dalam cangkir logam perak."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_iced_coffee_2",
+  "segs": [
+   "Aku masukkan sedotan ke kopi es."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_iced_coffee_3",
+  "segs": [
+   "Aku minum kopi es yang dingin."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/w_komeda_bell",
+  "segs": [
+   "bel panggil"
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_komeda_bell_0",
+  "segs": [
+   "Aku lihat bel panggil di meja."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_komeda_bell_1",
+  "segs": [
+   "Aku tekan bel panggil untuk memanggil pegawai."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_komeda_bell_2",
+  "segs": [
+   "Lewat bel panggil, aku minta tambah air."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_komeda_bell_3",
+  "segs": [
+   "Lewat bel panggil, aku minta bon tagihan."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/w_magazine_rack",
+  "segs": [
+   "rak majalah"
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_magazine_rack_0",
+  "segs": [
+   "Aku pergi ke rak majalah dekat pintu masuk."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_magazine_rack_1",
+  "segs": [
+   "Aku pilih majalah dari rak majalah."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_magazine_rack_2",
+  "segs": [
+   "Aku baca koran dari rak majalah di tempat duduk."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_magazine_rack_3",
+  "segs": [
+   "Aku kembalikan majalah yang sudah selesai dibaca ke rak majalah."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/w_komeda_counter",
+  "segs": [
+   "konter"
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_komeda_counter_0",
+  "segs": [
+   "Aku lihat siphon di konter."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_komeda_counter_1",
+  "segs": [
+   "Pegawai menyeduh kopi di konter."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_komeda_counter_2",
+  "segs": [
+   "Aku terima kopi yang baru dibuat di konter."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_komeda_counter_3",
+  "segs": [
+   "Aku minum kopi di kursi konter."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/w_komeda_register",
+  "segs": [
+   "kasir"
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_komeda_register_0",
+  "segs": [
+   "Aku bawa bon tagihan dan pergi ke kasir."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_komeda_register_1",
+  "segs": [
+   "Di kasir, aku serahkan bon tagihan ke pegawai."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_komeda_register_2",
+  "segs": [
+   "Aku bayar pakai kartu di kasir."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_komeda_register_3",
+  "segs": [
+   "Aku terima struk di kasir lalu keluar dari kedai."
+  ],
+  "voice": 0
+ },
+ {
   "out": "id/w_room_yakiniku_grill",
   "segs": [
    "panggangan & cerobong asap"
@@ -10533,6 +11268,216 @@
    "Aku bayar di kasir area hidangan panas, pencuci mulut & bayar."
   ],
   "voice": 0
+ },
+ {
+  "out": "id/w_room_marugame_kitchen",
+  "segs": [
+   "dapur & panci besar"
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_room_marugame_kitchen_0",
+  "segs": [
+   "Pegawai membuat udon di meja kerja area dapur & panci besar."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_room_marugame_kitchen_1",
+  "segs": [
+   "Udon direbus di panci besar area dapur & panci besar."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_room_marugame_kitchen_2",
+  "segs": [
+   "Udon yang baru direbus keluar dari area dapur & panci besar."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_room_marugame_kitchen_3",
+  "segs": [
+   "Udon dari area dapur & panci besar ditaruh di nampan."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/w_room_marugame_line",
+  "segs": [
+   "jalur swalayan, tempura & onigiri"
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_room_marugame_line_0",
+  "segs": [
+   "Aku ambil nampan di jalur swalayan, tempura & onigiri."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_room_marugame_line_1",
+  "segs": [
+   "Aku terima udon di jalur swalayan, tempura & onigiri."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_room_marugame_line_2",
+  "segs": [
+   "Aku ambil tempura di jalur swalayan, tempura & onigiri."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_room_marugame_line_3",
+  "segs": [
+   "Aku pilih onigiri di jalur swalayan, tempura & onigiri."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/w_room_marugame_seat",
+  "segs": [
+   "bumbu, makan & bayar"
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_room_marugame_seat_0",
+  "segs": [
+   "Aku bayar di kasir area bumbu, makan & bayar."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_room_marugame_seat_1",
+  "segs": [
+   "Aku tambahkan daun bawang di pojok bumbu area bumbu, makan & bayar."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_room_marugame_seat_2",
+  "segs": [
+   "Aku makan udon di tempat duduk area bumbu, makan & bayar."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_room_marugame_seat_3",
+  "segs": [
+   "Aku kembalikan nampan ke tempat pengembalian nampan di area bumbu, makan & bayar."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/w_room_komeda_seat",
+  "segs": [
+   "sofa merah & tempat duduk"
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_room_komeda_seat_0",
+  "segs": [
+   "Aku pilih majalah di rak majalah area sofa merah & tempat duduk."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_room_komeda_seat_1",
+  "segs": [
+   "Aku duduk di kursi booth area sofa merah & tempat duduk."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_room_komeda_seat_2",
+  "segs": [
+   "Aku baca menu di area sofa merah & tempat duduk."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_room_komeda_seat_3",
+  "segs": [
+   "Aku tekan bel panggil di area sofa merah & tempat duduk."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/w_room_komeda_food",
+  "segs": [
+   "menu andalan & kopi"
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_room_komeda_food_0",
+  "segs": [
+   "Aku pesan kopi blend di area menu andalan & kopi."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_room_komeda_food_1",
+  "segs": [
+   "Aku makan paket sarapan di area menu andalan & kopi."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_room_komeda_food_2",
+  "segs": [
+   "Aku oleskan selai kacang merah di roti panggang di area menu andalan & kopi."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_room_komeda_food_3",
+  "segs": [
+   "Aku makan Shiro-Noir di area menu andalan & kopi."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/w_room_komeda_service",
+  "segs": [
+   "konter, majalah & bayar"
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_room_komeda_service_0",
+  "segs": [
+   "Pegawai menyeduh kopi di konter area konter, majalah & bayar."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_room_komeda_service_1",
+  "segs": [
+   "Aku ambil koran dari rak majalah di area konter, majalah & bayar."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_room_komeda_service_2",
+  "segs": [
+   "Aku minum kopi es di area konter, majalah & bayar."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_room_komeda_service_3",
+  "segs": [
+   "Aku bayar di kasir area konter, majalah & bayar."
+  ],
+  "voice": 2
  },
  {
   "out": "id/d_garden_1_0",
@@ -12059,5 +13004,117 @@
    "Iya, aku mau satu parfait. Setelah selesai makan, aku bawa bon tagihan dan bayar di kasir."
   ],
   "voice": 3
+ },
+ {
+  "out": "id/d_marugame_order_1_0",
+  "segs": [
+   "Selamat datang. Silakan ambil nampan dan pesan udon."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/d_marugame_order_1_1",
+  "segs": [
+   "Iya, aku mau satu kake udon. Ini udon yang direbus di panci besar, ya?"
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/d_marugame_order_1_2",
+  "segs": [
+   "Iya, baru saja dibuat. Mau tempura juga?"
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/d_marugame_order_1_3",
+  "segs": [
+   "Aku mau satu tempura udang dan satu onigiri. Aku ambil tempuranya pakai penjepit."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/d_marugame_seat_1_0",
+  "segs": [
+   "Aku bayar di kasir. Berapa harganya?"
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/d_marugame_seat_1_1",
+  "segs": [
+   "Tujuh ratus delapan puluh yen. Daun bawang dan remah tempura di pojok bumbu gratis, lho."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/d_marugame_seat_1_2",
+  "segs": [
+   "Makasih. Aku taruh daun bawang dan remah tempura di udon, lalu makan di tempat duduk."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/d_marugame_seat_1_3",
+  "segs": [
+   "Setelah selesai makan, tolong kembalikan nampan ke tempat pengembalian nampan."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/d_komeda_morning_1_0",
+  "segs": [
+   "Selamat datang. Silakan ke kursi booth dengan sofa merah di sana."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/d_komeda_morning_1_1",
+  "segs": [
+   "Makasih. Aku mau paket sarapan dan kopi blend."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/d_komeda_morning_1_2",
+  "segs": [
+   "Paket sarapan dapat roti panggang, telur rebus, dan selai kacang merah."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/d_komeda_morning_1_3",
+  "segs": [
+   "Aku oleskan selai kacang merah di roti panggang lalu makan. Kalau perlu apa-apa, aku tekan bel panggil, ya."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/d_komeda_dessert_1_0",
+  "segs": [
+   "Untuk pencuci mulut, aku mau Shiro Noir dan kopi es."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/d_komeda_dessert_1_1",
+  "segs": [
+   "Baik. Kopi esnya aku antar dalam cangkir logam perak. Baru diseduh di konter."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/d_komeda_dessert_1_2",
+  "segs": [
+   "Makasih. Sambil menunggu, aku baca majalah dari rak majalah."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/d_komeda_dessert_1_3",
+  "segs": [
+   "Untuk pembayaran, silakan ke kasir. Tolong bawa bon tagihannya."
+  ],
+  "voice": 2
  }
 ]

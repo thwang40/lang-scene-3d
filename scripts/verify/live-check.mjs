@@ -37,15 +37,15 @@ for (const [name, w, h] of [["desktop", 1440, 900], ["m375", 375, 667], ["m390",
   // v12：餐廳店型 🍜 拉麵食堂 → 🍣 藏壽司 → 🍛 すき家 → 🏠 家裡
   await p.selectOption("#cat", "restaurant"); await p.waitForTimeout(1800);
   const typeBtns = await p.evaluate(() => [...document.querySelectorAll("#rtypes [data-rtype]")].map((b) => b.dataset.rtype));
-  ok(typeBtns.join(",") === "restaurant,kurasushi,sukiya,ichiran,izakaya,yakiniku,famires", name + ": restaurant type switcher lists 拉麵食堂 / 藏壽司 / すき家 / 一蘭 / 居酒屋 / 燒肉店 / 家庭餐廳 (" + typeBtns.join(",") + ")");
-  for (const [tid, prefix, total] of [["kurasushi", "kura_", 17], ["sukiya", "sukiya_", 17], ["ichiran", "ichiran_", 14], ["izakaya", "izakaya_", 13], ["yakiniku", "yakiniku_", 13], ["famires", "famires_", 14]]) {
+  ok(typeBtns.join(",") === "restaurant,kurasushi,sukiya,ichiran,izakaya,yakiniku,famires,marugame,komeda", name + ": restaurant type switcher lists 拉麵食堂 / 藏壽司 / すき家 / 一蘭 / 居酒屋 / 燒肉店 / 家庭餐廳 / 丸龜製麵 / 客美多咖啡 (" + typeBtns.join(",") + ")");
+  for (const [tid, prefix, total] of [["kurasushi", "kura_", 17], ["sukiya", "sukiya_", 17], ["ichiran", "ichiran_", 14], ["izakaya", "izakaya_", 13], ["yakiniku", "yakiniku_", 13], ["famires", "famires_", 14], ["marugame", "marugame_", 14], ["komeda", "komeda_", 13]]) {
     await p.$eval('[data-rtype="' + tid + '"]', (e) => e.click()); await p.waitForTimeout(2200);
     const st = await p.evaluate(() => ({ cat: window.__lang.state.cat, sel: document.querySelector("#cat")?.value, learned: document.querySelector("#learned-count")?.textContent || "", roots: Object.fromEntries(Object.entries(window.__lang.sc.roots).map(([k, v]) => [k, v.visible])), pill: document.querySelector("#nav-toggle")?.innerText || "" }));
     const pins = await visPins();
     ok(st.cat === tid && st.sel === "restaurant" && st.roots[tid] === true && !st.roots.home && !st.roots.restaurant, name + ": switch to " + tid + " swaps scene and keeps 大分類 = 餐廳");
     ok(new RegExp("/ " + total + "$") .test(st.learned.trim()), name + ": " + tid + " learned counter is out of " + total + " (" + st.learned + ")");
     ok(pins.length > 0 && await p.evaluate(([ids, pre]) => ids.every((id) => (window.__lang.OBJECTS.find((o) => o.id === id)?.room || "").startsWith(pre)), [pins, prefix]), name + ": " + tid + " labels only (" + pins.length + ")");
-    if (w <= 860) ok(/藏壽司|すき家|一蘭|居酒屋|燒肉店|家庭餐廳/.test(st.pill), name + ": mobile pill shows restaurant type (" + st.pill + ")");
+    if (w <= 860) ok(/藏壽司|すき家|一蘭|居酒屋|燒肉店|家庭餐廳|丸龜製麵|客美多咖啡/.test(st.pill), name + ": mobile pill shows restaurant type (" + st.pill + ")");
   }
   await p.selectOption("#cat", "home"); await p.waitForTimeout(2000);
   const home = await p.evaluate(() => ({ cat: window.__lang.state.cat, learned: document.querySelector("#learned-count")?.textContent || "", floors: document.querySelector("#floors")?.innerText || "", roots: Object.fromEntries(Object.entries(window.__lang.sc.roots).map(([k, v]) => [k, v.visible])) }));

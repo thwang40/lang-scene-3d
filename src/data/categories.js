@@ -119,6 +119,30 @@ export const CATEGORIES = [
       { id: "famires_food", floor: "F", zh: "鐵板主餐・甜點結帳區", emoji: "🍳", bounds: [2.6, 1.0, 6.4, 5.0], view: { pos: [1.8, 3.2, 5.6], target: [4.4, 0.8, 2.6] }, name: { ja: J("鉄板・デザート・会計", "てっぱん・デザート・かいけい", "teppan dezaato kaikei"), id: { text: "Hidangan Panas, Pencuci Mulut & Bayar" }, en: { text: "Sizzling Plates, Dessert & Checkout" } } },
     ],
   },
+  {
+    id: "marugame", parent: "restaurant", zh: "丸龜製麵", emoji: "🍲", switchZh: "🍲 丸龜製麵", builder: "marugame", singleFloor: true, overviewZh: "全廳總覽",
+    subtitle: "開放式廚房大釜＋自助餐線天婦羅飯糰＋藥味角",
+    name: { ja: J("丸亀製麺", "まるがめせいめん", "marugame seimen"), id: { text: "Marugame Udon" }, en: { text: "Marugame Udon" } },
+    views: { all: { pos: [7.4, 9.0, 11.2], target: [-0.4, 0.7, -0.4] }, M: { pos: [7.4, 9.0, 11.2], target: [-0.4, 0.7, -0.4] } },
+    floors: [{ id: "M", zh: "丸龜製麵", emoji: "🍲", level: 0 }],
+    rooms: [
+      { id: "marugame_kitchen", floor: "M", zh: "廚房・大釜區", emoji: "♨️", bounds: [-6.3, -4.8, 6.3, -2.6], view: { pos: [0.6, 3.6, 0.6], target: [-1.0, 1.2, -4.2] }, name: { ja: J("厨房・大釜", "ちゅうぼう・おおがま", "chuubou oogama"), id: { text: "Dapur & Panci Besar" }, en: { text: "Kitchen & Big Pot" } } },
+      { id: "marugame_line", floor: "M", zh: "自助餐線・天婦羅飯糰區", emoji: "🍤", bounds: [-6.3, -2.6, 3.0, 0.2], view: { pos: [-0.6, 3.6, 3.2], target: [-1.6, 0.9, -1.6] }, name: { ja: J("セルフ・天ぷら・おにぎり", "セルフ・てんぷら・おにぎり", "serufu tenpura onigiri"), id: { text: "Jalur Swalayan, Tempura & Onigiri" }, en: { text: "Self-Serve Line, Tempura & Onigiri" } } },
+      { id: "marugame_seat", floor: "M", zh: "藥味・用餐結帳區", emoji: "🥢", bounds: [-6.3, 0.2, 6.3, 5.0], view: { pos: [1.8, 3.6, 6.6], target: [2.6, 0.8, 1.6] }, name: { ja: J("薬味・食事・会計", "やくみ・しょくじ・かいけい", "yakumi shokuji kaikei"), id: { text: "Bumbu, Makan & Bayar" }, en: { text: "Condiments, Dining & Checkout" } } },
+    ],
+  },
+  {
+    id: "komeda", parent: "restaurant", zh: "客美多咖啡", emoji: "☕", switchZh: "☕ 客美多咖啡", builder: "komeda", singleFloor: true, overviewZh: "全廳總覽",
+    subtitle: "紅絲絨沙發座位＋招牌甜點シロノワール＋早餐套餐",
+    name: { ja: J("コメダ珈琲", "コメダこーひー", "komeda koohii"), id: { text: "Komeda Coffee" }, en: { text: "Komeda Coffee" } },
+    views: { all: { pos: [7.6, 9.2, 11.6], target: [-0.4, 0.7, -0.4] }, K: { pos: [7.6, 9.2, 11.6], target: [-0.4, 0.7, -0.4] } },
+    floors: [{ id: "K", zh: "客美多咖啡", emoji: "☕", level: 0 }],
+    rooms: [
+      { id: "komeda_seat", floor: "K", zh: "紅沙發・座位區", emoji: "🛋️", bounds: [-6.3, -4.6, 3.0, 4.6], view: { pos: [0.8, 4.0, 4.8], target: [-2.8, 0.8, -0.6] }, name: { ja: J("赤いソファ・席", "あかいソファ・せき", "akai sofa seki"), id: { text: "Sofa Merah & Tempat Duduk" }, en: { text: "Red Sofas & Seating" } } },
+      { id: "komeda_food", floor: "K", zh: "招牌餐點・咖啡區", emoji: "🍨", bounds: [0.2, 0.6, 3.2, 3.8], view: { pos: [2.6, 2.8, 5.2], target: [1.6, 0.8, 2.2] }, name: { ja: J("名物・コーヒー", "めいぶつ・コーヒー", "meibutsu koohii"), id: { text: "Menu Andalan & Kopi" }, en: { text: "Signature Menu & Coffee" } } },
+      { id: "komeda_service", floor: "K", zh: "櫃台・雜誌結帳區", emoji: "🧾", bounds: [2.6, -4.8, 6.3, 5.0], view: { pos: [1.4, 3.6, 1.4], target: [4.6, 1.2, -3.8] }, name: { ja: J("カウンター・雑誌・会計", "カウンター・ざっし・かいけい", "kauntaa zasshi kaikei"), id: { text: "Konter, Majalah & Bayar" }, en: { text: "Counter, Magazines & Checkout" } } },
+    ],
+  },
 ];
 export const CATEGORY = Object.fromEntries(CATEGORIES.map((c) => [c.id, c]));
 // 🍜 餐廳的店型（拉麵食堂／藏壽司／すき家…）。新店型：加一個 parent: "restaurant" 的分類＋場景建構器即可。

@@ -13265,6 +13265,951 @@
   "voice": "ja-JP-NanamiNeural"
  },
  {
+  "file": "ja/w_noodle_vat.mp3",
+  "text": "おおがま",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_noodle_vat_0.mp3",
+  "text": "厨房の大釜を見ます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_noodle_vat_0.mp3",
+  "text": "厨房の大釜を見る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_noodle_vat_1.mp3",
+  "text": "大釜のお湯がぐつぐつ煮えます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_noodle_vat_1.mp3",
+  "text": "大釜のお湯がぐつぐつ煮える。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_noodle_vat_2.mp3",
+  "text": "店員が大釜にうどんを入れます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_noodle_vat_2.mp3",
+  "text": "店員が大釜にうどんを入れる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_noodle_vat_3.mp3",
+  "text": "大釜からゆでたうどんをざるで上げます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_noodle_vat_3.mp3",
+  "text": "大釜からゆでたうどんをざるで上げる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_noodle_prep.mp3",
+  "text": "さぎょうだい",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_noodle_prep_0.mp3",
+  "text": "厨房の作業台を見ます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_noodle_prep_0.mp3",
+  "text": "厨房の作業台を見る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_noodle_prep_1.mp3",
+  "text": "店員が作業台で生地を棒で伸ばします。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_noodle_prep_1.mp3",
+  "text": "店員が作業台で生地を棒で伸ばす。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_noodle_prep_2.mp3",
+  "text": "作業台で生地を包丁で切ります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_noodle_prep_2.mp3",
+  "text": "作業台で生地を包丁で切る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_noodle_prep_3.mp3",
+  "text": "切ったうどんを作業台から大釜へ運びます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_noodle_prep_3.mp3",
+  "text": "切ったうどんを作業台から大釜へ運ぶ。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_tray_rail.mp3",
+  "text": "トレー",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_tray_rail_0.mp3",
+  "text": "入口でトレーを取ります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_tray_rail_0.mp3",
+  "text": "入口でトレーを取る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_tray_rail_1.mp3",
+  "text": "トレーをレールにのせます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_tray_rail_1.mp3",
+  "text": "トレーをレールにのせる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_tray_rail_2.mp3",
+  "text": "トレーを押してうどんの所まで進めます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_tray_rail_2.mp3",
+  "text": "トレーを押してうどんの所まで進める。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_tray_rail_3.mp3",
+  "text": "料理をのせたトレーをレジまで運びます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_tray_rail_3.mp3",
+  "text": "料理をのせたトレーをレジまで運ぶ。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_udon_bowl.mp3",
+  "text": "うどん",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_udon_bowl_0.mp3",
+  "text": "店員にうどんを注文します。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_udon_bowl_0.mp3",
+  "text": "店員にうどんを注文する。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_udon_bowl_1.mp3",
+  "text": "店員がうどんにだしをかけます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_udon_bowl_1.mp3",
+  "text": "店員がうどんにだしをかける。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_udon_bowl_2.mp3",
+  "text": "うどんをトレーにのせます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_udon_bowl_2.mp3",
+  "text": "うどんをトレーにのせる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_udon_bowl_3.mp3",
+  "text": "席でうどんを食べます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_udon_bowl_3.mp3",
+  "text": "席でうどんを食べる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_tempura_shelf.mp3",
+  "text": "てんぷら",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_tempura_shelf_0.mp3",
+  "text": "天ぷらの棚を見ます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_tempura_shelf_0.mp3",
+  "text": "天ぷらの棚を見る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_tempura_shelf_1.mp3",
+  "text": "えびの天ぷらを選びます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_tempura_shelf_1.mp3",
+  "text": "えびの天ぷらを選ぶ。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_tempura_shelf_2.mp3",
+  "text": "トングで天ぷらを取ります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_tempura_shelf_2.mp3",
+  "text": "トングで天ぷらを取る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_tempura_shelf_3.mp3",
+  "text": "天ぷらをうどんのトレーにのせます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_tempura_shelf_3.mp3",
+  "text": "天ぷらをうどんのトレーにのせる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_onigiri_shelf.mp3",
+  "text": "おにぎり",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_onigiri_shelf_0.mp3",
+  "text": "おにぎりの棚を見ます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_onigiri_shelf_0.mp3",
+  "text": "おにぎりの棚を見る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_onigiri_shelf_1.mp3",
+  "text": "鮭のおにぎりを選びます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_onigiri_shelf_1.mp3",
+  "text": "鮭のおにぎりを選ぶ。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_onigiri_shelf_2.mp3",
+  "text": "おにぎりを一つ取ります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_onigiri_shelf_2.mp3",
+  "text": "おにぎりを一つ取る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_onigiri_shelf_3.mp3",
+  "text": "おにぎりをトレーにのせてレジへ行きます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_onigiri_shelf_3.mp3",
+  "text": "おにぎりをトレーにのせてレジへ行く。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_yakumi_corner.mp3",
+  "text": "やくみコーナー",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_yakumi_corner_0.mp3",
+  "text": "レジの横の薬味コーナーへ行きます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_yakumi_corner_0.mp3",
+  "text": "レジの横の薬味コーナーへ行く。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_yakumi_corner_1.mp3",
+  "text": "薬味コーナーでねぎを取ります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_yakumi_corner_1.mp3",
+  "text": "薬味コーナーでねぎを取る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_yakumi_corner_2.mp3",
+  "text": "薬味コーナーで天かすも入れます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_yakumi_corner_2.mp3",
+  "text": "薬味コーナーで天かすも入れる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_yakumi_corner_3.mp3",
+  "text": "薬味コーナーのだしの蛇口からだしを入れます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_yakumi_corner_3.mp3",
+  "text": "薬味コーナーのだしの蛇口からだしを入れる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_negi_tub.mp3",
+  "text": "ねぎ",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_negi_tub_0.mp3",
+  "text": "薬味コーナーのねぎを見ます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_negi_tub_0.mp3",
+  "text": "薬味コーナーのねぎを見る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_negi_tub_1.mp3",
+  "text": "ねぎをスプーンですくいます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_negi_tub_1.mp3",
+  "text": "ねぎをスプーンですくう。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_negi_tub_2.mp3",
+  "text": "ねぎをうどんにのせます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_negi_tub_2.mp3",
+  "text": "ねぎをうどんにのせる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_negi_tub_3.mp3",
+  "text": "ねぎをたっぷりのせたうどんを食べます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_negi_tub_3.mp3",
+  "text": "ねぎをたっぷりのせたうどんを食べる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_tenkasu_tub.mp3",
+  "text": "てんかす",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_tenkasu_tub_0.mp3",
+  "text": "天かすの入れ物を見ます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_tenkasu_tub_0.mp3",
+  "text": "天かすの入れ物を見る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_tenkasu_tub_1.mp3",
+  "text": "天かすをスプーンですくいます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_tenkasu_tub_1.mp3",
+  "text": "天かすをスプーンですくう。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_tenkasu_tub_2.mp3",
+  "text": "天かすをうどんに入れます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_tenkasu_tub_2.mp3",
+  "text": "天かすをうどんに入れる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_tenkasu_tub_3.mp3",
+  "text": "天かすがだしを吸っておいしくなります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_tenkasu_tub_3.mp3",
+  "text": "天かすがだしを吸っておいしくなる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_marugame_register.mp3",
+  "text": "レジ",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_marugame_register_0.mp3",
+  "text": "トレーを持ってレジへ行きます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_marugame_register_0.mp3",
+  "text": "トレーを持ってレジへ行く。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_marugame_register_1.mp3",
+  "text": "レジで店員がうどんの値段を言います。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_marugame_register_1.mp3",
+  "text": "レジで店員がうどんの値段を言う。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_marugame_register_2.mp3",
+  "text": "レジでお金を払います。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_marugame_register_2.mp3",
+  "text": "レジでお金を払う。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_marugame_register_3.mp3",
+  "text": "レジでレシートを受け取ります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_marugame_register_3.mp3",
+  "text": "レジでレシートを受け取る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_marugame_return.mp3",
+  "text": "へんきゃくぐち",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_marugame_return_0.mp3",
+  "text": "食べ終わってトレーを返却口へ運びます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_marugame_return_0.mp3",
+  "text": "食べ終わってトレーを返却口へ運ぶ。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_marugame_return_1.mp3",
+  "text": "返却口でどんぶりとトレーを分けます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_marugame_return_1.mp3",
+  "text": "返却口でどんぶりとトレーを分ける。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_marugame_return_2.mp3",
+  "text": "返却口にトレーを重ねます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_marugame_return_2.mp3",
+  "text": "返却口にトレーを重ねる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_marugame_return_3.mp3",
+  "text": "返却口の横のごみ箱にごみを捨てます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_marugame_return_3.mp3",
+  "text": "返却口の横のごみ箱にごみを捨てる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_komeda_booth.mp3",
+  "text": "ボックスせき",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_komeda_booth_0.mp3",
+  "text": "赤いソファのボックス席を見ます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_komeda_booth_0.mp3",
+  "text": "赤いソファのボックス席を見る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_komeda_booth_1.mp3",
+  "text": "ボックス席の赤いソファに座ります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_komeda_booth_1.mp3",
+  "text": "ボックス席の赤いソファに座る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_komeda_booth_2.mp3",
+  "text": "ボックス席でメニューを読みます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_komeda_booth_2.mp3",
+  "text": "ボックス席でメニューを読む。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_komeda_booth_3.mp3",
+  "text": "ボックス席でゆっくりコーヒーを飲みます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_komeda_booth_3.mp3",
+  "text": "ボックス席でゆっくりコーヒーを飲む。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_blend_coffee.mp3",
+  "text": "ブレンドコーヒー",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_blend_coffee_0.mp3",
+  "text": "店員にブレンドコーヒーを注文します。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_blend_coffee_0.mp3",
+  "text": "店員にブレンドコーヒーを注文する。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_blend_coffee_1.mp3",
+  "text": "店員がブレンドコーヒーを持ってきます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_blend_coffee_1.mp3",
+  "text": "店員がブレンドコーヒーを持ってくる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_blend_coffee_2.mp3",
+  "text": "ブレンドコーヒーにミルクを入れます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_blend_coffee_2.mp3",
+  "text": "ブレンドコーヒーにミルクを入れる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_blend_coffee_3.mp3",
+  "text": "温かいブレンドコーヒーを飲みます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_blend_coffee_3.mp3",
+  "text": "温かいブレンドコーヒーを飲む。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_shiro_noir.mp3",
+  "text": "シロノワール",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_shiro_noir_0.mp3",
+  "text": "メニューでシロノワールを見ます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_shiro_noir_0.mp3",
+  "text": "メニューでシロノワールを見る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_shiro_noir_1.mp3",
+  "text": "デザートにシロノワールを注文します。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_shiro_noir_1.mp3",
+  "text": "デザートにシロノワールを注文する。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_shiro_noir_2.mp3",
+  "text": "シロノワールにメープルシロップをかけます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_shiro_noir_2.mp3",
+  "text": "シロノワールにメープルシロップをかける。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_shiro_noir_3.mp3",
+  "text": "ソフトクリームと一緒にシロノワールを食べます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_shiro_noir_3.mp3",
+  "text": "ソフトクリームと一緒にシロノワールを食べる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_morning_set.mp3",
+  "text": "モーニング",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_morning_set_0.mp3",
+  "text": "朝にモーニングを注文します。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_morning_set_0.mp3",
+  "text": "朝にモーニングを注文する。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_morning_set_1.mp3",
+  "text": "モーニングのトーストにバターをぬります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_morning_set_1.mp3",
+  "text": "モーニングのトーストにバターをぬる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_morning_set_2.mp3",
+  "text": "モーニングのゆで卵を食べます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_morning_set_2.mp3",
+  "text": "モーニングのゆで卵を食べる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_morning_set_3.mp3",
+  "text": "コーヒーと一緒にモーニングを楽しみます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_morning_set_3.mp3",
+  "text": "コーヒーと一緒にモーニングを楽しむ。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_ogura_an.mp3",
+  "text": "おぐらあん",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_ogura_an_0.mp3",
+  "text": "モーニングの小倉あんを見ます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_ogura_an_0.mp3",
+  "text": "モーニングの小倉あんを見る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_ogura_an_1.mp3",
+  "text": "小倉あんをトーストにのせます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_ogura_an_1.mp3",
+  "text": "小倉あんをトーストにのせる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_ogura_an_2.mp3",
+  "text": "小倉あんをナイフで広げます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_ogura_an_2.mp3",
+  "text": "小倉あんをナイフで広げる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_ogura_an_3.mp3",
+  "text": "小倉あんのトーストを食べます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_ogura_an_3.mp3",
+  "text": "小倉あんのトーストを食べる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_iced_coffee.mp3",
+  "text": "アイスコーヒー",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_iced_coffee_0.mp3",
+  "text": "暑い日にアイスコーヒーを注文します。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_iced_coffee_0.mp3",
+  "text": "暑い日にアイスコーヒーを注文する。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_iced_coffee_1.mp3",
+  "text": "アイスコーヒーが銀のジョッキで来ます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_iced_coffee_1.mp3",
+  "text": "アイスコーヒーが銀のジョッキで来る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_iced_coffee_2.mp3",
+  "text": "アイスコーヒーにストローを入れます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_iced_coffee_2.mp3",
+  "text": "アイスコーヒーにストローを入れる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_iced_coffee_3.mp3",
+  "text": "冷たいアイスコーヒーを飲みます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_iced_coffee_3.mp3",
+  "text": "冷たいアイスコーヒーを飲む。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_komeda_bell.mp3",
+  "text": "よびだしベル",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_komeda_bell_0.mp3",
+  "text": "テーブルの呼び出しベルを見ます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_komeda_bell_0.mp3",
+  "text": "テーブルの呼び出しベルを見る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_komeda_bell_1.mp3",
+  "text": "呼び出しベルを押して店員を呼びます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_komeda_bell_1.mp3",
+  "text": "呼び出しベルを押して店員を呼ぶ。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_komeda_bell_2.mp3",
+  "text": "呼び出しベルで水のお代わりをお願いします。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_komeda_bell_2.mp3",
+  "text": "呼び出しベルで水のお代わりをお願いする。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_komeda_bell_3.mp3",
+  "text": "呼び出しベルでお会計をお願いします。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_komeda_bell_3.mp3",
+  "text": "呼び出しベルでお会計をお願いする。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_magazine_rack.mp3",
+  "text": "ざっしラック",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_magazine_rack_0.mp3",
+  "text": "入口の近くの雑誌ラックへ行きます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_magazine_rack_0.mp3",
+  "text": "入口の近くの雑誌ラックへ行く。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_magazine_rack_1.mp3",
+  "text": "雑誌ラックから雑誌を選びます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_magazine_rack_1.mp3",
+  "text": "雑誌ラックから雑誌を選ぶ。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_magazine_rack_2.mp3",
+  "text": "雑誌ラックの新聞を席で読みます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_magazine_rack_2.mp3",
+  "text": "雑誌ラックの新聞を席で読む。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_magazine_rack_3.mp3",
+  "text": "読み終わった雑誌を雑誌ラックに戻します。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_magazine_rack_3.mp3",
+  "text": "読み終わった雑誌を雑誌ラックに戻す。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_komeda_counter.mp3",
+  "text": "カウンター",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_komeda_counter_0.mp3",
+  "text": "カウンターのサイフォンを見ます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_komeda_counter_0.mp3",
+  "text": "カウンターのサイフォンを見る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_komeda_counter_1.mp3",
+  "text": "店員がカウンターでコーヒーをいれます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_komeda_counter_1.mp3",
+  "text": "店員がカウンターでコーヒーをいれる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_komeda_counter_2.mp3",
+  "text": "カウンターでできたてのコーヒーを受け取ります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_komeda_counter_2.mp3",
+  "text": "カウンターでできたてのコーヒーを受け取る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_komeda_counter_3.mp3",
+  "text": "カウンターの席でコーヒーを飲みます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_komeda_counter_3.mp3",
+  "text": "カウンターの席でコーヒーを飲む。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_komeda_register.mp3",
+  "text": "レジ",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_komeda_register_0.mp3",
+  "text": "伝票を持ってレジへ行きます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_komeda_register_0.mp3",
+  "text": "伝票を持ってレジへ行く。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_komeda_register_1.mp3",
+  "text": "レジで伝票を店員に渡します。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_komeda_register_1.mp3",
+  "text": "レジで伝票を店員に渡す。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_komeda_register_2.mp3",
+  "text": "レジでカードで払います。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_komeda_register_2.mp3",
+  "text": "レジでカードで払う。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_komeda_register_3.mp3",
+  "text": "レジでレシートを受け取って店を出ます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_komeda_register_3.mp3",
+  "text": "レジでレシートを受け取って店を出る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
   "file": "ja/w_room_yakiniku_grill.mp3",
   "text": "やきあみ・ダクト",
   "voice": "ja-JP-NanamiNeural"
@@ -13532,6 +14477,276 @@
  {
   "file": "ja/x_room_famires_food_3.mp3",
   "text": "鉄板・デザート・会計のレジで払う。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_room_marugame_kitchen.mp3",
+  "text": "ちゅうぼう・おおがま",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_marugame_kitchen_0.mp3",
+  "text": "厨房・大釜の作業台でうどんを打ちます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_marugame_kitchen_0.mp3",
+  "text": "厨房・大釜の作業台でうどんを打つ。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_marugame_kitchen_1.mp3",
+  "text": "厨房・大釜の大釜でうどんをゆでます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_marugame_kitchen_1.mp3",
+  "text": "厨房・大釜の大釜でうどんをゆでる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_marugame_kitchen_2.mp3",
+  "text": "厨房・大釜からゆでたてのうどんが出ます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_marugame_kitchen_2.mp3",
+  "text": "厨房・大釜からゆでたてのうどんが出る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_marugame_kitchen_3.mp3",
+  "text": "厨房・大釜のうどんをトレーにのせます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_marugame_kitchen_3.mp3",
+  "text": "厨房・大釜のうどんをトレーにのせる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_room_marugame_line.mp3",
+  "text": "セルフ・てんぷら・おにぎり",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_marugame_line_0.mp3",
+  "text": "セルフ・天ぷら・おにぎりのトレーを取ります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_marugame_line_0.mp3",
+  "text": "セルフ・天ぷら・おにぎりのトレーを取る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_marugame_line_1.mp3",
+  "text": "セルフ・天ぷら・おにぎりでうどんを受け取ります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_marugame_line_1.mp3",
+  "text": "セルフ・天ぷら・おにぎりでうどんを受け取る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_marugame_line_2.mp3",
+  "text": "セルフ・天ぷら・おにぎりで天ぷらを取ります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_marugame_line_2.mp3",
+  "text": "セルフ・天ぷら・おにぎりで天ぷらを取る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_marugame_line_3.mp3",
+  "text": "セルフ・天ぷら・おにぎりでおにぎりを選びます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_marugame_line_3.mp3",
+  "text": "セルフ・天ぷら・おにぎりでおにぎりを選ぶ。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_room_marugame_seat.mp3",
+  "text": "やくみ・しょくじ・かいけい",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_marugame_seat_0.mp3",
+  "text": "薬味・食事・会計のレジで払います。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_marugame_seat_0.mp3",
+  "text": "薬味・食事・会計のレジで払う。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_marugame_seat_1.mp3",
+  "text": "薬味・食事・会計の薬味コーナーでねぎをのせます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_marugame_seat_1.mp3",
+  "text": "薬味・食事・会計の薬味コーナーでねぎをのせる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_marugame_seat_2.mp3",
+  "text": "薬味・食事・会計の席でうどんを食べます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_marugame_seat_2.mp3",
+  "text": "薬味・食事・会計の席でうどんを食べる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_marugame_seat_3.mp3",
+  "text": "薬味・食事・会計の返却口にトレーを返します。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_marugame_seat_3.mp3",
+  "text": "薬味・食事・会計の返却口にトレーを返す。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_room_komeda_seat.mp3",
+  "text": "あかいソファ・せき",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_komeda_seat_0.mp3",
+  "text": "赤いソファ・席の雑誌ラックで雑誌を選びます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_komeda_seat_0.mp3",
+  "text": "赤いソファ・席の雑誌ラックで雑誌を選ぶ。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_komeda_seat_1.mp3",
+  "text": "赤いソファ・席のボックス席に座ります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_komeda_seat_1.mp3",
+  "text": "赤いソファ・席のボックス席に座る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_komeda_seat_2.mp3",
+  "text": "赤いソファ・席でメニューを読みます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_komeda_seat_2.mp3",
+  "text": "赤いソファ・席でメニューを読む。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_komeda_seat_3.mp3",
+  "text": "赤いソファ・席の呼び出しベルを押します。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_komeda_seat_3.mp3",
+  "text": "赤いソファ・席の呼び出しベルを押す。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_room_komeda_food.mp3",
+  "text": "めいぶつ・コーヒー",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_komeda_food_0.mp3",
+  "text": "名物・コーヒーのブレンドコーヒーを注文します。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_komeda_food_0.mp3",
+  "text": "名物・コーヒーのブレンドコーヒーを注文する。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_komeda_food_1.mp3",
+  "text": "名物・コーヒーのモーニングを食べます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_komeda_food_1.mp3",
+  "text": "名物・コーヒーのモーニングを食べる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_komeda_food_2.mp3",
+  "text": "名物・コーヒーの小倉あんをトーストにぬります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_komeda_food_2.mp3",
+  "text": "名物・コーヒーの小倉あんをトーストにぬる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_komeda_food_3.mp3",
+  "text": "名物・コーヒーのシロノワールを食べます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_komeda_food_3.mp3",
+  "text": "名物・コーヒーのシロノワールを食べる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_room_komeda_service.mp3",
+  "text": "カウンター・ざっし・かいけい",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_komeda_service_0.mp3",
+  "text": "カウンター・雑誌・会計のカウンターでコーヒーをいれます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_komeda_service_0.mp3",
+  "text": "カウンター・雑誌・会計のカウンターでコーヒーをいれる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_komeda_service_1.mp3",
+  "text": "カウンター・雑誌・会計の雑誌ラックから新聞を取ります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_komeda_service_1.mp3",
+  "text": "カウンター・雑誌・会計の雑誌ラックから新聞を取る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_komeda_service_2.mp3",
+  "text": "カウンター・雑誌・会計のアイスコーヒーを飲みます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_komeda_service_2.mp3",
+  "text": "カウンター・雑誌・会計のアイスコーヒーを飲む。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_komeda_service_3.mp3",
+  "text": "カウンター・雑誌・会計のレジで払います。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_komeda_service_3.mp3",
+  "text": "カウンター・雑誌・会計のレジで払う。",
   "voice": "ja-JP-NanamiNeural"
  },
  {
@@ -14623,6 +15838,86 @@
   "file": "ja/d_famires_robot_1_3.mp3",
   "text": "はい、パフェを一つお願いします。食べ終わったら、伝票を持ってレジで払います。",
   "voice": "ja-JP-KeitaNeural"
+ },
+ {
+  "file": "ja/d_marugame_order_1_0.mp3",
+  "text": "いらっしゃいませ。トレーを取って、うどんを注文してください。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/d_marugame_order_1_1.mp3",
+  "text": "はい、かけうどんを一つお願いします。大釜でゆでたうどんですね。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ {
+  "file": "ja/d_marugame_order_1_2.mp3",
+  "text": "はい、打ちたてです。天ぷらはいかがですか。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/d_marugame_order_1_3.mp3",
+  "text": "えびの天ぷらを一つと、おにぎりを一つください。トングで天ぷらを取ります。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ {
+  "file": "ja/d_marugame_seat_1_0.mp3",
+  "text": "レジで払います。いくらですか。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ {
+  "file": "ja/d_marugame_seat_1_1.mp3",
+  "text": "七百八十円です。薬味コーナーのねぎと天かすは無料ですよ。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/d_marugame_seat_1_2.mp3",
+  "text": "ありがとう。ねぎと天かすをうどんにのせて、席で食べます。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ {
+  "file": "ja/d_marugame_seat_1_3.mp3",
+  "text": "食べ終わったら、トレーを返却口に返してください。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/d_komeda_morning_1_0.mp3",
+  "text": "いらっしゃいませ。あちらの赤いソファのボックス席へどうぞ。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/d_komeda_morning_1_1.mp3",
+  "text": "ありがとう。モーニングとブレンドコーヒーをお願いします。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ {
+  "file": "ja/d_komeda_morning_1_2.mp3",
+  "text": "モーニングにはトーストとゆで卵、小倉あんがつきます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/d_komeda_morning_1_3.mp3",
+  "text": "小倉あんをトーストにぬって食べます。何かあれば呼び出しベルを押しますね。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ {
+  "file": "ja/d_komeda_dessert_1_0.mp3",
+  "text": "デザートにシロノワールと、アイスコーヒーをお願いします。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ {
+  "file": "ja/d_komeda_dessert_1_1.mp3",
+  "text": "かしこまりました。アイスコーヒーは銀のジョッキでお持ちします。カウンターで淹れたてです。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/d_komeda_dessert_1_2.mp3",
+  "text": "ありがとう。待っている間に、雑誌ラックの雑誌を読みます。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ {
+  "file": "ja/d_komeda_dessert_1_3.mp3",
+  "text": "お会計はレジでお願いします。伝票をお持ちください。",
+  "voice": "ja-JP-NanamiNeural"
  },
  {
   "file": "id/w_flower.mp3",
@@ -22000,6 +23295,531 @@
   "voice": "id-ID-GadisNeural"
  },
  {
+  "file": "id/w_noodle_vat.mp3",
+  "text": "panci besar",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_noodle_vat_0.mp3",
+  "text": "Aku lihat panci besar di dapur.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_noodle_vat_1.mp3",
+  "text": "Air di panci besar mendidih.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_noodle_vat_2.mp3",
+  "text": "Pegawai memasukkan udon ke panci besar.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_noodle_vat_3.mp3",
+  "text": "Aku angkat udon yang sudah matang dari panci besar pakai saringan.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_noodle_prep.mp3",
+  "text": "meja kerja",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_noodle_prep_0.mp3",
+  "text": "Aku lihat meja kerja di dapur.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_noodle_prep_1.mp3",
+  "text": "Pegawai memipihkan adonan dengan penggiling di meja kerja.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_noodle_prep_2.mp3",
+  "text": "Di meja kerja, adonan dipotong pakai pisau.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_noodle_prep_3.mp3",
+  "text": "Udon yang sudah dipotong dibawa dari meja kerja ke panci besar.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_tray_rail.mp3",
+  "text": "nampan",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_tray_rail_0.mp3",
+  "text": "Aku ambil nampan di pintu masuk.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_tray_rail_1.mp3",
+  "text": "Aku taruh nampan di rel.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_tray_rail_2.mp3",
+  "text": "Aku dorong nampan sampai ke tempat udon.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_tray_rail_3.mp3",
+  "text": "Aku bawa nampan yang berisi makanan sampai ke kasir.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_udon_bowl.mp3",
+  "text": "udon",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_udon_bowl_0.mp3",
+  "text": "Aku pesan udon ke pegawai.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_udon_bowl_1.mp3",
+  "text": "Pegawai menuang kaldu dashi ke udon.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_udon_bowl_2.mp3",
+  "text": "Aku taruh udon di nampan.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_udon_bowl_3.mp3",
+  "text": "Aku makan udon di tempat duduk.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_tempura_shelf.mp3",
+  "text": "tempura",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_tempura_shelf_0.mp3",
+  "text": "Aku lihat rak tempura.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_tempura_shelf_1.mp3",
+  "text": "Aku pilih tempura udang.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_tempura_shelf_2.mp3",
+  "text": "Aku ambil tempura pakai penjepit.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_tempura_shelf_3.mp3",
+  "text": "Aku taruh tempura di nampan udon.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_onigiri_shelf.mp3",
+  "text": "onigiri",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_onigiri_shelf_0.mp3",
+  "text": "Aku lihat rak onigiri.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_onigiri_shelf_1.mp3",
+  "text": "Aku pilih onigiri salmon.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_onigiri_shelf_2.mp3",
+  "text": "Aku ambil satu onigiri.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_onigiri_shelf_3.mp3",
+  "text": "Aku taruh onigiri di nampan lalu pergi ke kasir.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_yakumi_corner.mp3",
+  "text": "pojok bumbu",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_yakumi_corner_0.mp3",
+  "text": "Aku pergi ke pojok bumbu di sebelah kasir.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_yakumi_corner_1.mp3",
+  "text": "Aku ambil daun bawang di pojok bumbu.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_yakumi_corner_2.mp3",
+  "text": "Di pojok bumbu, aku tambahkan remah tempura juga.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_yakumi_corner_3.mp3",
+  "text": "Aku tuang dashi dari keran dashi di pojok bumbu.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_negi_tub.mp3",
+  "text": "daun bawang",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_negi_tub_0.mp3",
+  "text": "Aku lihat daun bawang di pojok bumbu.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_negi_tub_1.mp3",
+  "text": "Aku ambil daun bawang pakai sendok.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_negi_tub_2.mp3",
+  "text": "Aku taruh daun bawang di atas udon.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_negi_tub_3.mp3",
+  "text": "Aku makan udon yang diberi banyak daun bawang.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_tenkasu_tub.mp3",
+  "text": "remah tempura",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_tenkasu_tub_0.mp3",
+  "text": "Aku lihat wadah remah tempura.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_tenkasu_tub_1.mp3",
+  "text": "Aku ambil remah tempura pakai sendok.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_tenkasu_tub_2.mp3",
+  "text": "Aku masukkan remah tempura ke udon.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_tenkasu_tub_3.mp3",
+  "text": "Remah tempura menyerap dashi dan jadi enak.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_marugame_register.mp3",
+  "text": "kasir",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_marugame_register_0.mp3",
+  "text": "Aku bawa nampan dan pergi ke kasir.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_marugame_register_1.mp3",
+  "text": "Di kasir, pegawai menyebutkan harga udon.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_marugame_register_2.mp3",
+  "text": "Aku bayar di kasir.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_marugame_register_3.mp3",
+  "text": "Aku terima struk di kasir.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_marugame_return.mp3",
+  "text": "tempat pengembalian nampan",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_marugame_return_0.mp3",
+  "text": "Setelah selesai makan, aku bawa nampan ke tempat pengembalian nampan.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_marugame_return_1.mp3",
+  "text": "Di tempat pengembalian nampan, aku pisahkan mangkuk dan nampan.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_marugame_return_2.mp3",
+  "text": "Aku tumpuk nampan di tempat pengembalian nampan.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_marugame_return_3.mp3",
+  "text": "Aku buang sampah di tempat sampah sebelah tempat pengembalian nampan.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_komeda_booth.mp3",
+  "text": "kursi booth",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_komeda_booth_0.mp3",
+  "text": "Aku lihat kursi booth dengan sofa merah.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_komeda_booth_1.mp3",
+  "text": "Aku duduk di sofa merah kursi booth.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_komeda_booth_2.mp3",
+  "text": "Aku baca menu di kursi booth.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_komeda_booth_3.mp3",
+  "text": "Aku minum kopi dengan santai di kursi booth.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_blend_coffee.mp3",
+  "text": "kopi blend",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_blend_coffee_0.mp3",
+  "text": "Aku pesan kopi blend ke pegawai.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_blend_coffee_1.mp3",
+  "text": "Pegawai membawakan kopi blend.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_blend_coffee_2.mp3",
+  "text": "Aku tambahkan susu ke kopi blend.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_blend_coffee_3.mp3",
+  "text": "Aku minum kopi blend yang hangat.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_shiro_noir.mp3",
+  "text": "Shiro Noir",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_shiro_noir_0.mp3",
+  "text": "Aku lihat Shiro-Noir di menu.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_shiro_noir_1.mp3",
+  "text": "Aku pesan Shiro-Noir untuk pencuci mulut.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_shiro_noir_2.mp3",
+  "text": "Aku tuang sirup maple ke Shiro-Noir.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_shiro_noir_3.mp3",
+  "text": "Aku makan Shiro-Noir bersama es krim lembutnya.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_morning_set.mp3",
+  "text": "paket sarapan",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_morning_set_0.mp3",
+  "text": "Aku pesan paket sarapan di pagi hari.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_morning_set_1.mp3",
+  "text": "Aku oleskan mentega di roti panggang paket sarapan.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_morning_set_2.mp3",
+  "text": "Aku makan telur rebus dari paket sarapan.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_morning_set_3.mp3",
+  "text": "Aku nikmati paket sarapan bersama kopi.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_ogura_an.mp3",
+  "text": "selai kacang merah",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_ogura_an_0.mp3",
+  "text": "Aku lihat selai kacang merah untuk paket sarapan.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_ogura_an_1.mp3",
+  "text": "Aku taruh selai kacang merah di roti panggang.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_ogura_an_2.mp3",
+  "text": "Aku ratakan selai kacang merah pakai pisau.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_ogura_an_3.mp3",
+  "text": "Aku makan roti panggang dengan selai kacang merah.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_iced_coffee.mp3",
+  "text": "kopi es",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_iced_coffee_0.mp3",
+  "text": "Di hari yang panas, aku pesan kopi es.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_iced_coffee_1.mp3",
+  "text": "Kopi es datang dalam cangkir logam perak.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_iced_coffee_2.mp3",
+  "text": "Aku masukkan sedotan ke kopi es.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_iced_coffee_3.mp3",
+  "text": "Aku minum kopi es yang dingin.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_komeda_bell.mp3",
+  "text": "bel panggil",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_komeda_bell_0.mp3",
+  "text": "Aku lihat bel panggil di meja.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_komeda_bell_1.mp3",
+  "text": "Aku tekan bel panggil untuk memanggil pegawai.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_komeda_bell_2.mp3",
+  "text": "Lewat bel panggil, aku minta tambah air.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_komeda_bell_3.mp3",
+  "text": "Lewat bel panggil, aku minta bon tagihan.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_magazine_rack.mp3",
+  "text": "rak majalah",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_magazine_rack_0.mp3",
+  "text": "Aku pergi ke rak majalah dekat pintu masuk.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_magazine_rack_1.mp3",
+  "text": "Aku pilih majalah dari rak majalah.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_magazine_rack_2.mp3",
+  "text": "Aku baca koran dari rak majalah di tempat duduk.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_magazine_rack_3.mp3",
+  "text": "Aku kembalikan majalah yang sudah selesai dibaca ke rak majalah.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_komeda_counter.mp3",
+  "text": "konter",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_komeda_counter_0.mp3",
+  "text": "Aku lihat siphon di konter.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_komeda_counter_1.mp3",
+  "text": "Pegawai menyeduh kopi di konter.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_komeda_counter_2.mp3",
+  "text": "Aku terima kopi yang baru dibuat di konter.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_komeda_counter_3.mp3",
+  "text": "Aku minum kopi di kursi konter.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_komeda_register.mp3",
+  "text": "kasir",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_komeda_register_0.mp3",
+  "text": "Aku bawa bon tagihan dan pergi ke kasir.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_komeda_register_1.mp3",
+  "text": "Di kasir, aku serahkan bon tagihan ke pegawai.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_komeda_register_2.mp3",
+  "text": "Aku bayar pakai kartu di kasir.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_komeda_register_3.mp3",
+  "text": "Aku terima struk di kasir lalu keluar dari kedai.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
   "file": "id/w_room_yakiniku_grill.mp3",
   "text": "panggangan & cerobong asap",
   "voice": "id-ID-GadisNeural"
@@ -22147,6 +23967,156 @@
  {
   "file": "id/p_room_famires_food_3.mp3",
   "text": "Aku bayar di kasir area hidangan panas, pencuci mulut & bayar.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_room_marugame_kitchen.mp3",
+  "text": "dapur & panci besar",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_marugame_kitchen_0.mp3",
+  "text": "Pegawai membuat udon di meja kerja area dapur & panci besar.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_marugame_kitchen_1.mp3",
+  "text": "Udon direbus di panci besar area dapur & panci besar.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_marugame_kitchen_2.mp3",
+  "text": "Udon yang baru direbus keluar dari area dapur & panci besar.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_marugame_kitchen_3.mp3",
+  "text": "Udon dari area dapur & panci besar ditaruh di nampan.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_room_marugame_line.mp3",
+  "text": "jalur swalayan, tempura & onigiri",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_marugame_line_0.mp3",
+  "text": "Aku ambil nampan di jalur swalayan, tempura & onigiri.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_marugame_line_1.mp3",
+  "text": "Aku terima udon di jalur swalayan, tempura & onigiri.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_marugame_line_2.mp3",
+  "text": "Aku ambil tempura di jalur swalayan, tempura & onigiri.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_marugame_line_3.mp3",
+  "text": "Aku pilih onigiri di jalur swalayan, tempura & onigiri.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_room_marugame_seat.mp3",
+  "text": "bumbu, makan & bayar",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_marugame_seat_0.mp3",
+  "text": "Aku bayar di kasir area bumbu, makan & bayar.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_marugame_seat_1.mp3",
+  "text": "Aku tambahkan daun bawang di pojok bumbu area bumbu, makan & bayar.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_marugame_seat_2.mp3",
+  "text": "Aku makan udon di tempat duduk area bumbu, makan & bayar.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_marugame_seat_3.mp3",
+  "text": "Aku kembalikan nampan ke tempat pengembalian nampan di area bumbu, makan & bayar.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_room_komeda_seat.mp3",
+  "text": "sofa merah & tempat duduk",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_komeda_seat_0.mp3",
+  "text": "Aku pilih majalah di rak majalah area sofa merah & tempat duduk.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_komeda_seat_1.mp3",
+  "text": "Aku duduk di kursi booth area sofa merah & tempat duduk.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_komeda_seat_2.mp3",
+  "text": "Aku baca menu di area sofa merah & tempat duduk.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_komeda_seat_3.mp3",
+  "text": "Aku tekan bel panggil di area sofa merah & tempat duduk.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_room_komeda_food.mp3",
+  "text": "menu andalan & kopi",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_komeda_food_0.mp3",
+  "text": "Aku pesan kopi blend di area menu andalan & kopi.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_komeda_food_1.mp3",
+  "text": "Aku makan paket sarapan di area menu andalan & kopi.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_komeda_food_2.mp3",
+  "text": "Aku oleskan selai kacang merah di roti panggang di area menu andalan & kopi.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_komeda_food_3.mp3",
+  "text": "Aku makan Shiro-Noir di area menu andalan & kopi.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_room_komeda_service.mp3",
+  "text": "konter, majalah & bayar",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_komeda_service_0.mp3",
+  "text": "Pegawai menyeduh kopi di konter area konter, majalah & bayar.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_komeda_service_1.mp3",
+  "text": "Aku ambil koran dari rak majalah di area konter, majalah & bayar.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_komeda_service_2.mp3",
+  "text": "Aku minum kopi es di area konter, majalah & bayar.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_komeda_service_3.mp3",
+  "text": "Aku bayar di kasir area konter, majalah & bayar.",
   "voice": "id-ID-GadisNeural"
  },
  {
@@ -23238,6 +25208,86 @@
   "file": "id/d_famires_robot_1_3.mp3",
   "text": "Iya, aku mau satu parfait. Setelah selesai makan, aku bawa bon tagihan dan bayar di kasir.",
   "voice": "id-ID-ArdiNeural"
+ },
+ {
+  "file": "id/d_marugame_order_1_0.mp3",
+  "text": "Selamat datang. Silakan ambil nampan dan pesan udon.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/d_marugame_order_1_1.mp3",
+  "text": "Iya, aku mau satu kake udon. Ini udon yang direbus di panci besar, ya?",
+  "voice": "id-ID-ArdiNeural"
+ },
+ {
+  "file": "id/d_marugame_order_1_2.mp3",
+  "text": "Iya, baru saja dibuat. Mau tempura juga?",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/d_marugame_order_1_3.mp3",
+  "text": "Aku mau satu tempura udang dan satu onigiri. Aku ambil tempuranya pakai penjepit.",
+  "voice": "id-ID-ArdiNeural"
+ },
+ {
+  "file": "id/d_marugame_seat_1_0.mp3",
+  "text": "Aku bayar di kasir. Berapa harganya?",
+  "voice": "id-ID-ArdiNeural"
+ },
+ {
+  "file": "id/d_marugame_seat_1_1.mp3",
+  "text": "Tujuh ratus delapan puluh yen. Daun bawang dan remah tempura di pojok bumbu gratis, lho.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/d_marugame_seat_1_2.mp3",
+  "text": "Makasih. Aku taruh daun bawang dan remah tempura di udon, lalu makan di tempat duduk.",
+  "voice": "id-ID-ArdiNeural"
+ },
+ {
+  "file": "id/d_marugame_seat_1_3.mp3",
+  "text": "Setelah selesai makan, tolong kembalikan nampan ke tempat pengembalian nampan.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/d_komeda_morning_1_0.mp3",
+  "text": "Selamat datang. Silakan ke kursi booth dengan sofa merah di sana.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/d_komeda_morning_1_1.mp3",
+  "text": "Makasih. Aku mau paket sarapan dan kopi blend.",
+  "voice": "id-ID-ArdiNeural"
+ },
+ {
+  "file": "id/d_komeda_morning_1_2.mp3",
+  "text": "Paket sarapan dapat roti panggang, telur rebus, dan selai kacang merah.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/d_komeda_morning_1_3.mp3",
+  "text": "Aku oleskan selai kacang merah di roti panggang lalu makan. Kalau perlu apa-apa, aku tekan bel panggil, ya.",
+  "voice": "id-ID-ArdiNeural"
+ },
+ {
+  "file": "id/d_komeda_dessert_1_0.mp3",
+  "text": "Untuk pencuci mulut, aku mau Shiro Noir dan kopi es.",
+  "voice": "id-ID-ArdiNeural"
+ },
+ {
+  "file": "id/d_komeda_dessert_1_1.mp3",
+  "text": "Baik. Kopi esnya aku antar dalam cangkir logam perak. Baru diseduh di konter.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/d_komeda_dessert_1_2.mp3",
+  "text": "Makasih. Sambil menunggu, aku baca majalah dari rak majalah.",
+  "voice": "id-ID-ArdiNeural"
+ },
+ {
+  "file": "id/d_komeda_dessert_1_3.mp3",
+  "text": "Untuk pembayaran, silakan ke kasir. Tolong bawa bon tagihannya.",
+  "voice": "id-ID-GadisNeural"
  },
  {
   "file": "en/w_flower.mp3",
@@ -30600,6 +32650,531 @@
   "voice": "en-US-JennyNeural"
  },
  {
+  "file": "en/w_noodle_vat.mp3",
+  "text": "big pot",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_noodle_vat_0.mp3",
+  "text": "I look at the big pot in the kitchen.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_noodle_vat_1.mp3",
+  "text": "The water in the big pot boils hard.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_noodle_vat_2.mp3",
+  "text": "The staff puts the udon into the big pot.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_noodle_vat_3.mp3",
+  "text": "I lift the boiled udon out of the big pot with a strainer.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_noodle_prep.mp3",
+  "text": "prep counter",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_noodle_prep_0.mp3",
+  "text": "I look at the prep counter in the kitchen.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_noodle_prep_1.mp3",
+  "text": "The staff rolls out the dough with a rolling pin on the prep counter.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_noodle_prep_2.mp3",
+  "text": "The dough is cut with a knife on the prep counter.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_noodle_prep_3.mp3",
+  "text": "The cut udon is carried from the prep counter to the big pot.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_tray_rail.mp3",
+  "text": "tray",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_tray_rail_0.mp3",
+  "text": "I take a tray at the entrance.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_tray_rail_1.mp3",
+  "text": "I put the tray on the rail.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_tray_rail_2.mp3",
+  "text": "I push the tray along to the udon counter.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_tray_rail_3.mp3",
+  "text": "I carry the tray with the food to the register.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_udon_bowl.mp3",
+  "text": "udon",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_udon_bowl_0.mp3",
+  "text": "I order udon from the staff.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_udon_bowl_1.mp3",
+  "text": "The staff pours dashi broth over the udon.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_udon_bowl_2.mp3",
+  "text": "I put the udon on the tray.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_udon_bowl_3.mp3",
+  "text": "I eat the udon at my seat.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_tempura_shelf.mp3",
+  "text": "tempura",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_tempura_shelf_0.mp3",
+  "text": "I look at the tempura shelf.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_tempura_shelf_1.mp3",
+  "text": "I choose the shrimp tempura.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_tempura_shelf_2.mp3",
+  "text": "I take the tempura with the tongs.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_tempura_shelf_3.mp3",
+  "text": "I put the tempura on the tray with the udon.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_onigiri_shelf.mp3",
+  "text": "rice ball",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_onigiri_shelf_0.mp3",
+  "text": "I look at the rice ball shelf.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_onigiri_shelf_1.mp3",
+  "text": "I choose a salmon rice ball.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_onigiri_shelf_2.mp3",
+  "text": "I take one rice ball.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_onigiri_shelf_3.mp3",
+  "text": "I put the rice ball on the tray and go to the register.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_yakumi_corner.mp3",
+  "text": "condiment station",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_yakumi_corner_0.mp3",
+  "text": "I go to the condiment station next to the register.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_yakumi_corner_1.mp3",
+  "text": "I take green onions at the condiment station.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_yakumi_corner_2.mp3",
+  "text": "I add tempura bits at the condiment station too.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_yakumi_corner_3.mp3",
+  "text": "I pour dashi from the dashi tap at the condiment station.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_negi_tub.mp3",
+  "text": "green onions",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_negi_tub_0.mp3",
+  "text": "I look at the green onions at the condiment station.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_negi_tub_1.mp3",
+  "text": "I scoop up the green onions with a spoon.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_negi_tub_2.mp3",
+  "text": "I put the green onions on the udon.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_negi_tub_3.mp3",
+  "text": "I eat the udon topped with plenty of green onions.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_tenkasu_tub.mp3",
+  "text": "tempura bits",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_tenkasu_tub_0.mp3",
+  "text": "I look at the container of tempura bits.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_tenkasu_tub_1.mp3",
+  "text": "I scoop up the tempura bits with a spoon.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_tenkasu_tub_2.mp3",
+  "text": "I add the tempura bits to the udon.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_tenkasu_tub_3.mp3",
+  "text": "The tempura bits soak up the dashi and become delicious.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_marugame_register.mp3",
+  "text": "register",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_marugame_register_0.mp3",
+  "text": "I take the tray and go to the register.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_marugame_register_1.mp3",
+  "text": "At the register, the staff tells me the price of the udon.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_marugame_register_2.mp3",
+  "text": "I pay at the register.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_marugame_register_3.mp3",
+  "text": "I get the receipt at the register.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_marugame_return.mp3",
+  "text": "tray return",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_marugame_return_0.mp3",
+  "text": "After finishing the meal, I carry the tray to the tray return.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_marugame_return_1.mp3",
+  "text": "At the tray return, I separate the bowl and the tray.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_marugame_return_2.mp3",
+  "text": "I stack the tray at the tray return.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_marugame_return_3.mp3",
+  "text": "I throw away the trash in the bin next to the tray return.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_komeda_booth.mp3",
+  "text": "booth seat",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_komeda_booth_0.mp3",
+  "text": "I look at the booth seat with the red sofa.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_komeda_booth_1.mp3",
+  "text": "I sit on the red sofa of the booth seat.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_komeda_booth_2.mp3",
+  "text": "I read the menu at the booth seat.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_komeda_booth_3.mp3",
+  "text": "I relax and drink coffee at the booth seat.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_blend_coffee.mp3",
+  "text": "blend coffee",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_blend_coffee_0.mp3",
+  "text": "I order a blend coffee from the staff.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_blend_coffee_1.mp3",
+  "text": "The staff brings the blend coffee.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_blend_coffee_2.mp3",
+  "text": "I add milk to the blend coffee.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_blend_coffee_3.mp3",
+  "text": "I drink the warm blend coffee.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_shiro_noir.mp3",
+  "text": "Shiro-Noir",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_shiro_noir_0.mp3",
+  "text": "I look at the Shiro-Noir on the menu.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_shiro_noir_1.mp3",
+  "text": "I order a Shiro-Noir for dessert.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_shiro_noir_2.mp3",
+  "text": "I pour maple syrup over the Shiro-Noir.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_shiro_noir_3.mp3",
+  "text": "I eat the Shiro-Noir together with its soft-serve ice cream.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_morning_set.mp3",
+  "text": "morning set",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_morning_set_0.mp3",
+  "text": "I order the morning set in the morning.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_morning_set_1.mp3",
+  "text": "I spread butter on the toast of the morning set.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_morning_set_2.mp3",
+  "text": "I eat the boiled egg from the morning set.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_morning_set_3.mp3",
+  "text": "I enjoy the morning set together with coffee.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_ogura_an.mp3",
+  "text": "red bean paste",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_ogura_an_0.mp3",
+  "text": "I look at the red bean paste for the morning set.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_ogura_an_1.mp3",
+  "text": "I put the red bean paste on the toast.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_ogura_an_2.mp3",
+  "text": "I spread the red bean paste with a knife.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_ogura_an_3.mp3",
+  "text": "I eat the toast with red bean paste.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_iced_coffee.mp3",
+  "text": "iced coffee",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_iced_coffee_0.mp3",
+  "text": "On a hot day, I order an iced coffee.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_iced_coffee_1.mp3",
+  "text": "The iced coffee comes in a silver metal mug.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_iced_coffee_2.mp3",
+  "text": "I put a straw in the iced coffee.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_iced_coffee_3.mp3",
+  "text": "I drink the cold iced coffee.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_komeda_bell.mp3",
+  "text": "call button",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_komeda_bell_0.mp3",
+  "text": "I look at the call button on the table.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_komeda_bell_1.mp3",
+  "text": "I press the call button to call the staff.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_komeda_bell_2.mp3",
+  "text": "I use the call button to ask for more water.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_komeda_bell_3.mp3",
+  "text": "I use the call button to ask for the bill.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_magazine_rack.mp3",
+  "text": "magazine rack",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_magazine_rack_0.mp3",
+  "text": "I go to the magazine rack near the entrance.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_magazine_rack_1.mp3",
+  "text": "I choose a magazine from the magazine rack.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_magazine_rack_2.mp3",
+  "text": "I read a newspaper from the magazine rack at my seat.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_magazine_rack_3.mp3",
+  "text": "I return the magazine I finished reading to the magazine rack.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_komeda_counter.mp3",
+  "text": "counter",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_komeda_counter_0.mp3",
+  "text": "I look at the siphon at the counter.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_komeda_counter_1.mp3",
+  "text": "The staff brews coffee at the counter.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_komeda_counter_2.mp3",
+  "text": "I pick up the freshly made coffee at the counter.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_komeda_counter_3.mp3",
+  "text": "I drink coffee at a counter seat.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_komeda_register.mp3",
+  "text": "register",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_komeda_register_0.mp3",
+  "text": "I take the bill and go to the register.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_komeda_register_1.mp3",
+  "text": "At the register, I hand the bill to the staff.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_komeda_register_2.mp3",
+  "text": "I pay by card at the register.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_komeda_register_3.mp3",
+  "text": "I get the receipt at the register and leave the shop.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
   "file": "en/w_room_yakiniku_grill.mp3",
   "text": "grill & exhaust duct",
   "voice": "en-US-JennyNeural"
@@ -30747,6 +33322,156 @@
  {
   "file": "en/p_room_famires_food_3.mp3",
   "text": "I pay at the register in the sizzling plates, dessert & checkout area.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_room_marugame_kitchen.mp3",
+  "text": "kitchen & big pot",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_marugame_kitchen_0.mp3",
+  "text": "The staff makes udon on the prep counter in the kitchen & big pot area.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_marugame_kitchen_1.mp3",
+  "text": "The udon is boiled in the big pot in the kitchen & big pot area.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_marugame_kitchen_2.mp3",
+  "text": "Freshly boiled udon comes out of the kitchen & big pot area.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_marugame_kitchen_3.mp3",
+  "text": "The udon from the kitchen & big pot area is put on the tray.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_room_marugame_line.mp3",
+  "text": "self-serve line, tempura & onigiri",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_marugame_line_0.mp3",
+  "text": "I take a tray in the self-serve line, tempura & onigiri area.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_marugame_line_1.mp3",
+  "text": "I receive my udon in the self-serve line, tempura & onigiri area.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_marugame_line_2.mp3",
+  "text": "I take tempura in the self-serve line, tempura & onigiri area.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_marugame_line_3.mp3",
+  "text": "I choose a rice ball in the self-serve line, tempura & onigiri area.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_room_marugame_seat.mp3",
+  "text": "condiments, dining & checkout",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_marugame_seat_0.mp3",
+  "text": "I pay at the register in the condiments, dining & checkout area.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_marugame_seat_1.mp3",
+  "text": "I add green onions at the condiment station in the condiments, dining & checkout area.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_marugame_seat_2.mp3",
+  "text": "I eat udon at a seat in the condiments, dining & checkout area.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_marugame_seat_3.mp3",
+  "text": "I return the tray to the tray return in the condiments, dining & checkout area.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_room_komeda_seat.mp3",
+  "text": "red sofas & seating",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_komeda_seat_0.mp3",
+  "text": "I choose a magazine at the magazine rack in the red sofas & seating area.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_komeda_seat_1.mp3",
+  "text": "I sit in a booth seat in the red sofas & seating area.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_komeda_seat_2.mp3",
+  "text": "I read the menu in the red sofas & seating area.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_komeda_seat_3.mp3",
+  "text": "I press the call button in the red sofas & seating area.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_room_komeda_food.mp3",
+  "text": "signature menu & coffee",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_komeda_food_0.mp3",
+  "text": "I order a blend coffee in the signature menu & coffee area.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_komeda_food_1.mp3",
+  "text": "I eat the morning set in the signature menu & coffee area.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_komeda_food_2.mp3",
+  "text": "I spread the red bean paste on the toast in the signature menu & coffee area.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_komeda_food_3.mp3",
+  "text": "I eat the Shiro-Noir in the signature menu & coffee area.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_room_komeda_service.mp3",
+  "text": "counter, magazines & checkout",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_komeda_service_0.mp3",
+  "text": "The staff brews coffee at the counter in the counter, magazines & checkout area.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_komeda_service_1.mp3",
+  "text": "I take a newspaper from the magazine rack in the counter, magazines & checkout area.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_komeda_service_2.mp3",
+  "text": "I drink an iced coffee in the counter, magazines & checkout area.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_komeda_service_3.mp3",
+  "text": "I pay at the register in the counter, magazines & checkout area.",
   "voice": "en-US-JennyNeural"
  },
  {
@@ -31838,5 +34563,85 @@
   "file": "en/d_famires_robot_1_3.mp3",
   "text": "Yes, one parfait, please. When we're done eating, I'll take the bill and pay at the register.",
   "voice": "en-US-GuyNeural"
+ },
+ {
+  "file": "en/d_marugame_order_1_0.mp3",
+  "text": "Welcome. Please take a tray and order your udon.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/d_marugame_order_1_1.mp3",
+  "text": "Yes, one kake udon, please. It's udon boiled in the big pot, right?",
+  "voice": "en-US-GuyNeural"
+ },
+ {
+  "file": "en/d_marugame_order_1_2.mp3",
+  "text": "Yes, it's freshly made. Would you like some tempura?",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/d_marugame_order_1_3.mp3",
+  "text": "One shrimp tempura and one rice ball, please. I'll take the tempura with the tongs.",
+  "voice": "en-US-GuyNeural"
+ },
+ {
+  "file": "en/d_marugame_seat_1_0.mp3",
+  "text": "I'll pay at the register. How much is it?",
+  "voice": "en-US-GuyNeural"
+ },
+ {
+  "file": "en/d_marugame_seat_1_1.mp3",
+  "text": "That's 780 yen. The green onions and tempura bits at the condiment station are free.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/d_marugame_seat_1_2.mp3",
+  "text": "Thanks. I'll put green onions and tempura bits on the udon and eat at my seat.",
+  "voice": "en-US-GuyNeural"
+ },
+ {
+  "file": "en/d_marugame_seat_1_3.mp3",
+  "text": "When you're done eating, please return your tray to the tray return.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/d_komeda_morning_1_0.mp3",
+  "text": "Welcome. Please take the booth seat with the red sofa over there.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/d_komeda_morning_1_1.mp3",
+  "text": "Thanks. The morning set and a blend coffee, please.",
+  "voice": "en-US-GuyNeural"
+ },
+ {
+  "file": "en/d_komeda_morning_1_2.mp3",
+  "text": "The morning set comes with toast, a boiled egg, and red bean paste.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/d_komeda_morning_1_3.mp3",
+  "text": "I'll spread the red bean paste on the toast and eat it. If I need anything, I'll press the call button.",
+  "voice": "en-US-GuyNeural"
+ },
+ {
+  "file": "en/d_komeda_dessert_1_0.mp3",
+  "text": "For dessert, a Shiro-Noir and an iced coffee, please.",
+  "voice": "en-US-GuyNeural"
+ },
+ {
+  "file": "en/d_komeda_dessert_1_1.mp3",
+  "text": "Certainly. I'll bring the iced coffee in a silver metal mug. It's freshly brewed at the counter.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/d_komeda_dessert_1_2.mp3",
+  "text": "Thanks. While I wait, I'll read a magazine from the magazine rack.",
+  "voice": "en-US-GuyNeural"
+ },
+ {
+  "file": "en/d_komeda_dessert_1_3.mp3",
+  "text": "Please pay at the register. Please bring your bill.",
+  "voice": "en-US-JennyNeural"
  }
 ]

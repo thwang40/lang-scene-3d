@@ -76,7 +76,7 @@ export function buildFamires(root, category) {
   for (const x of [-1.3, 1.3]) wall(0.12, 2.5, 0.16, woodD, x, 1.25, 5.0);
   for (const s of [-1, 1]) box(F, 1.15, 2.3, 0.04, glass, s * 0.62, 1.15, 5.0);
   const sg = signTex();
-  const sign = new THREE.Mesh(new THREE.PlaneGeometry(8.0, 1.1), mat("#fff", { map: sg, e: "#ffffff", ei: 0.45, emap: sg })); sign.position.set(0, 2.82, 5.13); sign.rotation.y = Math.PI; sign.material.side = THREE.DoubleSide; F.add(sign);
+  const sign = new THREE.Mesh(new THREE.PlaneGeometry(8.0, 1.1), mat("#fff", { map: sg, e: "#ffffff", ei: 0.45, emap: sg })); sign.position.set(0, 2.82, 5.13); sign.material.side = THREE.DoubleSide; F.add(sign);
   box(F, 8.2, 1.2, 0.12, mat("#2f5e3b"), 0, 2.82, 5.06);
   // 窗邊植栽
   for (const x of [-5.6, 5.6]) { cyl(ST, 0.22, 0.17, 0.36, mat(TERRA), x, 0.18, 4.4, 16); sph(ST, 0.4, mat("#4f8a3f", { r: 0.9 }), x, 0.76, 4.4, 1, 1.2, 1); }

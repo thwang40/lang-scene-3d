@@ -126,7 +126,7 @@ export function buildYakiniku(root, category) {
   for (const s of [-1, 1]) box(F, 1.15, 2.3, 0.04, glass, s * 0.62, 1.15, 4.8);
   // 招牌
   const sg = signTex();
-  const sign = new THREE.Mesh(new THREE.PlaneGeometry(7.2, 1.1), mat("#fff", { map: sg, e: "#ffffff", ei: 0.4, emap: sg })); sign.position.set(0, 2.78, 4.93); sign.rotation.y = Math.PI; sign.material.side = THREE.DoubleSide; F.add(sign);
+  const sign = new THREE.Mesh(new THREE.PlaneGeometry(7.2, 1.1), mat("#fff", { map: sg, e: "#ffffff", ei: 0.4, emap: sg })); sign.position.set(0, 2.78, 4.93); sign.material.side = THREE.DoubleSide; F.add(sign);
   box(F, 7.4, 1.2, 0.12, mat("#0c0c0e"), 0, 2.78, 4.86);
   box(F, 7.4, 0.04, 0.16, mat("#b3201a", { e: "#b3201a", ei: 0.4 }), 0, 2.2, 4.88);
   // 黑色暖簾
