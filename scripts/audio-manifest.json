@@ -22220,6 +22220,1356 @@
   "voice": "ja-JP-NanamiNeural"
  },
  {
+  "file": "ja/w_ht_front.mp3",
+  "text": "フロント",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_ht_front_0.mp3",
+  "text": "ホテルに着いて、フロントに行きます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_ht_front_0.mp3",
+  "text": "ホテルに着いて、フロントに行く。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_ht_front_1.mp3",
+  "text": "フロントで予約した名前を言います。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_ht_front_1.mp3",
+  "text": "フロントで予約した名前を言う。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_ht_front_2.mp3",
+  "text": "フロントでパスポートを見せます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_ht_front_2.mp3",
+  "text": "フロントでパスポートを見せる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_ht_front_3.mp3",
+  "text": "フロントでチェックインして、ルームキーをもらいます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_ht_front_3.mp3",
+  "text": "フロントでチェックインして、ルームキーをもらう。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_ht_key.mp3",
+  "text": "ルームキー",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_ht_key_0.mp3",
+  "text": "フロントでルームキーを受け取ります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_ht_key_0.mp3",
+  "text": "フロントでルームキーを受け取る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_ht_key_1.mp3",
+  "text": "ルームキーの部屋番号を確かめます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_ht_key_1.mp3",
+  "text": "ルームキーの部屋番号を確かめる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_ht_key_2.mp3",
+  "text": "ルームキーをドアにかざして、部屋に入ります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_ht_key_2.mp3",
+  "text": "ルームキーをドアにかざして、部屋に入る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_ht_key_3.mp3",
+  "text": "出かけるとき、ルームキーをフロントに預けます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_ht_key_3.mp3",
+  "text": "出かけるとき、ルームキーをフロントに預ける。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_ht_luggage.mp3",
+  "text": "にもつあずかり",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_ht_luggage_0.mp3",
+  "text": "チェックインの前に、荷物預かりをお願いします。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_ht_luggage_0.mp3",
+  "text": "チェックインの前に、荷物預かりをお願いする。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_ht_luggage_1.mp3",
+  "text": "荷物預かりのカートにスーツケースを載せます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_ht_luggage_1.mp3",
+  "text": "荷物預かりのカートにスーツケースを載せる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_ht_luggage_2.mp3",
+  "text": "荷物預かりの札をもらいます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_ht_luggage_2.mp3",
+  "text": "荷物預かりの札をもらう。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_ht_luggage_3.mp3",
+  "text": "観光のあと、荷物預かりでスーツケースを受け取ります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_ht_luggage_3.mp3",
+  "text": "観光のあと、荷物預かりでスーツケースを受け取る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_ht_elevator.mp3",
+  "text": "エレベーター",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_ht_elevator_0.mp3",
+  "text": "エレベーターのボタンを押します。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_ht_elevator_0.mp3",
+  "text": "エレベーターのボタンを押す。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_ht_elevator_1.mp3",
+  "text": "エレベーターが来るまで待ちます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_ht_elevator_1.mp3",
+  "text": "エレベーターが来るまで待つ。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_ht_elevator_2.mp3",
+  "text": "エレベーターに乗って、八階へ行きます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_ht_elevator_2.mp3",
+  "text": "エレベーターに乗って、八階へ行く。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_ht_elevator_3.mp3",
+  "text": "エレベーターを降りて、部屋を探します。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_ht_elevator_3.mp3",
+  "text": "エレベーターを降りて、部屋を探す。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_room_ht_lobby.mp3",
+  "text": "ロビー・フロント",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_ht_lobby_0.mp3",
+  "text": "ロビー・フロントでチェックインします。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_ht_lobby_0.mp3",
+  "text": "ロビー・フロントでチェックインする。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_ht_lobby_1.mp3",
+  "text": "ロビー・フロントでルームキーをもらいます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_ht_lobby_1.mp3",
+  "text": "ロビー・フロントでルームキーをもらう。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_ht_lobby_2.mp3",
+  "text": "ロビー・フロントの荷物預かりにスーツケースを預けます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_ht_lobby_2.mp3",
+  "text": "ロビー・フロントの荷物預かりにスーツケースを預ける。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_ht_lobby_3.mp3",
+  "text": "ロビー・フロントからエレベーターで部屋へ行きます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_ht_lobby_3.mp3",
+  "text": "ロビー・フロントからエレベーターで部屋へ行く。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_ht_bed.mp3",
+  "text": "ベッド",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_ht_bed_0.mp3",
+  "text": "部屋に入って、ベッドを見ます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_ht_bed_0.mp3",
+  "text": "部屋に入って、ベッドを見る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_ht_bed_1.mp3",
+  "text": "ベッドの上にかばんを置きます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_ht_bed_1.mp3",
+  "text": "ベッドの上にかばんを置く。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_ht_bed_2.mp3",
+  "text": "疲れたので、ベッドで少し休みます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_ht_bed_2.mp3",
+  "text": "疲れたので、ベッドで少し休む。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_ht_bed_3.mp3",
+  "text": "夜、ベッドで寝ます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_ht_bed_3.mp3",
+  "text": "夜、ベッドで寝る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_ht_wifi.mp3",
+  "text": "ワイファイ",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_ht_wifi_0.mp3",
+  "text": "机の上のWi-Fiのカードを読みます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_ht_wifi_0.mp3",
+  "text": "机の上のWi-Fiのカードを読む。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_ht_wifi_1.mp3",
+  "text": "スマホをWi-Fiにつなぎます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_ht_wifi_1.mp3",
+  "text": "スマホをWi-Fiにつなぐ。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_ht_wifi_2.mp3",
+  "text": "Wi-Fiのパスワードを入れます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_ht_wifi_2.mp3",
+  "text": "Wi-Fiのパスワードを入れる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_ht_wifi_3.mp3",
+  "text": "Wi-Fiで地図を見て、明日の予定を決めます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_ht_wifi_3.mp3",
+  "text": "Wi-Fiで地図を見て、明日の予定を決める。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_ht_safe.mp3",
+  "text": "きんこ",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_ht_safe_0.mp3",
+  "text": "クローゼットの中の金庫を開けます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_ht_safe_0.mp3",
+  "text": "クローゼットの中の金庫を開ける。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_ht_safe_1.mp3",
+  "text": "パスポートを金庫に入れます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_ht_safe_1.mp3",
+  "text": "パスポートを金庫に入れる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_ht_safe_2.mp3",
+  "text": "金庫の暗証番号を決めて、鍵をかけます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_ht_safe_2.mp3",
+  "text": "金庫の暗証番号を決めて、鍵をかける。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_ht_safe_3.mp3",
+  "text": "出かける前に、金庫が閉まっているか確かめます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_ht_safe_3.mp3",
+  "text": "出かける前に、金庫が閉まっているか確かめる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_ht_amenity.mp3",
+  "text": "アメニティ",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_ht_amenity_0.mp3",
+  "text": "棚にあるアメニティを見ます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_ht_amenity_0.mp3",
+  "text": "棚にあるアメニティを見る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_ht_amenity_1.mp3",
+  "text": "アメニティの歯ブラシを取ります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_ht_amenity_1.mp3",
+  "text": "アメニティの歯ブラシを取る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_ht_amenity_2.mp3",
+  "text": "アメニティのタオルを使います。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_ht_amenity_2.mp3",
+  "text": "アメニティのタオルを使う。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_ht_amenity_3.mp3",
+  "text": "足りないアメニティをフロントにもらいます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_ht_amenity_3.mp3",
+  "text": "足りないアメニティをフロントにもらう。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_room_ht_room.mp3",
+  "text": "きゃくしつ",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_ht_room_0.mp3",
+  "text": "客室に入って、ベッドで休みます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_ht_room_0.mp3",
+  "text": "客室に入って、ベッドで休む。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_ht_room_1.mp3",
+  "text": "客室のWi-Fiにスマホをつなぎます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_ht_room_1.mp3",
+  "text": "客室のWi-Fiにスマホをつなぐ。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_ht_room_2.mp3",
+  "text": "客室の金庫にパスポートを入れます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_ht_room_2.mp3",
+  "text": "客室の金庫にパスポートを入れる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_ht_room_3.mp3",
+  "text": "客室のアメニティを使って、歯を磨きます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_ht_room_3.mp3",
+  "text": "客室のアメニティを使って、歯を磨く。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_ht_breakfast.mp3",
+  "text": "ちょうしょくかいじょう",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_ht_breakfast_0.mp3",
+  "text": "朝、一階の朝食会場へ行きます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_ht_breakfast_0.mp3",
+  "text": "朝、一階の朝食会場へ行く。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_ht_breakfast_1.mp3",
+  "text": "朝食会場で好きな料理を取ります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_ht_breakfast_1.mp3",
+  "text": "朝食会場で好きな料理を取る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_ht_breakfast_2.mp3",
+  "text": "朝食会場でコーヒーを飲みます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_ht_breakfast_2.mp3",
+  "text": "朝食会場でコーヒーを飲む。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_ht_breakfast_3.mp3",
+  "text": "朝食会場で朝ごはんを食べます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_ht_breakfast_3.mp3",
+  "text": "朝食会場で朝ごはんを食べる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_ht_ice.mp3",
+  "text": "せいひょうき",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_ht_ice_0.mp3",
+  "text": "廊下の製氷機を探します。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_ht_ice_0.mp3",
+  "text": "廊下の製氷機を探す。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_ht_ice_1.mp3",
+  "text": "製氷機の前に氷の入れ物を置きます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_ht_ice_1.mp3",
+  "text": "製氷機の前に氷の入れ物を置く。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_ht_ice_2.mp3",
+  "text": "製氷機で氷をもらいます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_ht_ice_2.mp3",
+  "text": "製氷機で氷をもらう。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_ht_ice_3.mp3",
+  "text": "氷を持って、製氷機から部屋に戻ります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_ht_ice_3.mp3",
+  "text": "氷を持って、製氷機から部屋に戻る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_ht_laundry.mp3",
+  "text": "コインランドリー",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_ht_laundry_0.mp3",
+  "text": "汚れた服を持って、コインランドリーへ行きます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_ht_laundry_0.mp3",
+  "text": "汚れた服を持って、コインランドリーへ行く。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_ht_laundry_1.mp3",
+  "text": "コインランドリーの洗濯機に服を入れます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_ht_laundry_1.mp3",
+  "text": "コインランドリーの洗濯機に服を入れる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_ht_laundry_2.mp3",
+  "text": "コインランドリーでお金を入れて、洗濯します。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_ht_laundry_2.mp3",
+  "text": "コインランドリーでお金を入れて、洗濯する。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_ht_laundry_3.mp3",
+  "text": "コインランドリーの乾燥機で服を乾かします。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_ht_laundry_3.mp3",
+  "text": "コインランドリーの乾燥機で服を乾かす。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_ht_checkout.mp3",
+  "text": "チェックアウト",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_ht_checkout_0.mp3",
+  "text": "朝、チェックアウトの時間を確かめます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_ht_checkout_0.mp3",
+  "text": "朝、チェックアウトの時間を確かめる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_ht_checkout_1.mp3",
+  "text": "チェックアウトの前に、忘れ物がないか見ます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_ht_checkout_1.mp3",
+  "text": "チェックアウトの前に、忘れ物がないか見る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_ht_checkout_2.mp3",
+  "text": "チェックアウトの箱にルームキーを入れます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_ht_checkout_2.mp3",
+  "text": "チェックアウトの箱にルームキーを入れる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_ht_checkout_3.mp3",
+  "text": "チェックアウトを済ませて、ホテルを出ます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_ht_checkout_3.mp3",
+  "text": "チェックアウトを済ませて、ホテルを出る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_room_ht_facility.mp3",
+  "text": "かんないしせつ・ちょうしょく",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_ht_facility_0.mp3",
+  "text": "館内施設・朝食の朝食会場で朝ごはんを食べます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_ht_facility_0.mp3",
+  "text": "館内施設・朝食の朝食会場で朝ごはんを食べる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_ht_facility_1.mp3",
+  "text": "館内施設・朝食の製氷機で氷をもらいます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_ht_facility_1.mp3",
+  "text": "館内施設・朝食の製氷機で氷をもらう。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_ht_facility_2.mp3",
+  "text": "館内施設・朝食のコインランドリーで洗濯します。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_ht_facility_2.mp3",
+  "text": "館内施設・朝食のコインランドリーで洗濯する。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_ht_facility_3.mp3",
+  "text": "館内施設・朝食の近くで、チェックアウトを済ませます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_ht_facility_3.mp3",
+  "text": "館内施設・朝食の近くで、チェックアウトを済ませる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_rk_futon.mp3",
+  "text": "ふとん",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_rk_futon_0.mp3",
+  "text": "和室に入ると、布団が敷いてあります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_rk_futon_0.mp3",
+  "text": "和室に入ると、布団が敷いてある。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_rk_futon_1.mp3",
+  "text": "布団の上にかばんを置きます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_rk_futon_1.mp3",
+  "text": "布団の上にかばんを置く。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_rk_futon_2.mp3",
+  "text": "夜、布団を敷いてもらいます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_rk_futon_2.mp3",
+  "text": "夜、布団を敷いてもらう。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_rk_futon_3.mp3",
+  "text": "布団に入って、ゆっくり寝ます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_rk_futon_3.mp3",
+  "text": "布団に入って、ゆっくり寝る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_rk_tea.mp3",
+  "text": "おちゃセット",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_rk_tea_0.mp3",
+  "text": "部屋のテーブルにお茶セットがあります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_rk_tea_0.mp3",
+  "text": "部屋のテーブルにお茶セットがある。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_rk_tea_1.mp3",
+  "text": "お茶セットの急須にお湯を入れます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_rk_tea_1.mp3",
+  "text": "お茶セットの急須にお湯を入れる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_rk_tea_2.mp3",
+  "text": "お茶セットのお茶を湯のみに注ぎます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_rk_tea_2.mp3",
+  "text": "お茶セットのお茶を湯のみに注ぐ。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_rk_tea_3.mp3",
+  "text": "お茶セットでお茶を飲んで、ほっとします。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_rk_tea_3.mp3",
+  "text": "お茶セットでお茶を飲んで、ほっとする。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_rk_yukata.mp3",
+  "text": "ゆかた",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_rk_yukata_0.mp3",
+  "text": "部屋に浴衣が用意してあります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_rk_yukata_0.mp3",
+  "text": "部屋に浴衣が用意してある。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_rk_yukata_1.mp3",
+  "text": "自分のサイズの浴衣を選びます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_rk_yukata_1.mp3",
+  "text": "自分のサイズの浴衣を選ぶ。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_rk_yukata_2.mp3",
+  "text": "浴衣を着て、帯を結びます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_rk_yukata_2.mp3",
+  "text": "浴衣を着て、帯を結ぶ。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_rk_yukata_3.mp3",
+  "text": "浴衣を着て、温泉へ行きます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_rk_yukata_3.mp3",
+  "text": "浴衣を着て、温泉へ行く。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_rk_shoji.mp3",
+  "text": "しょうじ",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_rk_shoji_0.mp3",
+  "text": "和室の障子を開けます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_rk_shoji_0.mp3",
+  "text": "和室の障子を開ける。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_rk_shoji_1.mp3",
+  "text": "障子の向こうに庭が見えます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_rk_shoji_1.mp3",
+  "text": "障子の向こうに庭が見える。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_rk_shoji_2.mp3",
+  "text": "障子から柔らかい光が入ります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_rk_shoji_2.mp3",
+  "text": "障子から柔らかい光が入る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_rk_shoji_3.mp3",
+  "text": "寝る前に、障子を閉めます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_rk_shoji_3.mp3",
+  "text": "寝る前に、障子を閉める。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_room_rk_room.mp3",
+  "text": "わしつ",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_rk_room_0.mp3",
+  "text": "和室に入って、布団を見ます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_rk_room_0.mp3",
+  "text": "和室に入って、布団を見る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_rk_room_1.mp3",
+  "text": "和室でお茶セットのお茶を飲みます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_rk_room_1.mp3",
+  "text": "和室でお茶セットのお茶を飲む。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_rk_room_2.mp3",
+  "text": "和室で浴衣に着替えます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_rk_room_2.mp3",
+  "text": "和室で浴衣に着替える。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_rk_room_3.mp3",
+  "text": "和室の障子を開けて、庭を見ます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_rk_room_3.mp3",
+  "text": "和室の障子を開けて、庭を見る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_rk_roten.mp3",
+  "text": "ろてんぶろ",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_rk_roten_0.mp3",
+  "text": "夜、露天風呂へ行きます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_rk_roten_0.mp3",
+  "text": "夜、露天風呂へ行く。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_rk_roten_1.mp3",
+  "text": "露天風呂の前に、体を洗います。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_rk_roten_1.mp3",
+  "text": "露天風呂の前に、体を洗う。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_rk_roten_2.mp3",
+  "text": "露天風呂にゆっくり入ります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_rk_roten_2.mp3",
+  "text": "露天風呂にゆっくり入る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_rk_roten_3.mp3",
+  "text": "露天風呂から星を見ます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_rk_roten_3.mp3",
+  "text": "露天風呂から星を見る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_rk_oke.mp3",
+  "text": "おけ",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_rk_oke_0.mp3",
+  "text": "洗い場で桶と小さいすを使います。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_rk_oke_0.mp3",
+  "text": "洗い場で桶と小さいすを使う。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_rk_oke_1.mp3",
+  "text": "桶にお湯をくみます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_rk_oke_1.mp3",
+  "text": "桶にお湯をくむ。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_rk_oke_2.mp3",
+  "text": "桶のお湯を体にかけます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_rk_oke_2.mp3",
+  "text": "桶のお湯を体にかける。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_rk_oke_3.mp3",
+  "text": "使い終わったら、桶を元の所に戻します。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_rk_oke_3.mp3",
+  "text": "使い終わったら、桶を元の所に戻す。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_rk_towel.mp3",
+  "text": "バスタオル",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_rk_towel_0.mp3",
+  "text": "お風呂に行くとき、バスタオルを持って行きます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_rk_towel_0.mp3",
+  "text": "お風呂に行くとき、バスタオルを持って行く。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_rk_towel_1.mp3",
+  "text": "バスタオルは脱衣所のかごに入れます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_rk_towel_1.mp3",
+  "text": "バスタオルは脱衣所のかごに入れる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_rk_towel_2.mp3",
+  "text": "お風呂から上がって、バスタオルで体を拭きます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_rk_towel_2.mp3",
+  "text": "お風呂から上がって、バスタオルで体を拭く。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_rk_towel_3.mp3",
+  "text": "使ったバスタオルを部屋に持って帰ります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_rk_towel_3.mp3",
+  "text": "使ったバスタオルを部屋に持って帰る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_rk_datsuijo.mp3",
+  "text": "だついじょ",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_rk_datsuijo_0.mp3",
+  "text": "お風呂の前に、脱衣所に入ります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_rk_datsuijo_0.mp3",
+  "text": "お風呂の前に、脱衣所に入る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_rk_datsuijo_1.mp3",
+  "text": "脱衣所で浴衣を脱ぎます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_rk_datsuijo_1.mp3",
+  "text": "脱衣所で浴衣を脱ぐ。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_rk_datsuijo_2.mp3",
+  "text": "脱衣所のかごに服を入れます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_rk_datsuijo_2.mp3",
+  "text": "脱衣所のかごに服を入れる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_rk_datsuijo_3.mp3",
+  "text": "お風呂のあと、脱衣所で服を着ます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_rk_datsuijo_3.mp3",
+  "text": "お風呂のあと、脱衣所で服を着る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_room_rk_onsen.mp3",
+  "text": "おんせん・おふろ",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_rk_onsen_0.mp3",
+  "text": "温泉・お風呂の脱衣所で浴衣を脱ぎます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_rk_onsen_0.mp3",
+  "text": "温泉・お風呂の脱衣所で浴衣を脱ぐ。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_rk_onsen_1.mp3",
+  "text": "温泉・お風呂で桶を使って、体を洗います。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_rk_onsen_1.mp3",
+  "text": "温泉・お風呂で桶を使って、体を洗う。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_rk_onsen_2.mp3",
+  "text": "温泉・お風呂の露天風呂に入ります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_rk_onsen_2.mp3",
+  "text": "温泉・お風呂の露天風呂に入る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_rk_onsen_3.mp3",
+  "text": "温泉・お風呂から上がって、バスタオルで体を拭きます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_rk_onsen_3.mp3",
+  "text": "温泉・お風呂から上がって、バスタオルで体を拭く。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_rk_slipper.mp3",
+  "text": "スリッパ",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_rk_slipper_0.mp3",
+  "text": "玄関で靴を脱いで、スリッパを履きます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_rk_slipper_0.mp3",
+  "text": "玄関で靴を脱いで、スリッパを履く。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_rk_slipper_1.mp3",
+  "text": "スリッパで廊下を歩きます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_rk_slipper_1.mp3",
+  "text": "スリッパで廊下を歩く。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_rk_slipper_2.mp3",
+  "text": "畳の部屋に入る前に、スリッパを脱ぎます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_rk_slipper_2.mp3",
+  "text": "畳の部屋に入る前に、スリッパを脱ぐ。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_rk_slipper_3.mp3",
+  "text": "スリッパをそろえて置きます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_rk_slipper_3.mp3",
+  "text": "スリッパをそろえて置く。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_rk_kaiseki.mp3",
+  "text": "かいせきりょうり",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_rk_kaiseki_0.mp3",
+  "text": "夕方、部屋で懐石料理が出ます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_rk_kaiseki_0.mp3",
+  "text": "夕方、部屋で懐石料理が出る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_rk_kaiseki_1.mp3",
+  "text": "懐石料理のふたを開けて、料理を見ます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_rk_kaiseki_1.mp3",
+  "text": "懐石料理のふたを開けて、料理を見る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_rk_kaiseki_2.mp3",
+  "text": "懐石料理のお刺身から食べます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_rk_kaiseki_2.mp3",
+  "text": "懐石料理のお刺身から食べる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_rk_kaiseki_3.mp3",
+  "text": "おいしい懐石料理をゆっくり楽しみます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_rk_kaiseki_3.mp3",
+  "text": "おいしい懐石料理をゆっくり楽しむ。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_rk_milk.mp3",
+  "text": "ぎゅうにゅう",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_rk_milk_0.mp3",
+  "text": "お風呂のあと、牛乳の自動販売機へ行きます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_rk_milk_0.mp3",
+  "text": "お風呂のあと、牛乳の自動販売機へ行く。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_rk_milk_1.mp3",
+  "text": "お金を入れて、冷たい牛乳を買います。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_rk_milk_1.mp3",
+  "text": "お金を入れて、冷たい牛乳を買う。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_rk_milk_2.mp3",
+  "text": "瓶のふたを開けて、牛乳を飲みます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_rk_milk_2.mp3",
+  "text": "瓶のふたを開けて、牛乳を飲む。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_rk_milk_3.mp3",
+  "text": "飲み終わった牛乳の瓶を箱に戻します。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_rk_milk_3.mp3",
+  "text": "飲み終わった牛乳の瓶を箱に戻す。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_rk_garden.mp3",
+  "text": "にほんていえん",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_rk_garden_0.mp3",
+  "text": "廊下から日本庭園を見ます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_rk_garden_0.mp3",
+  "text": "廊下から日本庭園を見る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_rk_garden_1.mp3",
+  "text": "日本庭園の石灯ろうがきれいです。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_rk_garden_1.mp3",
+  "text": "日本庭園の石灯ろうがきれいだ。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_rk_garden_2.mp3",
+  "text": "日本庭園の白い砂と石をながめます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_rk_garden_2.mp3",
+  "text": "日本庭園の白い砂と石をながめる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_rk_garden_3.mp3",
+  "text": "朝、日本庭園を散歩します。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_rk_garden_3.mp3",
+  "text": "朝、日本庭園を散歩する。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_room_rk_dining.mp3",
+  "text": "げんかん・しょくじ",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_rk_dining_0.mp3",
+  "text": "玄関・食事の玄関でスリッパを履きます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_rk_dining_0.mp3",
+  "text": "玄関・食事の玄関でスリッパを履く。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_rk_dining_1.mp3",
+  "text": "玄関・食事の部屋で懐石料理を食べます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_rk_dining_1.mp3",
+  "text": "玄関・食事の部屋で懐石料理を食べる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_rk_dining_2.mp3",
+  "text": "玄関・食事の近くで、お風呂のあとに牛乳を飲みます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_rk_dining_2.mp3",
+  "text": "玄関・食事の近くで、お風呂のあとに牛乳を飲む。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_rk_dining_3.mp3",
+  "text": "玄関・食事のそばの日本庭園を散歩します。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_rk_dining_3.mp3",
+  "text": "玄関・食事のそばの日本庭園を散歩する。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
   "file": "ja/d_garden_1_0.mp3",
   "text": "きれいな花ですね。",
   "voice": "ja-JP-NanamiNeural"
@@ -23882,6 +25232,126 @@
  {
   "file": "ja/d_carrental_gas_1_5.mp3",
   "text": "軽く汚れているだけなら、洗わなくても大丈夫です。レシートを持って、車の鍵と一緒に返してください。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/d_hotel_checkin_1_0.mp3",
+  "text": "すみません、予約している田中です。チェックインをお願いします。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ {
+  "file": "ja/d_hotel_checkin_1_1.mp3",
+  "text": "いらっしゃいませ。パスポートを見せていただけますか。こちらがお部屋のルームキーです。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/d_hotel_checkin_1_2.mp3",
+  "text": "ありがとうございます。部屋は何階ですか。エレベーターはどこですか。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ {
+  "file": "ja/d_hotel_checkin_1_3.mp3",
+  "text": "八階の八〇五号室です。エレベーターはフロントの後ろにあります。Wi-Fiのパスワードはルームキーの袋に書いてあります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/d_hotel_checkin_1_4.mp3",
+  "text": "わかりました。朝食は何時からですか。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ {
+  "file": "ja/d_hotel_checkin_1_5.mp3",
+  "text": "朝食会場は一階で、朝七時から九時半までです。アメニティが足りなければ、フロントにお知らせください。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/d_hotel_checkout_1_0.mp3",
+  "text": "すみません、チェックアウトのあと、夕方まで荷物預かりをお願いできますか。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ {
+  "file": "ja/d_hotel_checkout_1_1.mp3",
+  "text": "はい、荷物預かりは無料です。スーツケースをこちらのカートに載せてください。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/d_hotel_checkout_1_2.mp3",
+  "text": "ありがとうございます。これは荷物預かりの札ですか。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ {
+  "file": "ja/d_hotel_checkout_1_3.mp3",
+  "text": "はい、受け取るときにその札を見せてください。チェックアウトは十時までです。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/d_hotel_checkout_1_4.mp3",
+  "text": "朝は急ぐので、チェックアウトの箱にルームキーを入れてもいいですか。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ {
+  "file": "ja/d_hotel_checkout_1_5.mp3",
+  "text": "はい、大丈夫です。お部屋の金庫に忘れ物がないか、確かめてくださいね。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/d_ryokan_arrive_1_0.mp3",
+  "text": "いらっしゃいませ。玄関で靴を脱いで、スリッパを履いてください。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/d_ryokan_arrive_1_1.mp3",
+  "text": "ありがとうございます。お部屋はどちらですか。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ {
+  "file": "ja/d_ryokan_arrive_1_2.mp3",
+  "text": "二階の和室です。畳の部屋に入る前に、スリッパを脱いでください。浴衣はお部屋に用意してあります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/d_ryokan_arrive_1_3.mp3",
+  "text": "わかりました。テーブルのお茶セットは飲んでもいいですか。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ {
+  "file": "ja/d_ryokan_arrive_1_4.mp3",
+  "text": "はい、どうぞ。夜ごはんの懐石料理は六時半からお部屋でお出しします。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/d_ryokan_arrive_1_5.mp3",
+  "text": "楽しみです。露天風呂は何時まで入れますか。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ {
+  "file": "ja/d_ryokan_onsen_1_0.mp3",
+  "text": "すみません、温泉に入るのは初めてです。どうすればいいですか。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ {
+  "file": "ja/d_ryokan_onsen_1_1.mp3",
+  "text": "まず脱衣所で浴衣を脱いで、服をかごに入れてください。バスタオルはお風呂に持って行きます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/d_ryokan_onsen_1_2.mp3",
+  "text": "お風呂に入る前に、体を洗ったほうがいいですか。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ {
+  "file": "ja/d_ryokan_onsen_1_3.mp3",
+  "text": "はい、洗い場の小さいすに座って、桶でお湯をかけて体を洗ってください。それから露天風呂にゆっくり入ります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/d_ryokan_onsen_1_4.mp3",
+  "text": "わかりました。お風呂から上がったら、バスタオルで体を拭きますね。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ {
+  "file": "ja/d_ryokan_onsen_1_5.mp3",
+  "text": "はい。お風呂のあとは、廊下の自動販売機で冷たい牛乳を飲むとおいしいですよ。",
   "voice": "ja-JP-NanamiNeural"
  },
  {
@@ -36235,6 +37705,756 @@
   "voice": "id-ID-GadisNeural"
  },
  {
+  "file": "id/w_ht_front.mp3",
+  "text": "resepsionis",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_ht_front_0.mp3",
+  "text": "Aku sampai di hotel dan pergi ke resepsionis.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_ht_front_1.mp3",
+  "text": "Aku sebut nama yang aku pakai untuk pesan di resepsionis.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_ht_front_2.mp3",
+  "text": "Aku tunjukkan paspor di resepsionis.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_ht_front_3.mp3",
+  "text": "Aku check-in di resepsionis dan menerima kartu kunci kamar.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_ht_key.mp3",
+  "text": "kartu kunci kamar",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_ht_key_0.mp3",
+  "text": "Aku terima kartu kunci kamar di resepsionis.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_ht_key_1.mp3",
+  "text": "Aku cek nomor kamar di kartu kunci kamar.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_ht_key_2.mp3",
+  "text": "Aku tempelkan kartu kunci kamar di pintu lalu masuk kamar.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_ht_key_3.mp3",
+  "text": "Waktu pergi keluar, aku titip kartu kunci kamar di resepsionis.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_ht_luggage.mp3",
+  "text": "penitipan barang",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_ht_luggage_0.mp3",
+  "text": "Sebelum check-in, aku minta penitipan barang.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_ht_luggage_1.mp3",
+  "text": "Aku taruh koper di troli penitipan barang.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_ht_luggage_2.mp3",
+  "text": "Aku dapat tanda penitipan barang.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_ht_luggage_3.mp3",
+  "text": "Setelah jalan-jalan, aku ambil koper di penitipan barang.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_ht_elevator.mp3",
+  "text": "lift",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_ht_elevator_0.mp3",
+  "text": "Aku tekan tombol lift.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_ht_elevator_1.mp3",
+  "text": "Aku tunggu sampai lift datang.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_ht_elevator_2.mp3",
+  "text": "Aku naik lift ke lantai delapan.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_ht_elevator_3.mp3",
+  "text": "Aku keluar dari lift lalu cari kamar.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_room_ht_lobby.mp3",
+  "text": "lobi & resepsionis",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_ht_lobby_0.mp3",
+  "text": "Aku check-in di area lobi & resepsionis.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_ht_lobby_1.mp3",
+  "text": "Aku terima kartu kunci kamar di area lobi & resepsionis.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_ht_lobby_2.mp3",
+  "text": "Aku titip koper di penitipan barang area lobi & resepsionis.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_ht_lobby_3.mp3",
+  "text": "Dari area lobi & resepsionis, aku naik lift ke kamar.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_ht_bed.mp3",
+  "text": "tempat tidur",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_ht_bed_0.mp3",
+  "text": "Aku masuk kamar dan lihat tempat tidur.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_ht_bed_1.mp3",
+  "text": "Aku taruh tas di atas tempat tidur.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_ht_bed_2.mp3",
+  "text": "Karena capek, aku istirahat sebentar di tempat tidur.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_ht_bed_3.mp3",
+  "text": "Malam hari, aku tidur di tempat tidur.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_ht_wifi.mp3",
+  "text": "wifi",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_ht_wifi_0.mp3",
+  "text": "Aku baca kartu wifi di atas meja.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_ht_wifi_1.mp3",
+  "text": "Aku sambungkan HP ke wifi.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_ht_wifi_2.mp3",
+  "text": "Aku masukkan kata sandi wifi.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_ht_wifi_3.mp3",
+  "text": "Aku lihat peta pakai wifi dan tentukan rencana besok.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_ht_safe.mp3",
+  "text": "brankas",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_ht_safe_0.mp3",
+  "text": "Aku buka brankas di dalam lemari.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_ht_safe_1.mp3",
+  "text": "Aku taruh paspor di brankas.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_ht_safe_2.mp3",
+  "text": "Aku tentukan nomor sandi brankas lalu kunci.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_ht_safe_3.mp3",
+  "text": "Sebelum keluar, aku cek apakah brankas sudah tertutup.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_ht_amenity.mp3",
+  "text": "perlengkapan mandi",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_ht_amenity_0.mp3",
+  "text": "Aku lihat perlengkapan mandi di rak.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_ht_amenity_1.mp3",
+  "text": "Aku ambil sikat gigi dari perlengkapan mandi.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_ht_amenity_2.mp3",
+  "text": "Aku pakai handuk dari perlengkapan mandi.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_ht_amenity_3.mp3",
+  "text": "Aku minta perlengkapan mandi yang kurang ke resepsionis.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_room_ht_room.mp3",
+  "text": "kamar hotel",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_ht_room_0.mp3",
+  "text": "Aku masuk kamar hotel dan istirahat di tempat tidur.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_ht_room_1.mp3",
+  "text": "Aku sambungkan HP ke Wi-Fi kamar hotel.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_ht_room_2.mp3",
+  "text": "Aku taruh paspor di brankas kamar hotel.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_ht_room_3.mp3",
+  "text": "Aku pakai perlengkapan mandi kamar hotel untuk sikat gigi.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_ht_breakfast.mp3",
+  "text": "ruang sarapan",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_ht_breakfast_0.mp3",
+  "text": "Pagi hari, aku pergi ke ruang sarapan di lantai satu.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_ht_breakfast_1.mp3",
+  "text": "Di ruang sarapan, aku ambil makanan yang aku suka.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_ht_breakfast_2.mp3",
+  "text": "Aku minum kopi di ruang sarapan.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_ht_breakfast_3.mp3",
+  "text": "Aku makan sarapan di ruang sarapan.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_ht_ice.mp3",
+  "text": "mesin es",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_ht_ice_0.mp3",
+  "text": "Aku cari mesin es di lorong.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_ht_ice_1.mp3",
+  "text": "Aku taruh wadah es di depan mesin es.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_ht_ice_2.mp3",
+  "text": "Aku ambil es dari mesin es.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_ht_ice_3.mp3",
+  "text": "Aku bawa es dan kembali ke kamar dari mesin es.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_ht_laundry.mp3",
+  "text": "laundry koin",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_ht_laundry_0.mp3",
+  "text": "Aku bawa baju kotor dan pergi ke laundry koin.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_ht_laundry_1.mp3",
+  "text": "Aku masukkan baju ke mesin cuci di laundry koin.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_ht_laundry_2.mp3",
+  "text": "Aku masukkan uang di laundry koin lalu mencuci.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_ht_laundry_3.mp3",
+  "text": "Aku keringkan baju di mesin pengering laundry koin.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_ht_checkout.mp3",
+  "text": "checkout",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_ht_checkout_0.mp3",
+  "text": "Pagi hari, aku cek jam checkout.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_ht_checkout_1.mp3",
+  "text": "Sebelum checkout, aku cek apakah ada barang yang tertinggal.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_ht_checkout_2.mp3",
+  "text": "Aku masukkan kartu kunci kamar ke kotak checkout.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_ht_checkout_3.mp3",
+  "text": "Aku selesaikan checkout lalu keluar dari hotel.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_room_ht_facility.mp3",
+  "text": "fasilitas & sarapan",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_ht_facility_0.mp3",
+  "text": "Aku makan sarapan di ruang sarapan area fasilitas & sarapan.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_ht_facility_1.mp3",
+  "text": "Aku ambil es dari mesin es di area fasilitas & sarapan.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_ht_facility_2.mp3",
+  "text": "Aku mencuci baju di laundry koin area fasilitas & sarapan.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_ht_facility_3.mp3",
+  "text": "Di dekat area fasilitas & sarapan, aku selesaikan check-out.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_rk_futon.mp3",
+  "text": "futon",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_rk_futon_0.mp3",
+  "text": "Waktu masuk kamar tatami, futon sudah dibentangkan.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_rk_futon_1.mp3",
+  "text": "Aku taruh tas di atas futon.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_rk_futon_2.mp3",
+  "text": "Malam hari, futon dibentangkan untukku.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_rk_futon_3.mp3",
+  "text": "Aku masuk ke futon dan tidur nyenyak.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_rk_tea.mp3",
+  "text": "set teh",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_rk_tea_0.mp3",
+  "text": "Ada set teh di meja kamar.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_rk_tea_1.mp3",
+  "text": "Aku tuang air panas ke teko di set teh.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_rk_tea_2.mp3",
+  "text": "Aku tuang teh dari set teh ke cangkir.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_rk_tea_3.mp3",
+  "text": "Aku minum teh dari set teh dan merasa lega.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_rk_yukata.mp3",
+  "text": "yukata",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_rk_yukata_0.mp3",
+  "text": "Yukata sudah disiapkan di kamar.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_rk_yukata_1.mp3",
+  "text": "Aku pilih yukata ukuran aku.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_rk_yukata_2.mp3",
+  "text": "Aku pakai yukata lalu ikat obi.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_rk_yukata_3.mp3",
+  "text": "Aku pakai yukata dan pergi ke onsen.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_rk_shoji.mp3",
+  "text": "pintu shoji",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_rk_shoji_0.mp3",
+  "text": "Aku buka pintu shoji di kamar tatami.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_rk_shoji_1.mp3",
+  "text": "Di balik pintu shoji terlihat taman.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_rk_shoji_2.mp3",
+  "text": "Cahaya lembut masuk lewat pintu shoji.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_rk_shoji_3.mp3",
+  "text": "Sebelum tidur, aku tutup pintu shoji.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_room_rk_room.mp3",
+  "text": "kamar tatami",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_rk_room_0.mp3",
+  "text": "Aku masuk kamar tatami dan lihat futon.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_rk_room_1.mp3",
+  "text": "Aku minum teh dari set teh di kamar tatami.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_rk_room_2.mp3",
+  "text": "Aku ganti pakai yukata di kamar tatami.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_rk_room_3.mp3",
+  "text": "Aku buka pintu shoji kamar tatami dan lihat taman.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_rk_roten.mp3",
+  "text": "pemandian terbuka",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_rk_roten_0.mp3",
+  "text": "Malam hari, aku pergi ke pemandian terbuka.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_rk_roten_1.mp3",
+  "text": "Sebelum masuk pemandian terbuka, aku cuci badan.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_rk_roten_2.mp3",
+  "text": "Aku masuk pelan-pelan ke pemandian terbuka.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_rk_roten_3.mp3",
+  "text": "Dari pemandian terbuka, aku lihat bintang.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_rk_oke.mp3",
+  "text": "ember kayu",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_rk_oke_0.mp3",
+  "text": "Di tempat bilas, aku pakai ember kayu dan kursi kecil.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_rk_oke_1.mp3",
+  "text": "Aku ambil air panas dengan ember kayu.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_rk_oke_2.mp3",
+  "text": "Aku siram badan dengan air panas dari ember kayu.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_rk_oke_3.mp3",
+  "text": "Setelah selesai, aku kembalikan ember kayu ke tempatnya.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_rk_towel.mp3",
+  "text": "handuk mandi",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_rk_towel_0.mp3",
+  "text": "Waktu pergi ke pemandian, aku bawa handuk mandi.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_rk_towel_1.mp3",
+  "text": "Handuk mandi aku taruh di keranjang ruang ganti.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_rk_towel_2.mp3",
+  "text": "Setelah keluar dari pemandian, aku lap badan dengan handuk mandi.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_rk_towel_3.mp3",
+  "text": "Aku bawa handuk mandi yang sudah dipakai kembali ke kamar.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_rk_datsuijo.mp3",
+  "text": "ruang ganti",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_rk_datsuijo_0.mp3",
+  "text": "Sebelum mandi, aku masuk ruang ganti.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_rk_datsuijo_1.mp3",
+  "text": "Aku lepas yukata di ruang ganti.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_rk_datsuijo_2.mp3",
+  "text": "Aku taruh baju di keranjang ruang ganti.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_rk_datsuijo_3.mp3",
+  "text": "Setelah mandi, aku pakai baju di ruang ganti.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_room_rk_onsen.mp3",
+  "text": "onsen & pemandian",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_rk_onsen_0.mp3",
+  "text": "Aku lepas yukata di ruang ganti area onsen & pemandian.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_rk_onsen_1.mp3",
+  "text": "Aku pakai ember kayu untuk cuci badan di area onsen & pemandian.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_rk_onsen_2.mp3",
+  "text": "Aku masuk pemandian terbuka di area onsen & pemandian.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_rk_onsen_3.mp3",
+  "text": "Setelah keluar dari area onsen & pemandian, aku lap badan dengan handuk mandi.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_rk_slipper.mp3",
+  "text": "sandal",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_rk_slipper_0.mp3",
+  "text": "Di pintu masuk, aku lepas sepatu dan pakai sandal.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_rk_slipper_1.mp3",
+  "text": "Aku jalan di lorong pakai sandal.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_rk_slipper_2.mp3",
+  "text": "Sebelum masuk kamar tatami, aku lepas sandal.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_rk_slipper_3.mp3",
+  "text": "Aku taruh sandal dengan rapi.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_rk_kaiseki.mp3",
+  "text": "hidangan kaiseki",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_rk_kaiseki_0.mp3",
+  "text": "Sore hari, hidangan kaiseki disajikan di kamar.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_rk_kaiseki_1.mp3",
+  "text": "Aku buka tutup hidangan kaiseki dan lihat makanannya.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_rk_kaiseki_2.mp3",
+  "text": "Aku makan hidangan kaiseki mulai dari sashimi.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_rk_kaiseki_3.mp3",
+  "text": "Aku nikmati hidangan kaiseki yang enak pelan-pelan.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_rk_milk.mp3",
+  "text": "susu",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_rk_milk_0.mp3",
+  "text": "Setelah mandi, aku pergi ke mesin penjual susu.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_rk_milk_1.mp3",
+  "text": "Aku masukkan uang dan beli susu dingin.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_rk_milk_2.mp3",
+  "text": "Aku buka tutup botol dan minum susu.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_rk_milk_3.mp3",
+  "text": "Aku kembalikan botol susu yang sudah habis ke kotak.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_rk_garden.mp3",
+  "text": "taman Jepang",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_rk_garden_0.mp3",
+  "text": "Dari lorong, aku lihat taman Jepang.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_rk_garden_1.mp3",
+  "text": "Lentera batu di taman Jepang indah.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_rk_garden_2.mp3",
+  "text": "Aku pandangi pasir putih dan batu di taman Jepang.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_rk_garden_3.mp3",
+  "text": "Pagi hari, aku jalan-jalan di taman Jepang.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_room_rk_dining.mp3",
+  "text": "pintu masuk & ruang makan",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_rk_dining_0.mp3",
+  "text": "Aku pakai sandal di pintu masuk area pintu masuk & ruang makan.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_rk_dining_1.mp3",
+  "text": "Aku makan hidangan kaiseki di kamar area pintu masuk & ruang makan.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_rk_dining_2.mp3",
+  "text": "Di dekat area pintu masuk & ruang makan, aku minum susu setelah mandi.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_rk_dining_3.mp3",
+  "text": "Aku jalan-jalan di taman Jepang di sebelah area pintu masuk & ruang makan.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
   "file": "id/d_garden_1_0.mp3",
   "text": "Bunganya cantik, ya.",
   "voice": "id-ID-GadisNeural"
@@ -37897,6 +40117,126 @@
  {
   "file": "id/d_carrental_gas_1_5.mp3",
   "text": "Kalau cuma kotor sedikit, tidak dicuci juga tidak apa-apa. Bawa struknya dan kembalikan bersama kunci mobil.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/d_hotel_checkin_1_0.mp3",
+  "text": "Permisi, aku Tanaka, aku sudah pesan kamar. Aku mau check-in.",
+  "voice": "id-ID-ArdiNeural"
+ },
+ {
+  "file": "id/d_hotel_checkin_1_1.mp3",
+  "text": "Selamat datang. Boleh lihat paspornya? Ini kartu kunci kamar untuk kamar kamu.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/d_hotel_checkin_1_2.mp3",
+  "text": "Makasih. Kamarku di lantai berapa? Liftnya di mana?",
+  "voice": "id-ID-ArdiNeural"
+ },
+ {
+  "file": "id/d_hotel_checkin_1_3.mp3",
+  "text": "Lantai delapan, kamar 805. Lift ada di belakang resepsionis. Kata sandi Wi-Fi tertulis di kantong kartu kunci kamar.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/d_hotel_checkin_1_4.mp3",
+  "text": "Baik. Sarapan mulai jam berapa?",
+  "voice": "id-ID-ArdiNeural"
+ },
+ {
+  "file": "id/d_hotel_checkin_1_5.mp3",
+  "text": "Ruang sarapan ada di lantai satu, buka dari jam tujuh sampai setengah sepuluh pagi. Kalau perlengkapan mandi kurang, kabari resepsionis, ya.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/d_hotel_checkout_1_0.mp3",
+  "text": "Permisi, setelah checkout, bisa titip barang sampai sore?",
+  "voice": "id-ID-ArdiNeural"
+ },
+ {
+  "file": "id/d_hotel_checkout_1_1.mp3",
+  "text": "Bisa, penitipan barang gratis. Tolong taruh koper di troli ini.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/d_hotel_checkout_1_2.mp3",
+  "text": "Makasih. Ini tanda penitipan barang, ya?",
+  "voice": "id-ID-ArdiNeural"
+ },
+ {
+  "file": "id/d_hotel_checkout_1_3.mp3",
+  "text": "Iya, waktu ambil, tunjukkan tanda itu, ya. Checkout sampai jam sepuluh.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/d_hotel_checkout_1_4.mp3",
+  "text": "Karena pagi aku buru-buru, boleh aku masukkan kartu kunci kamar ke kotak checkout?",
+  "voice": "id-ID-ArdiNeural"
+ },
+ {
+  "file": "id/d_hotel_checkout_1_5.mp3",
+  "text": "Boleh, tidak apa-apa. Tolong cek apakah ada barang yang tertinggal di brankas kamar, ya.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/d_ryokan_arrive_1_0.mp3",
+  "text": "Selamat datang. Tolong lepas sepatu di pintu masuk dan pakai sandal.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/d_ryokan_arrive_1_1.mp3",
+  "text": "Makasih. Kamarku di sebelah mana?",
+  "voice": "id-ID-ArdiNeural"
+ },
+ {
+  "file": "id/d_ryokan_arrive_1_2.mp3",
+  "text": "Kamar tatami di lantai dua. Sebelum masuk kamar tatami, lepas sandalnya, ya. Yukata sudah disiapkan di kamar.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/d_ryokan_arrive_1_3.mp3",
+  "text": "Baik. Set teh di meja boleh aku minum?",
+  "voice": "id-ID-ArdiNeural"
+ },
+ {
+  "file": "id/d_ryokan_arrive_1_4.mp3",
+  "text": "Silakan. Hidangan kaiseki untuk makan malam akan kami sajikan di kamar mulai jam setengah tujuh.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/d_ryokan_arrive_1_5.mp3",
+  "text": "Aku tidak sabar. Pemandian terbuka buka sampai jam berapa?",
+  "voice": "id-ID-ArdiNeural"
+ },
+ {
+  "file": "id/d_ryokan_onsen_1_0.mp3",
+  "text": "Permisi, ini pertama kalinya aku masuk onsen. Aku harus bagaimana?",
+  "voice": "id-ID-ArdiNeural"
+ },
+ {
+  "file": "id/d_ryokan_onsen_1_1.mp3",
+  "text": "Pertama, lepas yukata di ruang ganti dan taruh baju di keranjang. Handuk mandi dibawa ke pemandian.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/d_ryokan_onsen_1_2.mp3",
+  "text": "Sebelum masuk pemandian, sebaiknya aku cuci badan dulu?",
+  "voice": "id-ID-ArdiNeural"
+ },
+ {
+  "file": "id/d_ryokan_onsen_1_3.mp3",
+  "text": "Iya, duduk di kursi kecil di tempat bilas, siram air panas pakai ember kayu, lalu cuci badan. Setelah itu, masuk pelan-pelan ke pemandian terbuka.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/d_ryokan_onsen_1_4.mp3",
+  "text": "Baik. Setelah keluar dari pemandian, aku lap badan dengan handuk mandi, ya.",
+  "voice": "id-ID-ArdiNeural"
+ },
+ {
+  "file": "id/d_ryokan_onsen_1_5.mp3",
+  "text": "Iya. Setelah mandi, enak lho minum susu dingin dari mesin penjual di lorong.",
   "voice": "id-ID-GadisNeural"
  },
  {
@@ -50235,6 +52575,756 @@
   "voice": "en-US-JennyNeural"
  },
  {
+  "file": "en/w_ht_front.mp3",
+  "text": "front desk",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_ht_front_0.mp3",
+  "text": "I arrive at the hotel and go to the front desk.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_ht_front_1.mp3",
+  "text": "I say the name on my reservation at the front desk.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_ht_front_2.mp3",
+  "text": "I show my passport at the front desk.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_ht_front_3.mp3",
+  "text": "I check in at the front desk and get my room key card.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_ht_key.mp3",
+  "text": "room key card",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_ht_key_0.mp3",
+  "text": "I receive my room key card at the front desk.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_ht_key_1.mp3",
+  "text": "I check the room number on the room key card.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_ht_key_2.mp3",
+  "text": "I tap the room key card on the door and go into the room.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_ht_key_3.mp3",
+  "text": "When I go out, I leave the room key card at the front desk.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_ht_luggage.mp3",
+  "text": "baggage storage",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_ht_luggage_0.mp3",
+  "text": "Before check-in, I ask for baggage storage.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_ht_luggage_1.mp3",
+  "text": "I put my suitcase on the baggage storage cart.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_ht_luggage_2.mp3",
+  "text": "I get a baggage storage tag.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_ht_luggage_3.mp3",
+  "text": "After sightseeing, I pick up my suitcase at baggage storage.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_ht_elevator.mp3",
+  "text": "elevator",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_ht_elevator_0.mp3",
+  "text": "I press the elevator button.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_ht_elevator_1.mp3",
+  "text": "I wait until the elevator comes.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_ht_elevator_2.mp3",
+  "text": "I take the elevator up to the eighth floor.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_ht_elevator_3.mp3",
+  "text": "I get off the elevator and look for my room.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_room_ht_lobby.mp3",
+  "text": "lobby & front desk",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_ht_lobby_0.mp3",
+  "text": "I check in at the lobby & front desk area.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_ht_lobby_1.mp3",
+  "text": "I get my room key card at the lobby & front desk area.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_ht_lobby_2.mp3",
+  "text": "I leave my suitcase at baggage storage in the lobby & front desk area.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_ht_lobby_3.mp3",
+  "text": "From the lobby & front desk area, I take the elevator to my room.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_ht_bed.mp3",
+  "text": "bed",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_ht_bed_0.mp3",
+  "text": "I go into the room and look at the bed.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_ht_bed_1.mp3",
+  "text": "I put my bag on the bed.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_ht_bed_2.mp3",
+  "text": "I'm tired, so I rest a little on the bed.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_ht_bed_3.mp3",
+  "text": "At night, I sleep in the bed.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_ht_wifi.mp3",
+  "text": "Wi-Fi",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_ht_wifi_0.mp3",
+  "text": "I read the Wi-Fi card on the desk.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_ht_wifi_1.mp3",
+  "text": "I connect my phone to the Wi-Fi.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_ht_wifi_2.mp3",
+  "text": "I enter the Wi-Fi password.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_ht_wifi_3.mp3",
+  "text": "I look at the map on the Wi-Fi and decide tomorrow's plans.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_ht_safe.mp3",
+  "text": "safe",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_ht_safe_0.mp3",
+  "text": "I open the safe inside the closet.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_ht_safe_1.mp3",
+  "text": "I put my passport in the safe.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_ht_safe_2.mp3",
+  "text": "I set a code for the safe and lock it.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_ht_safe_3.mp3",
+  "text": "Before going out, I check that the safe is closed.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_ht_amenity.mp3",
+  "text": "amenities",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_ht_amenity_0.mp3",
+  "text": "I look at the amenities on the shelf.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_ht_amenity_1.mp3",
+  "text": "I take a toothbrush from the amenities.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_ht_amenity_2.mp3",
+  "text": "I use a towel from the amenities.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_ht_amenity_3.mp3",
+  "text": "I ask the front desk for any amenities I'm missing.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_room_ht_room.mp3",
+  "text": "guest room",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_ht_room_0.mp3",
+  "text": "I go into the guest room and rest on the bed.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_ht_room_1.mp3",
+  "text": "I connect my phone to the Wi-Fi in the guest room.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_ht_room_2.mp3",
+  "text": "I put my passport in the safe in the guest room.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_ht_room_3.mp3",
+  "text": "I use the guest room amenities to brush my teeth.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_ht_breakfast.mp3",
+  "text": "breakfast area",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_ht_breakfast_0.mp3",
+  "text": "In the morning, I go to the breakfast area on the first floor.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_ht_breakfast_1.mp3",
+  "text": "In the breakfast area, I take the food I like.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_ht_breakfast_2.mp3",
+  "text": "I drink coffee in the breakfast area.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_ht_breakfast_3.mp3",
+  "text": "I eat breakfast in the breakfast area.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_ht_ice.mp3",
+  "text": "ice machine",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_ht_ice_0.mp3",
+  "text": "I look for the ice machine in the hallway.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_ht_ice_1.mp3",
+  "text": "I put the ice bucket in front of the ice machine.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_ht_ice_2.mp3",
+  "text": "I get ice from the ice machine.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_ht_ice_3.mp3",
+  "text": "I carry the ice and go back to my room from the ice machine.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_ht_laundry.mp3",
+  "text": "coin laundry",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_ht_laundry_0.mp3",
+  "text": "I take my dirty clothes and go to the coin laundry.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_ht_laundry_1.mp3",
+  "text": "I put my clothes in the washer at the coin laundry.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_ht_laundry_2.mp3",
+  "text": "I put in money at the coin laundry and do the laundry.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_ht_laundry_3.mp3",
+  "text": "I dry my clothes in the dryer at the coin laundry.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_ht_checkout.mp3",
+  "text": "express checkout",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_ht_checkout_0.mp3",
+  "text": "In the morning, I check the express checkout time.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_ht_checkout_1.mp3",
+  "text": "Before express checkout, I check that I haven't forgotten anything.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_ht_checkout_2.mp3",
+  "text": "I drop the room key card into the express checkout box.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_ht_checkout_3.mp3",
+  "text": "I finish express checkout and leave the hotel.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_room_ht_facility.mp3",
+  "text": "facilities & breakfast",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_ht_facility_0.mp3",
+  "text": "I eat breakfast in the breakfast area of the facilities & breakfast area.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_ht_facility_1.mp3",
+  "text": "I get ice from the ice machine in the facilities & breakfast area.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_ht_facility_2.mp3",
+  "text": "I do laundry at the coin laundry in the facilities & breakfast area.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_ht_facility_3.mp3",
+  "text": "Near the facilities & breakfast area, I finish express checkout.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_rk_futon.mp3",
+  "text": "futon",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_rk_futon_0.mp3",
+  "text": "When I enter the tatami room, the futon is already laid out.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_rk_futon_1.mp3",
+  "text": "I put my bag on the futon.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_rk_futon_2.mp3",
+  "text": "At night, the staff lays out the futon for me.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_rk_futon_3.mp3",
+  "text": "I get into the futon and sleep well.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_rk_tea.mp3",
+  "text": "tea set",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_rk_tea_0.mp3",
+  "text": "There's a tea set on the table in the room.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_rk_tea_1.mp3",
+  "text": "I pour hot water into the teapot in the tea set.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_rk_tea_2.mp3",
+  "text": "I pour tea from the tea set into a cup.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_rk_tea_3.mp3",
+  "text": "I drink tea from the tea set and feel relaxed.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_rk_yukata.mp3",
+  "text": "yukata",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_rk_yukata_0.mp3",
+  "text": "A yukata is ready in the room.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_rk_yukata_1.mp3",
+  "text": "I choose a yukata in my size.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_rk_yukata_2.mp3",
+  "text": "I put on the yukata and tie the obi.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_rk_yukata_3.mp3",
+  "text": "I wear the yukata and go to the onsen.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_rk_shoji.mp3",
+  "text": "shoji screen",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_rk_shoji_0.mp3",
+  "text": "I open the shoji screen in the tatami room.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_rk_shoji_1.mp3",
+  "text": "I can see the garden through the shoji screen.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_rk_shoji_2.mp3",
+  "text": "Soft light comes in through the shoji screen.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_rk_shoji_3.mp3",
+  "text": "Before bed, I close the shoji screen.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_room_rk_room.mp3",
+  "text": "tatami room",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_rk_room_0.mp3",
+  "text": "I enter the tatami room and look at the futon.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_rk_room_1.mp3",
+  "text": "I drink tea from the tea set in the tatami room.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_rk_room_2.mp3",
+  "text": "I change into a yukata in the tatami room.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_rk_room_3.mp3",
+  "text": "I open the shoji screen in the tatami room and look at the garden.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_rk_roten.mp3",
+  "text": "outdoor bath",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_rk_roten_0.mp3",
+  "text": "At night, I go to the outdoor bath.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_rk_roten_1.mp3",
+  "text": "Before the outdoor bath, I wash my body.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_rk_roten_2.mp3",
+  "text": "I slowly get into the outdoor bath.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_rk_roten_3.mp3",
+  "text": "I look at the stars from the outdoor bath.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_rk_oke.mp3",
+  "text": "wooden bucket",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_rk_oke_0.mp3",
+  "text": "At the washing area, I use a wooden bucket and a small stool.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_rk_oke_1.mp3",
+  "text": "I scoop hot water into the wooden bucket.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_rk_oke_2.mp3",
+  "text": "I pour hot water from the wooden bucket over my body.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_rk_oke_3.mp3",
+  "text": "When I'm done, I put the wooden bucket back where it was.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_rk_towel.mp3",
+  "text": "bath towel",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_rk_towel_0.mp3",
+  "text": "When I go to the bath, I bring a bath towel.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_rk_towel_1.mp3",
+  "text": "I put the bath towel in a basket in the changing room.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_rk_towel_2.mp3",
+  "text": "I get out of the bath and dry my body with the bath towel.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_rk_towel_3.mp3",
+  "text": "I take the used bath towel back to my room.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_rk_datsuijo.mp3",
+  "text": "changing room",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_rk_datsuijo_0.mp3",
+  "text": "Before the bath, I go into the changing room.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_rk_datsuijo_1.mp3",
+  "text": "I take off my yukata in the changing room.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_rk_datsuijo_2.mp3",
+  "text": "I put my clothes in a basket in the changing room.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_rk_datsuijo_3.mp3",
+  "text": "After the bath, I get dressed in the changing room.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_room_rk_onsen.mp3",
+  "text": "onsen & bath",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_rk_onsen_0.mp3",
+  "text": "I take off my yukata in the changing room of the onsen & bath area.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_rk_onsen_1.mp3",
+  "text": "I use a wooden bucket to wash my body in the onsen & bath area.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_rk_onsen_2.mp3",
+  "text": "I get into the outdoor bath in the onsen & bath area.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_rk_onsen_3.mp3",
+  "text": "I leave the onsen & bath area and dry my body with a bath towel.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_rk_slipper.mp3",
+  "text": "slippers",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_rk_slipper_0.mp3",
+  "text": "At the entrance, I take off my shoes and put on slippers.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_rk_slipper_1.mp3",
+  "text": "I walk down the hallway in slippers.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_rk_slipper_2.mp3",
+  "text": "Before entering the tatami room, I take off my slippers.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_rk_slipper_3.mp3",
+  "text": "I line up the slippers neatly.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_rk_kaiseki.mp3",
+  "text": "kaiseki dinner",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_rk_kaiseki_0.mp3",
+  "text": "In the evening, kaiseki dinner is served in the room.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_rk_kaiseki_1.mp3",
+  "text": "I open the lids of the kaiseki dinner and look at the dishes.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_rk_kaiseki_2.mp3",
+  "text": "I start the kaiseki dinner with the sashimi.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_rk_kaiseki_3.mp3",
+  "text": "I slowly enjoy the delicious kaiseki dinner.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_rk_milk.mp3",
+  "text": "milk",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_rk_milk_0.mp3",
+  "text": "After the bath, I go to the milk vending machine.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_rk_milk_1.mp3",
+  "text": "I put in money and buy a cold milk.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_rk_milk_2.mp3",
+  "text": "I open the bottle cap and drink the milk.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_rk_milk_3.mp3",
+  "text": "I put the empty milk bottle back in the box.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_rk_garden.mp3",
+  "text": "Japanese garden",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_rk_garden_0.mp3",
+  "text": "I look at the Japanese garden from the hallway.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_rk_garden_1.mp3",
+  "text": "The stone lantern in the Japanese garden is beautiful.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_rk_garden_2.mp3",
+  "text": "I gaze at the white sand and stones in the Japanese garden.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_rk_garden_3.mp3",
+  "text": "In the morning, I take a walk in the Japanese garden.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_room_rk_dining.mp3",
+  "text": "entrance & dining",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_rk_dining_0.mp3",
+  "text": "I put on slippers at the entrance of the entrance & dining area.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_rk_dining_1.mp3",
+  "text": "I eat kaiseki dinner in the room of the entrance & dining area.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_rk_dining_2.mp3",
+  "text": "Near the entrance & dining area, I drink milk after the bath.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_rk_dining_3.mp3",
+  "text": "I take a walk in the Japanese garden beside the entrance & dining area.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
   "file": "en/d_garden_1_0.mp3",
   "text": "What pretty flowers!",
   "voice": "en-US-JennyNeural"
@@ -51897,6 +54987,126 @@
  {
   "file": "en/d_carrental_gas_1_5.mp3",
   "text": "If it's only a little dirty, you don't have to wash it. Bring the receipt and return it together with the car key.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/d_hotel_checkin_1_0.mp3",
+  "text": "Excuse me, I have a reservation under Tanaka. I'd like to check in.",
+  "voice": "en-US-GuyNeural"
+ },
+ {
+  "file": "en/d_hotel_checkin_1_1.mp3",
+  "text": "Welcome. Could I see your passport, please? Here is the room key card for your room.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/d_hotel_checkin_1_2.mp3",
+  "text": "Thank you. What floor is my room on? Where is the elevator?",
+  "voice": "en-US-GuyNeural"
+ },
+ {
+  "file": "en/d_hotel_checkin_1_3.mp3",
+  "text": "It's room 805 on the eighth floor. The elevator is behind the front desk. The Wi-Fi password is written on the room key card sleeve.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/d_hotel_checkin_1_4.mp3",
+  "text": "Got it. What time does breakfast start?",
+  "voice": "en-US-GuyNeural"
+ },
+ {
+  "file": "en/d_hotel_checkin_1_5.mp3",
+  "text": "The breakfast area is on the first floor, from 7:00 to 9:30 in the morning. If you're missing any amenities, please let the front desk know.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/d_hotel_checkout_1_0.mp3",
+  "text": "Excuse me, after checkout, could you keep my luggage until the evening?",
+  "voice": "en-US-GuyNeural"
+ },
+ {
+  "file": "en/d_hotel_checkout_1_1.mp3",
+  "text": "Yes, baggage storage is free. Please put your suitcase on this cart.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/d_hotel_checkout_1_2.mp3",
+  "text": "Thank you. Is this the baggage storage tag?",
+  "voice": "en-US-GuyNeural"
+ },
+ {
+  "file": "en/d_hotel_checkout_1_3.mp3",
+  "text": "Yes, please show that tag when you pick it up. Checkout is by ten o'clock.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/d_hotel_checkout_1_4.mp3",
+  "text": "I'm in a hurry in the morning, so can I drop the room key card in the express checkout box?",
+  "voice": "en-US-GuyNeural"
+ },
+ {
+  "file": "en/d_hotel_checkout_1_5.mp3",
+  "text": "Yes, that's fine. Please check that you haven't left anything in the safe in your room.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/d_ryokan_arrive_1_0.mp3",
+  "text": "Welcome. Please take off your shoes at the entrance and put on slippers.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/d_ryokan_arrive_1_1.mp3",
+  "text": "Thank you. Which way is my room?",
+  "voice": "en-US-GuyNeural"
+ },
+ {
+  "file": "en/d_ryokan_arrive_1_2.mp3",
+  "text": "It's a tatami room on the second floor. Please take off your slippers before entering the tatami room. A yukata is ready in your room.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/d_ryokan_arrive_1_3.mp3",
+  "text": "Okay. May I drink the tea from the tea set on the table?",
+  "voice": "en-US-GuyNeural"
+ },
+ {
+  "file": "en/d_ryokan_arrive_1_4.mp3",
+  "text": "Yes, please help yourself. Kaiseki dinner will be served in your room from 6:30.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/d_ryokan_arrive_1_5.mp3",
+  "text": "I'm looking forward to it. Until what time can I use the outdoor bath?",
+  "voice": "en-US-GuyNeural"
+ },
+ {
+  "file": "en/d_ryokan_onsen_1_0.mp3",
+  "text": "Excuse me, it's my first time at an onsen. What should I do?",
+  "voice": "en-US-GuyNeural"
+ },
+ {
+  "file": "en/d_ryokan_onsen_1_1.mp3",
+  "text": "First, take off your yukata in the changing room and put your clothes in a basket. Bring your bath towel into the bath.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/d_ryokan_onsen_1_2.mp3",
+  "text": "Should I wash my body before getting in the bath?",
+  "voice": "en-US-GuyNeural"
+ },
+ {
+  "file": "en/d_ryokan_onsen_1_3.mp3",
+  "text": "Yes, sit on the small stool in the washing area, pour hot water with the wooden bucket, and wash your body. Then slowly get into the outdoor bath.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/d_ryokan_onsen_1_4.mp3",
+  "text": "Okay. After I get out of the bath, I'll dry my body with the bath towel.",
+  "voice": "en-US-GuyNeural"
+ },
+ {
+  "file": "en/d_ryokan_onsen_1_5.mp3",
+  "text": "Yes. After the bath, a cold milk from the vending machine in the hallway is delicious.",
   "voice": "en-US-JennyNeural"
  }
 ]

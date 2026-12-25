@@ -132,11 +132,37 @@ for (const [name, w, h] of [["desktop", 1440, 900], ["m375", 375, 667], ["m390",
   const jump5 = await p.evaluate(() => ({ cat: window.__lang.state.cat, sel: document.querySelector("#cat")?.value, types: [...document.querySelectorAll("#rtypes [data-rtype]")].map((b) => b.dataset.rtype).join(",") }));
   ok(jump5.cat === "shopping" && jump5.sel === "shopping" && jump5.types === "shopping,apparel", name + ": jumping to a 松本清 zone from 交通 switches to 藥妝・購物 (" + JSON.stringify(jump5) + ")");
 
+
+  // v22：大分類 🏨 飯店・住宿 → 🏨 商務飯店（hotel）→ ♨️ 溫泉旅館（ryokan）
+  const topOpts4 = await p.evaluate(() => [...document.querySelectorAll("#cat option")].map((o) => o.value + ":" + o.textContent.trim()));
+  ok(topOpts4.some((o) => o.startsWith("hotel:") && o.includes("飯店・住宿")) && !topOpts4.some((o) => o.includes("飯店（即將推出）")), name + ": 大分類 lists 🏨 飯店・住宿 and no 飯店（即將推出） (" + topOpts4.join(" | ") + ")");
+  await p.selectOption("#cat", "hotel"); await p.waitForTimeout(2200);
+  const htTypes = await p.evaluate(() => [...document.querySelectorAll("#rtypes [data-rtype]")].map((b) => b.dataset.rtype));
+  const htHidden = await p.evaluate(() => document.querySelector("#rtypes")?.hidden);
+  ok(htTypes.join(",") === "hotel,ryokan" && htHidden === false, name + ": 飯店・住宿 sub-type switcher lists hotel,ryokan (" + htTypes.join(",") + ")");
+  for (const [tid, prefixes, total] of [["hotel", ["ht_"], 15], ["ryokan", ["rk_"], 15]]) {
+    if (tid !== "hotel") { await p.$eval('[data-rtype="' + tid + '"]', (e) => e.click()); await p.waitForTimeout(2200); }
+    const st = await p.evaluate(() => ({ cat: window.__lang.state.cat, sel: document.querySelector("#cat")?.value, learned: document.querySelector("#learned-count")?.textContent || "", roots: Object.fromEntries(Object.entries(window.__lang.sc.roots).map(([k, v]) => [k, v.visible])), pill: document.querySelector("#nav-toggle")?.innerText || "", rooms: document.querySelectorAll("#rooms .view-btn").length }));
+    const pins = await visPins();
+    ok(st.cat === tid && st.sel === "hotel" && st.roots[tid] === true && !st.roots.home && !st.roots.restaurant && !st.roots.convenience && !st.roots.shopping && !st.roots.apparel && !st.roots.transit && ["hotel", "ryokan"].every((k) => k === tid || !st.roots[k]) && ["airport", "taxi", "bus", "shinkansen", "carrental"].every((k) => !st.roots[k]), name + ": switch to " + tid + " swaps scene and keeps 大分類 = 飯店・住宿");
+    ok(new RegExp("/ " + total + "$") .test(st.learned.trim()), name + ": " + tid + " learned counter is out of " + total + " (" + st.learned + ")");
+    ok(st.rooms === 3, name + ": " + tid + " nav shows 3 zones (" + st.rooms + ")");
+    ok(pins.length > 0 && await p.evaluate(([ids, pre]) => ids.every((id) => pre.some((x) => (window.__lang.OBJECTS.find((o) => o.id === id)?.room || "").startsWith(x))), [pins, prefixes]), name + ": " + tid + " labels only (" + pins.length + ")");
+    if (w <= 860) ok(/商務飯店|溫泉旅館|飯店|住宿/.test(st.pill), name + ": mobile pill shows hotel type (" + st.pill + ")");
+    await p.screenshot({ path: out + "/" + name + "-" + tid + ".png" });
+  }
+  await p.selectOption("#cat", "hotel"); await p.waitForTimeout(800);
+  ok(await p.evaluate(() => window.__lang.state.cat === "ryokan"), name + ": re-selecting 飯店・住宿 keeps the current scene (ryokan)");
+  await p.evaluate(() => window.__lang.setRoom("ht_room")); await p.waitForTimeout(1500);
+  const jump6 = await p.evaluate(() => ({ cat: window.__lang.state.cat, sel: document.querySelector("#cat")?.value, room: window.__lang.state.room, types: [...document.querySelectorAll("#rtypes [data-rtype]")].map((b) => b.dataset.rtype).join(",") }));
+  ok(jump6.cat === "hotel" && jump6.sel === "hotel" && jump6.room === "ht_room" && jump6.types === "hotel,ryokan", name + ": jumping to a business hotel zone from ryokan switches scene, 大分類 and switcher (" + JSON.stringify(jump6) + ")");
+  await p.$eval('[data-rtype="ryokan"]', (e) => e.click()); await p.waitForTimeout(1500);
+
   await p.setViewportSize({ width: w, height: h }); await p.waitForTimeout(500);
   await p.selectOption("#cat", "home"); await p.waitForTimeout(2000);
   const home = await p.evaluate(() => ({ rtypesHidden: document.querySelector("#rtypes")?.hidden, cat: window.__lang.state.cat, learned: document.querySelector("#learned-count")?.textContent || "", floors: document.querySelector("#floors")?.innerText || "", roots: Object.fromEntries(Object.entries(window.__lang.sc.roots).map(([k, v]) => [k, v.visible])) }));
   const homePins = await visPins();
-  ok(home.cat === "home" && home.roots.home === true && home.roots.restaurant === false && !home.roots.convenience && !home.roots.seven && !home.roots.indomaret && !home.roots.shopping && !home.roots.apparel && !home.roots.transit && !home.roots.airport && !home.roots.taxi && !home.roots.bus && !home.roots.shinkansen && !home.roots.carrental && home.rtypesHidden, name + ": switch back to 🏠 家裡 (no store switcher)");
+  ok(home.cat === "home" && home.roots.home === true && home.roots.restaurant === false && !home.roots.convenience && !home.roots.seven && !home.roots.indomaret && !home.roots.shopping && !home.roots.apparel && !home.roots.transit && !home.roots.airport && !home.roots.taxi && !home.roots.bus && !home.roots.shinkansen && !home.roots.carrental && !home.roots.hotel && !home.roots.ryokan && home.rtypesHidden, name + ": switch back to 🏠 家裡 (no store switcher)");
   ok(/\/ 178$/.test(home.learned.trim()) && /B1/.test(home.floors) && /3F/.test(home.floors), name + ": 家裡 counter /178 and floor bar restored (" + home.learned + ")");
   ok(homePins.length > 0 && !homePins.some((id) => restPins.includes(id)), name + ": no leftover 餐廳 labels in 家裡 (" + homePins.length + ")");
   await p.screenshot({ path: out + "/" + name + ".png" }); ok(errs.length === 0, name + ": 0 console/page errors" + (errs.length ? " -> " + errs.slice(0, 3).join(" | ") : ""));

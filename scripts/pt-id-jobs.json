@@ -17290,6 +17290,1056 @@
   "voice": 1
  },
  {
+  "out": "id/w_ht_front",
+  "segs": [
+   "resepsionis"
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_ht_front_0",
+  "segs": [
+   "Aku sampai di hotel dan pergi ke resepsionis."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_ht_front_1",
+  "segs": [
+   "Aku sebut nama yang aku pakai untuk pesan di resepsionis."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_ht_front_2",
+  "segs": [
+   "Aku tunjukkan paspor di resepsionis."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_ht_front_3",
+  "segs": [
+   "Aku check-in di resepsionis dan menerima kartu kunci kamar."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/w_ht_key",
+  "segs": [
+   "kartu kunci kamar"
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_ht_key_0",
+  "segs": [
+   "Aku terima kartu kunci kamar di resepsionis."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_ht_key_1",
+  "segs": [
+   "Aku cek nomor kamar di kartu kunci kamar."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_ht_key_2",
+  "segs": [
+   "Aku tempelkan kartu kunci kamar di pintu lalu masuk kamar."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_ht_key_3",
+  "segs": [
+   "Waktu pergi keluar, aku titip kartu kunci kamar di resepsionis."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/w_ht_luggage",
+  "segs": [
+   "penitipan barang"
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_ht_luggage_0",
+  "segs": [
+   "Sebelum check-in, aku minta penitipan barang."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_ht_luggage_1",
+  "segs": [
+   "Aku taruh koper di troli penitipan barang."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_ht_luggage_2",
+  "segs": [
+   "Aku dapat tanda penitipan barang."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_ht_luggage_3",
+  "segs": [
+   "Setelah jalan-jalan, aku ambil koper di penitipan barang."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/w_ht_elevator",
+  "segs": [
+   "lift"
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_ht_elevator_0",
+  "segs": [
+   "Aku tekan tombol lift."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_ht_elevator_1",
+  "segs": [
+   "Aku tunggu sampai lift datang."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_ht_elevator_2",
+  "segs": [
+   "Aku naik lift ke lantai delapan."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_ht_elevator_3",
+  "segs": [
+   "Aku keluar dari lift lalu cari kamar."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/w_room_ht_lobby",
+  "segs": [
+   "lobi & resepsionis"
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_room_ht_lobby_0",
+  "segs": [
+   "Aku check-in di area lobi & resepsionis."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_room_ht_lobby_1",
+  "segs": [
+   "Aku terima kartu kunci kamar di area lobi & resepsionis."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_room_ht_lobby_2",
+  "segs": [
+   "Aku titip koper di penitipan barang area lobi & resepsionis."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_room_ht_lobby_3",
+  "segs": [
+   "Dari area lobi & resepsionis, aku naik lift ke kamar."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/w_ht_bed",
+  "segs": [
+   "tempat tidur"
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_ht_bed_0",
+  "segs": [
+   "Aku masuk kamar dan lihat tempat tidur."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_ht_bed_1",
+  "segs": [
+   "Aku taruh tas di atas tempat tidur."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_ht_bed_2",
+  "segs": [
+   "Karena capek, aku istirahat sebentar di tempat tidur."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_ht_bed_3",
+  "segs": [
+   "Malam hari, aku tidur di tempat tidur."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/w_ht_wifi",
+  "segs": [
+   "wifi"
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_ht_wifi_0",
+  "segs": [
+   "Aku baca kartu wifi di atas meja."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_ht_wifi_1",
+  "segs": [
+   "Aku sambungkan HP ke wifi."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_ht_wifi_2",
+  "segs": [
+   "Aku masukkan kata sandi wifi."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_ht_wifi_3",
+  "segs": [
+   "Aku lihat peta pakai wifi dan tentukan rencana besok."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/w_ht_safe",
+  "segs": [
+   "brankas"
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_ht_safe_0",
+  "segs": [
+   "Aku buka brankas di dalam lemari."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_ht_safe_1",
+  "segs": [
+   "Aku taruh paspor di brankas."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_ht_safe_2",
+  "segs": [
+   "Aku tentukan nomor sandi brankas lalu kunci."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_ht_safe_3",
+  "segs": [
+   "Sebelum keluar, aku cek apakah brankas sudah tertutup."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/w_ht_amenity",
+  "segs": [
+   "perlengkapan mandi"
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_ht_amenity_0",
+  "segs": [
+   "Aku lihat perlengkapan mandi di rak."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_ht_amenity_1",
+  "segs": [
+   "Aku ambil sikat gigi dari perlengkapan mandi."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_ht_amenity_2",
+  "segs": [
+   "Aku pakai handuk dari perlengkapan mandi."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_ht_amenity_3",
+  "segs": [
+   "Aku minta perlengkapan mandi yang kurang ke resepsionis."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/w_room_ht_room",
+  "segs": [
+   "kamar hotel"
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_room_ht_room_0",
+  "segs": [
+   "Aku masuk kamar hotel dan istirahat di tempat tidur."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_room_ht_room_1",
+  "segs": [
+   "Aku sambungkan HP ke Wi-Fi kamar hotel."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_room_ht_room_2",
+  "segs": [
+   "Aku taruh paspor di brankas kamar hotel."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_room_ht_room_3",
+  "segs": [
+   "Aku pakai perlengkapan mandi kamar hotel untuk sikat gigi."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/w_ht_breakfast",
+  "segs": [
+   "ruang sarapan"
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_ht_breakfast_0",
+  "segs": [
+   "Pagi hari, aku pergi ke ruang sarapan di lantai satu."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_ht_breakfast_1",
+  "segs": [
+   "Di ruang sarapan, aku ambil makanan yang aku suka."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_ht_breakfast_2",
+  "segs": [
+   "Aku minum kopi di ruang sarapan."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_ht_breakfast_3",
+  "segs": [
+   "Aku makan sarapan di ruang sarapan."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/w_ht_ice",
+  "segs": [
+   "mesin es"
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_ht_ice_0",
+  "segs": [
+   "Aku cari mesin es di lorong."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_ht_ice_1",
+  "segs": [
+   "Aku taruh wadah es di depan mesin es."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_ht_ice_2",
+  "segs": [
+   "Aku ambil es dari mesin es."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_ht_ice_3",
+  "segs": [
+   "Aku bawa es dan kembali ke kamar dari mesin es."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/w_ht_laundry",
+  "segs": [
+   "laundry koin"
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_ht_laundry_0",
+  "segs": [
+   "Aku bawa baju kotor dan pergi ke laundry koin."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_ht_laundry_1",
+  "segs": [
+   "Aku masukkan baju ke mesin cuci di laundry koin."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_ht_laundry_2",
+  "segs": [
+   "Aku masukkan uang di laundry koin lalu mencuci."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_ht_laundry_3",
+  "segs": [
+   "Aku keringkan baju di mesin pengering laundry koin."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/w_ht_checkout",
+  "segs": [
+   "checkout"
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_ht_checkout_0",
+  "segs": [
+   "Pagi hari, aku cek jam checkout."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_ht_checkout_1",
+  "segs": [
+   "Sebelum checkout, aku cek apakah ada barang yang tertinggal."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_ht_checkout_2",
+  "segs": [
+   "Aku masukkan kartu kunci kamar ke kotak checkout."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_ht_checkout_3",
+  "segs": [
+   "Aku selesaikan checkout lalu keluar dari hotel."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/w_room_ht_facility",
+  "segs": [
+   "fasilitas & sarapan"
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_room_ht_facility_0",
+  "segs": [
+   "Aku makan sarapan di ruang sarapan area fasilitas & sarapan."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_room_ht_facility_1",
+  "segs": [
+   "Aku ambil es dari mesin es di area fasilitas & sarapan."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_room_ht_facility_2",
+  "segs": [
+   "Aku mencuci baju di laundry koin area fasilitas & sarapan."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_room_ht_facility_3",
+  "segs": [
+   "Di dekat area fasilitas & sarapan, aku selesaikan check-out."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/w_rk_futon",
+  "segs": [
+   "futon"
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_rk_futon_0",
+  "segs": [
+   "Waktu masuk kamar tatami, futon sudah dibentangkan."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_rk_futon_1",
+  "segs": [
+   "Aku taruh tas di atas futon."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_rk_futon_2",
+  "segs": [
+   "Malam hari, futon dibentangkan untukku."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_rk_futon_3",
+  "segs": [
+   "Aku masuk ke futon dan tidur nyenyak."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/w_rk_tea",
+  "segs": [
+   "set teh"
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_rk_tea_0",
+  "segs": [
+   "Ada set teh di meja kamar."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_rk_tea_1",
+  "segs": [
+   "Aku tuang air panas ke teko di set teh."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_rk_tea_2",
+  "segs": [
+   "Aku tuang teh dari set teh ke cangkir."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_rk_tea_3",
+  "segs": [
+   "Aku minum teh dari set teh dan merasa lega."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/w_rk_yukata",
+  "segs": [
+   "yukata"
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_rk_yukata_0",
+  "segs": [
+   "Yukata sudah disiapkan di kamar."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_rk_yukata_1",
+  "segs": [
+   "Aku pilih yukata ukuran aku."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_rk_yukata_2",
+  "segs": [
+   "Aku pakai yukata lalu ikat obi."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_rk_yukata_3",
+  "segs": [
+   "Aku pakai yukata dan pergi ke onsen."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/w_rk_shoji",
+  "segs": [
+   "pintu shoji"
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_rk_shoji_0",
+  "segs": [
+   "Aku buka pintu shoji di kamar tatami."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_rk_shoji_1",
+  "segs": [
+   "Di balik pintu shoji terlihat taman."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_rk_shoji_2",
+  "segs": [
+   "Cahaya lembut masuk lewat pintu shoji."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_rk_shoji_3",
+  "segs": [
+   "Sebelum tidur, aku tutup pintu shoji."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/w_room_rk_room",
+  "segs": [
+   "kamar tatami"
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_room_rk_room_0",
+  "segs": [
+   "Aku masuk kamar tatami dan lihat futon."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_room_rk_room_1",
+  "segs": [
+   "Aku minum teh dari set teh di kamar tatami."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_room_rk_room_2",
+  "segs": [
+   "Aku ganti pakai yukata di kamar tatami."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_room_rk_room_3",
+  "segs": [
+   "Aku buka pintu shoji kamar tatami dan lihat taman."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/w_rk_roten",
+  "segs": [
+   "pemandian terbuka"
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_rk_roten_0",
+  "segs": [
+   "Malam hari, aku pergi ke pemandian terbuka."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_rk_roten_1",
+  "segs": [
+   "Sebelum masuk pemandian terbuka, aku cuci badan."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_rk_roten_2",
+  "segs": [
+   "Aku masuk pelan-pelan ke pemandian terbuka."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_rk_roten_3",
+  "segs": [
+   "Dari pemandian terbuka, aku lihat bintang."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/w_rk_oke",
+  "segs": [
+   "ember kayu"
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_rk_oke_0",
+  "segs": [
+   "Di tempat bilas, aku pakai ember kayu dan kursi kecil."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_rk_oke_1",
+  "segs": [
+   "Aku ambil air panas dengan ember kayu."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_rk_oke_2",
+  "segs": [
+   "Aku siram badan dengan air panas dari ember kayu."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_rk_oke_3",
+  "segs": [
+   "Setelah selesai, aku kembalikan ember kayu ke tempatnya."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/w_rk_towel",
+  "segs": [
+   "handuk mandi"
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_rk_towel_0",
+  "segs": [
+   "Waktu pergi ke pemandian, aku bawa handuk mandi."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_rk_towel_1",
+  "segs": [
+   "Handuk mandi aku taruh di keranjang ruang ganti."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_rk_towel_2",
+  "segs": [
+   "Setelah keluar dari pemandian, aku lap badan dengan handuk mandi."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_rk_towel_3",
+  "segs": [
+   "Aku bawa handuk mandi yang sudah dipakai kembali ke kamar."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/w_rk_datsuijo",
+  "segs": [
+   "ruang ganti"
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_rk_datsuijo_0",
+  "segs": [
+   "Sebelum mandi, aku masuk ruang ganti."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_rk_datsuijo_1",
+  "segs": [
+   "Aku lepas yukata di ruang ganti."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_rk_datsuijo_2",
+  "segs": [
+   "Aku taruh baju di keranjang ruang ganti."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_rk_datsuijo_3",
+  "segs": [
+   "Setelah mandi, aku pakai baju di ruang ganti."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/w_room_rk_onsen",
+  "segs": [
+   "onsen & pemandian"
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_room_rk_onsen_0",
+  "segs": [
+   "Aku lepas yukata di ruang ganti area onsen & pemandian."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_room_rk_onsen_1",
+  "segs": [
+   "Aku pakai ember kayu untuk cuci badan di area onsen & pemandian."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_room_rk_onsen_2",
+  "segs": [
+   "Aku masuk pemandian terbuka di area onsen & pemandian."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_room_rk_onsen_3",
+  "segs": [
+   "Setelah keluar dari area onsen & pemandian, aku lap badan dengan handuk mandi."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/w_rk_slipper",
+  "segs": [
+   "sandal"
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_rk_slipper_0",
+  "segs": [
+   "Di pintu masuk, aku lepas sepatu dan pakai sandal."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_rk_slipper_1",
+  "segs": [
+   "Aku jalan di lorong pakai sandal."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_rk_slipper_2",
+  "segs": [
+   "Sebelum masuk kamar tatami, aku lepas sandal."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_rk_slipper_3",
+  "segs": [
+   "Aku taruh sandal dengan rapi."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/w_rk_kaiseki",
+  "segs": [
+   "hidangan kaiseki"
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_rk_kaiseki_0",
+  "segs": [
+   "Sore hari, hidangan kaiseki disajikan di kamar."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_rk_kaiseki_1",
+  "segs": [
+   "Aku buka tutup hidangan kaiseki dan lihat makanannya."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_rk_kaiseki_2",
+  "segs": [
+   "Aku makan hidangan kaiseki mulai dari sashimi."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_rk_kaiseki_3",
+  "segs": [
+   "Aku nikmati hidangan kaiseki yang enak pelan-pelan."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/w_rk_milk",
+  "segs": [
+   "susu"
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_rk_milk_0",
+  "segs": [
+   "Setelah mandi, aku pergi ke mesin penjual susu."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_rk_milk_1",
+  "segs": [
+   "Aku masukkan uang dan beli susu dingin."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_rk_milk_2",
+  "segs": [
+   "Aku buka tutup botol dan minum susu."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_rk_milk_3",
+  "segs": [
+   "Aku kembalikan botol susu yang sudah habis ke kotak."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/w_rk_garden",
+  "segs": [
+   "taman Jepang"
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_rk_garden_0",
+  "segs": [
+   "Dari lorong, aku lihat taman Jepang."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_rk_garden_1",
+  "segs": [
+   "Lentera batu di taman Jepang indah."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_rk_garden_2",
+  "segs": [
+   "Aku pandangi pasir putih dan batu di taman Jepang."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_rk_garden_3",
+  "segs": [
+   "Pagi hari, aku jalan-jalan di taman Jepang."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/w_room_rk_dining",
+  "segs": [
+   "pintu masuk & ruang makan"
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_room_rk_dining_0",
+  "segs": [
+   "Aku pakai sandal di pintu masuk area pintu masuk & ruang makan."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_room_rk_dining_1",
+  "segs": [
+   "Aku makan hidangan kaiseki di kamar area pintu masuk & ruang makan."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_room_rk_dining_2",
+  "segs": [
+   "Di dekat area pintu masuk & ruang makan, aku minum susu setelah mandi."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_room_rk_dining_3",
+  "segs": [
+   "Aku jalan-jalan di taman Jepang di sebelah area pintu masuk & ruang makan."
+  ],
+  "voice": 3
+ },
+ {
   "out": "id/d_garden_1_0",
   "segs": [
    "Bunganya cantik, ya."
@@ -19617,6 +20667,174 @@
   "out": "id/d_carrental_gas_1_5",
   "segs": [
    "Kalau cuma kotor sedikit, tidak dicuci juga tidak apa-apa. Bawa struknya dan kembalikan bersama kunci mobil."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/d_hotel_checkin_1_0",
+  "segs": [
+   "Permisi, aku Tanaka, aku sudah pesan kamar. Aku mau check-in."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/d_hotel_checkin_1_1",
+  "segs": [
+   "Selamat datang. Boleh lihat paspornya? Ini kartu kunci kamar untuk kamar kamu."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/d_hotel_checkin_1_2",
+  "segs": [
+   "Makasih. Kamarku di lantai berapa? Liftnya di mana?"
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/d_hotel_checkin_1_3",
+  "segs": [
+   "Lantai delapan, kamar 805. Lift ada di belakang resepsionis. Kata sandi Wi-Fi tertulis di kantong kartu kunci kamar."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/d_hotel_checkin_1_4",
+  "segs": [
+   "Baik. Sarapan mulai jam berapa?"
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/d_hotel_checkin_1_5",
+  "segs": [
+   "Ruang sarapan ada di lantai satu, buka dari jam tujuh sampai setengah sepuluh pagi. Kalau perlengkapan mandi kurang, kabari resepsionis, ya."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/d_hotel_checkout_1_0",
+  "segs": [
+   "Permisi, setelah checkout, bisa titip barang sampai sore?"
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/d_hotel_checkout_1_1",
+  "segs": [
+   "Bisa, penitipan barang gratis. Tolong taruh koper di troli ini."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/d_hotel_checkout_1_2",
+  "segs": [
+   "Makasih. Ini tanda penitipan barang, ya?"
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/d_hotel_checkout_1_3",
+  "segs": [
+   "Iya, waktu ambil, tunjukkan tanda itu, ya. Checkout sampai jam sepuluh."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/d_hotel_checkout_1_4",
+  "segs": [
+   "Karena pagi aku buru-buru, boleh aku masukkan kartu kunci kamar ke kotak checkout?"
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/d_hotel_checkout_1_5",
+  "segs": [
+   "Boleh, tidak apa-apa. Tolong cek apakah ada barang yang tertinggal di brankas kamar, ya."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/d_ryokan_arrive_1_0",
+  "segs": [
+   "Selamat datang. Tolong lepas sepatu di pintu masuk dan pakai sandal."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/d_ryokan_arrive_1_1",
+  "segs": [
+   "Makasih. Kamarku di sebelah mana?"
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/d_ryokan_arrive_1_2",
+  "segs": [
+   "Kamar tatami di lantai dua. Sebelum masuk kamar tatami, lepas sandalnya, ya. Yukata sudah disiapkan di kamar."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/d_ryokan_arrive_1_3",
+  "segs": [
+   "Baik. Set teh di meja boleh aku minum?"
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/d_ryokan_arrive_1_4",
+  "segs": [
+   "Silakan. Hidangan kaiseki untuk makan malam akan kami sajikan di kamar mulai jam setengah tujuh."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/d_ryokan_arrive_1_5",
+  "segs": [
+   "Aku tidak sabar. Pemandian terbuka buka sampai jam berapa?"
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/d_ryokan_onsen_1_0",
+  "segs": [
+   "Permisi, ini pertama kalinya aku masuk onsen. Aku harus bagaimana?"
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/d_ryokan_onsen_1_1",
+  "segs": [
+   "Pertama, lepas yukata di ruang ganti dan taruh baju di keranjang. Handuk mandi dibawa ke pemandian."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/d_ryokan_onsen_1_2",
+  "segs": [
+   "Sebelum masuk pemandian, sebaiknya aku cuci badan dulu?"
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/d_ryokan_onsen_1_3",
+  "segs": [
+   "Iya, duduk di kursi kecil di tempat bilas, siram air panas pakai ember kayu, lalu cuci badan. Setelah itu, masuk pelan-pelan ke pemandian terbuka."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/d_ryokan_onsen_1_4",
+  "segs": [
+   "Baik. Setelah keluar dari pemandian, aku lap badan dengan handuk mandi, ya."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/d_ryokan_onsen_1_5",
+  "segs": [
+   "Iya. Setelah mandi, enak lho minum susu dingin dari mesin penjual di lorong."
   ],
   "voice": 2
  }

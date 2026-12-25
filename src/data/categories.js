@@ -275,6 +275,30 @@ export const CATEGORIES = [
       { id: "cr_gas", floor: "W", zh: "加油・洗車區", emoji: "⛽", bounds: [-0.2, -5.2, 6.5, 5.2], view: { pos: [4.6, 5.6, 6.4], target: [3.6, 1.2, -0.4] }, name: { ja: J("給油・洗車", "きゅうゆ・せんしゃ", "kyuuyu sensha"), id: { text: "Isi Bensin & Cuci Mobil" }, en: { text: "Refueling & Car Wash" } } },
     ],
   },
+  {
+    id: "hotel", parent: "hotel", zh: "飯店・住宿", emoji: "🏨", switchZh: "🏨 商務飯店", builder: "hotel", singleFloor: true, overviewZh: "全館總覽",
+    subtitle: "HOTEL ホテル FRONT DESK 招牌＋フロント・ルームキー・荷物預かり・エレベーター＋ベッド・Wi-Fi・金庫・アメニティ＋朝食会場・製氷機・コインランドリー・チェックアウト",
+    name: { ja: J("ホテル", "ホテル", "hoteru"), id: { text: "Hotel" }, en: { text: "Hotel" } },
+    views: { all: { pos: [10.4, 12.0, 16.6], target: [1.4, 0.8, -0.2] }, H: { pos: [10.4, 12.0, 16.6], target: [1.4, 0.8, -0.2] } },
+    floors: [{ id: "H", zh: "商務飯店", emoji: "🏨", level: 0 }],
+    rooms: [
+      { id: "ht_lobby", floor: "H", zh: "大廳・櫃檯區", emoji: "🛎️", bounds: [-6.6, -5.2, -2.2, 5.2], view: { pos: [-1.6, 4.8, 6.4], target: [-4.4, 1.0, 0.0] }, name: { ja: J("ロビー・フロント", "ロビー・フロント", "robii furonto"), id: { text: "Lobi & Resepsionis" }, en: { text: "Lobby & Front Desk" } } },
+      { id: "ht_room", floor: "H", zh: "客房區", emoji: "🛏️", bounds: [-2.2, -5.2, 2.1, 5.2], view: { pos: [1.6, 4.8, 6.6], target: [-0.1, 0.9, -0.4] }, name: { ja: J("客室", "きゃくしつ", "kyakushitsu"), id: { text: "Kamar Hotel" }, en: { text: "Guest Room" } } },
+      { id: "ht_facility", floor: "H", zh: "設施・早餐區", emoji: "🍳", bounds: [2.1, -5.2, 6.6, 5.2], view: { pos: [2.2, 4.8, 6.6], target: [4.4, 1.0, -0.2] }, name: { ja: J("館内施設・朝食", "かんないしせつ・ちょうしょく", "kannai shisetsu choushoku"), id: { text: "Fasilitas & Sarapan" }, en: { text: "Facilities & Breakfast" } } },
+    ],
+  },
+  {
+    id: "ryokan", parent: "hotel", zh: "溫泉旅館", emoji: "♨️", switchZh: "♨️ 溫泉旅館", builder: "ryokan", singleFloor: true, overviewZh: "全館總覽",
+    subtitle: "温泉旅館 ONSEN RYOKAN 招牌＋布団・お茶セット・浴衣・障子＋露天風呂・桶・バスタオル・脱衣所＋スリッパ・懐石料理・牛乳・日本庭園",
+    name: { ja: J("温泉旅館", "おんせんりょかん", "onsen ryokan"), id: { text: "Penginapan Onsen" }, en: { text: "Hot Spring Ryokan" } },
+    views: { all: { pos: [9.2, 11.6, 16.0], target: [0.2, 0.8, -0.2] }, Y: { pos: [9.2, 11.6, 16.0], target: [0.2, 0.8, -0.2] } },
+    floors: [{ id: "Y", zh: "溫泉旅館", emoji: "♨️", level: 0 }],
+    rooms: [
+      { id: "rk_dining", floor: "Y", zh: "玄關・用餐區", emoji: "🍱", bounds: [-6.6, -5.2, -2.2, 5.2], view: { pos: [-1.6, 4.8, 6.4], target: [-4.4, 0.9, 0.0] }, name: { ja: J("玄関・食事", "げんかん・しょくじ", "genkan shokuji"), id: { text: "Pintu Masuk & Ruang Makan" }, en: { text: "Entrance & Dining" } } },
+      { id: "rk_room", floor: "Y", zh: "和室區", emoji: "🍵", bounds: [-2.2, -5.2, 2.1, 5.2], view: { pos: [1.6, 4.8, 6.6], target: [-0.1, 0.9, -0.2] }, name: { ja: J("和室", "わしつ", "washitsu"), id: { text: "Kamar Tatami" }, en: { text: "Tatami Room" } } },
+      { id: "rk_onsen", floor: "Y", zh: "溫泉・浴場區", emoji: "♨️", bounds: [2.1, -5.2, 6.6, 5.2], view: { pos: [2.2, 4.8, 6.6], target: [4.4, 0.9, -0.2] }, name: { ja: J("温泉・お風呂", "おんせん・おふろ", "onsen ofuro"), id: { text: "Onsen & Pemandian" }, en: { text: "Onsen & Bath" } } },
+    ],
+  },
 ];
 export const CATEGORY = Object.fromEntries(CATEGORIES.map((c) => [c.id, c]));
 // 🍜 餐廳的店型（拉麵食堂／藏壽司／すき家…）。新店型：加一個 parent: "restaurant" 的分類＋場景建構器即可。
