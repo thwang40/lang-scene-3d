@@ -73,7 +73,7 @@ function setRoom(id) { setNavOpen(false); xrefStack.length = 0; ensureCatOfRoom(
 function hideTip() { $("#tooltip").hidden = true; }
 
 // ---------- 頂部 ----------
-$("#cat").innerHTML = TOP_CATEGORIES.map((c) => '<option value="' + c.id + '">' + c.emoji + " " + esc(c.zh) + "</option>").join("") + '<option disabled>🚉 車站（即將推出）</option><option disabled>🏢 辦公室（即將推出）</option>';
+$("#cat").innerHTML = TOP_CATEGORIES.map((c) => '<option value="' + c.id + '">' + c.emoji + " " + esc(c.zh) + "</option>").join("") + '<option disabled>🏢 辦公室（即將推出）</option>';
 $("#cat").addEventListener("change", (e) => { const v = e.target.value; if (CATEGORY[v]) { switchCategory(topOf(state.cat) === v ? state.cat : v); } else e.target.value = state.cat; }); // 再選同一個大分類時留在目前的子店型
 $("#langs").innerHTML = LANGUAGES.map((l) => '<button class="lang-btn" role="tab" data-lang="' + l.code + '" title="' + esc(l.label + "（" + l.levelName + "）") + '">' + l.flag + ' <span class="nm">' + esc(l.label) + '</span><span class="lv">' + esc(l.badge) + "</span></button>").join("");
 $("#langs").addEventListener("click", (e) => { const b = e.target.closest(".lang-btn"); if (b) setLang(b.dataset.lang); });

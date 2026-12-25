@@ -14140,6 +14140,1056 @@
   "voice": 3
  },
  {
+  "out": "id/w_tr_ticket_machine",
+  "segs": [
+   "mesin tiket"
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_tr_ticket_machine_0",
+  "segs": [
+   "Aku lihat mesin tiket di stasiun."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_tr_ticket_machine_1",
+  "segs": [
+   "Aku pilih tujuan di layar mesin tiket."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_tr_ticket_machine_2",
+  "segs": [
+   "Aku masukkan uang ke mesin tiket dan beli tiket."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_tr_ticket_machine_3",
+  "segs": [
+   "Aku ambil tiket dan kembalian dari mesin tiket."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/w_tr_ic_card",
+  "segs": [
+   "kartu IC"
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_tr_ic_card_0",
+  "segs": [
+   "Aku lihat kartu IC warna hijau."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_tr_ic_card_1",
+  "segs": [
+   "Aku tempelkan kartu IC di gerbang tiket."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_tr_ic_card_2",
+  "segs": [
+   "Aku isi saldo kartu IC seribu yen di mesin tiket."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_tr_ic_card_3",
+  "segs": [
+   "Aku simpan kartu IC di dompet."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/w_tr_gate",
+  "segs": [
+   "gerbang tiket"
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_tr_gate_0",
+  "segs": [
+   "Aku lihat petunjuk di atas gerbang tiket."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_tr_gate_1",
+  "segs": [
+   "Aku masukkan tiket ke gerbang tiket."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_tr_gate_2",
+  "segs": [
+   "Aku lewat gerbang tiket dan pergi ke peron."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_tr_gate_3",
+  "segs": [
+   "Waktu keluar, aku ambil tiket yang keluar dari gerbang tiket."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/w_tr_staff",
+  "segs": [
+   "ruang petugas stasiun"
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_tr_staff_0",
+  "segs": [
+   "Aku lihat ruang petugas stasiun di sebelah gerbang."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_tr_staff_1",
+  "segs": [
+   "Aku tanya jalan ke petugas di ruang petugas stasiun."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_tr_staff_2",
+  "segs": [
+   "Aku bicara soal barang hilang di ruang petugas stasiun."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_tr_staff_3",
+  "segs": [
+   "Aku ucapkan terima kasih ke petugas di ruang petugas stasiun."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/w_room_tr_ticket",
+  "segs": [
+   "tiket & gerbang"
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_room_tr_ticket_0",
+  "segs": [
+   "Aku beli tiket di mesin tiket area tiket & gerbang."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_room_tr_ticket_1",
+  "segs": [
+   "Aku tempelkan kartu IC di area tiket & gerbang."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_room_tr_ticket_2",
+  "segs": [
+   "Aku lewat gerbang tiket di area tiket & gerbang."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_room_tr_ticket_3",
+  "segs": [
+   "Aku bertanya ke petugas di ruang petugas stasiun area tiket & gerbang."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/w_tr_locker",
+  "segs": [
+   "loker koin"
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_tr_locker_0",
+  "segs": [
+   "Aku lihat loker koin di dinding."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_tr_locker_1",
+  "segs": [
+   "Aku masukkan koper ke loker koin."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_tr_locker_2",
+  "segs": [
+   "Aku masukkan koin seratus yen ke loker koin dan kunci."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_tr_locker_3",
+  "segs": [
+   "Waktu pulang, aku keluarkan koper dari loker koin."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/w_tr_departure",
+  "segs": [
+   "papan keberangkatan"
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_tr_departure_0",
+  "segs": [
+   "Aku lihat papan keberangkatan di atas."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_tr_departure_1",
+  "segs": [
+   "Aku cek jam kereta berikutnya di papan keberangkatan."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_tr_departure_2",
+  "segs": [
+   "Aku baca tujuan dan nomor peron di papan keberangkatan."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_tr_departure_3",
+  "segs": [
+   "Setelah lihat papan keberangkatan, aku buru-buru ke peron."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/w_tr_transfer",
+  "segs": [
+   "papan transit"
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_tr_transfer_0",
+  "segs": [
+   "Aku lihat papan transit di lorong."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_tr_transfer_1",
+  "segs": [
+   "Aku cari warna jalur Yamanote di papan transit."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_tr_transfer_2",
+  "segs": [
+   "Aku jalan ke arah panah di papan transit."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_tr_transfer_3",
+  "segs": [
+   "Aku lihat papan transit lalu pindah ke kereta bawah tanah."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/w_tr_bench",
+  "segs": [
+   "bangku"
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_tr_bench_0",
+  "segs": [
+   "Aku lihat bangku di aula stasiun."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_tr_bench_1",
+  "segs": [
+   "Aku duduk di bangku dan menunggu kereta."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_tr_bench_2",
+  "segs": [
+   "Aku baca jadwal kereta di bangku."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_tr_bench_3",
+  "segs": [
+   "Keretanya sudah datang, jadi aku berdiri dari bangku."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/w_room_tr_hall",
+  "segs": [
+   "aula & petunjuk"
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_room_tr_hall_0",
+  "segs": [
+   "Aku masukkan barang ke loker koin di area aula & petunjuk."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_room_tr_hall_1",
+  "segs": [
+   "Aku lihat papan keberangkatan di area aula & petunjuk."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_room_tr_hall_2",
+  "segs": [
+   "Aku baca papan transit di area aula & petunjuk."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_room_tr_hall_3",
+  "segs": [
+   "Aku duduk di bangku di area aula & petunjuk."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/w_tr_tactile",
+  "segs": [
+   "ubin kuning"
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_tr_tactile_0",
+  "segs": [
+   "Aku lihat ubin kuning di peron."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_tr_tactile_1",
+  "segs": [
+   "Aku tunggu kereta di sisi dalam ubin kuning."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_tr_tactile_2",
+  "segs": [
+   "Aku usahakan tidak jalan di atas ubin kuning."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_tr_tactile_3",
+  "segs": [
+   "Aku jalan mengikuti ubin kuning sampai pintu keluar."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/w_tr_screen_door",
+  "segs": [
+   "pintu peron"
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_tr_screen_door_0",
+  "segs": [
+   "Aku lihat pintu peron di tepi peron."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_tr_screen_door_1",
+  "segs": [
+   "Saat kereta berhenti, pintu peron terbuka."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_tr_screen_door_2",
+  "segs": [
+   "Aku antre menunggu di depan pintu peron."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_tr_screen_door_3",
+  "segs": [
+   "Aku naik kereta sebelum pintu peron tertutup."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/w_tr_train",
+  "segs": [
+   "kereta"
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_tr_train_0",
+  "segs": [
+   "Aku lihat kereta yang masuk ke peron."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_tr_train_1",
+  "segs": [
+   "Aku tunggu pintu kereta terbuka."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_tr_train_2",
+  "segs": [
+   "Setelah penumpang yang turun keluar, aku naik kereta."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_tr_train_3",
+  "segs": [
+   "Di dalam kereta, aku pegangan di gantungan tangan."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/w_tr_priority",
+  "segs": [
+   "kursi prioritas"
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_tr_priority_0",
+  "segs": [
+   "Aku lihat kursi prioritas di dalam kereta."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_tr_priority_1",
+  "segs": [
+   "Di dekat kursi prioritas, aku usahakan tidak pakai ponsel."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_tr_priority_2",
+  "segs": [
+   "Aku berikan kursi prioritas ke orang tua."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_tr_priority_3",
+  "segs": [
+   "Gantungan tangan di depan kursi prioritas warnanya kuning."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/w_room_tr_platform",
+  "segs": [
+   "peron & kereta"
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_room_tr_platform_0",
+  "segs": [
+   "Aku menunggu di sisi dalam ubin kuning di area peron & kereta."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_room_tr_platform_1",
+  "segs": [
+   "Pintu peron di area peron & kereta terbuka."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_room_tr_platform_2",
+  "segs": [
+   "Aku naik kereta di area peron & kereta."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_room_tr_platform_3",
+  "segs": [
+   "Aku lihat kursi prioritas di dalam kereta di area peron & kereta."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/w_ar_checkin",
+  "segs": [
+   "konter check-in"
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_ar_checkin_0",
+  "segs": [
+   "Aku cari konter check-in di bandara."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_ar_checkin_1",
+  "segs": [
+   "Aku cek nomor penerbangan di layar atas konter check-in."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_ar_checkin_2",
+  "segs": [
+   "Aku tunjukkan paspor di konter check-in."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_ar_checkin_3",
+  "segs": [
+   "Aku minta kursi dekat jendela di konter check-in."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/w_ar_baggage",
+  "segs": [
+   "konter bagasi"
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_ar_baggage_0",
+  "segs": [
+   "Aku pergi ke konter bagasi di sebelah check-in."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_ar_baggage_1",
+  "segs": [
+   "Aku taruh koper di timbangan konter bagasi."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_ar_baggage_2",
+  "segs": [
+   "Aku timbang berat koper di konter bagasi."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_ar_baggage_3",
+  "segs": [
+   "Aku titipkan koper di konter bagasi."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/w_ar_boarding_pass",
+  "segs": [
+   "boarding pass"
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_ar_boarding_pass_0",
+  "segs": [
+   "Aku lihat boarding pass yang aku dapat waktu check-in."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_ar_boarding_pass_1",
+  "segs": [
+   "Aku cek nomor gerbang di boarding pass."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_ar_boarding_pass_2",
+  "segs": [
+   "Aku pegang boarding pass dan paspor bersamaan."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_ar_boarding_pass_3",
+  "segs": [
+   "Aku tunjukkan boarding pass di gerbang."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/w_ar_passport",
+  "segs": [
+   "paspor"
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_ar_passport_0",
+  "segs": [
+   "Aku keluarkan paspor dari tas."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_ar_passport_1",
+  "segs": [
+   "Aku buka halaman foto di paspor."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_ar_passport_2",
+  "segs": [
+   "Aku tunjukkan paspor di pemeriksaan imigrasi."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_ar_passport_3",
+  "segs": [
+   "Biar paspor aku nggak hilang, aku simpan di saku."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/w_room_ar_checkin",
+  "segs": [
+   "check-in & bagasi"
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_room_ar_checkin_0",
+  "segs": [
+   "Aku urus check-in di konter check-in area check-in & bagasi."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_room_ar_checkin_1",
+  "segs": [
+   "Aku titipkan koper di konter bagasi area check-in & bagasi."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_room_ar_checkin_2",
+  "segs": [
+   "Aku dapat boarding pass di area check-in & bagasi."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_room_ar_checkin_3",
+  "segs": [
+   "Aku tunjukkan paspor di area check-in & bagasi."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/w_ar_security",
+  "segs": [
+   "pemeriksaan keamanan"
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_ar_security_0",
+  "segs": [
+   "Aku antre di pintu masuk pemeriksaan keamanan."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_ar_security_1",
+  "segs": [
+   "Di pemeriksaan keamanan, aku taruh tas di nampan."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_ar_security_2",
+  "segs": [
+   "Aku lewat detektor logam di pemeriksaan keamanan."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_ar_security_3",
+  "segs": [
+   "Setelah pemeriksaan keamanan selesai, aku ambil tasku."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/w_ar_immigration",
+  "segs": [
+   "imigrasi"
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_ar_immigration_0",
+  "segs": [
+   "Setelah pemeriksaan keamanan, aku pergi ke imigrasi."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_ar_immigration_1",
+  "segs": [
+   "Aku serahkan paspor di loket imigrasi."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_ar_immigration_2",
+  "segs": [
+   "Di imigrasi, aku ditanya tujuan perjalanan."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_ar_immigration_3",
+  "segs": [
+   "Setelah imigrasi selesai, aku menuju gerbang."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/w_ar_kiosk",
+  "segs": [
+   "pusat informasi"
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_ar_kiosk_0",
+  "segs": [
+   "Aku lihat pusat informasi di tengah lobi."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_ar_kiosk_1",
+  "segs": [
+   "Aku tanya cara ke gerbang di pusat informasi."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_ar_kiosk_2",
+  "segs": [
+   "Aku dapat peta bandara di pusat informasi."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_ar_kiosk_3",
+  "segs": [
+   "Aku tanya tempat naik bus bandara ke petugas pusat informasi."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/w_ar_bus",
+  "segs": [
+   "bus bandara"
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_ar_bus_0",
+  "segs": [
+   "Aku lihat petunjuk bus bandara di luar pintu keluar."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_ar_bus_1",
+  "segs": [
+   "Aku jalan ke tempat naik bus bandara."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_ar_bus_2",
+  "segs": [
+   "Aku beli tiket bus bandara."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_ar_bus_3",
+  "segs": [
+   "Aku naik bus bandara ke pusat kota."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/w_room_ar_security",
+  "segs": [
+   "keamanan & imigrasi"
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_room_ar_security_0",
+  "segs": [
+   "Aku taruh tas untuk diperiksa di pemeriksaan keamanan area keamanan & imigrasi."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_room_ar_security_1",
+  "segs": [
+   "Aku tunjukkan paspor di imigrasi area keamanan & imigrasi."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_room_ar_security_2",
+  "segs": [
+   "Aku tanya jalan di pusat informasi dekat area keamanan & imigrasi."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_room_ar_security_3",
+  "segs": [
+   "Aku lihat petunjuk bus bandara di luar area keamanan & imigrasi."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/w_ar_gate",
+  "segs": [
+   "gerbang"
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_ar_gate_0",
+  "segs": [
+   "Aku cari gerbang nomor dua belas."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_ar_gate_1",
+  "segs": [
+   "Aku cek jam keberangkatan di layar gerbang."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_ar_gate_2",
+  "segs": [
+   "Aku tunggu panggilan naik pesawat di depan gerbang."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_ar_gate_3",
+  "segs": [
+   "Di gerbang, aku tunjukkan boarding pass lalu naik pesawat."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/w_ar_seat",
+  "segs": [
+   "kursi tunggu"
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_ar_seat_0",
+  "segs": [
+   "Aku lihat kursi tunggu di depan gerbang."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_ar_seat_1",
+  "segs": [
+   "Aku duduk di kursi tunggu dan menunggu pesawat."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_ar_seat_2",
+  "segs": [
+   "Aku baca buku di kursi tunggu."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_ar_seat_3",
+  "segs": [
+   "Boarding sudah mulai, jadi aku berdiri dari kursi tunggu."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/w_ar_carousel",
+  "segs": [
+   "pengambilan bagasi"
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_ar_carousel_0",
+  "segs": [
+   "Setelah mendarat, aku pergi ke pengambilan bagasi."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_ar_carousel_1",
+  "segs": [
+   "Ban berjalan di pengambilan bagasi mulai berputar."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_ar_carousel_2",
+  "segs": [
+   "Aku cari koperku di pengambilan bagasi."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_ar_carousel_3",
+  "segs": [
+   "Aku ambil koper di pengambilan bagasi."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/w_ar_customs",
+  "segs": [
+   "bea cukai"
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_ar_customs_0",
+  "segs": [
+   "Setelah pengambilan bagasi, aku pergi ke bea cukai."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_ar_customs_1",
+  "segs": [
+   "Di bea cukai, aku ditanya apakah ada barang yang harus dilaporkan."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_ar_customs_2",
+  "segs": [
+   "Di bea cukai, aku buka koper dan menunjukkannya."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_ar_customs_3",
+  "segs": [
+   "Aku lewat bea cukai dan keluar ke lobi kedatangan."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/w_room_ar_arrival",
+  "segs": [
+   "gerbang & kedatangan"
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_room_ar_arrival_0",
+  "segs": [
+   "Aku tunjukkan boarding pass di gerbang area gerbang & kedatangan."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_room_ar_arrival_1",
+  "segs": [
+   "Aku duduk di kursi tunggu di area gerbang & kedatangan."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_room_ar_arrival_2",
+  "segs": [
+   "Aku ambil koper di pengambilan bagasi area gerbang & kedatangan."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_room_ar_arrival_3",
+  "segs": [
+   "Aku lewat bea cukai di area gerbang & kedatangan."
+  ],
+  "voice": 1
+ },
+ {
   "out": "id/d_garden_1_0",
   "segs": [
    "Bunganya cantik, ya."
@@ -16054,6 +17104,125 @@
   "out": "id/d_apparel_fitting_1_3",
   "segs": [
    "Bisa. Silakan ambil struknya. Tas kertasnya juga, silakan."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/d_station_ticket_1_0",
+  "segs": [
+   "Permisi, aku mau isi saldo kartu IC seribu yen."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/d_station_ticket_1_1",
+  "segs": [
+   "Bisa di mesin tiket sebelah sana. Masukkan uangnya, lalu taruh kartu IC-nya."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/d_station_ticket_1_2",
+  "segs": [
+   "Makasih. Di gerbang tiket cukup tempel kartu IC, ya?"
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/d_station_ticket_1_3",
+  "segs": [
+   "Iya, betul. Kalau nggak tahu, tanya aja di ruang petugas stasiun."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/d_station_platform_1_0",
+  "segs": [
+   "Permisi, peron jalur Yamanote di mana? Aku sudah lihat papan transit, tapi masih kurang jelas."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/d_station_platform_1_1",
+  "segs": [
+   "Nomor peronnya ada di papan keberangkatan. Sebelum itu, mau taruh barang di loker koin?"
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/d_station_platform_1_2",
+  "segs": [
+   "Nggak usah, makasih. Di peron aku tunggu di sisi dalam ubin kuning, ya?"
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/d_station_platform_1_3",
+  "segs": [
+   "Iya, tunggu sampai pintu peron terbuka. Kursi prioritas di dalam kereta tolong dikasih ke orang yang butuh, ya. Kamu juga boleh istirahat sebentar di bangku."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/d_airport_checkin_1_0",
+  "segs": [
+   "Halo. Tolong tunjukkan paspornya."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/d_airport_checkin_1_1",
+  "segs": [
+   "Ini. Bisa minta kursi dekat jendela di konter check-in?"
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/d_airport_checkin_1_2",
+  "segs": [
+   "Baik, aku kasih kursi dekat jendela. Kopernya tolong dititipkan di konter bagasi."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/d_airport_checkin_1_3",
+  "segs": [
+   "Oke. Boarding pass-nya bisa diambil di sini?"
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/d_airport_checkin_1_4",
+  "segs": [
+   "Ini boarding pass-nya. Gerbangnya nomor dua belas."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/d_airport_gate_1_0",
+  "segs": [
+   "Permisi, gerbang nomor dua belas di mana? Pemeriksaan keamanan dan imigrasi sudah selesai."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/d_airport_gate_1_1",
+  "segs": [
+   "Jalan lurus lalu ke kanan. Masih ada waktu sebelum boarding, jadi tunggu di kursi tunggu, ya."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/d_airport_gate_1_2",
+  "segs": [
+   "Makasih. Kalau nanti pulang dan sudah mendarat, pengambilan bagasi dan bea cukai di mana?"
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/d_airport_gate_1_3",
+  "segs": [
+   "Tanya aja di pusat informasi di lobi kedatangan. Tempat naik bus bandara juga bisa kamu tahu di sana."
   ],
   "voice": 2
  }

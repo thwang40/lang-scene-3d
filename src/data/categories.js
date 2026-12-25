@@ -203,6 +203,30 @@ export const CATEGORIES = [
       { id: "ap_checkout", floor: "A", zh: "自助結帳・免稅區", emoji: "🧾", bounds: [1.6, -4.8, 6.3, 5.0], view: { pos: [1.6, 3.8, 1.2], target: [4.2, 1.1, -3.6] }, name: { ja: J("セルフレジ・免税", "セルフレジ・めんぜい", "serufu reji menzei"), id: { text: "Kasir Mandiri & Bebas Pajak" }, en: { text: "Self-Checkout & Tax-Free" } } },
     ],
   },
+  {
+    id: "transit", parent: "transit", zh: "交通", emoji: "🚆", switchZh: "🚆 JR／地鐵車站", builder: "station", singleFloor: true, overviewZh: "全站總覽",
+    subtitle: "JR 綠白站名看板＋券売機・ICカード・改札機・駅員室＋コインロッカー・発車案内・のりかえ案内＋月台点字ブロック・ホームドア・山手線電車",
+    name: { ja: J("駅", "えき", "eki"), id: { text: "Stasiun" }, en: { text: "Station" } },
+    views: { all: { pos: [9.2, 11.6, 16.0], target: [0.6, 0.8, -0.4] }, T: { pos: [9.2, 11.6, 16.0], target: [0.6, 0.8, -0.4] } },
+    floors: [{ id: "T", zh: "JR／地鐵車站", emoji: "🚆", level: 0 }],
+    rooms: [
+      { id: "tr_ticket", floor: "T", zh: "售票・剪票口區", emoji: "🎫", bounds: [-6.5, -0.6, -0.8, 5.0], view: { pos: [-1.0, 4.6, 6.2], target: [-3.8, 0.9, 2.0] }, name: { ja: J("きっぷ・改札", "きっぷ・かいさつ", "kippu kaisatsu"), id: { text: "Tiket & Gerbang" }, en: { text: "Tickets & Gates" } } },
+      { id: "tr_hall", floor: "T", zh: "大廳・指示區", emoji: "🛅", bounds: [-0.8, -0.6, 6.5, 5.0], view: { pos: [1.0, 4.6, 6.4], target: [3.4, 1.2, 1.8] }, name: { ja: J("コンコース・案内", "コンコース・あんない", "konkoosu annai"), id: { text: "Aula & Petunjuk" }, en: { text: "Concourse & Signs" } } },
+      { id: "tr_platform", floor: "T", zh: "月台・電車區", emoji: "🚃", bounds: [-6.5, -5.6, 6.5, -0.6], view: { pos: [1.5, 5.2, 3.2], target: [0.0, 1.0, -3.6] }, name: { ja: J("ホーム・電車", "ホーム・でんしゃ", "hoomu densha"), id: { text: "Peron & Kereta" }, en: { text: "Platform & Train" } } },
+    ],
+  },
+  {
+    id: "airport", parent: "transit", zh: "機場報到登機", emoji: "✈️", switchZh: "✈️ 機場報到登機", builder: "airport", singleFloor: true, overviewZh: "全館總覽",
+    subtitle: "INTERNATIONAL TERMINAL 航廈招牌＋報到櫃檯・行李託運・登機證護照＋保安検査・出国審査＋搭乗口・行李轉盤・税関",
+    name: { ja: J("空港", "くうこう", "kuukou"), id: { text: "Bandara" }, en: { text: "Airport" } },
+    views: { all: { pos: [9.2, 11.6, 16.0], target: [0.4, 0.8, -0.2] }, Q: { pos: [9.2, 11.6, 16.0], target: [0.4, 0.8, -0.2] } },
+    floors: [{ id: "Q", zh: "機場報到登機", emoji: "✈️", level: 0 }],
+    rooms: [
+      { id: "ar_checkin", floor: "Q", zh: "報到・行李託運區", emoji: "🧳", bounds: [-6.5, -5.2, 1.6, -1.6], view: { pos: [-1.2, 4.6, 1.6], target: [-2.6, 1.0, -3.6] }, name: { ja: J("チェックイン・手荷物", "チェックイン・てにもつ", "chekkuin tenimotsu"), id: { text: "Check-in & Bagasi" }, en: { text: "Check-in & Baggage" } } },
+      { id: "ar_security", floor: "Q", zh: "安檢・出境審查區", emoji: "🛂", bounds: [1.6, -5.2, 6.5, 5.2], view: { pos: [0.6, 4.8, 2.6], target: [4.2, 1.1, -2.0] }, name: { ja: J("保安検査・出国審査", "ほあんけんさ・しゅっこくしんさ", "hoan kensa shukkoku shinsa"), id: { text: "Keamanan & Imigrasi" }, en: { text: "Security & Immigration" } } },
+      { id: "ar_arrival", floor: "Q", zh: "登機門・入境領行李區", emoji: "🛫", bounds: [-6.5, -1.6, 1.6, 5.2], view: { pos: [0.4, 4.8, 7.4], target: [-2.8, 0.9, 2.2] }, name: { ja: J("搭乗口・到着", "とうじょうぐち・とうちゃく", "toujouguchi touchaku"), id: { text: "Gerbang & Kedatangan" }, en: { text: "Gate & Arrival" } } },
+    ],
+  },
 ];
 export const CATEGORY = Object.fromEntries(CATEGORIES.map((c) => [c.id, c]));
 // 🍜 餐廳的店型（拉麵食堂／藏壽司／すき家…）。新店型：加一個 parent: "restaurant" 的分類＋場景建構器即可。

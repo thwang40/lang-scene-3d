@@ -18170,6 +18170,1356 @@
   "voice": "ja-JP-NanamiNeural"
  },
  {
+  "file": "ja/w_tr_ticket_machine.mp3",
+  "text": "けんばいき",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_tr_ticket_machine_0.mp3",
+  "text": "駅の券売機を見ます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_tr_ticket_machine_0.mp3",
+  "text": "駅の券売機を見る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_tr_ticket_machine_1.mp3",
+  "text": "券売機の画面で行き先を選びます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_tr_ticket_machine_1.mp3",
+  "text": "券売機の画面で行き先を選ぶ。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_tr_ticket_machine_2.mp3",
+  "text": "券売機にお金を入れて、きっぷを買います。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_tr_ticket_machine_2.mp3",
+  "text": "券売機にお金を入れて、きっぷを買う。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_tr_ticket_machine_3.mp3",
+  "text": "券売機からきっぷとおつりを取ります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_tr_ticket_machine_3.mp3",
+  "text": "券売機からきっぷとおつりを取る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_tr_ic_card.mp3",
+  "text": "アイシーカード",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_tr_ic_card_0.mp3",
+  "text": "緑色のICカードを見ます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_tr_ic_card_0.mp3",
+  "text": "緑色のICカードを見る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_tr_ic_card_1.mp3",
+  "text": "ICカードを改札機にタッチします。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_tr_ic_card_1.mp3",
+  "text": "ICカードを改札機にタッチする。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_tr_ic_card_2.mp3",
+  "text": "券売機でICカードに千円チャージします。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_tr_ic_card_2.mp3",
+  "text": "券売機でICカードに千円チャージする。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_tr_ic_card_3.mp3",
+  "text": "ICカードを財布にしまいます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_tr_ic_card_3.mp3",
+  "text": "ICカードを財布にしまう。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_tr_gate.mp3",
+  "text": "かいさつき",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_tr_gate_0.mp3",
+  "text": "改札機の上の案内を見ます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_tr_gate_0.mp3",
+  "text": "改札機の上の案内を見る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_tr_gate_1.mp3",
+  "text": "改札機にきっぷを入れます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_tr_gate_1.mp3",
+  "text": "改札機にきっぷを入れる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_tr_gate_2.mp3",
+  "text": "改札機を通って、ホームへ行きます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_tr_gate_2.mp3",
+  "text": "改札機を通って、ホームへ行く。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_tr_gate_3.mp3",
+  "text": "出るときは、改札機から出てきたきっぷを取ります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_tr_gate_3.mp3",
+  "text": "出るときは、改札機から出てきたきっぷを取る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_tr_staff.mp3",
+  "text": "えきいんしつ",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_tr_staff_0.mp3",
+  "text": "改札の横の駅員室を見ます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_tr_staff_0.mp3",
+  "text": "改札の横の駅員室を見る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_tr_staff_1.mp3",
+  "text": "駅員室の駅員に道を聞きます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_tr_staff_1.mp3",
+  "text": "駅員室の駅員に道を聞く。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_tr_staff_2.mp3",
+  "text": "落とし物のことを駅員室で話します。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_tr_staff_2.mp3",
+  "text": "落とし物のことを駅員室で話す。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_tr_staff_3.mp3",
+  "text": "駅員室の駅員にお礼を言います。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_tr_staff_3.mp3",
+  "text": "駅員室の駅員にお礼を言う。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_room_tr_ticket.mp3",
+  "text": "きっぷ・かいさつ",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_tr_ticket_0.mp3",
+  "text": "きっぷ・改札の券売機できっぷを買います。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_tr_ticket_0.mp3",
+  "text": "きっぷ・改札の券売機できっぷを買う。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_tr_ticket_1.mp3",
+  "text": "きっぷ・改札でICカードをタッチします。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_tr_ticket_1.mp3",
+  "text": "きっぷ・改札でICカードをタッチする。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_tr_ticket_2.mp3",
+  "text": "きっぷ・改札の改札機を通ります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_tr_ticket_2.mp3",
+  "text": "きっぷ・改札の改札機を通る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_tr_ticket_3.mp3",
+  "text": "きっぷ・改札の駅員室で駅員に聞きます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_tr_ticket_3.mp3",
+  "text": "きっぷ・改札の駅員室で駅員に聞く。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_tr_locker.mp3",
+  "text": "コインロッカー",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_tr_locker_0.mp3",
+  "text": "壁のコインロッカーを見ます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_tr_locker_0.mp3",
+  "text": "壁のコインロッカーを見る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_tr_locker_1.mp3",
+  "text": "コインロッカーにスーツケースを入れます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_tr_locker_1.mp3",
+  "text": "コインロッカーにスーツケースを入れる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_tr_locker_2.mp3",
+  "text": "コインロッカーに百円玉を入れて、鍵をかけます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_tr_locker_2.mp3",
+  "text": "コインロッカーに百円玉を入れて、鍵をかける。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_tr_locker_3.mp3",
+  "text": "帰りにコインロッカーからスーツケースを出します。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_tr_locker_3.mp3",
+  "text": "帰りにコインロッカーからスーツケースを出す。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_tr_departure.mp3",
+  "text": "はっしゃあんない",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_tr_departure_0.mp3",
+  "text": "上にある発車案内を見ます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_tr_departure_0.mp3",
+  "text": "上にある発車案内を見る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_tr_departure_1.mp3",
+  "text": "発車案内で次の電車の時間を確かめます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_tr_departure_1.mp3",
+  "text": "発車案内で次の電車の時間を確かめる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_tr_departure_2.mp3",
+  "text": "発車案内で行き先とホームの番号を読みます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_tr_departure_2.mp3",
+  "text": "発車案内で行き先とホームの番号を読む。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_tr_departure_3.mp3",
+  "text": "発車案内を見て、急いでホームへ行きます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_tr_departure_3.mp3",
+  "text": "発車案内を見て、急いでホームへ行く。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_tr_transfer.mp3",
+  "text": "のりかえあんない",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_tr_transfer_0.mp3",
+  "text": "通路ののりかえ案内を見ます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_tr_transfer_0.mp3",
+  "text": "通路ののりかえ案内を見る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_tr_transfer_1.mp3",
+  "text": "のりかえ案内で山手線の色を探します。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_tr_transfer_1.mp3",
+  "text": "のりかえ案内で山手線の色を探す。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_tr_transfer_2.mp3",
+  "text": "のりかえ案内の矢印のほうへ歩きます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_tr_transfer_2.mp3",
+  "text": "のりかえ案内の矢印のほうへ歩く。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_tr_transfer_3.mp3",
+  "text": "のりかえ案内を見て、地下鉄に乗り換えます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_tr_transfer_3.mp3",
+  "text": "のりかえ案内を見て、地下鉄に乗り換える。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_tr_bench.mp3",
+  "text": "ベンチ",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_tr_bench_0.mp3",
+  "text": "コンコースのベンチを見ます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_tr_bench_0.mp3",
+  "text": "コンコースのベンチを見る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_tr_bench_1.mp3",
+  "text": "ベンチに座って電車を待ちます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_tr_bench_1.mp3",
+  "text": "ベンチに座って電車を待つ。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_tr_bench_2.mp3",
+  "text": "ベンチで時刻表を読みます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_tr_bench_2.mp3",
+  "text": "ベンチで時刻表を読む。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_tr_bench_3.mp3",
+  "text": "電車が来たので、ベンチから立ち上がります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_tr_bench_3.mp3",
+  "text": "電車が来たので、ベンチから立ち上がる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_room_tr_hall.mp3",
+  "text": "コンコース・あんない",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_tr_hall_0.mp3",
+  "text": "コンコース・案内のコインロッカーに荷物を入れます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_tr_hall_0.mp3",
+  "text": "コンコース・案内のコインロッカーに荷物を入れる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_tr_hall_1.mp3",
+  "text": "コンコース・案内の発車案内を見ます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_tr_hall_1.mp3",
+  "text": "コンコース・案内の発車案内を見る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_tr_hall_2.mp3",
+  "text": "コンコース・案内ののりかえ案内を読みます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_tr_hall_2.mp3",
+  "text": "コンコース・案内ののりかえ案内を読む。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_tr_hall_3.mp3",
+  "text": "コンコース・案内のベンチに座ります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_tr_hall_3.mp3",
+  "text": "コンコース・案内のベンチに座る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_tr_tactile.mp3",
+  "text": "てんじブロック",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_tr_tactile_0.mp3",
+  "text": "ホームの黄色い点字ブロックを見ます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_tr_tactile_0.mp3",
+  "text": "ホームの黄色い点字ブロックを見る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_tr_tactile_1.mp3",
+  "text": "点字ブロックの内側で電車を待ちます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_tr_tactile_1.mp3",
+  "text": "点字ブロックの内側で電車を待つ。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_tr_tactile_2.mp3",
+  "text": "点字ブロックの上を歩かないようにします。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_tr_tactile_2.mp3",
+  "text": "点字ブロックの上を歩かないようにする。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_tr_tactile_3.mp3",
+  "text": "点字ブロックに沿って出口まで歩きます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_tr_tactile_3.mp3",
+  "text": "点字ブロックに沿って出口まで歩く。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_tr_screen_door.mp3",
+  "text": "ホームドア",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_tr_screen_door_0.mp3",
+  "text": "ホームの端のホームドアを見ます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_tr_screen_door_0.mp3",
+  "text": "ホームの端のホームドアを見る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_tr_screen_door_1.mp3",
+  "text": "電車が止まると、ホームドアが開きます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_tr_screen_door_1.mp3",
+  "text": "電車が止まると、ホームドアが開く。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_tr_screen_door_2.mp3",
+  "text": "ホームドアの前に並んで待ちます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_tr_screen_door_2.mp3",
+  "text": "ホームドアの前に並んで待つ。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_tr_screen_door_3.mp3",
+  "text": "ホームドアが閉まる前に電車に乗ります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_tr_screen_door_3.mp3",
+  "text": "ホームドアが閉まる前に電車に乗る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_tr_train.mp3",
+  "text": "でんしゃ",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_tr_train_0.mp3",
+  "text": "ホームに入ってくる電車を見ます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_tr_train_0.mp3",
+  "text": "ホームに入ってくる電車を見る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_tr_train_1.mp3",
+  "text": "電車のドアが開くのを待ちます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_tr_train_1.mp3",
+  "text": "電車のドアが開くのを待つ。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_tr_train_2.mp3",
+  "text": "降りる人が出てから、電車に乗ります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_tr_train_2.mp3",
+  "text": "降りる人が出てから、電車に乗る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_tr_train_3.mp3",
+  "text": "電車の中でつり革につかまります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_tr_train_3.mp3",
+  "text": "電車の中でつり革につかまる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_tr_priority.mp3",
+  "text": "ゆうせんせき",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_tr_priority_0.mp3",
+  "text": "電車の中の優先席を見ます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_tr_priority_0.mp3",
+  "text": "電車の中の優先席を見る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_tr_priority_1.mp3",
+  "text": "優先席の近くでは携帯を使わないようにします。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_tr_priority_1.mp3",
+  "text": "優先席の近くでは携帯を使わないようにする。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_tr_priority_2.mp3",
+  "text": "お年寄りに優先席をゆずります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_tr_priority_2.mp3",
+  "text": "お年寄りに優先席をゆずる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_tr_priority_3.mp3",
+  "text": "優先席の前のつり革は黄色です。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_tr_priority_3.mp3",
+  "text": "優先席の前のつり革は黄色だ。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_room_tr_platform.mp3",
+  "text": "ホーム・でんしゃ",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_tr_platform_0.mp3",
+  "text": "ホーム・電車の点字ブロックの内側で待ちます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_tr_platform_0.mp3",
+  "text": "ホーム・電車の点字ブロックの内側で待つ。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_tr_platform_1.mp3",
+  "text": "ホーム・電車のホームドアが開きます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_tr_platform_1.mp3",
+  "text": "ホーム・電車のホームドアが開く。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_tr_platform_2.mp3",
+  "text": "ホーム・電車の電車に乗ります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_tr_platform_2.mp3",
+  "text": "ホーム・電車の電車に乗る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_tr_platform_3.mp3",
+  "text": "ホーム・電車の電車の中で優先席を見ます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_tr_platform_3.mp3",
+  "text": "ホーム・電車の電車の中で優先席を見る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_ar_checkin.mp3",
+  "text": "チェックインカウンター",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_ar_checkin_0.mp3",
+  "text": "空港のチェックインカウンターを探します。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_ar_checkin_0.mp3",
+  "text": "空港のチェックインカウンターを探す。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_ar_checkin_1.mp3",
+  "text": "チェックインカウンターの上の画面で便名を確かめます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_ar_checkin_1.mp3",
+  "text": "チェックインカウンターの上の画面で便名を確かめる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_ar_checkin_2.mp3",
+  "text": "チェックインカウンターでパスポートを見せます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_ar_checkin_2.mp3",
+  "text": "チェックインカウンターでパスポートを見せる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_ar_checkin_3.mp3",
+  "text": "チェックインカウンターで窓側の席をお願いします。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_ar_checkin_3.mp3",
+  "text": "チェックインカウンターで窓側の席をお願いする。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_ar_baggage.mp3",
+  "text": "てにもつカウンター",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_ar_baggage_0.mp3",
+  "text": "チェックインの横の手荷物カウンターへ行きます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_ar_baggage_0.mp3",
+  "text": "チェックインの横の手荷物カウンターへ行く。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_ar_baggage_1.mp3",
+  "text": "手荷物カウンターの台にスーツケースをのせます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_ar_baggage_1.mp3",
+  "text": "手荷物カウンターの台にスーツケースをのせる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_ar_baggage_2.mp3",
+  "text": "手荷物カウンターでスーツケースの重さを量ります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_ar_baggage_2.mp3",
+  "text": "手荷物カウンターでスーツケースの重さを量る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_ar_baggage_3.mp3",
+  "text": "手荷物カウンターでスーツケースを預けます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_ar_baggage_3.mp3",
+  "text": "手荷物カウンターでスーツケースを預ける。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_ar_boarding_pass.mp3",
+  "text": "とうじょうけん",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_ar_boarding_pass_0.mp3",
+  "text": "チェックインでもらった搭乗券を見ます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_ar_boarding_pass_0.mp3",
+  "text": "チェックインでもらった搭乗券を見る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_ar_boarding_pass_1.mp3",
+  "text": "搭乗券で搭乗口の番号を確かめます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_ar_boarding_pass_1.mp3",
+  "text": "搭乗券で搭乗口の番号を確かめる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_ar_boarding_pass_2.mp3",
+  "text": "搭乗券とパスポートを一緒に持ちます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_ar_boarding_pass_2.mp3",
+  "text": "搭乗券とパスポートを一緒に持つ。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_ar_boarding_pass_3.mp3",
+  "text": "搭乗口で搭乗券を見せます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_ar_boarding_pass_3.mp3",
+  "text": "搭乗口で搭乗券を見せる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_ar_passport.mp3",
+  "text": "パスポート",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_ar_passport_0.mp3",
+  "text": "かばんからパスポートを出します。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_ar_passport_0.mp3",
+  "text": "かばんからパスポートを出す。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_ar_passport_1.mp3",
+  "text": "パスポートの写真のページを開きます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_ar_passport_1.mp3",
+  "text": "パスポートの写真のページを開く。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_ar_passport_2.mp3",
+  "text": "出国審査でパスポートを見せます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_ar_passport_2.mp3",
+  "text": "出国審査でパスポートを見せる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_ar_passport_3.mp3",
+  "text": "パスポートをなくさないように、ポケットにしまいます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_ar_passport_3.mp3",
+  "text": "パスポートをなくさないように、ポケットにしまう。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_room_ar_checkin.mp3",
+  "text": "チェックイン・てにもつ",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_ar_checkin_0.mp3",
+  "text": "チェックイン・手荷物のチェックインカウンターで手続きします。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_ar_checkin_0.mp3",
+  "text": "チェックイン・手荷物のチェックインカウンターで手続きする。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_ar_checkin_1.mp3",
+  "text": "チェックイン・手荷物の手荷物カウンターでスーツケースを預けます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_ar_checkin_1.mp3",
+  "text": "チェックイン・手荷物の手荷物カウンターでスーツケースを預ける。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_ar_checkin_2.mp3",
+  "text": "チェックイン・手荷物で搭乗券をもらいます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_ar_checkin_2.mp3",
+  "text": "チェックイン・手荷物で搭乗券をもらう。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_ar_checkin_3.mp3",
+  "text": "チェックイン・手荷物でパスポートを見せます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_ar_checkin_3.mp3",
+  "text": "チェックイン・手荷物でパスポートを見せる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_ar_security.mp3",
+  "text": "ほあんけんさ",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_ar_security_0.mp3",
+  "text": "保安検査の入り口に並びます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_ar_security_0.mp3",
+  "text": "保安検査の入り口に並ぶ。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_ar_security_1.mp3",
+  "text": "保安検査でかばんをトレーに入れます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_ar_security_1.mp3",
+  "text": "保安検査でかばんをトレーに入れる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_ar_security_2.mp3",
+  "text": "保安検査の金属探知機を通ります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_ar_security_2.mp3",
+  "text": "保安検査の金属探知機を通る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_ar_security_3.mp3",
+  "text": "保安検査が終わって、かばんを取ります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_ar_security_3.mp3",
+  "text": "保安検査が終わって、かばんを取る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_ar_immigration.mp3",
+  "text": "しゅっこくしんさ",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_ar_immigration_0.mp3",
+  "text": "保安検査のあとに出国審査へ行きます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_ar_immigration_0.mp3",
+  "text": "保安検査のあとに出国審査へ行く。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_ar_immigration_1.mp3",
+  "text": "出国審査の窓口でパスポートを出します。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_ar_immigration_1.mp3",
+  "text": "出国審査の窓口でパスポートを出す。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_ar_immigration_2.mp3",
+  "text": "出国審査で入国の目的を聞かれます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_ar_immigration_2.mp3",
+  "text": "出国審査で入国の目的を聞かれる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_ar_immigration_3.mp3",
+  "text": "出国審査が終わって、搭乗口へ向かいます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_ar_immigration_3.mp3",
+  "text": "出国審査が終わって、搭乗口へ向かう。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_ar_kiosk.mp3",
+  "text": "あんないじょ",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_ar_kiosk_0.mp3",
+  "text": "ロビーの真ん中の案内所を見ます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_ar_kiosk_0.mp3",
+  "text": "ロビーの真ん中の案内所を見る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_ar_kiosk_1.mp3",
+  "text": "案内所で搭乗口までの行き方を聞きます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_ar_kiosk_1.mp3",
+  "text": "案内所で搭乗口までの行き方を聞く。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_ar_kiosk_2.mp3",
+  "text": "案内所で空港の地図をもらいます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_ar_kiosk_2.mp3",
+  "text": "案内所で空港の地図をもらう。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_ar_kiosk_3.mp3",
+  "text": "案内所の人に空港バスの乗り場を聞きます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_ar_kiosk_3.mp3",
+  "text": "案内所の人に空港バスの乗り場を聞く。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_ar_bus.mp3",
+  "text": "くうこうバス",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_ar_bus_0.mp3",
+  "text": "出口の外の空港バスの案内を見ます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_ar_bus_0.mp3",
+  "text": "出口の外の空港バスの案内を見る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_ar_bus_1.mp3",
+  "text": "空港バスの乗り場まで歩きます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_ar_bus_1.mp3",
+  "text": "空港バスの乗り場まで歩く。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_ar_bus_2.mp3",
+  "text": "空港バスの切符を買います。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_ar_bus_2.mp3",
+  "text": "空港バスの切符を買う。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_ar_bus_3.mp3",
+  "text": "空港バスに乗って、市内へ行きます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_ar_bus_3.mp3",
+  "text": "空港バスに乗って、市内へ行く。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_room_ar_security.mp3",
+  "text": "ほあんけんさ・しゅっこくしんさ",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_ar_security_0.mp3",
+  "text": "保安検査・出国審査の保安検査でかばんを預けます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_ar_security_0.mp3",
+  "text": "保安検査・出国審査の保安検査でかばんを預ける。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_ar_security_1.mp3",
+  "text": "保安検査・出国審査の出国審査でパスポートを見せます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_ar_security_1.mp3",
+  "text": "保安検査・出国審査の出国審査でパスポートを見せる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_ar_security_2.mp3",
+  "text": "保安検査・出国審査の近くの案内所で道を聞きます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_ar_security_2.mp3",
+  "text": "保安検査・出国審査の近くの案内所で道を聞く。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_ar_security_3.mp3",
+  "text": "保安検査・出国審査の外にある空港バスの案内を見ます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_ar_security_3.mp3",
+  "text": "保安検査・出国審査の外にある空港バスの案内を見る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_ar_gate.mp3",
+  "text": "とうじょうぐち",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_ar_gate_0.mp3",
+  "text": "十二番の搭乗口を探します。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_ar_gate_0.mp3",
+  "text": "十二番の搭乗口を探す。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_ar_gate_1.mp3",
+  "text": "搭乗口の画面で出発の時間を確かめます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_ar_gate_1.mp3",
+  "text": "搭乗口の画面で出発の時間を確かめる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_ar_gate_2.mp3",
+  "text": "搭乗口の前で搭乗の案内を待ちます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_ar_gate_2.mp3",
+  "text": "搭乗口の前で搭乗の案内を待つ。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_ar_gate_3.mp3",
+  "text": "搭乗口で搭乗券を見せて、飛行機に乗ります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_ar_gate_3.mp3",
+  "text": "搭乗口で搭乗券を見せて、飛行機に乗る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_ar_seat.mp3",
+  "text": "まちあいせき",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_ar_seat_0.mp3",
+  "text": "搭乗口の前の待合席を見ます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_ar_seat_0.mp3",
+  "text": "搭乗口の前の待合席を見る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_ar_seat_1.mp3",
+  "text": "待合席に座って飛行機を待ちます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_ar_seat_1.mp3",
+  "text": "待合席に座って飛行機を待つ。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_ar_seat_2.mp3",
+  "text": "待合席で本を読みます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_ar_seat_2.mp3",
+  "text": "待合席で本を読む。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_ar_seat_3.mp3",
+  "text": "搭乗が始まったので、待合席から立ち上がります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_ar_seat_3.mp3",
+  "text": "搭乗が始まったので、待合席から立ち上がる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_ar_carousel.mp3",
+  "text": "てにもつうけとり",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_ar_carousel_0.mp3",
+  "text": "到着したら、手荷物受取へ行きます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_ar_carousel_0.mp3",
+  "text": "到着したら、手荷物受取へ行く。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_ar_carousel_1.mp3",
+  "text": "手荷物受取のターンテーブルが回り始めます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_ar_carousel_1.mp3",
+  "text": "手荷物受取のターンテーブルが回り始める。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_ar_carousel_2.mp3",
+  "text": "手荷物受取で自分のスーツケースを探します。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_ar_carousel_2.mp3",
+  "text": "手荷物受取で自分のスーツケースを探す。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_ar_carousel_3.mp3",
+  "text": "手荷物受取でスーツケースを取ります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_ar_carousel_3.mp3",
+  "text": "手荷物受取でスーツケースを取る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_ar_customs.mp3",
+  "text": "ぜいかん",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_ar_customs_0.mp3",
+  "text": "手荷物受取のあとに税関へ行きます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_ar_customs_0.mp3",
+  "text": "手荷物受取のあとに税関へ行く。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_ar_customs_1.mp3",
+  "text": "税関で申告するものがないか聞かれます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_ar_customs_1.mp3",
+  "text": "税関で申告するものがないか聞かれる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_ar_customs_2.mp3",
+  "text": "税関でスーツケースを開けて見せます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_ar_customs_2.mp3",
+  "text": "税関でスーツケースを開けて見せる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_ar_customs_3.mp3",
+  "text": "税関を通って、到着ロビーに出ます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_ar_customs_3.mp3",
+  "text": "税関を通って、到着ロビーに出る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_room_ar_arrival.mp3",
+  "text": "とうじょうぐち・とうちゃく",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_ar_arrival_0.mp3",
+  "text": "搭乗口・到着の搭乗口で搭乗券を見せます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_ar_arrival_0.mp3",
+  "text": "搭乗口・到着の搭乗口で搭乗券を見せる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_ar_arrival_1.mp3",
+  "text": "搭乗口・到着の待合席に座ります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_ar_arrival_1.mp3",
+  "text": "搭乗口・到着の待合席に座る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_ar_arrival_2.mp3",
+  "text": "搭乗口・到着の手荷物受取でスーツケースを取ります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_ar_arrival_2.mp3",
+  "text": "搭乗口・到着の手荷物受取でスーツケースを取る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_ar_arrival_3.mp3",
+  "text": "搭乗口・到着の税関を通ります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_ar_arrival_3.mp3",
+  "text": "搭乗口・到着の税関を通る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
   "file": "ja/d_garden_1_0.mp3",
   "text": "きれいな花ですね。",
   "voice": "ja-JP-NanamiNeural"
@@ -19537,6 +20887,91 @@
  {
   "file": "ja/d_apparel_fitting_1_3.mp3",
   "text": "はい、払えます。レシートをお受け取りください。紙袋もどうぞ。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/d_station_ticket_1_0.mp3",
+  "text": "すみません、ICカードに千円チャージしたいです。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ {
+  "file": "ja/d_station_ticket_1_1.mp3",
+  "text": "あちらの券売機でできますよ。お金を入れて、ICカードを置いてください。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/d_station_ticket_1_2.mp3",
+  "text": "ありがとうございます。改札機はICカードをタッチすればいいですか。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ {
+  "file": "ja/d_station_ticket_1_3.mp3",
+  "text": "はい、そうです。わからないときは、駅員室で聞いてくださいね。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/d_station_platform_1_0.mp3",
+  "text": "すみません、山手線のホームはどこですか。のりかえ案内を見てもよくわかりません。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ {
+  "file": "ja/d_station_platform_1_1.mp3",
+  "text": "発車案内にホームの番号が出ていますよ。その前に、コインロッカーに荷物を入れますか。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/d_station_platform_1_2.mp3",
+  "text": "いいえ、大丈夫です。ホームでは点字ブロックの内側で待てばいいですか。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ {
+  "file": "ja/d_station_platform_1_3.mp3",
+  "text": "はい、ホームドアが開くまで待ってください。電車の中の優先席は、必要な人にゆずってくださいね。ベンチで少し休んでもいいですよ。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/d_airport_checkin_1_0.mp3",
+  "text": "こんにちは。パスポートを見せてください。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/d_airport_checkin_1_1.mp3",
+  "text": "はい、これです。チェックインカウンターで窓側の席をお願いできますか。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ {
+  "file": "ja/d_airport_checkin_1_2.mp3",
+  "text": "はい、窓側の席にしますね。スーツケースは手荷物カウンターで預けてください。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/d_airport_checkin_1_3.mp3",
+  "text": "わかりました。搭乗券はここで受け取れますか。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ {
+  "file": "ja/d_airport_checkin_1_4.mp3",
+  "text": "はい、こちらが搭乗券です。搭乗口は十二番です。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/d_airport_gate_1_0.mp3",
+  "text": "すみません、十二番の搭乗口はどこですか。保安検査と出国審査はもう終わりました。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ {
+  "file": "ja/d_airport_gate_1_1.mp3",
+  "text": "まっすぐ行って右です。搭乗まで時間があるので、待合席で待ってください。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/d_airport_gate_1_2.mp3",
+  "text": "ありがとうございます。帰りに着いたら、手荷物受取と税関はどこですか。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ {
+  "file": "ja/d_airport_gate_1_3.mp3",
+  "text": "到着ロビーの案内所で聞いてください。空港バスの乗り場もそこでわかりますよ。",
   "voice": "ja-JP-NanamiNeural"
  },
  {
@@ -29640,6 +31075,756 @@
   "voice": "id-ID-GadisNeural"
  },
  {
+  "file": "id/w_tr_ticket_machine.mp3",
+  "text": "mesin tiket",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_tr_ticket_machine_0.mp3",
+  "text": "Aku lihat mesin tiket di stasiun.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_tr_ticket_machine_1.mp3",
+  "text": "Aku pilih tujuan di layar mesin tiket.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_tr_ticket_machine_2.mp3",
+  "text": "Aku masukkan uang ke mesin tiket dan beli tiket.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_tr_ticket_machine_3.mp3",
+  "text": "Aku ambil tiket dan kembalian dari mesin tiket.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_tr_ic_card.mp3",
+  "text": "kartu IC",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_tr_ic_card_0.mp3",
+  "text": "Aku lihat kartu IC warna hijau.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_tr_ic_card_1.mp3",
+  "text": "Aku tempelkan kartu IC di gerbang tiket.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_tr_ic_card_2.mp3",
+  "text": "Aku isi saldo kartu IC seribu yen di mesin tiket.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_tr_ic_card_3.mp3",
+  "text": "Aku simpan kartu IC di dompet.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_tr_gate.mp3",
+  "text": "gerbang tiket",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_tr_gate_0.mp3",
+  "text": "Aku lihat petunjuk di atas gerbang tiket.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_tr_gate_1.mp3",
+  "text": "Aku masukkan tiket ke gerbang tiket.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_tr_gate_2.mp3",
+  "text": "Aku lewat gerbang tiket dan pergi ke peron.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_tr_gate_3.mp3",
+  "text": "Waktu keluar, aku ambil tiket yang keluar dari gerbang tiket.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_tr_staff.mp3",
+  "text": "ruang petugas stasiun",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_tr_staff_0.mp3",
+  "text": "Aku lihat ruang petugas stasiun di sebelah gerbang.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_tr_staff_1.mp3",
+  "text": "Aku tanya jalan ke petugas di ruang petugas stasiun.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_tr_staff_2.mp3",
+  "text": "Aku bicara soal barang hilang di ruang petugas stasiun.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_tr_staff_3.mp3",
+  "text": "Aku ucapkan terima kasih ke petugas di ruang petugas stasiun.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_room_tr_ticket.mp3",
+  "text": "tiket & gerbang",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_tr_ticket_0.mp3",
+  "text": "Aku beli tiket di mesin tiket area tiket & gerbang.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_tr_ticket_1.mp3",
+  "text": "Aku tempelkan kartu IC di area tiket & gerbang.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_tr_ticket_2.mp3",
+  "text": "Aku lewat gerbang tiket di area tiket & gerbang.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_tr_ticket_3.mp3",
+  "text": "Aku bertanya ke petugas di ruang petugas stasiun area tiket & gerbang.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_tr_locker.mp3",
+  "text": "loker koin",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_tr_locker_0.mp3",
+  "text": "Aku lihat loker koin di dinding.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_tr_locker_1.mp3",
+  "text": "Aku masukkan koper ke loker koin.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_tr_locker_2.mp3",
+  "text": "Aku masukkan koin seratus yen ke loker koin dan kunci.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_tr_locker_3.mp3",
+  "text": "Waktu pulang, aku keluarkan koper dari loker koin.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_tr_departure.mp3",
+  "text": "papan keberangkatan",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_tr_departure_0.mp3",
+  "text": "Aku lihat papan keberangkatan di atas.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_tr_departure_1.mp3",
+  "text": "Aku cek jam kereta berikutnya di papan keberangkatan.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_tr_departure_2.mp3",
+  "text": "Aku baca tujuan dan nomor peron di papan keberangkatan.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_tr_departure_3.mp3",
+  "text": "Setelah lihat papan keberangkatan, aku buru-buru ke peron.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_tr_transfer.mp3",
+  "text": "papan transit",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_tr_transfer_0.mp3",
+  "text": "Aku lihat papan transit di lorong.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_tr_transfer_1.mp3",
+  "text": "Aku cari warna jalur Yamanote di papan transit.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_tr_transfer_2.mp3",
+  "text": "Aku jalan ke arah panah di papan transit.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_tr_transfer_3.mp3",
+  "text": "Aku lihat papan transit lalu pindah ke kereta bawah tanah.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_tr_bench.mp3",
+  "text": "bangku",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_tr_bench_0.mp3",
+  "text": "Aku lihat bangku di aula stasiun.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_tr_bench_1.mp3",
+  "text": "Aku duduk di bangku dan menunggu kereta.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_tr_bench_2.mp3",
+  "text": "Aku baca jadwal kereta di bangku.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_tr_bench_3.mp3",
+  "text": "Keretanya sudah datang, jadi aku berdiri dari bangku.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_room_tr_hall.mp3",
+  "text": "aula & petunjuk",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_tr_hall_0.mp3",
+  "text": "Aku masukkan barang ke loker koin di area aula & petunjuk.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_tr_hall_1.mp3",
+  "text": "Aku lihat papan keberangkatan di area aula & petunjuk.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_tr_hall_2.mp3",
+  "text": "Aku baca papan transit di area aula & petunjuk.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_tr_hall_3.mp3",
+  "text": "Aku duduk di bangku di area aula & petunjuk.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_tr_tactile.mp3",
+  "text": "ubin kuning",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_tr_tactile_0.mp3",
+  "text": "Aku lihat ubin kuning di peron.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_tr_tactile_1.mp3",
+  "text": "Aku tunggu kereta di sisi dalam ubin kuning.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_tr_tactile_2.mp3",
+  "text": "Aku usahakan tidak jalan di atas ubin kuning.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_tr_tactile_3.mp3",
+  "text": "Aku jalan mengikuti ubin kuning sampai pintu keluar.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_tr_screen_door.mp3",
+  "text": "pintu peron",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_tr_screen_door_0.mp3",
+  "text": "Aku lihat pintu peron di tepi peron.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_tr_screen_door_1.mp3",
+  "text": "Saat kereta berhenti, pintu peron terbuka.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_tr_screen_door_2.mp3",
+  "text": "Aku antre menunggu di depan pintu peron.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_tr_screen_door_3.mp3",
+  "text": "Aku naik kereta sebelum pintu peron tertutup.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_tr_train.mp3",
+  "text": "kereta",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_tr_train_0.mp3",
+  "text": "Aku lihat kereta yang masuk ke peron.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_tr_train_1.mp3",
+  "text": "Aku tunggu pintu kereta terbuka.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_tr_train_2.mp3",
+  "text": "Setelah penumpang yang turun keluar, aku naik kereta.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_tr_train_3.mp3",
+  "text": "Di dalam kereta, aku pegangan di gantungan tangan.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_tr_priority.mp3",
+  "text": "kursi prioritas",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_tr_priority_0.mp3",
+  "text": "Aku lihat kursi prioritas di dalam kereta.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_tr_priority_1.mp3",
+  "text": "Di dekat kursi prioritas, aku usahakan tidak pakai ponsel.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_tr_priority_2.mp3",
+  "text": "Aku berikan kursi prioritas ke orang tua.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_tr_priority_3.mp3",
+  "text": "Gantungan tangan di depan kursi prioritas warnanya kuning.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_room_tr_platform.mp3",
+  "text": "peron & kereta",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_tr_platform_0.mp3",
+  "text": "Aku menunggu di sisi dalam ubin kuning di area peron & kereta.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_tr_platform_1.mp3",
+  "text": "Pintu peron di area peron & kereta terbuka.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_tr_platform_2.mp3",
+  "text": "Aku naik kereta di area peron & kereta.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_tr_platform_3.mp3",
+  "text": "Aku lihat kursi prioritas di dalam kereta di area peron & kereta.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_ar_checkin.mp3",
+  "text": "konter check-in",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_ar_checkin_0.mp3",
+  "text": "Aku cari konter check-in di bandara.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_ar_checkin_1.mp3",
+  "text": "Aku cek nomor penerbangan di layar atas konter check-in.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_ar_checkin_2.mp3",
+  "text": "Aku tunjukkan paspor di konter check-in.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_ar_checkin_3.mp3",
+  "text": "Aku minta kursi dekat jendela di konter check-in.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_ar_baggage.mp3",
+  "text": "konter bagasi",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_ar_baggage_0.mp3",
+  "text": "Aku pergi ke konter bagasi di sebelah check-in.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_ar_baggage_1.mp3",
+  "text": "Aku taruh koper di timbangan konter bagasi.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_ar_baggage_2.mp3",
+  "text": "Aku timbang berat koper di konter bagasi.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_ar_baggage_3.mp3",
+  "text": "Aku titipkan koper di konter bagasi.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_ar_boarding_pass.mp3",
+  "text": "boarding pass",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_ar_boarding_pass_0.mp3",
+  "text": "Aku lihat boarding pass yang aku dapat waktu check-in.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_ar_boarding_pass_1.mp3",
+  "text": "Aku cek nomor gerbang di boarding pass.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_ar_boarding_pass_2.mp3",
+  "text": "Aku pegang boarding pass dan paspor bersamaan.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_ar_boarding_pass_3.mp3",
+  "text": "Aku tunjukkan boarding pass di gerbang.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_ar_passport.mp3",
+  "text": "paspor",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_ar_passport_0.mp3",
+  "text": "Aku keluarkan paspor dari tas.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_ar_passport_1.mp3",
+  "text": "Aku buka halaman foto di paspor.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_ar_passport_2.mp3",
+  "text": "Aku tunjukkan paspor di pemeriksaan imigrasi.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_ar_passport_3.mp3",
+  "text": "Biar paspor aku nggak hilang, aku simpan di saku.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_room_ar_checkin.mp3",
+  "text": "check-in & bagasi",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_ar_checkin_0.mp3",
+  "text": "Aku urus check-in di konter check-in area check-in & bagasi.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_ar_checkin_1.mp3",
+  "text": "Aku titipkan koper di konter bagasi area check-in & bagasi.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_ar_checkin_2.mp3",
+  "text": "Aku dapat boarding pass di area check-in & bagasi.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_ar_checkin_3.mp3",
+  "text": "Aku tunjukkan paspor di area check-in & bagasi.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_ar_security.mp3",
+  "text": "pemeriksaan keamanan",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_ar_security_0.mp3",
+  "text": "Aku antre di pintu masuk pemeriksaan keamanan.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_ar_security_1.mp3",
+  "text": "Di pemeriksaan keamanan, aku taruh tas di nampan.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_ar_security_2.mp3",
+  "text": "Aku lewat detektor logam di pemeriksaan keamanan.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_ar_security_3.mp3",
+  "text": "Setelah pemeriksaan keamanan selesai, aku ambil tasku.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_ar_immigration.mp3",
+  "text": "imigrasi",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_ar_immigration_0.mp3",
+  "text": "Setelah pemeriksaan keamanan, aku pergi ke imigrasi.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_ar_immigration_1.mp3",
+  "text": "Aku serahkan paspor di loket imigrasi.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_ar_immigration_2.mp3",
+  "text": "Di imigrasi, aku ditanya tujuan perjalanan.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_ar_immigration_3.mp3",
+  "text": "Setelah imigrasi selesai, aku menuju gerbang.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_ar_kiosk.mp3",
+  "text": "pusat informasi",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_ar_kiosk_0.mp3",
+  "text": "Aku lihat pusat informasi di tengah lobi.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_ar_kiosk_1.mp3",
+  "text": "Aku tanya cara ke gerbang di pusat informasi.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_ar_kiosk_2.mp3",
+  "text": "Aku dapat peta bandara di pusat informasi.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_ar_kiosk_3.mp3",
+  "text": "Aku tanya tempat naik bus bandara ke petugas pusat informasi.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_ar_bus.mp3",
+  "text": "bus bandara",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_ar_bus_0.mp3",
+  "text": "Aku lihat petunjuk bus bandara di luar pintu keluar.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_ar_bus_1.mp3",
+  "text": "Aku jalan ke tempat naik bus bandara.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_ar_bus_2.mp3",
+  "text": "Aku beli tiket bus bandara.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_ar_bus_3.mp3",
+  "text": "Aku naik bus bandara ke pusat kota.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_room_ar_security.mp3",
+  "text": "keamanan & imigrasi",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_ar_security_0.mp3",
+  "text": "Aku taruh tas untuk diperiksa di pemeriksaan keamanan area keamanan & imigrasi.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_ar_security_1.mp3",
+  "text": "Aku tunjukkan paspor di imigrasi area keamanan & imigrasi.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_ar_security_2.mp3",
+  "text": "Aku tanya jalan di pusat informasi dekat area keamanan & imigrasi.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_ar_security_3.mp3",
+  "text": "Aku lihat petunjuk bus bandara di luar area keamanan & imigrasi.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_ar_gate.mp3",
+  "text": "gerbang",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_ar_gate_0.mp3",
+  "text": "Aku cari gerbang nomor dua belas.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_ar_gate_1.mp3",
+  "text": "Aku cek jam keberangkatan di layar gerbang.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_ar_gate_2.mp3",
+  "text": "Aku tunggu panggilan naik pesawat di depan gerbang.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_ar_gate_3.mp3",
+  "text": "Di gerbang, aku tunjukkan boarding pass lalu naik pesawat.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_ar_seat.mp3",
+  "text": "kursi tunggu",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_ar_seat_0.mp3",
+  "text": "Aku lihat kursi tunggu di depan gerbang.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_ar_seat_1.mp3",
+  "text": "Aku duduk di kursi tunggu dan menunggu pesawat.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_ar_seat_2.mp3",
+  "text": "Aku baca buku di kursi tunggu.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_ar_seat_3.mp3",
+  "text": "Boarding sudah mulai, jadi aku berdiri dari kursi tunggu.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_ar_carousel.mp3",
+  "text": "pengambilan bagasi",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_ar_carousel_0.mp3",
+  "text": "Setelah mendarat, aku pergi ke pengambilan bagasi.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_ar_carousel_1.mp3",
+  "text": "Ban berjalan di pengambilan bagasi mulai berputar.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_ar_carousel_2.mp3",
+  "text": "Aku cari koperku di pengambilan bagasi.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_ar_carousel_3.mp3",
+  "text": "Aku ambil koper di pengambilan bagasi.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_ar_customs.mp3",
+  "text": "bea cukai",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_ar_customs_0.mp3",
+  "text": "Setelah pengambilan bagasi, aku pergi ke bea cukai.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_ar_customs_1.mp3",
+  "text": "Di bea cukai, aku ditanya apakah ada barang yang harus dilaporkan.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_ar_customs_2.mp3",
+  "text": "Di bea cukai, aku buka koper dan menunjukkannya.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_ar_customs_3.mp3",
+  "text": "Aku lewat bea cukai dan keluar ke lobi kedatangan.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_room_ar_arrival.mp3",
+  "text": "gerbang & kedatangan",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_ar_arrival_0.mp3",
+  "text": "Aku tunjukkan boarding pass di gerbang area gerbang & kedatangan.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_ar_arrival_1.mp3",
+  "text": "Aku duduk di kursi tunggu di area gerbang & kedatangan.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_ar_arrival_2.mp3",
+  "text": "Aku ambil koper di pengambilan bagasi area gerbang & kedatangan.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_ar_arrival_3.mp3",
+  "text": "Aku lewat bea cukai di area gerbang & kedatangan.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
   "file": "id/d_garden_1_0.mp3",
   "text": "Bunganya cantik, ya.",
   "voice": "id-ID-GadisNeural"
@@ -31007,6 +33192,91 @@
  {
   "file": "id/d_apparel_fitting_1_3.mp3",
   "text": "Bisa. Silakan ambil struknya. Tas kertasnya juga, silakan.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/d_station_ticket_1_0.mp3",
+  "text": "Permisi, aku mau isi saldo kartu IC seribu yen.",
+  "voice": "id-ID-ArdiNeural"
+ },
+ {
+  "file": "id/d_station_ticket_1_1.mp3",
+  "text": "Bisa di mesin tiket sebelah sana. Masukkan uangnya, lalu taruh kartu IC-nya.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/d_station_ticket_1_2.mp3",
+  "text": "Makasih. Di gerbang tiket cukup tempel kartu IC, ya?",
+  "voice": "id-ID-ArdiNeural"
+ },
+ {
+  "file": "id/d_station_ticket_1_3.mp3",
+  "text": "Iya, betul. Kalau nggak tahu, tanya aja di ruang petugas stasiun.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/d_station_platform_1_0.mp3",
+  "text": "Permisi, peron jalur Yamanote di mana? Aku sudah lihat papan transit, tapi masih kurang jelas.",
+  "voice": "id-ID-ArdiNeural"
+ },
+ {
+  "file": "id/d_station_platform_1_1.mp3",
+  "text": "Nomor peronnya ada di papan keberangkatan. Sebelum itu, mau taruh barang di loker koin?",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/d_station_platform_1_2.mp3",
+  "text": "Nggak usah, makasih. Di peron aku tunggu di sisi dalam ubin kuning, ya?",
+  "voice": "id-ID-ArdiNeural"
+ },
+ {
+  "file": "id/d_station_platform_1_3.mp3",
+  "text": "Iya, tunggu sampai pintu peron terbuka. Kursi prioritas di dalam kereta tolong dikasih ke orang yang butuh, ya. Kamu juga boleh istirahat sebentar di bangku.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/d_airport_checkin_1_0.mp3",
+  "text": "Halo. Tolong tunjukkan paspornya.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/d_airport_checkin_1_1.mp3",
+  "text": "Ini. Bisa minta kursi dekat jendela di konter check-in?",
+  "voice": "id-ID-ArdiNeural"
+ },
+ {
+  "file": "id/d_airport_checkin_1_2.mp3",
+  "text": "Baik, aku kasih kursi dekat jendela. Kopernya tolong dititipkan di konter bagasi.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/d_airport_checkin_1_3.mp3",
+  "text": "Oke. Boarding pass-nya bisa diambil di sini?",
+  "voice": "id-ID-ArdiNeural"
+ },
+ {
+  "file": "id/d_airport_checkin_1_4.mp3",
+  "text": "Ini boarding pass-nya. Gerbangnya nomor dua belas.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/d_airport_gate_1_0.mp3",
+  "text": "Permisi, gerbang nomor dua belas di mana? Pemeriksaan keamanan dan imigrasi sudah selesai.",
+  "voice": "id-ID-ArdiNeural"
+ },
+ {
+  "file": "id/d_airport_gate_1_1.mp3",
+  "text": "Jalan lurus lalu ke kanan. Masih ada waktu sebelum boarding, jadi tunggu di kursi tunggu, ya.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/d_airport_gate_1_2.mp3",
+  "text": "Makasih. Kalau nanti pulang dan sudah mendarat, pengambilan bagasi dan bea cukai di mana?",
+  "voice": "id-ID-ArdiNeural"
+ },
+ {
+  "file": "id/d_airport_gate_1_3.mp3",
+  "text": "Tanya aja di pusat informasi di lobi kedatangan. Tempat naik bus bandara juga bisa kamu tahu di sana.",
   "voice": "id-ID-GadisNeural"
  },
  {
@@ -41095,6 +43365,756 @@
   "voice": "en-US-JennyNeural"
  },
  {
+  "file": "en/w_tr_ticket_machine.mp3",
+  "text": "ticket machine",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_tr_ticket_machine_0.mp3",
+  "text": "I look at the ticket machine at the station.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_tr_ticket_machine_1.mp3",
+  "text": "I choose my destination on the ticket machine screen.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_tr_ticket_machine_2.mp3",
+  "text": "I put money into the ticket machine and buy a ticket.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_tr_ticket_machine_3.mp3",
+  "text": "I take the ticket and the change from the ticket machine.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_tr_ic_card.mp3",
+  "text": "IC card",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_tr_ic_card_0.mp3",
+  "text": "I look at the green IC card.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_tr_ic_card_1.mp3",
+  "text": "I tap my IC card on the ticket gate.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_tr_ic_card_2.mp3",
+  "text": "I top up my IC card with one thousand yen at the ticket machine.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_tr_ic_card_3.mp3",
+  "text": "I put my IC card back in my wallet.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_tr_gate.mp3",
+  "text": "ticket gate",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_tr_gate_0.mp3",
+  "text": "I look at the sign above the ticket gate.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_tr_gate_1.mp3",
+  "text": "I insert my ticket into the ticket gate.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_tr_gate_2.mp3",
+  "text": "I go through the ticket gate and head to the platform.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_tr_gate_3.mp3",
+  "text": "When I leave, I take the ticket that comes out of the ticket gate.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_tr_staff.mp3",
+  "text": "station office",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_tr_staff_0.mp3",
+  "text": "I look at the station office next to the gates.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_tr_staff_1.mp3",
+  "text": "I ask the staff at the station office for directions.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_tr_staff_2.mp3",
+  "text": "I talk about my lost item at the station office.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_tr_staff_3.mp3",
+  "text": "I thank the staff at the station office.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_room_tr_ticket.mp3",
+  "text": "tickets & gates",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_tr_ticket_0.mp3",
+  "text": "I buy a ticket at the ticket machine in the tickets & gates area.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_tr_ticket_1.mp3",
+  "text": "I tap my IC card in the tickets & gates area.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_tr_ticket_2.mp3",
+  "text": "I go through the ticket gate in the tickets & gates area.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_tr_ticket_3.mp3",
+  "text": "I ask the staff at the station office in the tickets & gates area.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_tr_locker.mp3",
+  "text": "coin locker",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_tr_locker_0.mp3",
+  "text": "I look at the coin lockers on the wall.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_tr_locker_1.mp3",
+  "text": "I put my suitcase in a coin locker.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_tr_locker_2.mp3",
+  "text": "I put a hundred-yen coin in the coin locker and lock it.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_tr_locker_3.mp3",
+  "text": "On the way back, I take my suitcase out of the coin locker.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_tr_departure.mp3",
+  "text": "departure board",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_tr_departure_0.mp3",
+  "text": "I look at the departure board overhead.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_tr_departure_1.mp3",
+  "text": "I check the time of the next train on the departure board.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_tr_departure_2.mp3",
+  "text": "I read the destination and platform number on the departure board.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_tr_departure_3.mp3",
+  "text": "I look at the departure board and hurry to the platform.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_tr_transfer.mp3",
+  "text": "transfer sign",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_tr_transfer_0.mp3",
+  "text": "I look at the transfer sign in the passage.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_tr_transfer_1.mp3",
+  "text": "I look for the Yamanote Line color on the transfer sign.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_tr_transfer_2.mp3",
+  "text": "I walk in the direction of the arrow on the transfer sign.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_tr_transfer_3.mp3",
+  "text": "I check the transfer sign and change to the subway.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_tr_bench.mp3",
+  "text": "bench",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_tr_bench_0.mp3",
+  "text": "I look at the bench in the concourse.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_tr_bench_1.mp3",
+  "text": "I sit on the bench and wait for the train.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_tr_bench_2.mp3",
+  "text": "I read the timetable on the bench.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_tr_bench_3.mp3",
+  "text": "The train has come, so I stand up from the bench.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_room_tr_hall.mp3",
+  "text": "concourse & signs",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_tr_hall_0.mp3",
+  "text": "I put my luggage in a coin locker in the concourse & signs area.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_tr_hall_1.mp3",
+  "text": "I look at the departure board in the concourse & signs area.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_tr_hall_2.mp3",
+  "text": "I read the transfer sign in the concourse & signs area.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_tr_hall_3.mp3",
+  "text": "I sit on the bench in the concourse & signs area.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_tr_tactile.mp3",
+  "text": "tactile paving",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_tr_tactile_0.mp3",
+  "text": "I look at the yellow tactile paving on the platform.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_tr_tactile_1.mp3",
+  "text": "I wait for the train behind the tactile paving.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_tr_tactile_2.mp3",
+  "text": "I try not to walk on the tactile paving.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_tr_tactile_3.mp3",
+  "text": "I walk along the tactile paving to the exit.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_tr_screen_door.mp3",
+  "text": "platform door",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_tr_screen_door_0.mp3",
+  "text": "I look at the platform doors at the edge of the platform.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_tr_screen_door_1.mp3",
+  "text": "When the train stops, the platform doors open.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_tr_screen_door_2.mp3",
+  "text": "I line up and wait in front of the platform doors.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_tr_screen_door_3.mp3",
+  "text": "I get on the train before the platform doors close.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_tr_train.mp3",
+  "text": "train",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_tr_train_0.mp3",
+  "text": "I watch the train coming into the platform.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_tr_train_1.mp3",
+  "text": "I wait for the train doors to open.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_tr_train_2.mp3",
+  "text": "After the people getting off leave, I get on the train.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_tr_train_3.mp3",
+  "text": "Inside the train, I hold on to a strap.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_tr_priority.mp3",
+  "text": "priority seat",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_tr_priority_0.mp3",
+  "text": "I look at the priority seats inside the train.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_tr_priority_1.mp3",
+  "text": "Near the priority seats, I try not to use my phone.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_tr_priority_2.mp3",
+  "text": "I give up the priority seat to an elderly person.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_tr_priority_3.mp3",
+  "text": "The straps in front of the priority seats are yellow.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_room_tr_platform.mp3",
+  "text": "platform & train",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_tr_platform_0.mp3",
+  "text": "I wait behind the tactile paving in the platform & train area.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_tr_platform_1.mp3",
+  "text": "The platform doors open in the platform & train area.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_tr_platform_2.mp3",
+  "text": "I get on the train in the platform & train area.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_tr_platform_3.mp3",
+  "text": "I look at the priority seats inside the train in the platform & train area.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_ar_checkin.mp3",
+  "text": "check-in counter",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_ar_checkin_0.mp3",
+  "text": "I look for the check-in counter at the airport.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_ar_checkin_1.mp3",
+  "text": "I check the flight number on the screen above the check-in counter.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_ar_checkin_2.mp3",
+  "text": "I show my passport at the check-in counter.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_ar_checkin_3.mp3",
+  "text": "I ask for a window seat at the check-in counter.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_ar_baggage.mp3",
+  "text": "baggage drop",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_ar_baggage_0.mp3",
+  "text": "I go to the baggage drop next to check-in.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_ar_baggage_1.mp3",
+  "text": "I put my suitcase on the scale at the baggage drop.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_ar_baggage_2.mp3",
+  "text": "I weigh my suitcase at the baggage drop.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_ar_baggage_3.mp3",
+  "text": "I check in my suitcase at the baggage drop.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_ar_boarding_pass.mp3",
+  "text": "boarding pass",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_ar_boarding_pass_0.mp3",
+  "text": "I look at the boarding pass I got at check-in.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_ar_boarding_pass_1.mp3",
+  "text": "I check the gate number on my boarding pass.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_ar_boarding_pass_2.mp3",
+  "text": "I hold my boarding pass and passport together.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_ar_boarding_pass_3.mp3",
+  "text": "I show my boarding pass at the gate.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_ar_passport.mp3",
+  "text": "passport",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_ar_passport_0.mp3",
+  "text": "I take my passport out of my bag.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_ar_passport_1.mp3",
+  "text": "I open the photo page of my passport.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_ar_passport_2.mp3",
+  "text": "I show my passport at immigration.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_ar_passport_3.mp3",
+  "text": "So I don't lose my passport, I put it in my pocket.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_room_ar_checkin.mp3",
+  "text": "check-in & baggage",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_ar_checkin_0.mp3",
+  "text": "I check in at the check-in counter in the check-in & baggage area.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_ar_checkin_1.mp3",
+  "text": "I check in my suitcase at the baggage drop in the check-in & baggage area.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_ar_checkin_2.mp3",
+  "text": "I get my boarding pass in the check-in & baggage area.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_ar_checkin_3.mp3",
+  "text": "I show my passport in the check-in & baggage area.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_ar_security.mp3",
+  "text": "security check",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_ar_security_0.mp3",
+  "text": "I line up at the entrance to the security check.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_ar_security_1.mp3",
+  "text": "At the security check, I put my bag in a tray.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_ar_security_2.mp3",
+  "text": "I walk through the metal detector at the security check.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_ar_security_3.mp3",
+  "text": "When the security check is done, I pick up my bag.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_ar_immigration.mp3",
+  "text": "immigration",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_ar_immigration_0.mp3",
+  "text": "After the security check, I go to immigration.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_ar_immigration_1.mp3",
+  "text": "I hand over my passport at the immigration counter.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_ar_immigration_2.mp3",
+  "text": "At immigration, I'm asked about the purpose of my trip.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_ar_immigration_3.mp3",
+  "text": "After immigration, I head to the gate.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_ar_kiosk.mp3",
+  "text": "information desk",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_ar_kiosk_0.mp3",
+  "text": "I look at the information desk in the middle of the lobby.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_ar_kiosk_1.mp3",
+  "text": "I ask how to get to the gate at the information desk.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_ar_kiosk_2.mp3",
+  "text": "I get an airport map at the information desk.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_ar_kiosk_3.mp3",
+  "text": "I ask the person at the information desk where the airport bus stop is.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_ar_bus.mp3",
+  "text": "airport bus",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_ar_bus_0.mp3",
+  "text": "I look at the airport bus sign outside the exit.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_ar_bus_1.mp3",
+  "text": "I walk to the airport bus stop.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_ar_bus_2.mp3",
+  "text": "I buy a ticket for the airport bus.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_ar_bus_3.mp3",
+  "text": "I take the airport bus into the city.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_room_ar_security.mp3",
+  "text": "security & immigration",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_ar_security_0.mp3",
+  "text": "I put my bag through the security check in the security & immigration area.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_ar_security_1.mp3",
+  "text": "I show my passport at immigration in the security & immigration area.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_ar_security_2.mp3",
+  "text": "I ask for directions at the information desk near the security & immigration area.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_ar_security_3.mp3",
+  "text": "I look at the airport bus sign outside the security & immigration area.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_ar_gate.mp3",
+  "text": "departure gate",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_ar_gate_0.mp3",
+  "text": "I look for departure gate twelve.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_ar_gate_1.mp3",
+  "text": "I check the departure time on the screen at the departure gate.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_ar_gate_2.mp3",
+  "text": "I wait for the boarding call in front of the departure gate.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_ar_gate_3.mp3",
+  "text": "At the departure gate, I show my boarding pass and board the plane.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_ar_seat.mp3",
+  "text": "gate seat",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_ar_seat_0.mp3",
+  "text": "I look at the gate seats in front of the departure gate.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_ar_seat_1.mp3",
+  "text": "I sit in a gate seat and wait for the plane.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_ar_seat_2.mp3",
+  "text": "I read a book in a gate seat.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_ar_seat_3.mp3",
+  "text": "Boarding has started, so I stand up from the gate seat.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_ar_carousel.mp3",
+  "text": "baggage claim",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_ar_carousel_0.mp3",
+  "text": "After landing, I go to baggage claim.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_ar_carousel_1.mp3",
+  "text": "The carousel at baggage claim starts to turn.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_ar_carousel_2.mp3",
+  "text": "I look for my suitcase at baggage claim.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_ar_carousel_3.mp3",
+  "text": "I pick up my suitcase at baggage claim.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_ar_customs.mp3",
+  "text": "customs",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_ar_customs_0.mp3",
+  "text": "After baggage claim, I go to customs.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_ar_customs_1.mp3",
+  "text": "At customs, I'm asked if I have anything to declare.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_ar_customs_2.mp3",
+  "text": "At customs, I open my suitcase and show what's inside.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_ar_customs_3.mp3",
+  "text": "I go through customs and come out into the arrival lobby.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_room_ar_arrival.mp3",
+  "text": "gate & arrival",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_ar_arrival_0.mp3",
+  "text": "I show my boarding pass at the departure gate in the gate & arrival area.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_ar_arrival_1.mp3",
+  "text": "I sit in a gate seat in the gate & arrival area.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_ar_arrival_2.mp3",
+  "text": "I pick up my suitcase at baggage claim in the gate & arrival area.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_ar_arrival_3.mp3",
+  "text": "I go through customs in the gate & arrival area.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
   "file": "en/d_garden_1_0.mp3",
   "text": "What pretty flowers!",
   "voice": "en-US-JennyNeural"
@@ -42462,6 +45482,91 @@
  {
   "file": "en/d_apparel_fitting_1_3.mp3",
   "text": "Yes, you can. Please take your receipt. Here's a paper bag too.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/d_station_ticket_1_0.mp3",
+  "text": "Excuse me, I'd like to top up my IC card with one thousand yen.",
+  "voice": "en-US-GuyNeural"
+ },
+ {
+  "file": "en/d_station_ticket_1_1.mp3",
+  "text": "You can do it at the ticket machine over there. Put in the money and place your IC card on it.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/d_station_ticket_1_2.mp3",
+  "text": "Thank you. Do I just tap my IC card on the ticket gate?",
+  "voice": "en-US-GuyNeural"
+ },
+ {
+  "file": "en/d_station_ticket_1_3.mp3",
+  "text": "Yes, that's right. If you're not sure, please ask at the station office.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/d_station_platform_1_0.mp3",
+  "text": "Excuse me, where is the Yamanote Line platform? I looked at the transfer sign, but I still don't quite get it.",
+  "voice": "en-US-GuyNeural"
+ },
+ {
+  "file": "en/d_station_platform_1_1.mp3",
+  "text": "The platform number is on the departure board. Before that, do you want to put your luggage in a coin locker?",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/d_station_platform_1_2.mp3",
+  "text": "No, I'm fine. On the platform, should I wait behind the tactile paving?",
+  "voice": "en-US-GuyNeural"
+ },
+ {
+  "file": "en/d_station_platform_1_3.mp3",
+  "text": "Yes, please wait until the platform doors open. Please give up the priority seats on the train to people who need them. You can also rest a bit on the bench.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/d_airport_checkin_1_0.mp3",
+  "text": "Hello. Please show me your passport.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/d_airport_checkin_1_1.mp3",
+  "text": "Yes, here it is. Could I ask for a window seat at the check-in counter?",
+  "voice": "en-US-GuyNeural"
+ },
+ {
+  "file": "en/d_airport_checkin_1_2.mp3",
+  "text": "Sure, I'll give you a window seat. Please check your suitcase at the baggage drop.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/d_airport_checkin_1_3.mp3",
+  "text": "Got it. Can I get my boarding pass here?",
+  "voice": "en-US-GuyNeural"
+ },
+ {
+  "file": "en/d_airport_checkin_1_4.mp3",
+  "text": "Yes, here is your boarding pass. Your departure gate is number twelve.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/d_airport_gate_1_0.mp3",
+  "text": "Excuse me, where is departure gate twelve? I've already finished the security check and immigration.",
+  "voice": "en-US-GuyNeural"
+ },
+ {
+  "file": "en/d_airport_gate_1_1.mp3",
+  "text": "Go straight and turn right. There's still time before boarding, so please wait in the gate seats.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/d_airport_gate_1_2.mp3",
+  "text": "Thank you. When I arrive back, where are baggage claim and customs?",
+  "voice": "en-US-GuyNeural"
+ },
+ {
+  "file": "en/d_airport_gate_1_3.mp3",
+  "text": "Please ask at the information desk in the arrival lobby. You can also find out where the airport bus stop is there.",
   "voice": "en-US-JennyNeural"
  }
 ]
