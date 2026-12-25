@@ -71,6 +71,30 @@ export const CATEGORIES = [
       { id: "sukiya_takeout", floor: "S", zh: "外帶・自助收銀區", emoji: "🥡", bounds: [-7, 2.8, 7, 5.2], view: { pos: [0.4, 5.6, -0.4], target: [0.4, 0.6, 4.0] }, name: { ja: J("テイクアウト・レジ", "テイクアウト・レジ", "teikuauto reji"), id: { text: "Bawa Pulang & Kasir" }, en: { text: "Takeout & Checkout" } } },
     ],
   },
+  {
+    id: "ichiran", parent: "restaurant", zh: "一蘭", emoji: "🍜", switchZh: "🍜 一蘭", builder: "ichiran", singleFloor: true, overviewZh: "全廳總覽",
+    subtitle: "食券機買券＋空席案内板＋味集中個人座竹簾出餐",
+    name: { ja: J("一蘭", "いちらん", "ichiran"), id: { text: "Ichiran" }, en: { text: "Ichiran" } },
+    views: { all: { pos: [5.6, 8.6, 11.4], target: [-0.6, 0.8, -0.8] }, I: { pos: [5.6, 8.6, 11.4], target: [-0.6, 0.8, -0.8] } },
+    floors: [{ id: "I", zh: "一蘭", emoji: "🍜", level: 0 }],
+    rooms: [
+      { id: "ichiran_entry", floor: "I", zh: "入口・食券區", emoji: "🎫", bounds: [-5.8, -1.4, -2.6, 4.5], view: { pos: [-1.2, 4.2, 4.6], target: [-4.6, 1.1, 0.4] }, name: { ja: J("入口・食券機", "いりぐち・しょっけんき", "iriguchi shokkenki"), id: { text: "Pintu Masuk & Mesin Tiket" }, en: { text: "Entrance & Ticket Machine" } } },
+      { id: "ichiran_booth", floor: "I", zh: "味集中個人座", emoji: "🪑", bounds: [-4.8, -3.0, 3.6, -0.4], view: { pos: [1.6, 3.6, 2.4], target: [-0.6, 1.0, -2.2] }, name: { ja: J("味集中カウンター", "あじしゅうちゅうカウンター", "aji shuuchuu kauntaa"), id: { text: "Konter Konsentrasi Rasa" }, en: { text: "Flavor Concentration Counter" } } },
+      { id: "ichiran_meal", floor: "I", zh: "拉麵・加麵區", emoji: "🍜", bounds: [-4.8, -3.2, 5.8, 4.0], view: { pos: [1.2, 3.2, 1.6], target: [-0.6, 1.0, -2.4] }, name: { ja: J("ラーメン・替玉", "ラーメン・かえだま", "raamen kaedama"), id: { text: "Ramen & Tambah Mi" }, en: { text: "Ramen & Extra Noodles" } } },
+    ],
+  },
+  {
+    id: "izakaya", parent: "restaurant", zh: "居酒屋", emoji: "🍢", switchZh: "🍢 居酒屋", builder: "izakaya", singleFloor: true, overviewZh: "全廳總覽",
+    subtitle: "紅提燈入口＋炭火烤台＋木製包廂乾杯點串燒",
+    name: { ja: J("居酒屋", "いざかや", "izakaya"), id: { text: "Izakaya" }, en: { text: "Izakaya" } },
+    views: { all: { pos: [7.4, 9.0, 11.2], target: [-0.4, 0.7, -0.4] }, Z: { pos: [7.4, 9.0, 11.2], target: [-0.4, 0.7, -0.4] } },
+    floors: [{ id: "Z", zh: "居酒屋", emoji: "🍢", level: 0 }],
+    rooms: [
+      { id: "izakaya_entry", floor: "Z", zh: "入口・提燈區", emoji: "🏮", bounds: [-6.3, 3.2, 6.3, 5.4], view: { pos: [0.4, 4.2, 9.6], target: [0, 1.4, 3.6] }, name: { ja: J("入口", "いりぐち", "iriguchi"), id: { text: "Pintu Masuk" }, en: { text: "Entrance" } } },
+      { id: "izakaya_drinks", floor: "Z", zh: "乾杯・點餐區", emoji: "🍺", bounds: [-5.6, 1.0, -3.0, 3.4], view: { pos: [-1.2, 3.6, 5.2], target: [-4.2, 0.8, 2.0] }, name: { ja: J("乾杯・注文", "かんぱい・ちゅうもん", "kanpai chuumon"), id: { text: "Bersulang & Pesan" }, en: { text: "Toast & Order" } } },
+      { id: "izakaya_food", floor: "Z", zh: "串燒・結帳區", emoji: "🍢", bounds: [-6.3, -4.8, 4.0, 3.4], view: { pos: [-1.6, 3.4, 5.0], target: [-4.2, 0.8, 2.0] }, name: { ja: J("焼き鳥・会計", "やきとり・かいけい", "yakitori kaikei"), id: { text: "Sate Ayam & Bayar" }, en: { text: "Yakitori & Bill" } } },
+    ],
+  },
 ];
 export const CATEGORY = Object.fromEntries(CATEGORIES.map((c) => [c.id, c]));
 // 🍜 餐廳的店型（拉麵食堂／藏壽司／すき家…）。新店型：加一個 parent: "restaurant" 的分類＋場景建構器即可。

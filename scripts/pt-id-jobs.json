@@ -7455,6 +7455,741 @@
   "voice": 0
  },
  {
+  "out": "id/w_ichiran_ticket_machine",
+  "segs": [
+   "mesin tiket"
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_ichiran_ticket_machine_0",
+  "segs": [
+   "Aku lihat mesin tiket di pintu masuk."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_ichiran_ticket_machine_1",
+  "segs": [
+   "Aku masukkan uang ke mesin tiket."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_ichiran_ticket_machine_2",
+  "segs": [
+   "Aku tekan tombol ramen di mesin tiket."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_ichiran_ticket_machine_3",
+  "segs": [
+   "Aku ambil tiket dari mesin tiket."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/w_seat_board",
+  "segs": [
+   "papan kursi kosong"
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_seat_board_0",
+  "segs": [
+   "Aku lihat papan kursi kosong di dinding."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_seat_board_1",
+  "segs": [
+   "Aku cari tanda kosong berwarna hijau di papan kursi kosong."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_seat_board_2",
+  "segs": [
+   "Aku pastikan kursi yang kosong di papan kursi kosong."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_seat_board_3",
+  "segs": [
+   "Setelah lihat papan kursi kosong, aku pergi ke kursi yang kosong."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/w_solo_booth",
+  "segs": [
+   "konter konsentrasi rasa"
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_solo_booth_0",
+  "segs": [
+   "Aku duduk di kursi konter konsentrasi rasa."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_solo_booth_1",
+  "segs": [
+   "Aku tunggu sendirian di antara sekat konter konsentrasi rasa."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_solo_booth_2",
+  "segs": [
+   "Aku taruh tiket di konter konsentrasi rasa."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_solo_booth_3",
+  "segs": [
+   "Aku nikmati ramen dengan tenang di konter konsentrasi rasa."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/w_order_sheet",
+  "segs": [
+   "kertas pesanan"
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_order_sheet_0",
+  "segs": [
+   "Aku lihat kertas pesanan di konter."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_order_sheet_1",
+  "segs": [
+   "Aku lingkari pilihan di kertas pesanan pakai pensil merah."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_order_sheet_2",
+  "segs": [
+   "Aku pilih tingkat kekerasan mi di kertas pesanan."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_order_sheet_3",
+  "segs": [
+   "Aku taruh kertas pesanan yang sudah diisi di konter."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/w_bamboo_blind",
+  "segs": [
+   "tirai bambu"
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_bamboo_blind_0",
+  "segs": [
+   "Aku lihat tirai bambu di depan kursi."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_bamboo_blind_1",
+  "segs": [
+   "Aku tunggu tirai bambu sedikit terangkat."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_bamboo_blind_2",
+  "segs": [
+   "Ramen keluar dari balik tirai bambu."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_bamboo_blind_3",
+  "segs": [
+   "Setelah aku terima ramen, tirai bambu turun lagi."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/w_water_faucet",
+  "segs": [
+   "keran air dingin"
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_water_faucet_0",
+  "segs": [
+   "Aku lihat keran air dingin di konter."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_water_faucet_1",
+  "segs": [
+   "Aku taruh gelas di bawah keran air dingin."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_water_faucet_2",
+  "segs": [
+   "Aku putar keran air dingin lalu keluarkan air dingin."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_water_faucet_3",
+  "segs": [
+   "Aku tuang air dari keran air dingin ke gelas lalu minum."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/w_coat_hook",
+  "segs": [
+   "gantungan tas"
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_coat_hook_0",
+  "segs": [
+   "Aku lihat gantungan tas di belakang kursi."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_coat_hook_1",
+  "segs": [
+   "Aku gantung tas di gantungan tas."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_coat_hook_2",
+  "segs": [
+   "Aku pastikan tas yang tergantung di gantungan tas."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_coat_hook_3",
+  "segs": [
+   "Saat pulang, aku ambil tas dari gantungan tas."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/w_tonkotsu_ramen",
+  "segs": [
+   "ramen tonkotsu"
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_tonkotsu_ramen_0",
+  "segs": [
+   "Aku lihat ramen tonkotsu di mangkuk hitam."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_tonkotsu_ramen_1",
+  "segs": [
+   "Di tengah ramen tonkotsu ada saus rahasia berwarna merah."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_tonkotsu_ramen_2",
+  "segs": [
+   "Aku minum kuah putih ramen tonkotsu."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_tonkotsu_ramen_3",
+  "segs": [
+   "Aku makan mi dan daging chashu dari ramen tonkotsu."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/w_kaedama_plate",
+  "segs": [
+   "piring tambah mi"
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_kaedama_plate_0",
+  "segs": [
+   "Aku lihat piring tambah mi di konter."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_kaedama_plate_1",
+  "segs": [
+   "Aku taruh tiket tambah mi di piring tambah mi."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_kaedama_plate_2",
+  "segs": [
+   "Aku dorong piring tambah mi ke depan konter."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_kaedama_plate_3",
+  "segs": [
+   "Aku tunggu tambahan mi datang di piring tambah mi."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/w_ichiran_call_btn",
+  "segs": [
+   "tombol panggil"
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_ichiran_call_btn_0",
+  "segs": [
+   "Aku lihat tombol panggil di konter."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_ichiran_call_btn_1",
+  "segs": [
+   "Saat mau memanggil pelayan, aku tekan tombol panggil."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_ichiran_call_btn_2",
+  "segs": [
+   "Aku tekan tombol panggil lalu tunggu pelayan."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_ichiran_call_btn_3",
+  "segs": [
+   "Aku minta tambah mi ke pelayan yang kupanggil dengan tombol panggil."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/w_ichiran_restroom",
+  "segs": [
+   "toilet"
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_ichiran_restroom_0",
+  "segs": [
+   "Setelah makan, aku pergi ke toilet."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_ichiran_restroom_1",
+  "segs": [
+   "Di dinding toilet ada banyak gulungan tisu toilet berjajar."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_ichiran_restroom_2",
+  "segs": [
+   "Aku pakai tisu toilet di toilet."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_ichiran_restroom_3",
+  "segs": [
+   "Aku cuci tangan di toilet lalu kembali ke kursi."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/w_red_lantern",
+  "segs": [
+   "lentera merah"
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_red_lantern_0",
+  "segs": [
+   "Aku lihat lentera merah di pintu masuk."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_red_lantern_1",
+  "segs": [
+   "Di lentera merah tertulis yakitori."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_red_lantern_2",
+  "segs": [
+   "Aku lewat di bawah lentera merah lalu masuk ke kedai."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_red_lantern_3",
+  "segs": [
+   "Saat malam tiba, lentera merah bersinar terang."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/w_charcoal_grill",
+  "segs": [
+   "pemanggang arang"
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_charcoal_grill_0",
+  "segs": [
+   "Aku lihat pemanggang arang di balik konter."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_charcoal_grill_1",
+  "segs": [
+   "Arang di pemanggang arang menyala merah."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_charcoal_grill_2",
+  "segs": [
+   "Pelayan memanggang sate ayam di pemanggang arang."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_charcoal_grill_3",
+  "segs": [
+   "Aku terima sate ayam yang dipanggang di pemanggang arang."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/w_draft_beer",
+  "segs": [
+   "bir draft"
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_draft_beer_0",
+  "segs": [
+   "Bir draft di gelas besar yang dingin datang."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_draft_beer_1",
+  "segs": [
+   "Aku angkat gelas besar bir draft."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_draft_beer_2",
+  "segs": [
+   "Kami semua bersulang dengan bir draft."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_draft_beer_3",
+  "segs": [
+   "Setelah bersulang, aku minum seteguk bir draft."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/w_highball_glass",
+  "segs": [
+   "highball"
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_highball_glass_0",
+  "segs": [
+   "Aku pesan highball dengan es."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_highball_glass_1",
+  "segs": [
+   "Highball disajikan dengan irisan lemon."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_highball_glass_2",
+  "segs": [
+   "Aku putar pelan es di highball."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_highball_glass_3",
+  "segs": [
+   "Aku minum highball yang dingin."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/w_izakaya_tablet",
+  "segs": [
+   "tablet pesanan"
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_izakaya_tablet_0",
+  "segs": [
+   "Aku lihat tablet pesanan di meja."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_izakaya_tablet_1",
+  "segs": [
+   "Aku pilih bir draft di tablet pesanan."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_izakaya_tablet_2",
+  "segs": [
+   "Aku tambahkan sate ayam juga di tablet pesanan."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_izakaya_tablet_3",
+  "segs": [
+   "Aku kirim pesanan lewat tablet pesanan."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/w_edamame_bowl",
+  "segs": [
+   "edamame"
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_edamame_bowl_0",
+  "segs": [
+   "Edamame sebagai hidangan pembuka datang ke meja."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_edamame_bowl_1",
+  "segs": [
+   "Edamame sudah ditaburi garam."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_edamame_bowl_2",
+  "segs": [
+   "Aku keluarkan edamame dari kulitnya lalu makan."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_edamame_bowl_3",
+  "segs": [
+   "Sambil minum bir, aku camil edamame."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/w_yakitori_skewers",
+  "segs": [
+   "sate ayam"
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_yakitori_skewers_0",
+  "segs": [
+   "Sate ayam di atas piring datang."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_yakitori_skewers_1",
+  "segs": [
+   "Aku ambil satu tusuk sate ayam negima."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_yakitori_skewers_2",
+  "segs": [
+   "Aku dinginkan sedikit sate ayam yang panas lalu makan."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_yakitori_skewers_3",
+  "segs": [
+   "Aku celup sate ayam ke saus lalu makan."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/w_skewer_cup",
+  "segs": [
+   "tempat tusuk sate"
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_skewer_cup_0",
+  "segs": [
+   "Aku lihat tempat tusuk sate di meja."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_skewer_cup_1",
+  "segs": [
+   "Aku masukkan tusuk yang sudah selesai dimakan ke tempat tusuk sate."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_skewer_cup_2",
+  "segs": [
+   "Tusuk sate makin menumpuk di tempat tusuk sate."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_skewer_cup_3",
+  "segs": [
+   "Saat bayar, pelayan menghitung tusuk di tempat tusuk sate."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/w_sharing_plate",
+  "segs": [
+   "piring kecil"
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_sharing_plate_0",
+  "segs": [
+   "Aku taruh tumpukan piring kecil di meja."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_sharing_plate_1",
+  "segs": [
+   "Aku ambil satu piring kecil."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_sharing_plate_2",
+  "segs": [
+   "Aku bagi sate ayam ke piring kecil."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_sharing_plate_3",
+  "segs": [
+   "Aku makan sate ayam di piring kecil pakai sumpit."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/w_izakaya_bill",
+  "segs": [
+   "bon tagihan"
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_izakaya_bill_0",
+  "segs": [
+   "Aku ambil bon tagihan di meja."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_izakaya_bill_1",
+  "segs": [
+   "Aku cek jumlah di bon tagihan."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_izakaya_bill_2",
+  "segs": [
+   "Setelah lihat bon tagihan, kami patungan."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_izakaya_bill_3",
+  "segs": [
+   "Aku bawa bon tagihan ke kasir lalu bayar."
+  ],
+  "voice": 3
+ },
+ {
   "out": "id/w_conveyor_belt",
   "segs": [
    "ban berjalan"
@@ -8643,6 +9378,216 @@
    "Aku kembalikan nampan ke tempat pengembalian nampan di area bawa pulang & kasir."
   ],
   "voice": 2
+ },
+ {
+  "out": "id/w_room_ichiran_entry",
+  "segs": [
+   "pintu masuk & mesin tiket"
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_room_ichiran_entry_0",
+  "segs": [
+   "Aku pakai mesin tiket di pintu masuk & mesin tiket."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_room_ichiran_entry_1",
+  "segs": [
+   "Aku beli tiket di pintu masuk & mesin tiket."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_room_ichiran_entry_2",
+  "segs": [
+   "Aku lihat papan kursi kosong di pintu masuk & mesin tiket."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_room_ichiran_entry_3",
+  "segs": [
+   "Dari pintu masuk & mesin tiket, aku pergi ke kursi yang kosong."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/w_room_ichiran_booth",
+  "segs": [
+   "konter konsentrasi rasa"
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_room_ichiran_booth_0",
+  "segs": [
+   "Aku duduk di kursi konter konsentrasi rasa."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_room_ichiran_booth_1",
+  "segs": [
+   "Aku lingkari pilihan di kertas pesanan di konter konsentrasi rasa."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_room_ichiran_booth_2",
+  "segs": [
+   "Aku lihat tirai bambu di konter konsentrasi rasa."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_room_ichiran_booth_3",
+  "segs": [
+   "Aku minum air dari keran air dingin di konter konsentrasi rasa."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/w_room_ichiran_meal",
+  "segs": [
+   "ramen & tambah mi"
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_room_ichiran_meal_0",
+  "segs": [
+   "Aku makan ramen tonkotsu di area ramen & tambah mi."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_room_ichiran_meal_1",
+  "segs": [
+   "Aku taruh tiket di piring tambah mi di area ramen & tambah mi."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_room_ichiran_meal_2",
+  "segs": [
+   "Aku tekan tombol panggil di area ramen & tambah mi."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_room_ichiran_meal_3",
+  "segs": [
+   "Setelah ramen & tambah mi, aku pergi ke toilet."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/w_room_izakaya_entry",
+  "segs": [
+   "pintu masuk"
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_room_izakaya_entry_0",
+  "segs": [
+   "Aku lihat lentera merah di pintu masuk."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_room_izakaya_entry_1",
+  "segs": [
+   "Aku lewat tirai pintu masuk lalu masuk ke kedai."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_room_izakaya_entry_2",
+  "segs": [
+   "Dari pintu masuk, aku lihat pemanggang arang."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_room_izakaya_entry_3",
+  "segs": [
+   "Di pintu masuk, aku diantar ke meja."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/w_room_izakaya_drinks",
+  "segs": [
+   "bersulang & pesan"
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_room_izakaya_drinks_0",
+  "segs": [
+   "Aku pesan bir draft saat bersulang & pesan."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_room_izakaya_drinks_1",
+  "segs": [
+   "Aku pesan highball juga saat bersulang & pesan."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_room_izakaya_drinks_2",
+  "segs": [
+   "Aku pilih edamame di tablet pesanan untuk bersulang & pesan."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_room_izakaya_drinks_3",
+  "segs": [
+   "Aku bersulang dengan semua saat bersulang & pesan."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/w_room_izakaya_food",
+  "segs": [
+   "sate ayam & bayar"
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_room_izakaya_food_0",
+  "segs": [
+   "Aku makan sate ayam di area sate ayam & bayar."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_room_izakaya_food_1",
+  "segs": [
+   "Aku masukkan tusuk ke tempat tusuk sate di area sate ayam & bayar."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_room_izakaya_food_2",
+  "segs": [
+   "Aku bagi sate ayam ke piring kecil di area sate ayam & bayar."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_room_izakaya_food_3",
+  "segs": [
+   "Kami patungan dengan bon tagihan di area sate ayam & bayar."
+  ],
+  "voice": 1
  },
  {
   "out": "id/d_garden_1_0",
@@ -9865,7 +10810,7 @@
  {
   "out": "id/d_sukiya_order_1_0",
   "segs": [
-   "Selamat datang. Silakan duduk di kursi U字カウンター yang kamu suka."
+   "Selamat datang. Silakan duduk di kursi konter berbentuk U yang kamu suka."
   ],
   "voice": 2
  },
@@ -9943,6 +10888,118 @@
   "out": "id/d_sukiya_pay_1_3",
   "segs": [
    "Iya, silakan bayar di mesin pembayaran. Tolong taruh nampannya di tempat pengembalian nampan."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/d_ichiran_ticket_1_0",
+  "segs": [
+   "Selamat datang. Silakan beli tiket dulu di mesin tiket."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/d_ichiran_ticket_1_1",
+  "segs": [
+   "Iya, aku beli tiket ramen dan tambah mi di mesin tiket. Papan kursi kosongnya di mana?"
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/d_ichiran_ticket_1_2",
+  "segs": [
+   "Papan kursi kosong ada di dinding itu. Silakan ke kursi yang tandanya hijau, kosong."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/d_ichiran_ticket_1_3",
+  "segs": [
+   "Terima kasih. Aku lingkari pilihan di kertas pesanan di konter konsentrasi rasa."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/d_ichiran_meal_1_0",
+  "segs": [
+   "Maaf sudah menunggu. Silakan ramen tonkotsu dari balik tirai bambu."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/d_ichiran_meal_1_1",
+  "segs": [
+   "Terima kasih. Enak sekali. Aku mau minta tambah mi."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/d_ichiran_meal_1_2",
+  "segs": [
+   "Taruh tiket di piring tambah mi, lalu tekan tombol panggil."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/d_ichiran_meal_1_3",
+  "segs": [
+   "Iya. Aku tuang air dingin juga dari keran air dingin."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/d_izakaya_toast_1_0",
+  "segs": [
+   "Selamat datang. Silakan lewat bawah lentera merah. Berapa orang?"
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/d_izakaya_toast_1_1",
+  "segs": [
+   "Dua orang. Kami pesan bir draft dan highball di tablet pesanan."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/d_izakaya_toast_1_2",
+  "segs": [
+   "Baik. Edamame pembukanya juga segera aku antar."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/d_izakaya_toast_1_3",
+  "segs": [
+   "Makasih. Kalau begitu, ayo bersulang dengan bir draft."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/d_izakaya_bill_1_0",
+  "segs": [
+   "Ini sate ayam yang dipanggang di pemanggang arang. Negima dan paha ayam."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/d_izakaya_bill_1_1",
+  "segs": [
+   "Makasih. Ayo bagi sate ayam ke piring kecil. Tusuk yang sudah dimakan taruh di tempat tusuk sate, ya."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/d_izakaya_bill_1_2",
+  "segs": [
+   "Terima kasih atas makanannya. Ayo bawa bon tagihan dan bayar di kasir."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/d_izakaya_bill_1_3",
+  "segs": [
+   "Iya, ayo lihat bon tagihan lalu patungan. Satu orang seribu enam ratus dua puluh yen, ya."
   ],
   "voice": 3
  }

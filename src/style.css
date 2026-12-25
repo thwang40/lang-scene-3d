@@ -304,7 +304,7 @@ h3.sec{margin:16px 0 8px;font-size:11.5px;letter-spacing:.09em;color:var(--acc);
 .obj-chip .learned-pill{display:block;width:max-content;margin:2px 0 0}
 
 /* 🍜 餐廳店型切換 */
-.rtypes{display:flex;gap:4px;justify-content:center;align-items:center;flex-wrap:wrap}
+.rtypes{display:flex;gap:4px;justify-content:flex-start;align-items:center;flex-wrap:nowrap;overflow-x:auto;max-width:min(760px,calc(100vw - 440px));scrollbar-width:none;-webkit-overflow-scrolling:touch}.rtypes::-webkit-scrollbar{display:none}.rtypes .floor-btn,.rtypes .rtype-label{flex:0 0 auto}
 .rtypes[hidden]{display:none}
 .rtype-label{font-size:11.5px;color:#9fb0c8;padding:0 4px}
 .floor-btn.rtype{border-color:rgba(255,195,90,.35)}
