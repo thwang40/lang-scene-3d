@@ -51,7 +51,7 @@ export const CATEGORIES = [
     id: "kurasushi", parent: "restaurant", zh: "藏壽司", emoji: "🍣", switchZh: "🍣 藏壽司 Kura", builder: "kurasushi", singleFloor: true, overviewZh: "全廳總覽",
     subtitle: "迴轉軌道座位＋桌邊自助調味料＋入口自助結帳",
     name: { ja: J("くら寿司", "くら寿司", "kura sushi"), id: { text: "Kura Sushi" }, en: { text: "Kura Sushi" } },
-    views: { all: { pos: [0.6, 15.2, 16.8], target: [0, 0.3, 0.1] }, K: { pos: [0.6, 15.2, 16.8], target: [0, 0.3, 0.1] } },
+    views: { all: { pos: [7.8, 9.2, 12.6], target: [-0.4, 0.6, -0.4] }, K: { pos: [7.8, 9.2, 12.6], target: [-0.4, 0.6, -0.4] } },
     floors: [{ id: "K", zh: "藏壽司", emoji: "🍣", level: 0 }],
     rooms: [
       { id: "kura_belt", floor: "K", zh: "迴轉軌道・座位區", emoji: "🍣", bounds: [-7, -2.6, 7, 3.8], view: { pos: [0.5, 6.2, 7.6], target: [0, 0.8, -0.3] }, name: { ja: J("回転レーン", "かいてんレーン", "kaiten reen"), id: { text: "Area Ban Berjalan" }, en: { text: "Conveyor Belt Area" } } },
@@ -63,7 +63,7 @@ export const CATEGORIES = [
     id: "sukiya", parent: "restaurant", zh: "すき家", emoji: "🍛", switchZh: "🍛 すき家 Sukiya", builder: "sukiya", singleFloor: true, overviewZh: "全廳總覽",
     subtitle: "U 型吧台點餐＋桌邊配料飲水＋外帶自助收銀",
     name: { ja: J("すき家", "すきや", "sukiya"), id: { text: "Sukiya" }, en: { text: "Sukiya" } },
-    views: { all: { pos: [0.4, 15.4, 16.6], target: [-0.2, 0.3, -0.2] }, S: { pos: [0.4, 15.4, 16.6], target: [-0.2, 0.3, -0.2] } },
+    views: { all: { pos: [6.6, 8.6, 11.8], target: [-0.6, 0.6, -0.6] }, S: { pos: [6.6, 8.6, 11.8], target: [-0.6, 0.6, -0.6] } },
     floors: [{ id: "S", zh: "すき家", emoji: "🍛", level: 0 }],
     rooms: [
       { id: "sukiya_counter", floor: "S", zh: "U 型吧台・點餐區", emoji: "🍛", bounds: [-4.6, -4.4, 3.2, -0.2], view: { pos: [-0.6, 5.2, 3.2], target: [-0.6, 0.8, -2.8] }, name: { ja: J("カウンター", "カウンター", "kauntaa"), id: { text: "Konter" }, en: { text: "Counter" } } },
