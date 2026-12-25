@@ -16820,6 +16820,1356 @@
   "voice": "ja-JP-NanamiNeural"
  },
  {
+  "file": "ja/w_mk_pharmacy.mp3",
+  "text": "やくカウンター",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_mk_pharmacy_0.mp3",
+  "text": "薬カウンターで薬剤師に相談します。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_mk_pharmacy_0.mp3",
+  "text": "薬カウンターで薬剤師に相談する。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_mk_pharmacy_1.mp3",
+  "text": "薬カウンターで風邪薬をお願いします。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_mk_pharmacy_1.mp3",
+  "text": "薬カウンターで風邪薬をお願いする。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_mk_pharmacy_2.mp3",
+  "text": "薬剤師が薬カウンターで薬の飲み方を説明します。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_mk_pharmacy_2.mp3",
+  "text": "薬剤師が薬カウンターで薬の飲み方を説明する。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_mk_pharmacy_3.mp3",
+  "text": "薬カウンターで薬を受け取ってお礼を言います。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_mk_pharmacy_3.mp3",
+  "text": "薬カウンターで薬を受け取ってお礼を言う。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_mk_cold_med.mp3",
+  "text": "かぜぐすり",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_mk_cold_med_0.mp3",
+  "text": "棚から風邪薬を選びます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_mk_cold_med_0.mp3",
+  "text": "棚から風邪薬を選ぶ。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_mk_cold_med_1.mp3",
+  "text": "風邪薬の箱を手に取ります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_mk_cold_med_1.mp3",
+  "text": "風邪薬の箱を手に取る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_mk_cold_med_2.mp3",
+  "text": "風邪薬の説明を読みます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_mk_cold_med_2.mp3",
+  "text": "風邪薬の説明を読む。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_mk_cold_med_3.mp3",
+  "text": "風邪薬を買い物かごに入れます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_mk_cold_med_3.mp3",
+  "text": "風邪薬を買い物かごに入れる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_mk_eyedrops.mp3",
+  "text": "めぐすり",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_mk_eyedrops_0.mp3",
+  "text": "小さいスタンドの目薬を見ます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_mk_eyedrops_0.mp3",
+  "text": "小さいスタンドの目薬を見る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_mk_eyedrops_1.mp3",
+  "text": "目薬を一本選びます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_mk_eyedrops_1.mp3",
+  "text": "目薬を一本選ぶ。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_mk_eyedrops_2.mp3",
+  "text": "目薬の使い方を読みます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_mk_eyedrops_2.mp3",
+  "text": "目薬の使い方を読む。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_mk_eyedrops_3.mp3",
+  "text": "目薬を買い物かごに入れます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_mk_eyedrops_3.mp3",
+  "text": "目薬を買い物かごに入れる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_mk_vitamins.mp3",
+  "text": "ビタミン",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_mk_vitamins_0.mp3",
+  "text": "棚に並んだビタミンを見ます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_mk_vitamins_0.mp3",
+  "text": "棚に並んだビタミンを見る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_mk_vitamins_1.mp3",
+  "text": "ビタミンの瓶を手に取ります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_mk_vitamins_1.mp3",
+  "text": "ビタミンの瓶を手に取る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_mk_vitamins_2.mp3",
+  "text": "毎日飲むビタミンを選びます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_mk_vitamins_2.mp3",
+  "text": "毎日飲むビタミンを選ぶ。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_mk_vitamins_3.mp3",
+  "text": "ビタミンを買い物かごに入れます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_mk_vitamins_3.mp3",
+  "text": "ビタミンを買い物かごに入れる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_mk_cosmetics.mp3",
+  "text": "けしょうひん",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_mk_cosmetics_0.mp3",
+  "text": "明るい化粧品の売り場を見ます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_mk_cosmetics_0.mp3",
+  "text": "明るい化粧品の売り場を見る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_mk_cosmetics_1.mp3",
+  "text": "化粧品の口紅を試します。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_mk_cosmetics_1.mp3",
+  "text": "化粧品の口紅を試す。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_mk_cosmetics_2.mp3",
+  "text": "鏡で化粧品の色を確かめます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_mk_cosmetics_2.mp3",
+  "text": "鏡で化粧品の色を確かめる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_mk_cosmetics_3.mp3",
+  "text": "気に入った化粧品を買い物かごに入れます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_mk_cosmetics_3.mp3",
+  "text": "気に入った化粧品を買い物かごに入れる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_mk_facemask.mp3",
+  "text": "パック",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_mk_facemask_0.mp3",
+  "text": "壁に並んだパックを見ます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_mk_facemask_0.mp3",
+  "text": "壁に並んだパックを見る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_mk_facemask_1.mp3",
+  "text": "パックを一袋選びます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_mk_facemask_1.mp3",
+  "text": "パックを一袋選ぶ。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_mk_facemask_2.mp3",
+  "text": "パックの種類を比べます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_mk_facemask_2.mp3",
+  "text": "パックの種類を比べる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_mk_facemask_3.mp3",
+  "text": "パックを買い物かごに入れます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_mk_facemask_3.mp3",
+  "text": "パックを買い物かごに入れる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_mk_sunscreen.mp3",
+  "text": "ひやけどめ",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_mk_sunscreen_0.mp3",
+  "text": "棚の日焼け止めを見ます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_mk_sunscreen_0.mp3",
+  "text": "棚の日焼け止めを見る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_mk_sunscreen_1.mp3",
+  "text": "日焼け止めを一本手に取ります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_mk_sunscreen_1.mp3",
+  "text": "日焼け止めを一本手に取る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_mk_sunscreen_2.mp3",
+  "text": "日焼け止めのSPFを読みます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_mk_sunscreen_2.mp3",
+  "text": "日焼け止めのSPFを読む。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_mk_sunscreen_3.mp3",
+  "text": "日焼け止めを買い物かごに入れます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_mk_sunscreen_3.mp3",
+  "text": "日焼け止めを買い物かごに入れる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_mk_basket.mp3",
+  "text": "かいものかご",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_mk_basket_0.mp3",
+  "text": "入口で買い物かごを取ります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_mk_basket_0.mp3",
+  "text": "入口で買い物かごを取る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_mk_basket_1.mp3",
+  "text": "買い物かごを持って店内を歩きます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_mk_basket_1.mp3",
+  "text": "買い物かごを持って店内を歩く。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_mk_basket_2.mp3",
+  "text": "買い物かごに商品を入れます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_mk_basket_2.mp3",
+  "text": "買い物かごに商品を入れる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_mk_basket_3.mp3",
+  "text": "買い物かごを免税レジに持って行きます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_mk_basket_3.mp3",
+  "text": "買い物かごを免税レジに持って行く。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_mk_taxfree_reg.mp3",
+  "text": "めんぜいレジ",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_mk_taxfree_reg_0.mp3",
+  "text": "買い物かごを持って免税レジに行きます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_mk_taxfree_reg_0.mp3",
+  "text": "買い物かごを持って免税レジに行く。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_mk_taxfree_reg_1.mp3",
+  "text": "免税レジに商品を並べます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_mk_taxfree_reg_1.mp3",
+  "text": "免税レジに商品を並べる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_mk_taxfree_reg_2.mp3",
+  "text": "免税レジでパスポートを見せます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_mk_taxfree_reg_2.mp3",
+  "text": "免税レジでパスポートを見せる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_mk_taxfree_reg_3.mp3",
+  "text": "免税レジでカードで払います。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_mk_taxfree_reg_3.mp3",
+  "text": "免税レジでカードで払う。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_mk_passport.mp3",
+  "text": "パスポート",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_mk_passport_0.mp3",
+  "text": "かばんからパスポートを出します。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_mk_passport_0.mp3",
+  "text": "かばんからパスポートを出す。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_mk_passport_1.mp3",
+  "text": "パスポートを店員に渡します。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_mk_passport_1.mp3",
+  "text": "パスポートを店員に渡す。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_mk_passport_2.mp3",
+  "text": "店員がパスポートをスキャナーで読みます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_mk_passport_2.mp3",
+  "text": "店員がパスポートをスキャナーで読む。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_mk_passport_3.mp3",
+  "text": "免税の手続きのあとでパスポートを受け取ります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_mk_passport_3.mp3",
+  "text": "免税の手続きのあとでパスポートを受け取る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_mk_sealed_bag.mp3",
+  "text": "めんぜいぶくろ",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_mk_sealed_bag_0.mp3",
+  "text": "店員が商品を免税袋に入れます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_mk_sealed_bag_0.mp3",
+  "text": "店員が商品を免税袋に入れる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_mk_sealed_bag_1.mp3",
+  "text": "店員が免税袋を密封します。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_mk_sealed_bag_1.mp3",
+  "text": "店員が免税袋を密封する。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_mk_sealed_bag_2.mp3",
+  "text": "密封された免税袋を受け取ります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_mk_sealed_bag_2.mp3",
+  "text": "密封された免税袋を受け取る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_mk_sealed_bag_3.mp3",
+  "text": "出国まで免税袋を開けないでください。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_mk_sealed_bag_3.mp3",
+  "text": "出国まで免税袋を開けないでください。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_mk_coupon.mp3",
+  "text": "クーポン",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_mk_coupon_0.mp3",
+  "text": "レジの横のクーポンを見ます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_mk_coupon_0.mp3",
+  "text": "レジの横のクーポンを見る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_mk_coupon_1.mp3",
+  "text": "スマホでクーポンを開きます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_mk_coupon_1.mp3",
+  "text": "スマホでクーポンを開く。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_mk_coupon_2.mp3",
+  "text": "店員にクーポンを見せます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_mk_coupon_2.mp3",
+  "text": "店員にクーポンを見せる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_mk_coupon_3.mp3",
+  "text": "クーポンで五パーセント安くなります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_mk_coupon_3.mp3",
+  "text": "クーポンで五パーセント安くなる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_room_mk_medicine.mp3",
+  "text": "くすり・けんこうしょくひん",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_mk_medicine_0.mp3",
+  "text": "薬・健康食品の薬カウンターで薬剤師に相談します。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_mk_medicine_0.mp3",
+  "text": "薬・健康食品の薬カウンターで薬剤師に相談する。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_mk_medicine_1.mp3",
+  "text": "薬・健康食品の棚から風邪薬を選びます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_mk_medicine_1.mp3",
+  "text": "薬・健康食品の棚から風邪薬を選ぶ。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_mk_medicine_2.mp3",
+  "text": "薬・健康食品のスタンドから目薬を取ります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_mk_medicine_2.mp3",
+  "text": "薬・健康食品のスタンドから目薬を取る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_mk_medicine_3.mp3",
+  "text": "薬・健康食品の棚でビタミンを選びます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_mk_medicine_3.mp3",
+  "text": "薬・健康食品の棚でビタミンを選ぶ。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_room_mk_beauty.mp3",
+  "text": "けしょうひん・にちようひん",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_mk_beauty_0.mp3",
+  "text": "入口で化粧品・日用品の買い物かごを取ります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_mk_beauty_0.mp3",
+  "text": "入口で化粧品・日用品の買い物かごを取る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_mk_beauty_1.mp3",
+  "text": "化粧品・日用品の売り場で化粧品を試します。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_mk_beauty_1.mp3",
+  "text": "化粧品・日用品の売り場で化粧品を試す。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_mk_beauty_2.mp3",
+  "text": "化粧品・日用品の壁からパックを選びます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_mk_beauty_2.mp3",
+  "text": "化粧品・日用品の壁からパックを選ぶ。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_mk_beauty_3.mp3",
+  "text": "化粧品・日用品の棚で日焼け止めを選びます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_mk_beauty_3.mp3",
+  "text": "化粧品・日用品の棚で日焼け止めを選ぶ。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_room_mk_taxfree.mp3",
+  "text": "めんぜいレジ",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_mk_taxfree_0.mp3",
+  "text": "免税レジでパスポートを見せます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_mk_taxfree_0.mp3",
+  "text": "免税レジでパスポートを見せる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_mk_taxfree_1.mp3",
+  "text": "免税レジでクーポンを見せます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_mk_taxfree_1.mp3",
+  "text": "免税レジでクーポンを見せる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_mk_taxfree_2.mp3",
+  "text": "免税レジで会計をします。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_mk_taxfree_2.mp3",
+  "text": "免税レジで会計をする。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_mk_taxfree_3.mp3",
+  "text": "免税レジで密封された免税袋を受け取ります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_mk_taxfree_3.mp3",
+  "text": "免税レジで密封された免税袋を受け取る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_ap_mannequin.mp3",
+  "text": "マネキン",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_ap_mannequin_0.mp3",
+  "text": "入口の近くのマネキンを見ます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_ap_mannequin_0.mp3",
+  "text": "入口の近くのマネキンを見る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_ap_mannequin_1.mp3",
+  "text": "マネキンは新しいジャケットを着ています。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_ap_mannequin_1.mp3",
+  "text": "マネキンは新しいジャケットを着ている。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_ap_mannequin_2.mp3",
+  "text": "マネキンと同じ服を探します。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_ap_mannequin_2.mp3",
+  "text": "マネキンと同じ服を探す。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_ap_mannequin_3.mp3",
+  "text": "マネキンの服の色が気に入りました。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_ap_mannequin_3.mp3",
+  "text": "マネキンの服の色が気に入る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_ap_rack.mp3",
+  "text": "ハンガーラック",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_ap_rack_0.mp3",
+  "text": "ハンガーラックのシャツを見ます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_ap_rack_0.mp3",
+  "text": "ハンガーラックのシャツを見る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_ap_rack_1.mp3",
+  "text": "ハンガーラックから青いシャツを取ります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_ap_rack_1.mp3",
+  "text": "ハンガーラックから青いシャツを取る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_ap_rack_2.mp3",
+  "text": "ハンガーラックの服を一枚ずつ見ます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_ap_rack_2.mp3",
+  "text": "ハンガーラックの服を一枚ずつ見る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_ap_rack_3.mp3",
+  "text": "見終わったシャツをハンガーラックに戻します。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_ap_rack_3.mp3",
+  "text": "見終わったシャツをハンガーラックに戻す。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_ap_size_table.mp3",
+  "text": "サイズだな",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_ap_size_table_0.mp3",
+  "text": "サイズ棚にたたんだTシャツが並んでいます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_ap_size_table_0.mp3",
+  "text": "サイズ棚にたたんだTシャツが並んでいる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_ap_size_table_1.mp3",
+  "text": "サイズ棚のS・M・L・XLの表示を見ます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_ap_size_table_1.mp3",
+  "text": "サイズ棚のS・M・L・XLの表示を見る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_ap_size_table_2.mp3",
+  "text": "サイズ棚からMサイズのTシャツを取ります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_ap_size_table_2.mp3",
+  "text": "サイズ棚からMサイズのTシャツを取る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_ap_size_table_3.mp3",
+  "text": "サイズ棚のセーターの色を比べます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_ap_size_table_3.mp3",
+  "text": "サイズ棚のセーターの色を比べる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_ap_price_tag.mp3",
+  "text": "ねふだ",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_ap_price_tag_0.mp3",
+  "text": "赤い値札を見ます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_ap_price_tag_0.mp3",
+  "text": "赤い値札を見る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_ap_price_tag_1.mp3",
+  "text": "値札に千九百九十円と書いてあります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_ap_price_tag_1.mp3",
+  "text": "値札に千九百九十円と書いてある。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_ap_price_tag_2.mp3",
+  "text": "セールの値札の服を探します。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_ap_price_tag_2.mp3",
+  "text": "セールの値札の服を探す。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_ap_price_tag_3.mp3",
+  "text": "シャツの値札を確かめてから試着します。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_ap_price_tag_3.mp3",
+  "text": "シャツの値札を確かめてから試着する。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_ap_fitting_room.mp3",
+  "text": "しちゃくしつ",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_ap_fitting_room_0.mp3",
+  "text": "店員に試着室はどこか聞きます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_ap_fitting_room_0.mp3",
+  "text": "店員に試着室はどこか聞く。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_ap_fitting_room_1.mp3",
+  "text": "シャツを持って試着室に入ります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_ap_fitting_room_1.mp3",
+  "text": "シャツを持って試着室に入る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_ap_fitting_room_2.mp3",
+  "text": "試着室のカーテンを閉めます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_ap_fitting_room_2.mp3",
+  "text": "試着室のカーテンを閉める。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_ap_fitting_room_3.mp3",
+  "text": "試着室でシャツを着てみます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_ap_fitting_room_3.mp3",
+  "text": "試着室でシャツを着てみる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_ap_mirror.mp3",
+  "text": "すがたみ",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_ap_mirror_0.mp3",
+  "text": "試着室の前の姿見を見ます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_ap_mirror_0.mp3",
+  "text": "試着室の前の姿見を見る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_ap_mirror_1.mp3",
+  "text": "姿見の前に立ちます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_ap_mirror_1.mp3",
+  "text": "姿見の前に立つ。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_ap_mirror_2.mp3",
+  "text": "姿見でシャツのサイズを確かめます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_ap_mirror_2.mp3",
+  "text": "姿見でシャツのサイズを確かめる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_ap_mirror_3.mp3",
+  "text": "姿見で後ろ姿も見ます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_ap_mirror_3.mp3",
+  "text": "姿見で後ろ姿も見る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_ap_hemming.mp3",
+  "text": "すそあげ",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_ap_hemming_0.mp3",
+  "text": "裾上げのカウンターにジーンズを持って行きます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_ap_hemming_0.mp3",
+  "text": "裾上げのカウンターにジーンズを持って行く。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_ap_hemming_1.mp3",
+  "text": "店員に裾上げをお願いします。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_ap_hemming_1.mp3",
+  "text": "店員に裾上げをお願いする。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_ap_hemming_2.mp3",
+  "text": "裾上げの長さをメジャーで測ります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_ap_hemming_2.mp3",
+  "text": "裾上げの長さをメジャーで測る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_ap_hemming_3.mp3",
+  "text": "裾上げは三十分でできます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_ap_hemming_3.mp3",
+  "text": "裾上げは三十分でできる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_ap_bench.mp3",
+  "text": "しちゃくベンチ",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_ap_bench_0.mp3",
+  "text": "試着ベンチに座ります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_ap_bench_0.mp3",
+  "text": "試着ベンチに座る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_ap_bench_1.mp3",
+  "text": "試着ベンチで靴を脱ぎます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_ap_bench_1.mp3",
+  "text": "試着ベンチで靴を脱ぐ。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_ap_bench_2.mp3",
+  "text": "試着ベンチでズボンをはいてみます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_ap_bench_2.mp3",
+  "text": "試着ベンチでズボンをはいてみる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_ap_bench_3.mp3",
+  "text": "友達が試着ベンチで待っています。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_ap_bench_3.mp3",
+  "text": "友達が試着ベンチで待っている。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_ap_self_reg.mp3",
+  "text": "セルフレジ",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_ap_self_reg_0.mp3",
+  "text": "服を持ってセルフレジに行きます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_ap_self_reg_0.mp3",
+  "text": "服を持ってセルフレジに行く。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_ap_self_reg_1.mp3",
+  "text": "セルフレジのかごに服を入れます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_ap_self_reg_1.mp3",
+  "text": "セルフレジのかごに服を入れる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_ap_self_reg_2.mp3",
+  "text": "セルフレジの画面で合計を確かめます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_ap_self_reg_2.mp3",
+  "text": "セルフレジの画面で合計を確かめる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_ap_self_reg_3.mp3",
+  "text": "セルフレジで自分で会計をします。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_ap_self_reg_3.mp3",
+  "text": "セルフレジで自分で会計をする。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_ap_card.mp3",
+  "text": "クレジットカード",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_ap_card_0.mp3",
+  "text": "財布からクレジットカードを出します。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_ap_card_0.mp3",
+  "text": "財布からクレジットカードを出す。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_ap_card_1.mp3",
+  "text": "クレジットカードを端末にかざします。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_ap_card_1.mp3",
+  "text": "クレジットカードを端末にかざす。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_ap_card_2.mp3",
+  "text": "クレジットカードで払います。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_ap_card_2.mp3",
+  "text": "クレジットカードで払う。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_ap_card_3.mp3",
+  "text": "払い終わったらクレジットカードをしまいます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_ap_card_3.mp3",
+  "text": "払い終わったらクレジットカードをしまう。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_ap_receipt.mp3",
+  "text": "レシート",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_ap_receipt_0.mp3",
+  "text": "セルフレジからレシートが出てきます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_ap_receipt_0.mp3",
+  "text": "セルフレジからレシートが出てくる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_ap_receipt_1.mp3",
+  "text": "レシートを受け取ります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_ap_receipt_1.mp3",
+  "text": "レシートを受け取る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_ap_receipt_2.mp3",
+  "text": "レシートの金額を確かめます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_ap_receipt_2.mp3",
+  "text": "レシートの金額を確かめる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_ap_receipt_3.mp3",
+  "text": "レシートを財布に入れます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_ap_receipt_3.mp3",
+  "text": "レシートを財布に入れる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_ap_paper_bag.mp3",
+  "text": "かみぶくろ",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_ap_paper_bag_0.mp3",
+  "text": "レジの横の紙袋を見ます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_ap_paper_bag_0.mp3",
+  "text": "レジの横の紙袋を見る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_ap_paper_bag_1.mp3",
+  "text": "店員に紙袋をもらいます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_ap_paper_bag_1.mp3",
+  "text": "店員に紙袋をもらう。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_ap_paper_bag_2.mp3",
+  "text": "買った服を紙袋に入れます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_ap_paper_bag_2.mp3",
+  "text": "買った服を紙袋に入れる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_ap_paper_bag_3.mp3",
+  "text": "紙袋を持って店を出ます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_ap_paper_bag_3.mp3",
+  "text": "紙袋を持って店を出る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_room_ap_display.mp3",
+  "text": "ディスプレイ・うりば",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_ap_display_0.mp3",
+  "text": "ディスプレイ・売り場のマネキンを見ます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_ap_display_0.mp3",
+  "text": "ディスプレイ・売り場のマネキンを見る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_ap_display_1.mp3",
+  "text": "ディスプレイ・売り場のハンガーラックからシャツを選びます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_ap_display_1.mp3",
+  "text": "ディスプレイ・売り場のハンガーラックからシャツを選ぶ。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_ap_display_2.mp3",
+  "text": "ディスプレイ・売り場のサイズ棚からTシャツを取ります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_ap_display_2.mp3",
+  "text": "ディスプレイ・売り場のサイズ棚からTシャツを取る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_ap_display_3.mp3",
+  "text": "ディスプレイ・売り場の値札を確かめます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_ap_display_3.mp3",
+  "text": "ディスプレイ・売り場の値札を確かめる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_room_ap_fitting.mp3",
+  "text": "しちゃく・すそあげ",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_ap_fitting_0.mp3",
+  "text": "試着・裾上げの試着室でシャツを着てみます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_ap_fitting_0.mp3",
+  "text": "試着・裾上げの試着室でシャツを着てみる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_ap_fitting_1.mp3",
+  "text": "試着・裾上げの姿見でサイズを確かめます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_ap_fitting_1.mp3",
+  "text": "試着・裾上げの姿見でサイズを確かめる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_ap_fitting_2.mp3",
+  "text": "試着・裾上げでジーンズの裾上げをお願いします。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_ap_fitting_2.mp3",
+  "text": "試着・裾上げでジーンズの裾上げをお願いする。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_ap_fitting_3.mp3",
+  "text": "試着・裾上げの試着ベンチで待ちます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_ap_fitting_3.mp3",
+  "text": "試着・裾上げの試着ベンチで待つ。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_room_ap_checkout.mp3",
+  "text": "セルフレジ・めんぜい",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_ap_checkout_0.mp3",
+  "text": "セルフレジ・免税のセルフレジに服を入れます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_ap_checkout_0.mp3",
+  "text": "セルフレジ・免税のセルフレジに服を入れる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_ap_checkout_1.mp3",
+  "text": "セルフレジ・免税でクレジットカードをかざします。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_ap_checkout_1.mp3",
+  "text": "セルフレジ・免税でクレジットカードをかざす。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_ap_checkout_2.mp3",
+  "text": "セルフレジ・免税でレシートを受け取ります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_ap_checkout_2.mp3",
+  "text": "セルフレジ・免税でレシートを受け取る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_ap_checkout_3.mp3",
+  "text": "セルフレジ・免税で紙袋をもらいます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_ap_checkout_3.mp3",
+  "text": "セルフレジ・免税で紙袋をもらう。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
   "file": "ja/d_garden_1_0.mp3",
   "text": "きれいな花ですね。",
   "voice": "ja-JP-NanamiNeural"
@@ -18107,6 +19457,86 @@
  {
   "file": "ja/d_indomaret_coffee_1_3.mp3",
   "text": "はい、どうぞ。ガロン水もいかがですか。入口の横にありますよ。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/d_matsukiyo_medicine_1_0.mp3",
+  "text": "すみません、風邪薬がほしいんですが。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ {
+  "file": "ja/d_matsukiyo_medicine_1_1.mp3",
+  "text": "かしこまりました。薬カウンターで薬剤師にご相談ください。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/d_matsukiyo_medicine_1_2.mp3",
+  "text": "ありがとうございます。目薬とビタミンも買いたいです。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ {
+  "file": "ja/d_matsukiyo_medicine_1_3.mp3",
+  "text": "目薬はこちらの小さいスタンド、ビタミンは奥の棚にありますよ。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/d_matsukiyo_taxfree_1_0.mp3",
+  "text": "買い物かごに化粧品とパック、日焼け止めを入れました。免税できますか。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ {
+  "file": "ja/d_matsukiyo_taxfree_1_1.mp3",
+  "text": "はい、免税レジへどうぞ。パスポートを見せてください。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/d_matsukiyo_taxfree_1_2.mp3",
+  "text": "はい、パスポートです。このクーポンも使えますか。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ {
+  "file": "ja/d_matsukiyo_taxfree_1_3.mp3",
+  "text": "はい、使えます。商品は免税袋に入れて密封しますね。出国まで開けないでください。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/d_apparel_display_1_0.mp3",
+  "text": "すみません、マネキンと同じジャケットはどこにありますか。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ {
+  "file": "ja/d_apparel_display_1_1.mp3",
+  "text": "あちらのハンガーラックにあります。Tシャツはサイズ棚にありますよ。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/d_apparel_display_1_2.mp3",
+  "text": "ありがとうございます。Mサイズはありますか。値札はいくらですか。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ {
+  "file": "ja/d_apparel_display_1_3.mp3",
+  "text": "はい、あります。値札は千九百九十円です。試着室で試着できますよ。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/d_apparel_fitting_1_0.mp3",
+  "text": "試着室で着てみて、姿見で確かめました。このジーンズの裾上げをお願いできますか。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ {
+  "file": "ja/d_apparel_fitting_1_1.mp3",
+  "text": "かしこまりました。三十分かかりますので、試着ベンチでお待ちください。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/d_apparel_fitting_1_2.mp3",
+  "text": "わかりました。会計はセルフレジでクレジットカードで払えますか。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ {
+  "file": "ja/d_apparel_fitting_1_3.mp3",
+  "text": "はい、払えます。レシートをお受け取りください。紙袋もどうぞ。",
   "voice": "ja-JP-NanamiNeural"
  },
  {
@@ -27460,6 +28890,756 @@
   "voice": "id-ID-GadisNeural"
  },
  {
+  "file": "id/w_mk_pharmacy.mp3",
+  "text": "konter obat",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_mk_pharmacy_0.mp3",
+  "text": "Aku konsultasi sama apoteker di konter obat.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_mk_pharmacy_1.mp3",
+  "text": "Aku minta obat flu di konter obat.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_mk_pharmacy_2.mp3",
+  "text": "Apoteker jelasin cara minum obat di konter obat.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_mk_pharmacy_3.mp3",
+  "text": "Aku terima obat di konter obat lalu bilang terima kasih.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_mk_cold_med.mp3",
+  "text": "obat flu",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_mk_cold_med_0.mp3",
+  "text": "Aku pilih obat flu dari rak.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_mk_cold_med_1.mp3",
+  "text": "Aku ambil kotak obat flu.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_mk_cold_med_2.mp3",
+  "text": "Aku baca keterangan obat flu.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_mk_cold_med_3.mp3",
+  "text": "Aku masukkan obat flu ke keranjang belanja.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_mk_eyedrops.mp3",
+  "text": "obat tetes mata",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_mk_eyedrops_0.mp3",
+  "text": "Aku lihat obat tetes mata di rak kecil.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_mk_eyedrops_1.mp3",
+  "text": "Aku pilih satu botol obat tetes mata.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_mk_eyedrops_2.mp3",
+  "text": "Aku baca cara pakai obat tetes mata.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_mk_eyedrops_3.mp3",
+  "text": "Aku masukkan obat tetes mata ke keranjang belanja.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_mk_vitamins.mp3",
+  "text": "vitamin",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_mk_vitamins_0.mp3",
+  "text": "Aku lihat vitamin yang berjajar di rak.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_mk_vitamins_1.mp3",
+  "text": "Aku ambil botol vitamin.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_mk_vitamins_2.mp3",
+  "text": "Aku pilih vitamin buat diminum setiap hari.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_mk_vitamins_3.mp3",
+  "text": "Aku masukkan vitamin ke keranjang belanja.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_mk_cosmetics.mp3",
+  "text": "kosmetik",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_mk_cosmetics_0.mp3",
+  "text": "Aku lihat area kosmetik yang terang.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_mk_cosmetics_1.mp3",
+  "text": "Aku coba lipstik kosmetik.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_mk_cosmetics_2.mp3",
+  "text": "Aku cek warna kosmetik di cermin.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_mk_cosmetics_3.mp3",
+  "text": "Aku masukkan kosmetik yang aku suka ke keranjang belanja.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_mk_facemask.mp3",
+  "text": "masker wajah",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_mk_facemask_0.mp3",
+  "text": "Aku lihat masker wajah yang berjajar di dinding.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_mk_facemask_1.mp3",
+  "text": "Aku pilih satu bungkus masker wajah.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_mk_facemask_2.mp3",
+  "text": "Aku bandingkan jenis masker wajah.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_mk_facemask_3.mp3",
+  "text": "Aku masukkan masker wajah ke keranjang belanja.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_mk_sunscreen.mp3",
+  "text": "tabir surya",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_mk_sunscreen_0.mp3",
+  "text": "Aku lihat tabir surya di rak.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_mk_sunscreen_1.mp3",
+  "text": "Aku ambil satu botol tabir surya.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_mk_sunscreen_2.mp3",
+  "text": "Aku baca SPF tabir surya.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_mk_sunscreen_3.mp3",
+  "text": "Aku masukkan tabir surya ke keranjang belanja.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_mk_basket.mp3",
+  "text": "keranjang belanja",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_mk_basket_0.mp3",
+  "text": "Aku ambil keranjang belanja di pintu masuk.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_mk_basket_1.mp3",
+  "text": "Aku jalan di dalam toko sambil bawa keranjang belanja.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_mk_basket_2.mp3",
+  "text": "Aku masukkan barang ke keranjang belanja.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_mk_basket_3.mp3",
+  "text": "Aku bawa keranjang belanja ke kasir bebas pajak.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_mk_taxfree_reg.mp3",
+  "text": "kasir bebas pajak",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_mk_taxfree_reg_0.mp3",
+  "text": "Aku pergi ke kasir bebas pajak sambil bawa keranjang belanja.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_mk_taxfree_reg_1.mp3",
+  "text": "Aku taruh barang-barang di kasir bebas pajak.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_mk_taxfree_reg_2.mp3",
+  "text": "Aku tunjukin paspor di kasir bebas pajak.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_mk_taxfree_reg_3.mp3",
+  "text": "Aku bayar pakai kartu di kasir bebas pajak.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_mk_passport.mp3",
+  "text": "paspor",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_mk_passport_0.mp3",
+  "text": "Aku keluarin paspor dari tas.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_mk_passport_1.mp3",
+  "text": "Aku kasih paspor ke pegawai toko.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_mk_passport_2.mp3",
+  "text": "Pegawai toko scan paspor pakai scanner.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_mk_passport_3.mp3",
+  "text": "Setelah urusan bebas pajak selesai, aku terima paspor lagi.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_mk_sealed_bag.mp3",
+  "text": "kantong bebas pajak",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_mk_sealed_bag_0.mp3",
+  "text": "Pegawai toko masukkan barang ke kantong bebas pajak.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_mk_sealed_bag_1.mp3",
+  "text": "Pegawai toko segel kantong bebas pajak.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_mk_sealed_bag_2.mp3",
+  "text": "Aku terima kantong bebas pajak yang sudah disegel.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_mk_sealed_bag_3.mp3",
+  "text": "Jangan buka kantong bebas pajak sampai kamu keluar dari Jepang.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_mk_coupon.mp3",
+  "text": "kupon",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_mk_coupon_0.mp3",
+  "text": "Aku lihat kupon di samping kasir.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_mk_coupon_1.mp3",
+  "text": "Aku buka kupon di HP.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_mk_coupon_2.mp3",
+  "text": "Aku tunjukin kupon ke pegawai toko.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_mk_coupon_3.mp3",
+  "text": "Pakai kupon jadi lebih murah lima persen.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_room_mk_medicine.mp3",
+  "text": "obat & suplemen",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_mk_medicine_0.mp3",
+  "text": "Aku konsultasi sama apoteker di konter obat area obat & suplemen.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_mk_medicine_1.mp3",
+  "text": "Aku pilih obat flu dari rak area obat & suplemen.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_mk_medicine_2.mp3",
+  "text": "Aku ambil obat tetes mata dari rak kecil area obat & suplemen.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_mk_medicine_3.mp3",
+  "text": "Aku pilih vitamin di rak area obat & suplemen.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_room_mk_beauty.mp3",
+  "text": "kosmetik & kebutuhan harian",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_mk_beauty_0.mp3",
+  "text": "Aku ambil keranjang belanja di pintu masuk area kosmetik & kebutuhan harian.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_mk_beauty_1.mp3",
+  "text": "Aku coba kosmetik di area kosmetik & kebutuhan harian.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_mk_beauty_2.mp3",
+  "text": "Aku pilih masker wajah dari dinding area kosmetik & kebutuhan harian.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_mk_beauty_3.mp3",
+  "text": "Aku pilih tabir surya di rak area kosmetik & kebutuhan harian.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_room_mk_taxfree.mp3",
+  "text": "kasir bebas pajak",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_mk_taxfree_0.mp3",
+  "text": "Aku tunjukin paspor di kasir bebas pajak.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_mk_taxfree_1.mp3",
+  "text": "Aku tunjukin kupon di kasir bebas pajak.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_mk_taxfree_2.mp3",
+  "text": "Aku bayar di kasir bebas pajak.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_mk_taxfree_3.mp3",
+  "text": "Aku terima kantong bebas pajak yang sudah disegel di kasir bebas pajak.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_ap_mannequin.mp3",
+  "text": "manekin",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_ap_mannequin_0.mp3",
+  "text": "Aku lihat manekin dekat pintu masuk.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_ap_mannequin_1.mp3",
+  "text": "Manekin itu pakai jaket baru.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_ap_mannequin_2.mp3",
+  "text": "Aku cari baju yang sama kayak di manekin.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_ap_mannequin_3.mp3",
+  "text": "Aku suka warna baju di manekin.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_ap_rack.mp3",
+  "text": "rak baju",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_ap_rack_0.mp3",
+  "text": "Aku lihat kemeja di rak baju.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_ap_rack_1.mp3",
+  "text": "Aku ambil kemeja biru dari rak baju.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_ap_rack_2.mp3",
+  "text": "Aku lihat baju di rak baju satu per satu.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_ap_rack_3.mp3",
+  "text": "Aku balikin kemeja yang sudah dilihat ke rak baju.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_ap_size_table.mp3",
+  "text": "rak ukuran",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_ap_size_table_0.mp3",
+  "text": "Di rak ukuran ada tumpukan kaos yang terlipat rapi.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_ap_size_table_1.mp3",
+  "text": "Aku lihat tanda S, M, L, XL di rak ukuran.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_ap_size_table_2.mp3",
+  "text": "Aku ambil kaos ukuran M dari rak ukuran.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_ap_size_table_3.mp3",
+  "text": "Aku bandingin warna sweter di rak ukuran.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_ap_price_tag.mp3",
+  "text": "label harga",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_ap_price_tag_0.mp3",
+  "text": "Aku lihat label harga merah.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_ap_price_tag_1.mp3",
+  "text": "Di label harga tertulis seribu sembilan ratus sembilan puluh yen.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_ap_price_tag_2.mp3",
+  "text": "Aku cari baju yang label harganya lagi sale.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_ap_price_tag_3.mp3",
+  "text": "Aku cek label harga kemeja dulu, baru coba pakai.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_ap_fitting_room.mp3",
+  "text": "ruang pas",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_ap_fitting_room_0.mp3",
+  "text": "Aku tanya pegawai, ruang pas di mana.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_ap_fitting_room_1.mp3",
+  "text": "Aku masuk ruang pas sambil bawa kemeja.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_ap_fitting_room_2.mp3",
+  "text": "Aku tutup tirai ruang pas.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_ap_fitting_room_3.mp3",
+  "text": "Aku coba pakai kemeja di ruang pas.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_ap_mirror.mp3",
+  "text": "cermin besar",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_ap_mirror_0.mp3",
+  "text": "Aku lihat cermin besar di depan ruang pas.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_ap_mirror_1.mp3",
+  "text": "Aku berdiri di depan cermin besar.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_ap_mirror_2.mp3",
+  "text": "Aku cek ukuran kemeja di cermin besar.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_ap_mirror_3.mp3",
+  "text": "Aku lihat bagian belakang juga di cermin besar.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_ap_hemming.mp3",
+  "text": "potong celana",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_ap_hemming_0.mp3",
+  "text": "Aku bawa celana jeans ke konter potong celana.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_ap_hemming_1.mp3",
+  "text": "Aku minta tolong pegawai buat potong celana.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_ap_hemming_2.mp3",
+  "text": "Panjang potong celana diukur pakai meteran.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_ap_hemming_3.mp3",
+  "text": "Potong celana selesai dalam tiga puluh menit.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_ap_bench.mp3",
+  "text": "bangku coba",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_ap_bench_0.mp3",
+  "text": "Aku duduk di bangku coba.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_ap_bench_1.mp3",
+  "text": "Aku lepas sepatu di bangku coba.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_ap_bench_2.mp3",
+  "text": "Aku coba pakai celana di bangku coba.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_ap_bench_3.mp3",
+  "text": "Temanku nunggu di bangku coba.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_ap_self_reg.mp3",
+  "text": "kasir mandiri",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_ap_self_reg_0.mp3",
+  "text": "Aku pergi ke kasir mandiri sambil bawa baju.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_ap_self_reg_1.mp3",
+  "text": "Aku taruh baju di keranjang kasir mandiri.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_ap_self_reg_2.mp3",
+  "text": "Aku cek total di layar kasir mandiri.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_ap_self_reg_3.mp3",
+  "text": "Aku bayar sendiri di kasir mandiri.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_ap_card.mp3",
+  "text": "kartu kredit",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_ap_card_0.mp3",
+  "text": "Aku keluarin kartu kredit dari dompet.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_ap_card_1.mp3",
+  "text": "Aku tempel kartu kredit ke mesin.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_ap_card_2.mp3",
+  "text": "Aku bayar pakai kartu kredit.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_ap_card_3.mp3",
+  "text": "Setelah bayar, aku simpan kartu kredit.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_ap_receipt.mp3",
+  "text": "struk",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_ap_receipt_0.mp3",
+  "text": "Struk keluar dari kasir mandiri.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_ap_receipt_1.mp3",
+  "text": "Aku ambil struk.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_ap_receipt_2.mp3",
+  "text": "Aku cek jumlah di struk.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_ap_receipt_3.mp3",
+  "text": "Aku masukkan struk ke dompet.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_ap_paper_bag.mp3",
+  "text": "tas kertas",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_ap_paper_bag_0.mp3",
+  "text": "Aku lihat tas kertas di samping kasir.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_ap_paper_bag_1.mp3",
+  "text": "Aku minta tas kertas ke pegawai.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_ap_paper_bag_2.mp3",
+  "text": "Aku masukkan baju yang dibeli ke tas kertas.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_ap_paper_bag_3.mp3",
+  "text": "Aku keluar toko sambil bawa tas kertas.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_room_ap_display.mp3",
+  "text": "area pajangan & pilihan",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_ap_display_0.mp3",
+  "text": "Aku lihat manekin di area pajangan & pilihan.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_ap_display_1.mp3",
+  "text": "Aku pilih kemeja dari rak baju di area pajangan & pilihan.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_ap_display_2.mp3",
+  "text": "Aku ambil kaos dari rak ukuran di area pajangan & pilihan.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_ap_display_3.mp3",
+  "text": "Aku cek label harga di area pajangan & pilihan.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_room_ap_fitting.mp3",
+  "text": "ruang pas & potong celana",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_ap_fitting_0.mp3",
+  "text": "Aku coba pakai kemeja di ruang pas area ruang pas & potong celana.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_ap_fitting_1.mp3",
+  "text": "Aku cek ukuran di cermin besar area ruang pas & potong celana.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_ap_fitting_2.mp3",
+  "text": "Aku minta potong celana jeans di area ruang pas & potong celana.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_ap_fitting_3.mp3",
+  "text": "Aku nunggu di bangku coba area ruang pas & potong celana.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_room_ap_checkout.mp3",
+  "text": "kasir mandiri & bebas pajak",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_ap_checkout_0.mp3",
+  "text": "Aku taruh baju di kasir mandiri area kasir mandiri & bebas pajak.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_ap_checkout_1.mp3",
+  "text": "Aku tempel kartu kredit di area kasir mandiri & bebas pajak.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_ap_checkout_2.mp3",
+  "text": "Aku ambil struk di area kasir mandiri & bebas pajak.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_ap_checkout_3.mp3",
+  "text": "Aku dapat tas kertas di area kasir mandiri & bebas pajak.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
   "file": "id/d_garden_1_0.mp3",
   "text": "Bunganya cantik, ya.",
   "voice": "id-ID-GadisNeural"
@@ -28747,6 +30927,86 @@
  {
   "file": "id/d_indomaret_coffee_1_3.mp3",
   "text": "Silakan. Mau beli galon air juga? Ada di samping pintu masuk.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/d_matsukiyo_medicine_1_0.mp3",
+  "text": "Permisi, aku mau cari obat flu.",
+  "voice": "id-ID-ArdiNeural"
+ },
+ {
+  "file": "id/d_matsukiyo_medicine_1_1.mp3",
+  "text": "Baik, silakan konsultasi sama apoteker di konter obat.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/d_matsukiyo_medicine_1_2.mp3",
+  "text": "Makasih. Aku juga mau beli obat tetes mata sama vitamin.",
+  "voice": "id-ID-ArdiNeural"
+ },
+ {
+  "file": "id/d_matsukiyo_medicine_1_3.mp3",
+  "text": "Obat tetes mata ada di rak kecil ini, vitamin ada di rak belakang.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/d_matsukiyo_taxfree_1_0.mp3",
+  "text": "Aku udah masukin kosmetik, masker wajah, sama tabir surya ke keranjang belanja. Bisa bebas pajak?",
+  "voice": "id-ID-ArdiNeural"
+ },
+ {
+  "file": "id/d_matsukiyo_taxfree_1_1.mp3",
+  "text": "Bisa, silakan ke kasir bebas pajak. Tolong tunjukin paspornya.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/d_matsukiyo_taxfree_1_2.mp3",
+  "text": "Ini pasporku. Kupon ini bisa dipakai juga?",
+  "voice": "id-ID-ArdiNeural"
+ },
+ {
+  "file": "id/d_matsukiyo_taxfree_1_3.mp3",
+  "text": "Bisa. Barangnya aku masukin ke kantong bebas pajak lalu aku segel, ya. Jangan dibuka sampai kamu keluar dari Jepang.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/d_apparel_display_1_0.mp3",
+  "text": "Permisi, jaket yang sama kayak di manekin ada di mana?",
+  "voice": "id-ID-ArdiNeural"
+ },
+ {
+  "file": "id/d_apparel_display_1_1.mp3",
+  "text": "Ada di rak baju sebelah sana. Kaosnya ada di rak ukuran.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/d_apparel_display_1_2.mp3",
+  "text": "Makasih. Ada ukuran M? Label harganya berapa?",
+  "voice": "id-ID-ArdiNeural"
+ },
+ {
+  "file": "id/d_apparel_display_1_3.mp3",
+  "text": "Ada. Label harganya seribu sembilan ratus sembilan puluh yen. Kamu bisa coba pakai di ruang pas.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/d_apparel_fitting_1_0.mp3",
+  "text": "Aku udah coba pakai di ruang pas dan cek di cermin besar. Bisa minta potong celana jeans ini?",
+  "voice": "id-ID-ArdiNeural"
+ },
+ {
+  "file": "id/d_apparel_fitting_1_1.mp3",
+  "text": "Baik. Butuh tiga puluh menit, jadi tolong tunggu di bangku coba, ya.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/d_apparel_fitting_1_2.mp3",
+  "text": "Oke. Aku bisa bayar pakai kartu kredit di kasir mandiri?",
+  "voice": "id-ID-ArdiNeural"
+ },
+ {
+  "file": "id/d_apparel_fitting_1_3.mp3",
+  "text": "Bisa. Silakan ambil struknya. Tas kertasnya juga, silakan.",
   "voice": "id-ID-GadisNeural"
  },
  {
@@ -38085,6 +40345,756 @@
   "voice": "en-US-JennyNeural"
  },
  {
+  "file": "en/w_mk_pharmacy.mp3",
+  "text": "pharmacy counter",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_mk_pharmacy_0.mp3",
+  "text": "I ask the pharmacist for advice at the pharmacy counter.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_mk_pharmacy_1.mp3",
+  "text": "I ask for cold medicine at the pharmacy counter.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_mk_pharmacy_2.mp3",
+  "text": "The pharmacist explains how to take the medicine at the pharmacy counter.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_mk_pharmacy_3.mp3",
+  "text": "I receive the medicine at the pharmacy counter and say thank you.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_mk_cold_med.mp3",
+  "text": "cold medicine",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_mk_cold_med_0.mp3",
+  "text": "I choose cold medicine from the shelf.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_mk_cold_med_1.mp3",
+  "text": "I pick up a box of cold medicine.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_mk_cold_med_2.mp3",
+  "text": "I read the instructions on the cold medicine.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_mk_cold_med_3.mp3",
+  "text": "I put the cold medicine in the shopping basket.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_mk_eyedrops.mp3",
+  "text": "eye drops",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_mk_eyedrops_0.mp3",
+  "text": "I look at the eye drops on the small stand.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_mk_eyedrops_1.mp3",
+  "text": "I choose one bottle of eye drops.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_mk_eyedrops_2.mp3",
+  "text": "I read how to use the eye drops.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_mk_eyedrops_3.mp3",
+  "text": "I put the eye drops in the shopping basket.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_mk_vitamins.mp3",
+  "text": "vitamins",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_mk_vitamins_0.mp3",
+  "text": "I look at the vitamins lined up on the shelf.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_mk_vitamins_1.mp3",
+  "text": "I pick up a bottle of vitamins.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_mk_vitamins_2.mp3",
+  "text": "I choose vitamins to take every day.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_mk_vitamins_3.mp3",
+  "text": "I put the vitamins in the shopping basket.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_mk_cosmetics.mp3",
+  "text": "cosmetics",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_mk_cosmetics_0.mp3",
+  "text": "I look at the bright cosmetics section.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_mk_cosmetics_1.mp3",
+  "text": "I try a cosmetics lipstick.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_mk_cosmetics_2.mp3",
+  "text": "I check the color of the cosmetics in the mirror.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_mk_cosmetics_3.mp3",
+  "text": "I put the cosmetics I like in the shopping basket.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_mk_facemask.mp3",
+  "text": "face mask",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_mk_facemask_0.mp3",
+  "text": "I look at the face masks lined up on the wall.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_mk_facemask_1.mp3",
+  "text": "I choose one pack of face masks.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_mk_facemask_2.mp3",
+  "text": "I compare the types of face masks.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_mk_facemask_3.mp3",
+  "text": "I put the face masks in the shopping basket.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_mk_sunscreen.mp3",
+  "text": "sunscreen",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_mk_sunscreen_0.mp3",
+  "text": "I look at the sunscreen on the shelf.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_mk_sunscreen_1.mp3",
+  "text": "I pick up one bottle of sunscreen.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_mk_sunscreen_2.mp3",
+  "text": "I read the SPF of the sunscreen.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_mk_sunscreen_3.mp3",
+  "text": "I put the sunscreen in the shopping basket.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_mk_basket.mp3",
+  "text": "shopping basket",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_mk_basket_0.mp3",
+  "text": "I take a shopping basket at the entrance.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_mk_basket_1.mp3",
+  "text": "I walk around the store carrying the shopping basket.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_mk_basket_2.mp3",
+  "text": "I put items into the shopping basket.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_mk_basket_3.mp3",
+  "text": "I take the shopping basket to the tax-free counter.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_mk_taxfree_reg.mp3",
+  "text": "tax-free counter",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_mk_taxfree_reg_0.mp3",
+  "text": "I go to the tax-free counter with my shopping basket.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_mk_taxfree_reg_1.mp3",
+  "text": "I place the items on the tax-free counter.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_mk_taxfree_reg_2.mp3",
+  "text": "I show my passport at the tax-free counter.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_mk_taxfree_reg_3.mp3",
+  "text": "I pay by card at the tax-free counter.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_mk_passport.mp3",
+  "text": "passport",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_mk_passport_0.mp3",
+  "text": "I take my passport out of my bag.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_mk_passport_1.mp3",
+  "text": "I hand my passport to the clerk.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_mk_passport_2.mp3",
+  "text": "The clerk scans the passport with the scanner.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_mk_passport_3.mp3",
+  "text": "After the tax-free procedure, I get my passport back.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_mk_sealed_bag.mp3",
+  "text": "tax-free bag",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_mk_sealed_bag_0.mp3",
+  "text": "The clerk puts the items into the tax-free bag.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_mk_sealed_bag_1.mp3",
+  "text": "The clerk seals the tax-free bag.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_mk_sealed_bag_2.mp3",
+  "text": "I receive the sealed tax-free bag.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_mk_sealed_bag_3.mp3",
+  "text": "Please don't open the tax-free bag until you leave the country.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_mk_coupon.mp3",
+  "text": "coupon",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_mk_coupon_0.mp3",
+  "text": "I look at the coupon next to the register.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_mk_coupon_1.mp3",
+  "text": "I open the coupon on my smartphone.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_mk_coupon_2.mp3",
+  "text": "I show the coupon to the clerk.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_mk_coupon_3.mp3",
+  "text": "With the coupon, it becomes five percent cheaper.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_room_mk_medicine.mp3",
+  "text": "medicine & health products",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_mk_medicine_0.mp3",
+  "text": "I ask the pharmacist at the pharmacy counter in the medicine & health products area.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_mk_medicine_1.mp3",
+  "text": "I choose cold medicine from the shelf in the medicine & health products area.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_mk_medicine_2.mp3",
+  "text": "I take eye drops from the stand in the medicine & health products area.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_mk_medicine_3.mp3",
+  "text": "I choose vitamins on the shelf in the medicine & health products area.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_room_mk_beauty.mp3",
+  "text": "cosmetics & daily goods",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_mk_beauty_0.mp3",
+  "text": "I take a shopping basket at the entrance of the cosmetics & daily goods area.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_mk_beauty_1.mp3",
+  "text": "I try cosmetics in the cosmetics & daily goods area.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_mk_beauty_2.mp3",
+  "text": "I choose a face mask from the wall in the cosmetics & daily goods area.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_mk_beauty_3.mp3",
+  "text": "I choose sunscreen on the shelf in the cosmetics & daily goods area.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_room_mk_taxfree.mp3",
+  "text": "tax-free checkout",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_mk_taxfree_0.mp3",
+  "text": "I show my passport at the tax-free checkout.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_mk_taxfree_1.mp3",
+  "text": "I show my coupon at the tax-free checkout.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_mk_taxfree_2.mp3",
+  "text": "I pay at the tax-free checkout.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_mk_taxfree_3.mp3",
+  "text": "I receive the sealed tax-free bag at the tax-free checkout.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_ap_mannequin.mp3",
+  "text": "mannequin",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_ap_mannequin_0.mp3",
+  "text": "I look at the mannequin near the entrance.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_ap_mannequin_1.mp3",
+  "text": "The mannequin is wearing a new jacket.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_ap_mannequin_2.mp3",
+  "text": "I look for the same clothes as the mannequin.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_ap_mannequin_3.mp3",
+  "text": "I like the color of the clothes on the mannequin.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_ap_rack.mp3",
+  "text": "clothing rack",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_ap_rack_0.mp3",
+  "text": "I look at the shirts on the clothing rack.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_ap_rack_1.mp3",
+  "text": "I take a blue shirt from the clothing rack.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_ap_rack_2.mp3",
+  "text": "I look through the clothes on the clothing rack one by one.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_ap_rack_3.mp3",
+  "text": "I put the shirt I looked at back on the clothing rack.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_ap_size_table.mp3",
+  "text": "size table",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_ap_size_table_0.mp3",
+  "text": "Folded T-shirts are lined up on the size table.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_ap_size_table_1.mp3",
+  "text": "I look at the S, M, L, XL signs on the size table.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_ap_size_table_2.mp3",
+  "text": "I take a size M T-shirt from the size table.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_ap_size_table_3.mp3",
+  "text": "I compare the colors of the sweaters on the size table.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_ap_price_tag.mp3",
+  "text": "price tag",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_ap_price_tag_0.mp3",
+  "text": "I look at the red price tag.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_ap_price_tag_1.mp3",
+  "text": "The price tag says one thousand nine hundred ninety yen.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_ap_price_tag_2.mp3",
+  "text": "I look for clothes with a sale price tag.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_ap_price_tag_3.mp3",
+  "text": "I check the shirt's price tag before trying it on.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_ap_fitting_room.mp3",
+  "text": "fitting room",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_ap_fitting_room_0.mp3",
+  "text": "I ask the clerk where the fitting room is.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_ap_fitting_room_1.mp3",
+  "text": "I go into the fitting room with the shirt.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_ap_fitting_room_2.mp3",
+  "text": "I close the fitting room curtain.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_ap_fitting_room_3.mp3",
+  "text": "I try on the shirt in the fitting room.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_ap_mirror.mp3",
+  "text": "full-length mirror",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_ap_mirror_0.mp3",
+  "text": "I look at the full-length mirror in front of the fitting rooms.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_ap_mirror_1.mp3",
+  "text": "I stand in front of the full-length mirror.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_ap_mirror_2.mp3",
+  "text": "I check the shirt size in the full-length mirror.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_ap_mirror_3.mp3",
+  "text": "I also look at the back view in the full-length mirror.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_ap_hemming.mp3",
+  "text": "hemming service",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_ap_hemming_0.mp3",
+  "text": "I take the jeans to the hemming service counter.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_ap_hemming_1.mp3",
+  "text": "I ask the clerk for the hemming service.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_ap_hemming_2.mp3",
+  "text": "The length for the hemming service is measured with a tape measure.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_ap_hemming_3.mp3",
+  "text": "The hemming service takes thirty minutes.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_ap_bench.mp3",
+  "text": "trying bench",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_ap_bench_0.mp3",
+  "text": "I sit down on the trying bench.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_ap_bench_1.mp3",
+  "text": "I take off my shoes on the trying bench.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_ap_bench_2.mp3",
+  "text": "I try on the pants on the trying bench.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_ap_bench_3.mp3",
+  "text": "My friend is waiting on the trying bench.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_ap_self_reg.mp3",
+  "text": "self-checkout",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_ap_self_reg_0.mp3",
+  "text": "I go to the self-checkout with the clothes.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_ap_self_reg_1.mp3",
+  "text": "I put the clothes in the self-checkout bin.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_ap_self_reg_2.mp3",
+  "text": "I check the total on the self-checkout screen.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_ap_self_reg_3.mp3",
+  "text": "I pay by myself at the self-checkout.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_ap_card.mp3",
+  "text": "credit card",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_ap_card_0.mp3",
+  "text": "I take my credit card out of my wallet.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_ap_card_1.mp3",
+  "text": "I tap my credit card on the terminal.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_ap_card_2.mp3",
+  "text": "I pay with my credit card.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_ap_card_3.mp3",
+  "text": "After paying, I put my credit card away.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_ap_receipt.mp3",
+  "text": "receipt",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_ap_receipt_0.mp3",
+  "text": "A receipt comes out of the self-checkout.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_ap_receipt_1.mp3",
+  "text": "I take the receipt.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_ap_receipt_2.mp3",
+  "text": "I check the amount on the receipt.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_ap_receipt_3.mp3",
+  "text": "I put the receipt in my wallet.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_ap_paper_bag.mp3",
+  "text": "paper bag",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_ap_paper_bag_0.mp3",
+  "text": "I look at the paper bags beside the register.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_ap_paper_bag_1.mp3",
+  "text": "I get a paper bag from the clerk.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_ap_paper_bag_2.mp3",
+  "text": "I put the clothes I bought into the paper bag.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_ap_paper_bag_3.mp3",
+  "text": "I leave the store carrying the paper bag.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_room_ap_display.mp3",
+  "text": "display & shopping area",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_ap_display_0.mp3",
+  "text": "I look at the mannequin in the display & shopping area.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_ap_display_1.mp3",
+  "text": "I choose a shirt from the clothing rack in the display & shopping area.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_ap_display_2.mp3",
+  "text": "I take a T-shirt from the size table in the display & shopping area.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_ap_display_3.mp3",
+  "text": "I check the price tag in the display & shopping area.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_room_ap_fitting.mp3",
+  "text": "fitting & hemming",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_ap_fitting_0.mp3",
+  "text": "I try on a shirt in the fitting room of the fitting & hemming area.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_ap_fitting_1.mp3",
+  "text": "I check the size in the full-length mirror of the fitting & hemming area.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_ap_fitting_2.mp3",
+  "text": "I ask for jeans hemming in the fitting & hemming area.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_ap_fitting_3.mp3",
+  "text": "I wait on the trying bench in the fitting & hemming area.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_room_ap_checkout.mp3",
+  "text": "self-checkout & tax-free",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_ap_checkout_0.mp3",
+  "text": "I put the clothes into the self-checkout in the self-checkout & tax-free area.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_ap_checkout_1.mp3",
+  "text": "I tap my credit card in the self-checkout & tax-free area.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_ap_checkout_2.mp3",
+  "text": "I take the receipt in the self-checkout & tax-free area.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_ap_checkout_3.mp3",
+  "text": "I get a paper bag in the self-checkout & tax-free area.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
   "file": "en/d_garden_1_0.mp3",
   "text": "What pretty flowers!",
   "voice": "en-US-JennyNeural"
@@ -39372,6 +42382,86 @@
  {
   "file": "en/d_indomaret_coffee_1_3.mp3",
   "text": "Sure, go ahead. Would you like a water gallon too? They're next to the entrance.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/d_matsukiyo_medicine_1_0.mp3",
+  "text": "Excuse me, I'm looking for some cold medicine.",
+  "voice": "en-US-GuyNeural"
+ },
+ {
+  "file": "en/d_matsukiyo_medicine_1_1.mp3",
+  "text": "Certainly. Please talk to the pharmacist at the pharmacy counter.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/d_matsukiyo_medicine_1_2.mp3",
+  "text": "Thank you. I'd also like to buy eye drops and vitamins.",
+  "voice": "en-US-GuyNeural"
+ },
+ {
+  "file": "en/d_matsukiyo_medicine_1_3.mp3",
+  "text": "The eye drops are on this small stand, and the vitamins are on the shelf at the back.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/d_matsukiyo_taxfree_1_0.mp3",
+  "text": "I've put cosmetics, face masks, and sunscreen in my shopping basket. Can I get tax-free?",
+  "voice": "en-US-GuyNeural"
+ },
+ {
+  "file": "en/d_matsukiyo_taxfree_1_1.mp3",
+  "text": "Yes, please come to the tax-free counter. Please show me your passport.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/d_matsukiyo_taxfree_1_2.mp3",
+  "text": "Here is my passport. Can I use this coupon too?",
+  "voice": "en-US-GuyNeural"
+ },
+ {
+  "file": "en/d_matsukiyo_taxfree_1_3.mp3",
+  "text": "Yes, you can. I'll put the items in a tax-free bag and seal it. Please don't open it until you leave the country.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/d_apparel_display_1_0.mp3",
+  "text": "Excuse me, where is the same jacket as the one on the mannequin?",
+  "voice": "en-US-GuyNeural"
+ },
+ {
+  "file": "en/d_apparel_display_1_1.mp3",
+  "text": "It's on the clothing rack over there. The T-shirts are on the size table.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/d_apparel_display_1_2.mp3",
+  "text": "Thank you. Do you have a size M? What does the price tag say?",
+  "voice": "en-US-GuyNeural"
+ },
+ {
+  "file": "en/d_apparel_display_1_3.mp3",
+  "text": "Yes, we do. The price tag says 1,990 yen. You can try it on in the fitting room.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/d_apparel_fitting_1_0.mp3",
+  "text": "I tried it on in the fitting room and checked it in the full-length mirror. Could you do the hemming service on these jeans?",
+  "voice": "en-US-GuyNeural"
+ },
+ {
+  "file": "en/d_apparel_fitting_1_1.mp3",
+  "text": "Certainly. It takes thirty minutes, so please wait on the trying bench.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/d_apparel_fitting_1_2.mp3",
+  "text": "Okay. Can I pay by credit card at the self-checkout?",
+  "voice": "en-US-GuyNeural"
+ },
+ {
+  "file": "en/d_apparel_fitting_1_3.mp3",
+  "text": "Yes, you can. Please take your receipt. Here's a paper bag too.",
   "voice": "en-US-JennyNeural"
  }
 ]

@@ -13090,6 +13090,1056 @@
   "voice": 1
  },
  {
+  "out": "id/w_mk_pharmacy",
+  "segs": [
+   "konter obat"
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_mk_pharmacy_0",
+  "segs": [
+   "Aku konsultasi sama apoteker di konter obat."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_mk_pharmacy_1",
+  "segs": [
+   "Aku minta obat flu di konter obat."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_mk_pharmacy_2",
+  "segs": [
+   "Apoteker jelasin cara minum obat di konter obat."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_mk_pharmacy_3",
+  "segs": [
+   "Aku terima obat di konter obat lalu bilang terima kasih."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/w_mk_cold_med",
+  "segs": [
+   "obat flu"
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_mk_cold_med_0",
+  "segs": [
+   "Aku pilih obat flu dari rak."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_mk_cold_med_1",
+  "segs": [
+   "Aku ambil kotak obat flu."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_mk_cold_med_2",
+  "segs": [
+   "Aku baca keterangan obat flu."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_mk_cold_med_3",
+  "segs": [
+   "Aku masukkan obat flu ke keranjang belanja."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/w_mk_eyedrops",
+  "segs": [
+   "obat tetes mata"
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_mk_eyedrops_0",
+  "segs": [
+   "Aku lihat obat tetes mata di rak kecil."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_mk_eyedrops_1",
+  "segs": [
+   "Aku pilih satu botol obat tetes mata."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_mk_eyedrops_2",
+  "segs": [
+   "Aku baca cara pakai obat tetes mata."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_mk_eyedrops_3",
+  "segs": [
+   "Aku masukkan obat tetes mata ke keranjang belanja."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/w_mk_vitamins",
+  "segs": [
+   "vitamin"
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_mk_vitamins_0",
+  "segs": [
+   "Aku lihat vitamin yang berjajar di rak."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_mk_vitamins_1",
+  "segs": [
+   "Aku ambil botol vitamin."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_mk_vitamins_2",
+  "segs": [
+   "Aku pilih vitamin buat diminum setiap hari."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_mk_vitamins_3",
+  "segs": [
+   "Aku masukkan vitamin ke keranjang belanja."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/w_mk_cosmetics",
+  "segs": [
+   "kosmetik"
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_mk_cosmetics_0",
+  "segs": [
+   "Aku lihat area kosmetik yang terang."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_mk_cosmetics_1",
+  "segs": [
+   "Aku coba lipstik kosmetik."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_mk_cosmetics_2",
+  "segs": [
+   "Aku cek warna kosmetik di cermin."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_mk_cosmetics_3",
+  "segs": [
+   "Aku masukkan kosmetik yang aku suka ke keranjang belanja."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/w_mk_facemask",
+  "segs": [
+   "masker wajah"
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_mk_facemask_0",
+  "segs": [
+   "Aku lihat masker wajah yang berjajar di dinding."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_mk_facemask_1",
+  "segs": [
+   "Aku pilih satu bungkus masker wajah."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_mk_facemask_2",
+  "segs": [
+   "Aku bandingkan jenis masker wajah."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_mk_facemask_3",
+  "segs": [
+   "Aku masukkan masker wajah ke keranjang belanja."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/w_mk_sunscreen",
+  "segs": [
+   "tabir surya"
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_mk_sunscreen_0",
+  "segs": [
+   "Aku lihat tabir surya di rak."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_mk_sunscreen_1",
+  "segs": [
+   "Aku ambil satu botol tabir surya."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_mk_sunscreen_2",
+  "segs": [
+   "Aku baca SPF tabir surya."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_mk_sunscreen_3",
+  "segs": [
+   "Aku masukkan tabir surya ke keranjang belanja."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/w_mk_basket",
+  "segs": [
+   "keranjang belanja"
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_mk_basket_0",
+  "segs": [
+   "Aku ambil keranjang belanja di pintu masuk."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_mk_basket_1",
+  "segs": [
+   "Aku jalan di dalam toko sambil bawa keranjang belanja."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_mk_basket_2",
+  "segs": [
+   "Aku masukkan barang ke keranjang belanja."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_mk_basket_3",
+  "segs": [
+   "Aku bawa keranjang belanja ke kasir bebas pajak."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/w_mk_taxfree_reg",
+  "segs": [
+   "kasir bebas pajak"
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_mk_taxfree_reg_0",
+  "segs": [
+   "Aku pergi ke kasir bebas pajak sambil bawa keranjang belanja."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_mk_taxfree_reg_1",
+  "segs": [
+   "Aku taruh barang-barang di kasir bebas pajak."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_mk_taxfree_reg_2",
+  "segs": [
+   "Aku tunjukin paspor di kasir bebas pajak."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_mk_taxfree_reg_3",
+  "segs": [
+   "Aku bayar pakai kartu di kasir bebas pajak."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/w_mk_passport",
+  "segs": [
+   "paspor"
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_mk_passport_0",
+  "segs": [
+   "Aku keluarin paspor dari tas."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_mk_passport_1",
+  "segs": [
+   "Aku kasih paspor ke pegawai toko."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_mk_passport_2",
+  "segs": [
+   "Pegawai toko scan paspor pakai scanner."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_mk_passport_3",
+  "segs": [
+   "Setelah urusan bebas pajak selesai, aku terima paspor lagi."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/w_mk_sealed_bag",
+  "segs": [
+   "kantong bebas pajak"
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_mk_sealed_bag_0",
+  "segs": [
+   "Pegawai toko masukkan barang ke kantong bebas pajak."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_mk_sealed_bag_1",
+  "segs": [
+   "Pegawai toko segel kantong bebas pajak."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_mk_sealed_bag_2",
+  "segs": [
+   "Aku terima kantong bebas pajak yang sudah disegel."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_mk_sealed_bag_3",
+  "segs": [
+   "Jangan buka kantong bebas pajak sampai kamu keluar dari Jepang."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/w_mk_coupon",
+  "segs": [
+   "kupon"
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_mk_coupon_0",
+  "segs": [
+   "Aku lihat kupon di samping kasir."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_mk_coupon_1",
+  "segs": [
+   "Aku buka kupon di HP."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_mk_coupon_2",
+  "segs": [
+   "Aku tunjukin kupon ke pegawai toko."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_mk_coupon_3",
+  "segs": [
+   "Pakai kupon jadi lebih murah lima persen."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/w_room_mk_medicine",
+  "segs": [
+   "obat & suplemen"
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_room_mk_medicine_0",
+  "segs": [
+   "Aku konsultasi sama apoteker di konter obat area obat & suplemen."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_room_mk_medicine_1",
+  "segs": [
+   "Aku pilih obat flu dari rak area obat & suplemen."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_room_mk_medicine_2",
+  "segs": [
+   "Aku ambil obat tetes mata dari rak kecil area obat & suplemen."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_room_mk_medicine_3",
+  "segs": [
+   "Aku pilih vitamin di rak area obat & suplemen."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/w_room_mk_beauty",
+  "segs": [
+   "kosmetik & kebutuhan harian"
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_room_mk_beauty_0",
+  "segs": [
+   "Aku ambil keranjang belanja di pintu masuk area kosmetik & kebutuhan harian."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_room_mk_beauty_1",
+  "segs": [
+   "Aku coba kosmetik di area kosmetik & kebutuhan harian."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_room_mk_beauty_2",
+  "segs": [
+   "Aku pilih masker wajah dari dinding area kosmetik & kebutuhan harian."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_room_mk_beauty_3",
+  "segs": [
+   "Aku pilih tabir surya di rak area kosmetik & kebutuhan harian."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/w_room_mk_taxfree",
+  "segs": [
+   "kasir bebas pajak"
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_room_mk_taxfree_0",
+  "segs": [
+   "Aku tunjukin paspor di kasir bebas pajak."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_room_mk_taxfree_1",
+  "segs": [
+   "Aku tunjukin kupon di kasir bebas pajak."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_room_mk_taxfree_2",
+  "segs": [
+   "Aku bayar di kasir bebas pajak."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_room_mk_taxfree_3",
+  "segs": [
+   "Aku terima kantong bebas pajak yang sudah disegel di kasir bebas pajak."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/w_ap_mannequin",
+  "segs": [
+   "manekin"
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_ap_mannequin_0",
+  "segs": [
+   "Aku lihat manekin dekat pintu masuk."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_ap_mannequin_1",
+  "segs": [
+   "Manekin itu pakai jaket baru."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_ap_mannequin_2",
+  "segs": [
+   "Aku cari baju yang sama kayak di manekin."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_ap_mannequin_3",
+  "segs": [
+   "Aku suka warna baju di manekin."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/w_ap_rack",
+  "segs": [
+   "rak baju"
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_ap_rack_0",
+  "segs": [
+   "Aku lihat kemeja di rak baju."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_ap_rack_1",
+  "segs": [
+   "Aku ambil kemeja biru dari rak baju."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_ap_rack_2",
+  "segs": [
+   "Aku lihat baju di rak baju satu per satu."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_ap_rack_3",
+  "segs": [
+   "Aku balikin kemeja yang sudah dilihat ke rak baju."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/w_ap_size_table",
+  "segs": [
+   "rak ukuran"
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_ap_size_table_0",
+  "segs": [
+   "Di rak ukuran ada tumpukan kaos yang terlipat rapi."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_ap_size_table_1",
+  "segs": [
+   "Aku lihat tanda S, M, L, XL di rak ukuran."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_ap_size_table_2",
+  "segs": [
+   "Aku ambil kaos ukuran M dari rak ukuran."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_ap_size_table_3",
+  "segs": [
+   "Aku bandingin warna sweter di rak ukuran."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/w_ap_price_tag",
+  "segs": [
+   "label harga"
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_ap_price_tag_0",
+  "segs": [
+   "Aku lihat label harga merah."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_ap_price_tag_1",
+  "segs": [
+   "Di label harga tertulis seribu sembilan ratus sembilan puluh yen."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_ap_price_tag_2",
+  "segs": [
+   "Aku cari baju yang label harganya lagi sale."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_ap_price_tag_3",
+  "segs": [
+   "Aku cek label harga kemeja dulu, baru coba pakai."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/w_ap_fitting_room",
+  "segs": [
+   "ruang pas"
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_ap_fitting_room_0",
+  "segs": [
+   "Aku tanya pegawai, ruang pas di mana."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_ap_fitting_room_1",
+  "segs": [
+   "Aku masuk ruang pas sambil bawa kemeja."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_ap_fitting_room_2",
+  "segs": [
+   "Aku tutup tirai ruang pas."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_ap_fitting_room_3",
+  "segs": [
+   "Aku coba pakai kemeja di ruang pas."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/w_ap_mirror",
+  "segs": [
+   "cermin besar"
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_ap_mirror_0",
+  "segs": [
+   "Aku lihat cermin besar di depan ruang pas."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_ap_mirror_1",
+  "segs": [
+   "Aku berdiri di depan cermin besar."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_ap_mirror_2",
+  "segs": [
+   "Aku cek ukuran kemeja di cermin besar."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_ap_mirror_3",
+  "segs": [
+   "Aku lihat bagian belakang juga di cermin besar."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/w_ap_hemming",
+  "segs": [
+   "potong celana"
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_ap_hemming_0",
+  "segs": [
+   "Aku bawa celana jeans ke konter potong celana."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_ap_hemming_1",
+  "segs": [
+   "Aku minta tolong pegawai buat potong celana."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_ap_hemming_2",
+  "segs": [
+   "Panjang potong celana diukur pakai meteran."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_ap_hemming_3",
+  "segs": [
+   "Potong celana selesai dalam tiga puluh menit."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/w_ap_bench",
+  "segs": [
+   "bangku coba"
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_ap_bench_0",
+  "segs": [
+   "Aku duduk di bangku coba."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_ap_bench_1",
+  "segs": [
+   "Aku lepas sepatu di bangku coba."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_ap_bench_2",
+  "segs": [
+   "Aku coba pakai celana di bangku coba."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_ap_bench_3",
+  "segs": [
+   "Temanku nunggu di bangku coba."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/w_ap_self_reg",
+  "segs": [
+   "kasir mandiri"
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_ap_self_reg_0",
+  "segs": [
+   "Aku pergi ke kasir mandiri sambil bawa baju."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_ap_self_reg_1",
+  "segs": [
+   "Aku taruh baju di keranjang kasir mandiri."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_ap_self_reg_2",
+  "segs": [
+   "Aku cek total di layar kasir mandiri."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_ap_self_reg_3",
+  "segs": [
+   "Aku bayar sendiri di kasir mandiri."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/w_ap_card",
+  "segs": [
+   "kartu kredit"
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_ap_card_0",
+  "segs": [
+   "Aku keluarin kartu kredit dari dompet."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_ap_card_1",
+  "segs": [
+   "Aku tempel kartu kredit ke mesin."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_ap_card_2",
+  "segs": [
+   "Aku bayar pakai kartu kredit."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_ap_card_3",
+  "segs": [
+   "Setelah bayar, aku simpan kartu kredit."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/w_ap_receipt",
+  "segs": [
+   "struk"
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_ap_receipt_0",
+  "segs": [
+   "Struk keluar dari kasir mandiri."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_ap_receipt_1",
+  "segs": [
+   "Aku ambil struk."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_ap_receipt_2",
+  "segs": [
+   "Aku cek jumlah di struk."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_ap_receipt_3",
+  "segs": [
+   "Aku masukkan struk ke dompet."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/w_ap_paper_bag",
+  "segs": [
+   "tas kertas"
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_ap_paper_bag_0",
+  "segs": [
+   "Aku lihat tas kertas di samping kasir."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_ap_paper_bag_1",
+  "segs": [
+   "Aku minta tas kertas ke pegawai."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_ap_paper_bag_2",
+  "segs": [
+   "Aku masukkan baju yang dibeli ke tas kertas."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_ap_paper_bag_3",
+  "segs": [
+   "Aku keluar toko sambil bawa tas kertas."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/w_room_ap_display",
+  "segs": [
+   "area pajangan & pilihan"
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_room_ap_display_0",
+  "segs": [
+   "Aku lihat manekin di area pajangan & pilihan."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_room_ap_display_1",
+  "segs": [
+   "Aku pilih kemeja dari rak baju di area pajangan & pilihan."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_room_ap_display_2",
+  "segs": [
+   "Aku ambil kaos dari rak ukuran di area pajangan & pilihan."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_room_ap_display_3",
+  "segs": [
+   "Aku cek label harga di area pajangan & pilihan."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/w_room_ap_fitting",
+  "segs": [
+   "ruang pas & potong celana"
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_room_ap_fitting_0",
+  "segs": [
+   "Aku coba pakai kemeja di ruang pas area ruang pas & potong celana."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_room_ap_fitting_1",
+  "segs": [
+   "Aku cek ukuran di cermin besar area ruang pas & potong celana."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_room_ap_fitting_2",
+  "segs": [
+   "Aku minta potong celana jeans di area ruang pas & potong celana."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_room_ap_fitting_3",
+  "segs": [
+   "Aku nunggu di bangku coba area ruang pas & potong celana."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/w_room_ap_checkout",
+  "segs": [
+   "kasir mandiri & bebas pajak"
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_room_ap_checkout_0",
+  "segs": [
+   "Aku taruh baju di kasir mandiri area kasir mandiri & bebas pajak."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_room_ap_checkout_1",
+  "segs": [
+   "Aku tempel kartu kredit di area kasir mandiri & bebas pajak."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_room_ap_checkout_2",
+  "segs": [
+   "Aku ambil struk di area kasir mandiri & bebas pajak."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_room_ap_checkout_3",
+  "segs": [
+   "Aku dapat tas kertas di area kasir mandiri & bebas pajak."
+  ],
+  "voice": 3
+ },
+ {
   "out": "id/d_garden_1_0",
   "segs": [
    "Bunganya cantik, ya."
@@ -14892,6 +15942,118 @@
   "out": "id/d_indomaret_coffee_1_3",
   "segs": [
    "Silakan. Mau beli galon air juga? Ada di samping pintu masuk."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/d_matsukiyo_medicine_1_0",
+  "segs": [
+   "Permisi, aku mau cari obat flu."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/d_matsukiyo_medicine_1_1",
+  "segs": [
+   "Baik, silakan konsultasi sama apoteker di konter obat."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/d_matsukiyo_medicine_1_2",
+  "segs": [
+   "Makasih. Aku juga mau beli obat tetes mata sama vitamin."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/d_matsukiyo_medicine_1_3",
+  "segs": [
+   "Obat tetes mata ada di rak kecil ini, vitamin ada di rak belakang."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/d_matsukiyo_taxfree_1_0",
+  "segs": [
+   "Aku udah masukin kosmetik, masker wajah, sama tabir surya ke keranjang belanja. Bisa bebas pajak?"
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/d_matsukiyo_taxfree_1_1",
+  "segs": [
+   "Bisa, silakan ke kasir bebas pajak. Tolong tunjukin paspornya."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/d_matsukiyo_taxfree_1_2",
+  "segs": [
+   "Ini pasporku. Kupon ini bisa dipakai juga?"
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/d_matsukiyo_taxfree_1_3",
+  "segs": [
+   "Bisa. Barangnya aku masukin ke kantong bebas pajak lalu aku segel, ya. Jangan dibuka sampai kamu keluar dari Jepang."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/d_apparel_display_1_0",
+  "segs": [
+   "Permisi, jaket yang sama kayak di manekin ada di mana?"
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/d_apparel_display_1_1",
+  "segs": [
+   "Ada di rak baju sebelah sana. Kaosnya ada di rak ukuran."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/d_apparel_display_1_2",
+  "segs": [
+   "Makasih. Ada ukuran M? Label harganya berapa?"
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/d_apparel_display_1_3",
+  "segs": [
+   "Ada. Label harganya seribu sembilan ratus sembilan puluh yen. Kamu bisa coba pakai di ruang pas."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/d_apparel_fitting_1_0",
+  "segs": [
+   "Aku udah coba pakai di ruang pas dan cek di cermin besar. Bisa minta potong celana jeans ini?"
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/d_apparel_fitting_1_1",
+  "segs": [
+   "Baik. Butuh tiga puluh menit, jadi tolong tunggu di bangku coba, ya."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/d_apparel_fitting_1_2",
+  "segs": [
+   "Oke. Aku bisa bayar pakai kartu kredit di kasir mandiri?"
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/d_apparel_fitting_1_3",
+  "segs": [
+   "Bisa. Silakan ambil struknya. Tas kertasnya juga, silakan."
   ],
   "voice": 2
  }

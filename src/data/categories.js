@@ -179,6 +179,30 @@ export const CATEGORIES = [
       { id: "indo_checkout", floor: "I", zh: "結帳・QRIS・儲值區", emoji: "🧾", bounds: [0.9, -4.8, 6.3, 2.6], view: { pos: [1.6, 3.8, 1.2], target: [4.2, 1.1, -3.6] }, name: { ja: J("レジ・QRIS・チャージ", "レジ・キューアールアイエス・チャージ", "reji kyuu aaru ai esu chaaji"), id: { text: "Kasir, QRIS & Isi Pulsa" }, en: { text: "Checkout, QRIS & Top-up" } } },
     ],
   },
+  {
+    id: "shopping", parent: "shopping", zh: "藥妝・購物", emoji: "🛍️", switchZh: "💊 松本清藥妝", builder: "matsukiyo", singleFloor: true, overviewZh: "全店總覽",
+    subtitle: "黃色招牌マツモトキヨシ＋藥品保健櫃檯・美妝試用・面膜防曬＋免稅護照封袋結帳",
+    name: { ja: J("マツモトキヨシ", "マツモトキヨシ", "matsumoto kiyoshi"), id: { text: "Matsumoto Kiyoshi" }, en: { text: "Matsumoto Kiyoshi" } },
+    views: { all: { pos: [8.8, 11.0, 15.5], target: [1.6, 0.6, -0.3] }, D: { pos: [8.8, 11.0, 15.5], target: [1.6, 0.6, -0.3] } },
+    floors: [{ id: "D", zh: "松本清藥妝", emoji: "💊", level: 0 }],
+    rooms: [
+      { id: "mk_medicine", floor: "D", zh: "醫藥・保健品區", emoji: "💊", bounds: [-6.3, -4.8, 1.2, -1.2], view: { pos: [-1.0, 4.2, 1.2], target: [-2.6, 1.0, -3.4] }, name: { ja: J("薬・健康食品", "くすり・けんこうしょくひん", "kusuri kenkou shokuhin"), id: { text: "Obat & Suplemen" }, en: { text: "Medicine & Health Products" } } },
+      { id: "mk_beauty", floor: "D", zh: "美妝・日用品區", emoji: "💄", bounds: [-6.3, -1.2, 1.2, 5.0], view: { pos: [0.6, 4.4, 3.8], target: [-2.6, 1.0, -0.2] }, name: { ja: J("化粧品・日用品", "けしょうひん・にちようひん", "keshouhin nichiyouhin"), id: { text: "Kosmetik & Kebutuhan Harian" }, en: { text: "Cosmetics & Daily Goods" } } },
+      { id: "mk_taxfree", floor: "D", zh: "免稅結帳區", emoji: "🧾", bounds: [1.2, -4.8, 6.3, 5.0], view: { pos: [1.6, 3.8, 1.2], target: [4.2, 1.1, -3.6] }, name: { ja: J("免税レジ", "めんぜいレジ", "menzei reji"), id: { text: "Kasir Bebas Pajak" }, en: { text: "Tax-Free Checkout" } } },
+    ],
+  },
+  {
+    id: "apparel", parent: "shopping", zh: "UNIQLO 服飾", emoji: "👕", switchZh: "👕 UNIQLO 服飾", builder: "apparel", singleFloor: true, overviewZh: "全店總覽",
+    subtitle: "紅白 UNIQLO 招牌＋模特兒・衣架・尺寸桌＋試衣間・全身鏡・改褲長＋RFID 自助結帳",
+    name: { ja: J("ユニクロ", "ユニクロ", "yunikuro"), id: { text: "UNIQLO" }, en: { text: "UNIQLO" } },
+    views: { all: { pos: [8.8, 11.0, 15.5], target: [1.6, 0.6, -0.3] }, A: { pos: [8.8, 11.0, 15.5], target: [1.6, 0.6, -0.3] } },
+    floors: [{ id: "A", zh: "UNIQLO 服飾", emoji: "👕", level: 0 }],
+    rooms: [
+      { id: "ap_display", floor: "A", zh: "展示・選購區", emoji: "👕", bounds: [-6.3, -1.6, 1.6, 5.0], view: { pos: [0.8, 4.4, 4.0], target: [-2.4, 1.0, 0.2] }, name: { ja: J("ディスプレイ・売り場", "ディスプレイ・うりば", "disupurei uriba"), id: { text: "Area Pajangan & Pilihan" }, en: { text: "Display & Shopping Area" } } },
+      { id: "ap_fitting", floor: "A", zh: "試穿・修改區", emoji: "🪞", bounds: [-6.3, -4.8, 1.6, -1.6], view: { pos: [-0.8, 4.0, 1.0], target: [-2.6, 1.0, -3.6] }, name: { ja: J("試着・裾上げ", "しちゃく・すそあげ", "shichaku susoage"), id: { text: "Ruang Pas & Potong Celana" }, en: { text: "Fitting & Hemming" } } },
+      { id: "ap_checkout", floor: "A", zh: "自助結帳・免稅區", emoji: "🧾", bounds: [1.6, -4.8, 6.3, 5.0], view: { pos: [1.6, 3.8, 1.2], target: [4.2, 1.1, -3.6] }, name: { ja: J("セルフレジ・免税", "セルフレジ・めんぜい", "serufu reji menzei"), id: { text: "Kasir Mandiri & Bebas Pajak" }, en: { text: "Self-Checkout & Tax-Free" } } },
+    ],
+  },
 ];
 export const CATEGORY = Object.fromEntries(CATEGORIES.map((c) => [c.id, c]));
 // 🍜 餐廳的店型（拉麵食堂／藏壽司／すき家…）。新店型：加一個 parent: "restaurant" 的分類＋場景建構器即可。

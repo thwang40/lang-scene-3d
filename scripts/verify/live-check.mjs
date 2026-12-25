@@ -81,11 +81,35 @@ for (const [name, w, h] of [["desktop", 1440, 900], ["m375", 375, 667], ["m390",
     const lc = await p.evaluate(() => { const tb = document.querySelector(".topbar").getBoundingClientRect(), c = document.querySelector("#learned-count").getBoundingClientRect(); return { tb: Math.round(tb.bottom), top: Math.round(c.top) }; });
     ok(lc.top >= lc.tb, name + ": #learned-count sits below .topbar at " + ww + "px (" + JSON.stringify(lc) + ")");
   }
+  // v18：大分類 🛍️ 藥妝・購物 → 💊 松本清藥妝（shopping）→ 👕 UNIQLO 服飾（apparel）
+  const topOpts2 = await p.evaluate(() => [...document.querySelectorAll("#cat option")].map((o) => o.value + ":" + o.textContent.trim()));
+  ok(topOpts2.some((o) => o.startsWith("shopping:") && o.includes("藥妝・購物")), name + ": 大分類 lists 🛍️ 藥妝・購物 (" + topOpts2.join(" | ") + ")");
+  await p.selectOption("#cat", "shopping"); await p.waitForTimeout(2200);
+  const shopTypes = await p.evaluate(() => [...document.querySelectorAll("#rtypes [data-rtype]")].map((b) => b.dataset.rtype));
+  const shopHidden = await p.evaluate(() => document.querySelector("#rtypes")?.hidden);
+  ok(shopTypes.join(",") === "shopping,apparel" && shopHidden === false, name + ": 藥妝・購物 sub-type switcher lists shopping,apparel (" + shopTypes.join(",") + ")");
+  for (const [tid, prefixes, total] of [["shopping", ["mk_"], 15], ["apparel", ["ap_"], 15]]) {
+    if (tid !== "shopping") { await p.$eval('[data-rtype="' + tid + '"]', (e) => e.click()); await p.waitForTimeout(2200); }
+    const st = await p.evaluate(() => ({ cat: window.__lang.state.cat, sel: document.querySelector("#cat")?.value, learned: document.querySelector("#learned-count")?.textContent || "", roots: Object.fromEntries(Object.entries(window.__lang.sc.roots).map(([k, v]) => [k, v.visible])), pill: document.querySelector("#nav-toggle")?.innerText || "", rooms: document.querySelectorAll("#rooms .view-btn").length }));
+    const pins = await visPins();
+    ok(st.cat === tid && st.sel === "shopping" && st.roots[tid] === true && !st.roots.home && !st.roots.restaurant && !st.roots.convenience && !st.roots[tid === "shopping" ? "apparel" : "shopping"], name + ": switch to " + tid + " swaps scene and keeps 大分類 = 藥妝・購物");
+    ok(new RegExp("/ " + total + "$").test(st.learned.trim()), name + ": " + tid + " learned counter is out of " + total + " (" + st.learned + ")");
+    ok(st.rooms === 3, name + ": " + tid + " nav shows 3 zones (" + st.rooms + ")");
+    ok(pins.length > 0 && await p.evaluate(([ids, pre]) => ids.every((id) => pre.some((x) => (window.__lang.OBJECTS.find((o) => o.id === id)?.room || "").startsWith(x))), [pins, prefixes]), name + ": " + tid + " labels only (" + pins.length + ")");
+    if (w <= 860) ok(/松本清|UNIQLO|藥妝・購物/.test(st.pill), name + ": mobile pill shows shopping store type (" + st.pill + ")");
+    await p.screenshot({ path: out + "/" + name + "-" + tid + ".png" });
+  }
+  await p.selectOption("#cat", "shopping"); await p.waitForTimeout(800);
+  ok(await p.evaluate(() => window.__lang.state.cat === "apparel"), name + ": re-selecting 藥妝・購物 keeps the current store (apparel)");
+  await p.evaluate(() => window.__lang.setRoom("mk_taxfree")); await p.waitForTimeout(1500);
+  const jump3 = await p.evaluate(() => ({ cat: window.__lang.state.cat, sel: document.querySelector("#cat")?.value, room: window.__lang.state.room, types: [...document.querySelectorAll("#rtypes [data-rtype]")].map((b) => b.dataset.rtype).join(",") }));
+  ok(jump3.cat === "shopping" && jump3.sel === "shopping" && jump3.room === "mk_taxfree" && jump3.types === "shopping,apparel", name + ": jumping to a 松本清 zone from UNIQLO switches store, 大分類 and switcher (" + JSON.stringify(jump3) + ")");
+
   await p.setViewportSize({ width: w, height: h }); await p.waitForTimeout(500);
   await p.selectOption("#cat", "home"); await p.waitForTimeout(2000);
   const home = await p.evaluate(() => ({ rtypesHidden: document.querySelector("#rtypes")?.hidden, cat: window.__lang.state.cat, learned: document.querySelector("#learned-count")?.textContent || "", floors: document.querySelector("#floors")?.innerText || "", roots: Object.fromEntries(Object.entries(window.__lang.sc.roots).map(([k, v]) => [k, v.visible])) }));
   const homePins = await visPins();
-  ok(home.cat === "home" && home.roots.home === true && home.roots.restaurant === false && !home.roots.convenience && !home.roots.seven && !home.roots.indomaret && home.rtypesHidden, name + ": switch back to 🏠 家裡 (no store switcher)");
+  ok(home.cat === "home" && home.roots.home === true && home.roots.restaurant === false && !home.roots.convenience && !home.roots.seven && !home.roots.indomaret && !home.roots.shopping && !home.roots.apparel && home.rtypesHidden, name + ": switch back to 🏠 家裡 (no store switcher)");
   ok(/\/ 178$/.test(home.learned.trim()) && /B1/.test(home.floors) && /3F/.test(home.floors), name + ": 家裡 counter /178 and floor bar restored (" + home.learned + ")");
   ok(homePins.length > 0 && !homePins.some((id) => restPins.includes(id)), name + ": no leftover 餐廳 labels in 家裡 (" + homePins.length + ")");
   await p.screenshot({ path: out + "/" + name + ".png" }); ok(errs.length === 0, name + ": 0 console/page errors" + (errs.length ? " -> " + errs.slice(0, 3).join(" | ") : ""));
