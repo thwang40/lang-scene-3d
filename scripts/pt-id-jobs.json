@@ -7455,6 +7455,1196 @@
   "voice": 0
  },
  {
+  "out": "id/w_conveyor_belt",
+  "segs": [
+   "ban berjalan"
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_conveyor_belt_0",
+  "segs": [
+   "Aku duduk di ban berjalan dan lihat sushi yang lewat."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_conveyor_belt_1",
+  "segs": [
+   "Aku ambil sushi yang aku suka dari ban berjalan."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_conveyor_belt_2",
+  "segs": [
+   "Aku makan sushi dari ban berjalan."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_conveyor_belt_3",
+  "segs": [
+   "Kalau sushi yang aku mau belum ada, aku tunggu ban berjalan."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/w_sushi_cover",
+  "segs": [
+   "tutup sushi"
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_sushi_cover_0",
+  "segs": [
+   "Tutup sushi menutupi sushi di atas piring."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_sushi_cover_1",
+  "segs": [
+   "Aku angkat tutup sushi."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_sushi_cover_2",
+  "segs": [
+   "Aku buka tutup sushi lalu ambil sushinya."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_sushi_cover_3",
+  "segs": [
+   "Aku taruh tutup sushi di sebelah piring."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/w_sushi_plate",
+  "segs": [
+   "piring sushi"
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_sushi_plate_0",
+  "segs": [
+   "Aku taruh piring sushi di meja."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_sushi_plate_1",
+  "segs": [
+   "Aku celup sushi di piring sushi ke kecap asin."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_sushi_plate_2",
+  "segs": [
+   "Aku makan sushi di piring sushi."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_sushi_plate_3",
+  "segs": [
+   "Aku tumpuk piring sushi yang sudah kosong."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/w_touch_screen",
+  "segs": [
+   "layar sentuh"
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_touch_screen_0",
+  "segs": [
+   "Aku cari sushi yang aku mau di layar sentuh."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_touch_screen_1",
+  "segs": [
+   "Aku sentuh layar sentuh dan pesan salmon."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_touch_screen_2",
+  "segs": [
+   "Aku juga pesan teh di layar sentuh."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_touch_screen_3",
+  "segs": [
+   "Kalau sushi yang aku pesan sudah datang, aku cek di layar sentuh."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/w_booth_seat",
+  "segs": [
+   "kursi booth"
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_booth_seat_0",
+  "segs": [
+   "Aku diantar ke kursi booth."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_booth_seat_1",
+  "segs": [
+   "Aku duduk di kursi booth."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_booth_seat_2",
+  "segs": [
+   "Aku duduk di kursi booth dan makan sushi bersama keluarga."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_booth_seat_3",
+  "segs": [
+   "Setelah selesai makan, aku berdiri dari kursi booth."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/w_hot_water_tap",
+  "segs": [
+   "keran air panas"
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_hot_water_tap_0",
+  "segs": [
+   "Aku lihat keran air panas di sebelah meja."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_hot_water_tap_1",
+  "segs": [
+   "Aku taruh cangkir di bawah keran air panas."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_hot_water_tap_2",
+  "segs": [
+   "Aku tekan keran air panas untuk mengeluarkan air panas."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_hot_water_tap_3",
+  "segs": [
+   "Aku seduh teh dengan air panas dari keran air panas."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/w_matcha_powder",
+  "segs": [
+   "bubuk matcha"
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_matcha_powder_0",
+  "segs": [
+   "Aku buka tutup bubuk matcha."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_matcha_powder_1",
+  "segs": [
+   "Aku masukkan bubuk matcha ke cangkir."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_matcha_powder_2",
+  "segs": [
+   "Aku tuang air panas ke bubuk matcha untuk menyeduh teh."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_matcha_powder_3",
+  "segs": [
+   "Aku minum teh yang diseduh dari bubuk matcha."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/w_soy_sauce",
+  "segs": [
+   "kecap asin"
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_soy_sauce_0",
+  "segs": [
+   "Aku tuang kecap asin ke piring kecil."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_soy_sauce_1",
+  "segs": [
+   "Aku masukkan wasabi ke kecap asin."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_soy_sauce_2",
+  "segs": [
+   "Aku celup sushi ke kecap asin."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_soy_sauce_3",
+  "segs": [
+   "Setelah selesai pakai kecap asin, aku tutup botolnya."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/w_wasabi_ginger",
+  "segs": [
+   "wasabi dan jahe"
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_wasabi_ginger_0",
+  "segs": [
+   "Aku ambil wasabi dan jahe ke piring kecil."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_wasabi_ginger_1",
+  "segs": [
+   "Aku taruh wasabi dari wasabi dan jahe di atas sushi."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_wasabi_ginger_2",
+  "segs": [
+   "Aku makan jahe dari wasabi dan jahe."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_wasabi_ginger_3",
+  "segs": [
+   "Aku makan wasabi dan jahe supaya mulut terasa segar."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/w_plate_slot",
+  "segs": [
+   "lubang piring"
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_plate_slot_0",
+  "segs": [
+   "Aku hitung piring yang sudah kosong di depan lubang piring."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_plate_slot_1",
+  "segs": [
+   "Aku masukkan piring ke lubang piring."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_plate_slot_2",
+  "segs": [
+   "Aku masukkan lima piring ke lubang piring."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_plate_slot_3",
+  "segs": [
+   "Aku lihat jumlah piring yang sudah dimasukkan di layar sebelah lubang piring."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/w_gachapon",
+  "segs": [
+   "mesin gacha"
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_gachapon_0",
+  "segs": [
+   "Kalau masukkan lima piring, aku bisa main mesin gacha."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_gachapon_1",
+  "segs": [
+   "Aku tekan tombol mesin gacha."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_gachapon_2",
+  "segs": [
+   "Kapsul keluar dari mesin gacha."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_gachapon_3",
+  "segs": [
+   "Aku buka kapsul dari mesin gacha dan lihat hadiahnya."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/w_checkin_kiosk",
+  "segs": [
+   "mesin antrean"
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_checkin_kiosk_0",
+  "segs": [
+   "Aku pilih jumlah orang di mesin antrean dekat pintu masuk."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_checkin_kiosk_1",
+  "segs": [
+   "Aku tekan tombol di mesin antrean."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_checkin_kiosk_2",
+  "segs": [
+   "Kertas nomor antrean keluar dari mesin antrean."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_checkin_kiosk_3",
+  "segs": [
+   "Aku pegang kertas dari mesin antrean dan tunggu nomorku dipanggil."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/w_self_checkout",
+  "segs": [
+   "kasir mandiri"
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_self_checkout_0",
+  "segs": [
+   "Setelah makan, aku pergi ke kasir mandiri."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_self_checkout_1",
+  "segs": [
+   "Aku cek total di layar kasir mandiri."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_self_checkout_2",
+  "segs": [
+   "Aku tap kartu di kasir mandiri untuk bayar."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_self_checkout_3",
+  "segs": [
+   "Aku ambil struk di kasir mandiri."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/w_takeout_sushi",
+  "segs": [
+   "sushi bawa pulang"
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_takeout_sushi_0",
+  "segs": [
+   "Aku pesan sushi bawa pulang."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_takeout_sushi_1",
+  "segs": [
+   "Aku tunggu sampai sushi bawa pulang selesai dibuat."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_takeout_sushi_2",
+  "segs": [
+   "Aku terima sushi bawa pulang."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_takeout_sushi_3",
+  "segs": [
+   "Aku bawa sushi bawa pulang dan pulang ke rumah."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/w_u_counter",
+  "segs": [
+   "konter bentuk U"
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_u_counter_0",
+  "segs": [
+   "Aku cari kursi di konter bentuk U."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_u_counter_1",
+  "segs": [
+   "Aku duduk di kursi konter bentuk U."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_u_counter_2",
+  "segs": [
+   "Aku pesan di konter bentuk U."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_u_counter_3",
+  "segs": [
+   "Setelah selesai makan, aku berdiri dari konter bentuk U."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/w_sukiya_tablet",
+  "segs": [
+   "tablet pesanan"
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_sukiya_tablet_0",
+  "segs": [
+   "Aku pilih gyudon di tablet pesanan."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_sukiya_tablet_1",
+  "segs": [
+   "Aku pilih ukuran besar di tablet pesanan."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_sukiya_tablet_2",
+  "segs": [
+   "Aku tambah paket sup miso dan telur onsen di tablet pesanan."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_sukiya_tablet_3",
+  "segs": [
+   "Aku konfirmasi pesanan di tablet pesanan."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/w_gyudon_bowl",
+  "segs": [
+   "gyudon"
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_gyudon_bowl_0",
+  "segs": [
+   "Pelayan membawakan gyudon."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_gyudon_bowl_1",
+  "segs": [
+   "Aku taruh jahe merah di atas gyudon."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_gyudon_bowl_2",
+  "segs": [
+   "Aku makan gyudon pakai sumpit."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_gyudon_bowl_3",
+  "segs": [
+   "Aku sudah makan semua gyudon."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/w_miso_soup",
+  "segs": [
+   "sup miso"
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_miso_soup_0",
+  "segs": [
+   "Sup miso datang bersama gyudon."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_miso_soup_1",
+  "segs": [
+   "Aku pegang mangkuk sup miso."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_miso_soup_2",
+  "segs": [
+   "Aku minum sup miso."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_miso_soup_3",
+  "segs": [
+   "Aku juga makan tahu dan rumput laut di sup miso."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/w_onsen_egg",
+  "segs": [
+   "telur onsen"
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_onsen_egg_0",
+  "segs": [
+   "Telur onsen dari paket datang di mangkuk kecil."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_onsen_egg_1",
+  "segs": [
+   "Aku taruh telur onsen di atas gyudon."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_onsen_egg_2",
+  "segs": [
+   "Aku pecahkan telur onsen dan campur dengan nasi."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_onsen_egg_3",
+  "segs": [
+   "Aku makan telur onsen bersama gyudon."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/w_red_ginger",
+  "segs": [
+   "jahe merah"
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_red_ginger_0",
+  "segs": [
+   "Aku ambil wadah jahe merah."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_red_ginger_1",
+  "segs": [
+   "Aku tabur jahe merah ke gyudon."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_red_ginger_2",
+  "segs": [
+   "Aku makan gyudon yang diberi jahe merah."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_red_ginger_3",
+  "segs": [
+   "Aku kembalikan jahe merah ke tempatnya."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/w_shichimi",
+  "segs": [
+   "bubuk cabai shichimi"
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_shichimi_0",
+  "segs": [
+   "Aku ambil bubuk cabai shichimi."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_shichimi_1",
+  "segs": [
+   "Aku tabur sedikit bubuk cabai shichimi ke gyudon."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_shichimi_2",
+  "segs": [
+   "Dengan bubuk cabai shichimi, gyudon jadi sedikit pedas."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_shichimi_3",
+  "segs": [
+   "Aku kembalikan bubuk cabai shichimi ke tempatnya."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/w_dressing_bottle",
+  "segs": [
+   "saus salad"
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_dressing_bottle_0",
+  "segs": [
+   "Aku pilih saus salad untuk salad."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_dressing_bottle_1",
+  "segs": [
+   "Aku buka tutup saus salad."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_dressing_bottle_2",
+  "segs": [
+   "Aku tuang saus salad ke salad."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_dressing_bottle_3",
+  "segs": [
+   "Aku tutup saus salad lalu kembalikan."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/w_cold_tea_pitcher",
+  "segs": [
+   "teko teh jelai"
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_cold_tea_pitcher_0",
+  "segs": [
+   "Ada teko teh jelai dingin di konter."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_cold_tea_pitcher_1",
+  "segs": [
+   "Aku angkat teko teh jelai."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_cold_tea_pitcher_2",
+  "segs": [
+   "Aku tuang teh jelai dari teko teh jelai ke gelas."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_cold_tea_pitcher_3",
+  "segs": [
+   "Setelah minum teh jelai, aku kembalikan teko teh jelai."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/w_spoon_chopsticks",
+  "segs": [
+   "tempat sumpit dan sendok"
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_spoon_chopsticks_0",
+  "segs": [
+   "Aku ambil sumpit dari tempat sumpit dan sendok."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_spoon_chopsticks_1",
+  "segs": [
+   "Aku juga ambil sendok dari tempat sumpit dan sendok."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_spoon_chopsticks_2",
+  "segs": [
+   "Aku taruh sumpit di sebelah tempat sumpit dan sendok."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_spoon_chopsticks_3",
+  "segs": [
+   "Setelah makan, aku tidak kembalikan ke tempat sumpit dan sendok."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/w_takeout_kiosk",
+  "segs": [
+   "mesin pesan bawa pulang"
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_takeout_kiosk_0",
+  "segs": [
+   "Aku berdiri di depan mesin pesan bawa pulang."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_takeout_kiosk_1",
+  "segs": [
+   "Aku pilih gyudon di mesin pesan bawa pulang."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_takeout_kiosk_2",
+  "segs": [
+   "Aku pilih cara bayar di mesin pesan bawa pulang."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_takeout_kiosk_3",
+  "segs": [
+   "Aku ambil kertas pesanan dari mesin pesan bawa pulang."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/w_takeout_bag",
+  "segs": [
+   "kantong bawa pulang"
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_takeout_bag_0",
+  "segs": [
+   "Pelayan masukkan gyudon ke kantong bawa pulang."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_takeout_bag_1",
+  "segs": [
+   "Aku terima kantong bawa pulang."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_takeout_bag_2",
+  "segs": [
+   "Aku cek isi kantong bawa pulang supaya tidak ada yang tertinggal."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_takeout_bag_3",
+  "segs": [
+   "Aku bawa kantong bawa pulang pulang."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/w_sukiya_pay_machine",
+  "segs": [
+   "mesin pembayaran"
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_sukiya_pay_machine_0",
+  "segs": [
+   "Setelah makan, aku pergi ke mesin pembayaran."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_sukiya_pay_machine_1",
+  "segs": [
+   "Aku cek jumlahnya di layar mesin pembayaran."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_sukiya_pay_machine_2",
+  "segs": [
+   "Aku masukkan uang ke mesin pembayaran."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_sukiya_pay_machine_3",
+  "segs": [
+   "Aku ambil kembalian dan struk dari mesin pembayaran."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/w_tray_return",
+  "segs": [
+   "tempat pengembalian nampan"
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_tray_return_0",
+  "segs": [
+   "Supaya bisa dikembalikan ke tempat pengembalian nampan, aku taruh piring kotor di nampan."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_tray_return_1",
+  "segs": [
+   "Aku bawa nampan ke tempat pengembalian nampan."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_tray_return_2",
+  "segs": [
+   "Aku taruh nampan di tempat pengembalian nampan."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_tray_return_3",
+  "segs": [
+   "Setelah mengembalikan ke tempat pengembalian nampan, aku keluar dari restoran."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/w_room_kura_belt",
+  "segs": [
+   "area ban berjalan"
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_room_kura_belt_0",
+  "segs": [
+   "Aku duduk di kursi area ban berjalan."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_room_kura_belt_1",
+  "segs": [
+   "Aku ambil sushi di area ban berjalan."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_room_kura_belt_2",
+  "segs": [
+   "Aku pakai layar sentuh di area ban berjalan."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_room_kura_belt_3",
+  "segs": [
+   "Aku menikmati makan dengan santai di area ban berjalan."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/w_room_kura_table",
+  "segs": [
+   "meja"
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_room_kura_table_0",
+  "segs": [
+   "Aku seduh teh dengan keran air panas di meja."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_room_kura_table_1",
+  "segs": [
+   "Aku celup sushi ke kecap asin di meja."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_room_kura_table_2",
+  "segs": [
+   "Aku masukkan piring ke lubang piring di meja."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_room_kura_table_3",
+  "segs": [
+   "Aku main mesin gacha di sebelah meja."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/w_room_kura_checkout",
+  "segs": [
+   "pintu masuk & kasir"
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_room_kura_checkout_0",
+  "segs": [
+   "Aku ambil nomor di mesin antrean di pintu masuk & kasir."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_room_kura_checkout_1",
+  "segs": [
+   "Aku tunggu giliran di pintu masuk & kasir."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_room_kura_checkout_2",
+  "segs": [
+   "Aku bayar di kasir mandiri di pintu masuk & kasir."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_room_kura_checkout_3",
+  "segs": [
+   "Aku ambil sushi bawa pulang di pintu masuk & kasir."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/w_room_sukiya_counter",
+  "segs": [
+   "konter"
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_room_sukiya_counter_0",
+  "segs": [
+   "Aku duduk di kursi konter."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_room_sukiya_counter_1",
+  "segs": [
+   "Aku pakai tablet pesanan di konter."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_room_sukiya_counter_2",
+  "segs": [
+   "Aku makan gyudon di konter."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_room_sukiya_counter_3",
+  "segs": [
+   "Aku minum sup miso di konter."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/w_room_sukiya_condiments",
+  "segs": [
+   "bumbu meja"
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_room_sukiya_condiments_0",
+  "segs": [
+   "Aku taruh jahe merah dari bumbu meja di atas gyudon."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_room_sukiya_condiments_1",
+  "segs": [
+   "Aku tabur bubuk cabai shichimi dari bumbu meja."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_room_sukiya_condiments_2",
+  "segs": [
+   "Aku tuang teh jelai dari teko di sebelah bumbu meja."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_room_sukiya_condiments_3",
+  "segs": [
+   "Setelah pakai bumbu meja, aku kembalikan ke tempatnya."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/w_room_sukiya_takeout",
+  "segs": [
+   "bawa pulang & kasir"
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_room_sukiya_takeout_0",
+  "segs": [
+   "Aku pesan di mesin pesan bawa pulang di area bawa pulang & kasir."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_room_sukiya_takeout_1",
+  "segs": [
+   "Aku terima kantong bawa pulang di area bawa pulang & kasir."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_room_sukiya_takeout_2",
+  "segs": [
+   "Aku bayar di mesin pembayaran di area bawa pulang & kasir."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_room_sukiya_takeout_3",
+  "segs": [
+   "Aku kembalikan nampan ke tempat pengembalian nampan di area bawa pulang & kasir."
+  ],
+  "voice": 2
+ },
+ {
   "out": "id/d_garden_1_0",
   "segs": [
    "Bunganya cantik, ya."
@@ -8585,6 +9775,174 @@
   "out": "id/d_rest_checkout_1_3",
   "segs": [
    "Toiletnya di ujung sini. Kamu bisa cuci tangan di wastafel toilet. Bawa pulangnya juga di sini."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/d_kura_checkin_1_0",
+  "segs": [
+   "Permisi, kami berdua. Aku ambil nomor di mesin antrean."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/d_kura_checkin_1_1",
+  "segs": [
+   "Baik, pilih jumlah orang di layar mesin antrean."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/d_kura_checkin_1_2",
+  "segs": [
+   "Nomornya berapa? Kira-kira berapa lama nunggunya?"
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/d_kura_checkin_1_3",
+  "segs": [
+   "Nomor dua belas. Tunggu sebentar, ya. Kalau dipanggil, silakan ke kursi booth."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/d_kura_belt_1_0",
+  "segs": [
+   "Aku buka penutup sushi di ban berjalan, lalu ambil piring sushi ini."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/d_kura_belt_1_1",
+  "segs": [
+   "Bagus. Aku mau makan salmon, jadi aku pesan di layar sentuh."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/d_kura_belt_1_2",
+  "segs": [
+   "Aku keluarin air panas dari keran air panas, lalu seduh bubuk teh hijau."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/d_kura_belt_1_3",
+  "segs": [
+   "Iya, matcha panasnya enak. Tolong ambilkan kecap asin juga."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/d_kura_pay_1_0",
+  "segs": [
+   "Kalau aku masukin lima piring ke lubang piring, aku bisa main mesin gacha."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/d_kura_pay_1_1",
+  "segs": [
+   "Asyik, menang! Mainannya lucu, ya."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/d_kura_pay_1_2",
+  "segs": [
+   "Makasih makanannya. Ayo bayar di kasir mandiri."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/d_kura_pay_1_3",
+  "segs": [
+   "Iya, jumlah piringnya muncul di kasir mandiri. Aku bayar pakai kartu."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/d_sukiya_order_1_0",
+  "segs": [
+   "Selamat datang. Silakan duduk di kursi U字カウンター yang kamu suka."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/d_sukiya_order_1_1",
+  "segs": [
+   "Terima kasih. Aku pesan gyudon porsi besar di tablet pesanan."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/d_sukiya_order_1_2",
+  "segs": [
+   "Bisa juga jadi paket dengan sup miso dan telur setengah matang."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/d_sukiya_order_1_3",
+  "segs": [
+   "Iya, aku mau paket itu."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/d_sukiya_cond_1_0",
+  "segs": [
+   "Boleh aku taruh jahe merah di atas gyudon?"
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/d_sukiya_cond_1_1",
+  "segs": [
+   "Tentu. Kalau ditabur sedikit bubuk cabai shichimi juga enak."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/d_sukiya_cond_1_2",
+  "segs": [
+   "Aku tuangin teh jelai dingin dari teko teh jelai, ya."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/d_sukiya_cond_1_3",
+  "segs": [
+   "Makasih. Tolong ambil sendok dari tempat sumpit dan sendok juga."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/d_sukiya_pay_1_0",
+  "segs": [
+   "Aku sudah pesan gyudon di mesin pesan bawa pulang."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/d_sukiya_pay_1_1",
+  "segs": [
+   "Terima kasih. Kantong bawa pulangnya di sini."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/d_sukiya_pay_1_2",
+  "segs": [
+   "Kalau yang dimakan di sini, bayarnya di mesin pembayaran?"
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/d_sukiya_pay_1_3",
+  "segs": [
+   "Iya, silakan bayar di mesin pembayaran. Tolong taruh nampannya di tempat pengembalian nampan."
   ],
   "voice": 3
  }

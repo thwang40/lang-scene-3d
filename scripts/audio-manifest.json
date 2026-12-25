@@ -9575,6 +9575,1536 @@
   "voice": "ja-JP-NanamiNeural"
  },
  {
+  "file": "ja/w_conveyor_belt.mp3",
+  "text": "かいてんレーン",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_conveyor_belt_0.mp3",
+  "text": "回転レーンに座って、流れてくる寿司を見ます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_conveyor_belt_0.mp3",
+  "text": "回転レーンに座って、流れてくる寿司を見る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_conveyor_belt_1.mp3",
+  "text": "回転レーンから好きな寿司を取ります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_conveyor_belt_1.mp3",
+  "text": "回転レーンから好きな寿司を取る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_conveyor_belt_2.mp3",
+  "text": "回転レーンの寿司を食べます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_conveyor_belt_2.mp3",
+  "text": "回転レーンの寿司を食べる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_conveyor_belt_3.mp3",
+  "text": "食べたい寿司がなければ、回転レーンを待ちます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_conveyor_belt_3.mp3",
+  "text": "食べたい寿司がなければ、回転レーンを待つ。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_sushi_cover.mp3",
+  "text": "すしカバー",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_sushi_cover_0.mp3",
+  "text": "寿司カバーが寿司の上にかぶさっています。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_sushi_cover_0.mp3",
+  "text": "寿司カバーが寿司の上にかぶさっている。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_sushi_cover_1.mp3",
+  "text": "寿司カバーを持ち上げます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_sushi_cover_1.mp3",
+  "text": "寿司カバーを持ち上げる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_sushi_cover_2.mp3",
+  "text": "寿司カバーを外して、寿司を取ります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_sushi_cover_2.mp3",
+  "text": "寿司カバーを外して、寿司を取る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_sushi_cover_3.mp3",
+  "text": "寿司カバーを皿の横に置きます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_sushi_cover_3.mp3",
+  "text": "寿司カバーを皿の横に置く。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_sushi_plate.mp3",
+  "text": "すしざら",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_sushi_plate_0.mp3",
+  "text": "寿司皿をテーブルに置きます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_sushi_plate_0.mp3",
+  "text": "寿司皿をテーブルに置く。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_sushi_plate_1.mp3",
+  "text": "寿司皿の寿司をしょうゆにつけます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_sushi_plate_1.mp3",
+  "text": "寿司皿の寿司をしょうゆにつける。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_sushi_plate_2.mp3",
+  "text": "寿司皿の寿司を食べます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_sushi_plate_2.mp3",
+  "text": "寿司皿の寿司を食べる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_sushi_plate_3.mp3",
+  "text": "食べ終わった寿司皿を重ねます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_sushi_plate_3.mp3",
+  "text": "食べ終わった寿司皿を重ねる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_touch_screen.mp3",
+  "text": "タッチパネル",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_touch_screen_0.mp3",
+  "text": "タッチパネルで食べたい寿司を探します。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_touch_screen_0.mp3",
+  "text": "タッチパネルで食べたい寿司を探す。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_touch_screen_1.mp3",
+  "text": "タッチパネルをタッチして、サーモンを注文します。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_touch_screen_1.mp3",
+  "text": "タッチパネルをタッチして、サーモンを注文する。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_touch_screen_2.mp3",
+  "text": "タッチパネルでお茶も注文します。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_touch_screen_2.mp3",
+  "text": "タッチパネルでお茶も注文する。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_touch_screen_3.mp3",
+  "text": "注文した寿司が届いたら、タッチパネルで確認します。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_touch_screen_3.mp3",
+  "text": "注文した寿司が届いたら、タッチパネルで確認する。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_booth_seat.mp3",
+  "text": "ボックスせき",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_booth_seat_0.mp3",
+  "text": "ボックス席に案内されます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_booth_seat_0.mp3",
+  "text": "ボックス席に案内される。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_booth_seat_1.mp3",
+  "text": "ボックス席に座ります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_booth_seat_1.mp3",
+  "text": "ボックス席に座る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_booth_seat_2.mp3",
+  "text": "ボックス席に座って、家族と寿司を食べます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_booth_seat_2.mp3",
+  "text": "ボックス席に座って、家族と寿司を食べる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_booth_seat_3.mp3",
+  "text": "食事が終わって、ボックス席から立ちます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_booth_seat_3.mp3",
+  "text": "食事が終わって、ボックス席から立つ。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_hot_water_tap.mp3",
+  "text": "おゆの じゃぐち",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_hot_water_tap_0.mp3",
+  "text": "テーブルの横にあるお湯の蛇口を見ます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_hot_water_tap_0.mp3",
+  "text": "テーブルの横にあるお湯の蛇口を見る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_hot_water_tap_1.mp3",
+  "text": "湯のみをお湯の蛇口の下に置きます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_hot_water_tap_1.mp3",
+  "text": "湯のみをお湯の蛇口の下に置く。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_hot_water_tap_2.mp3",
+  "text": "お湯の蛇口を押して、お湯を出します。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_hot_water_tap_2.mp3",
+  "text": "お湯の蛇口を押して、お湯を出す。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_hot_water_tap_3.mp3",
+  "text": "お湯の蛇口のお湯でお茶をいれます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_hot_water_tap_3.mp3",
+  "text": "お湯の蛇口のお湯でお茶をいれる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_matcha_powder.mp3",
+  "text": "ふんまつ りょくちゃ",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_matcha_powder_0.mp3",
+  "text": "粉末緑茶のふたを開けます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_matcha_powder_0.mp3",
+  "text": "粉末緑茶のふたを開ける。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_matcha_powder_1.mp3",
+  "text": "粉末緑茶を湯のみに入れます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_matcha_powder_1.mp3",
+  "text": "粉末緑茶を湯のみに入れる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_matcha_powder_2.mp3",
+  "text": "粉末緑茶にお湯を注いで、お茶をいれます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_matcha_powder_2.mp3",
+  "text": "粉末緑茶にお湯を注いで、お茶をいれる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_matcha_powder_3.mp3",
+  "text": "粉末緑茶でいれたお茶を飲みます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_matcha_powder_3.mp3",
+  "text": "粉末緑茶でいれたお茶を飲む。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_soy_sauce.mp3",
+  "text": "しょうゆ",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_soy_sauce_0.mp3",
+  "text": "醤油を小皿に入れます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_soy_sauce_0.mp3",
+  "text": "醤油を小皿に入れる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_soy_sauce_1.mp3",
+  "text": "醤油にわさびを入れます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_soy_sauce_1.mp3",
+  "text": "醤油にわさびを入れる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_soy_sauce_2.mp3",
+  "text": "寿司を醤油につけます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_soy_sauce_2.mp3",
+  "text": "寿司を醤油につける。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_soy_sauce_3.mp3",
+  "text": "醤油を使い終わったら、ふたを閉めます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_soy_sauce_3.mp3",
+  "text": "醤油を使い終わったら、ふたを閉める。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_wasabi_ginger.mp3",
+  "text": "わさび・ガリ",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_wasabi_ginger_0.mp3",
+  "text": "小皿にわさび・ガリを取ります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_wasabi_ginger_0.mp3",
+  "text": "小皿にわさび・ガリを取る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_wasabi_ginger_1.mp3",
+  "text": "わさび・ガリのわさびを寿司にのせます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_wasabi_ginger_1.mp3",
+  "text": "わさび・ガリのわさびを寿司にのせる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_wasabi_ginger_2.mp3",
+  "text": "わさび・ガリのガリを食べます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_wasabi_ginger_2.mp3",
+  "text": "わさび・ガリのガリを食べる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_wasabi_ginger_3.mp3",
+  "text": "わさび・ガリを食べて、口の中をさっぱりさせます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_wasabi_ginger_3.mp3",
+  "text": "わさび・ガリを食べて、口の中をさっぱりさせる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_plate_slot.mp3",
+  "text": "さらとうにゅうぐち",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_plate_slot_0.mp3",
+  "text": "皿投入口の前で、食べ終わった皿を数えます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_plate_slot_0.mp3",
+  "text": "皿投入口の前で、食べ終わった皿を数える。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_plate_slot_1.mp3",
+  "text": "皿投入口に皿を入れます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_plate_slot_1.mp3",
+  "text": "皿投入口に皿を入れる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_plate_slot_2.mp3",
+  "text": "皿投入口に皿を五枚入れます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_plate_slot_2.mp3",
+  "text": "皿投入口に皿を五枚入れる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_plate_slot_3.mp3",
+  "text": "皿投入口の横の画面で、入れた皿の数を見ます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_plate_slot_3.mp3",
+  "text": "皿投入口の横の画面で、入れた皿の数を見る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_gachapon.mp3",
+  "text": "びっくらポン",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_gachapon_0.mp3",
+  "text": "皿を五枚入れると、ビッくらポンができます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_gachapon_0.mp3",
+  "text": "皿を五枚入れると、ビッくらポンができる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_gachapon_1.mp3",
+  "text": "ビッくらポンのボタンを押します。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_gachapon_1.mp3",
+  "text": "ビッくらポンのボタンを押す。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_gachapon_2.mp3",
+  "text": "ビッくらポンからカプセルが出てきます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_gachapon_2.mp3",
+  "text": "ビッくらポンからカプセルが出てくる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_gachapon_3.mp3",
+  "text": "ビッくらポンのカプセルを開けて、景品を見ます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_gachapon_3.mp3",
+  "text": "ビッくらポンのカプセルを開けて、景品を見る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_checkin_kiosk.mp3",
+  "text": "うけつけき",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_checkin_kiosk_0.mp3",
+  "text": "入口の受付機で人数を選びます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_checkin_kiosk_0.mp3",
+  "text": "入口の受付機で人数を選ぶ。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_checkin_kiosk_1.mp3",
+  "text": "受付機のボタンを押します。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_checkin_kiosk_1.mp3",
+  "text": "受付機のボタンを押す。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_checkin_kiosk_2.mp3",
+  "text": "受付機から順番の紙が出てきます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_checkin_kiosk_2.mp3",
+  "text": "受付機から順番の紙が出てくる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_checkin_kiosk_3.mp3",
+  "text": "受付機の紙を持って、番号を呼ばれるのを待ちます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_checkin_kiosk_3.mp3",
+  "text": "受付機の紙を持って、番号を呼ばれるのを待つ。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_self_checkout.mp3",
+  "text": "セルフレジ",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_self_checkout_0.mp3",
+  "text": "食事のあと、セルフレジへ行きます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_self_checkout_0.mp3",
+  "text": "食事のあと、セルフレジへ行く。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_self_checkout_1.mp3",
+  "text": "セルフレジの画面で合計を確かめます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_self_checkout_1.mp3",
+  "text": "セルフレジの画面で合計を確かめる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_self_checkout_2.mp3",
+  "text": "セルフレジでカードをタッチして払います。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_self_checkout_2.mp3",
+  "text": "セルフレジでカードをタッチして払う。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_self_checkout_3.mp3",
+  "text": "セルフレジでレシートを受け取ります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_self_checkout_3.mp3",
+  "text": "セルフレジでレシートを受け取る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_takeout_sushi.mp3",
+  "text": "テイクアウトずし",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_takeout_sushi_0.mp3",
+  "text": "テイクアウト寿司を注文します。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_takeout_sushi_0.mp3",
+  "text": "テイクアウト寿司を注文する。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_takeout_sushi_1.mp3",
+  "text": "テイクアウト寿司ができるまで待ちます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_takeout_sushi_1.mp3",
+  "text": "テイクアウト寿司ができるまで待つ。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_takeout_sushi_2.mp3",
+  "text": "テイクアウト寿司を受け取ります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_takeout_sushi_2.mp3",
+  "text": "テイクアウト寿司を受け取る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_takeout_sushi_3.mp3",
+  "text": "テイクアウト寿司を持って、家に帰ります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_takeout_sushi_3.mp3",
+  "text": "テイクアウト寿司を持って、家に帰る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_u_counter.mp3",
+  "text": "ユーじカウンター",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_u_counter_0.mp3",
+  "text": "U字カウンターの席を探します。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_u_counter_0.mp3",
+  "text": "U字カウンターの席を探す。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_u_counter_1.mp3",
+  "text": "U字カウンターのいすに座ります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_u_counter_1.mp3",
+  "text": "U字カウンターのいすに座る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_u_counter_2.mp3",
+  "text": "U字カウンターで注文します。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_u_counter_2.mp3",
+  "text": "U字カウンターで注文する。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_u_counter_3.mp3",
+  "text": "食べ終わったら、U字カウンターから立ちます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_u_counter_3.mp3",
+  "text": "食べ終わったら、U字カウンターから立つ。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_sukiya_tablet.mp3",
+  "text": "ちゅうもんタブレット",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_sukiya_tablet_0.mp3",
+  "text": "注文タブレットで牛丼を選びます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_sukiya_tablet_0.mp3",
+  "text": "注文タブレットで牛丼を選ぶ。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_sukiya_tablet_1.mp3",
+  "text": "注文タブレットで大盛を選びます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_sukiya_tablet_1.mp3",
+  "text": "注文タブレットで大盛を選ぶ。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_sukiya_tablet_2.mp3",
+  "text": "注文タブレットで味噌汁と温玉のセットを追加します。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_sukiya_tablet_2.mp3",
+  "text": "注文タブレットで味噌汁と温玉のセットを追加する。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_sukiya_tablet_3.mp3",
+  "text": "注文タブレットで注文を確定します。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_sukiya_tablet_3.mp3",
+  "text": "注文タブレットで注文を確定する。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_gyudon_bowl.mp3",
+  "text": "ぎゅうどん",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_gyudon_bowl_0.mp3",
+  "text": "店員が牛丼を持ってきます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_gyudon_bowl_0.mp3",
+  "text": "店員が牛丼を持ってくる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_gyudon_bowl_1.mp3",
+  "text": "牛丼に紅しょうがをのせます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_gyudon_bowl_1.mp3",
+  "text": "牛丼に紅しょうがをのせる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_gyudon_bowl_2.mp3",
+  "text": "牛丼を箸で食べます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_gyudon_bowl_2.mp3",
+  "text": "牛丼を箸で食べる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_gyudon_bowl_3.mp3",
+  "text": "牛丼を全部食べました。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_gyudon_bowl_3.mp3",
+  "text": "牛丼を全部食べる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_miso_soup.mp3",
+  "text": "みそしる",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_miso_soup_0.mp3",
+  "text": "牛丼と一緒に味噌汁が来ます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_miso_soup_0.mp3",
+  "text": "牛丼と一緒に味噌汁が来る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_miso_soup_1.mp3",
+  "text": "味噌汁のお椀を持ちます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_miso_soup_1.mp3",
+  "text": "味噌汁のお椀を持つ。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_miso_soup_2.mp3",
+  "text": "味噌汁を飲みます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_miso_soup_2.mp3",
+  "text": "味噌汁を飲む。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_miso_soup_3.mp3",
+  "text": "味噌汁の豆腐とわかめも食べます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_miso_soup_3.mp3",
+  "text": "味噌汁の豆腐とわかめも食べる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_onsen_egg.mp3",
+  "text": "おんたま",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_onsen_egg_0.mp3",
+  "text": "セットの温玉が小さい器で来ます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_onsen_egg_0.mp3",
+  "text": "セットの温玉が小さい器で来る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_onsen_egg_1.mp3",
+  "text": "温玉を牛丼の上にのせます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_onsen_egg_1.mp3",
+  "text": "温玉を牛丼の上にのせる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_onsen_egg_2.mp3",
+  "text": "温玉をくずして、ご飯と混ぜます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_onsen_egg_2.mp3",
+  "text": "温玉をくずして、ご飯と混ぜる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_onsen_egg_3.mp3",
+  "text": "温玉と牛丼を一緒に食べます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_onsen_egg_3.mp3",
+  "text": "温玉と牛丼を一緒に食べる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_red_ginger.mp3",
+  "text": "べにしょうが",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_red_ginger_0.mp3",
+  "text": "紅しょうがの容器を取ります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_red_ginger_0.mp3",
+  "text": "紅しょうがの容器を取る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_red_ginger_1.mp3",
+  "text": "紅しょうがを牛丼にかけます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_red_ginger_1.mp3",
+  "text": "紅しょうがを牛丼にかける。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_red_ginger_2.mp3",
+  "text": "紅しょうがをのせた牛丼を食べます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_red_ginger_2.mp3",
+  "text": "紅しょうがをのせた牛丼を食べる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_red_ginger_3.mp3",
+  "text": "紅しょうがを元の場所に戻します。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_red_ginger_3.mp3",
+  "text": "紅しょうがを元の場所に戻す。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_shichimi.mp3",
+  "text": "しちみとうがらし",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_shichimi_0.mp3",
+  "text": "七味唐辛子を手に取ります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_shichimi_0.mp3",
+  "text": "七味唐辛子を手に取る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_shichimi_1.mp3",
+  "text": "七味唐辛子を牛丼に少し振ります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_shichimi_1.mp3",
+  "text": "七味唐辛子を牛丼に少し振る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_shichimi_2.mp3",
+  "text": "七味唐辛子で牛丼がぴり辛くなります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_shichimi_2.mp3",
+  "text": "七味唐辛子で牛丼がぴり辛くなる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_shichimi_3.mp3",
+  "text": "七味唐辛子を元の場所に戻します。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_shichimi_3.mp3",
+  "text": "七味唐辛子を元の場所に戻す。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_dressing_bottle.mp3",
+  "text": "ドレッシング",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_dressing_bottle_0.mp3",
+  "text": "サラダ用のドレッシングを選びます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_dressing_bottle_0.mp3",
+  "text": "サラダ用のドレッシングを選ぶ。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_dressing_bottle_1.mp3",
+  "text": "ドレッシングのふたを開けます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_dressing_bottle_1.mp3",
+  "text": "ドレッシングのふたを開ける。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_dressing_bottle_2.mp3",
+  "text": "サラダにドレッシングをかけます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_dressing_bottle_2.mp3",
+  "text": "サラダにドレッシングをかける。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_dressing_bottle_3.mp3",
+  "text": "ドレッシングのふたを閉めて戻します。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_dressing_bottle_3.mp3",
+  "text": "ドレッシングのふたを閉めて戻す。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_cold_tea_pitcher.mp3",
+  "text": "むぎちゃポット",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_cold_tea_pitcher_0.mp3",
+  "text": "カウンターに冷たい麦茶ポットがあります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_cold_tea_pitcher_0.mp3",
+  "text": "カウンターに冷たい麦茶ポットがある。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_cold_tea_pitcher_1.mp3",
+  "text": "麦茶ポットを持ち上げます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_cold_tea_pitcher_1.mp3",
+  "text": "麦茶ポットを持ち上げる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_cold_tea_pitcher_2.mp3",
+  "text": "麦茶ポットからコップに麦茶を注ぎます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_cold_tea_pitcher_2.mp3",
+  "text": "麦茶ポットからコップに麦茶を注ぐ。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_cold_tea_pitcher_3.mp3",
+  "text": "麦茶を飲んだら、麦茶ポットを戻します。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_cold_tea_pitcher_3.mp3",
+  "text": "麦茶を飲んだら、麦茶ポットを戻す。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_spoon_chopsticks.mp3",
+  "text": "はし・スプーンいれ",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_spoon_chopsticks_0.mp3",
+  "text": "箸・スプーン入れから箸を取ります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_spoon_chopsticks_0.mp3",
+  "text": "箸・スプーン入れから箸を取る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_spoon_chopsticks_1.mp3",
+  "text": "箸・スプーン入れからスプーンも取ります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_spoon_chopsticks_1.mp3",
+  "text": "箸・スプーン入れからスプーンも取る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_spoon_chopsticks_2.mp3",
+  "text": "箸・スプーン入れの横に箸を置きます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_spoon_chopsticks_2.mp3",
+  "text": "箸・スプーン入れの横に箸を置く。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_spoon_chopsticks_3.mp3",
+  "text": "食べ終わったら、箸・スプーン入れには戻しません。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_spoon_chopsticks_3.mp3",
+  "text": "食べ終わったら、箸・スプーン入れには戻さない。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_takeout_kiosk.mp3",
+  "text": "テイクアウトちゅうもんき",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_takeout_kiosk_0.mp3",
+  "text": "テイクアウト注文機の前に立ちます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_takeout_kiosk_0.mp3",
+  "text": "テイクアウト注文機の前に立つ。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_takeout_kiosk_1.mp3",
+  "text": "テイクアウト注文機で牛丼を選びます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_takeout_kiosk_1.mp3",
+  "text": "テイクアウト注文機で牛丼を選ぶ。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_takeout_kiosk_2.mp3",
+  "text": "テイクアウト注文機で支払い方法を選びます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_takeout_kiosk_2.mp3",
+  "text": "テイクアウト注文機で支払い方法を選ぶ。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_takeout_kiosk_3.mp3",
+  "text": "テイクアウト注文機から注文の紙を取ります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_takeout_kiosk_3.mp3",
+  "text": "テイクアウト注文機から注文の紙を取る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_takeout_bag.mp3",
+  "text": "テイクアウトぶくろ",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_takeout_bag_0.mp3",
+  "text": "店員がテイクアウト袋に牛丼を入れます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_takeout_bag_0.mp3",
+  "text": "店員がテイクアウト袋に牛丼を入れる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_takeout_bag_1.mp3",
+  "text": "テイクアウト袋を受け取ります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_takeout_bag_1.mp3",
+  "text": "テイクアウト袋を受け取る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_takeout_bag_2.mp3",
+  "text": "テイクアウト袋の中を確かめて、忘れ物がないか見ます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_takeout_bag_2.mp3",
+  "text": "テイクアウト袋の中を確かめて、忘れ物がないか見る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_takeout_bag_3.mp3",
+  "text": "テイクアウト袋を持って帰ります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_takeout_bag_3.mp3",
+  "text": "テイクアウト袋を持って帰る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_sukiya_pay_machine.mp3",
+  "text": "せいさんき",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_sukiya_pay_machine_0.mp3",
+  "text": "食事のあと、精算機へ行きます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_sukiya_pay_machine_0.mp3",
+  "text": "食事のあと、精算機へ行く。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_sukiya_pay_machine_1.mp3",
+  "text": "精算機の画面で金額を確かめます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_sukiya_pay_machine_1.mp3",
+  "text": "精算機の画面で金額を確かめる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_sukiya_pay_machine_2.mp3",
+  "text": "精算機にお金を入れます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_sukiya_pay_machine_2.mp3",
+  "text": "精算機にお金を入れる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_sukiya_pay_machine_3.mp3",
+  "text": "精算機からお釣りとレシートを取ります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_sukiya_pay_machine_3.mp3",
+  "text": "精算機からお釣りとレシートを取る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_tray_return.mp3",
+  "text": "へんきゃくぐち",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_tray_return_0.mp3",
+  "text": "返却口に返すために、食べ終わった食器をお盆にのせます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_tray_return_0.mp3",
+  "text": "返却口に返すために、食べ終わった食器をお盆にのせる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_tray_return_1.mp3",
+  "text": "お盆を持って返却口へ行きます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_tray_return_1.mp3",
+  "text": "お盆を持って返却口へ行く。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_tray_return_2.mp3",
+  "text": "返却口にお盆を置きます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_tray_return_2.mp3",
+  "text": "返却口にお盆を置く。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_tray_return_3.mp3",
+  "text": "返却口に返したあと、店を出ます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_tray_return_3.mp3",
+  "text": "返却口に返したあと、店を出る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_room_kura_belt.mp3",
+  "text": "かいてんレーン",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_kura_belt_0.mp3",
+  "text": "回転レーンの席に座ります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_kura_belt_0.mp3",
+  "text": "回転レーンの席に座る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_kura_belt_1.mp3",
+  "text": "回転レーンで寿司を取ります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_kura_belt_1.mp3",
+  "text": "回転レーンで寿司を取る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_kura_belt_2.mp3",
+  "text": "回転レーンでタッチパネルを使います。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_kura_belt_2.mp3",
+  "text": "回転レーンでタッチパネルを使う。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_kura_belt_3.mp3",
+  "text": "回転レーンでゆっくり食事を楽しみます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_kura_belt_3.mp3",
+  "text": "回転レーンでゆっくり食事を楽しむ。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_room_kura_table.mp3",
+  "text": "テーブル",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_kura_table_0.mp3",
+  "text": "テーブルのお湯の蛇口でお茶をいれます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_kura_table_0.mp3",
+  "text": "テーブルのお湯の蛇口でお茶をいれる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_kura_table_1.mp3",
+  "text": "テーブルの醤油を寿司につけます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_kura_table_1.mp3",
+  "text": "テーブルの醤油を寿司につける。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_kura_table_2.mp3",
+  "text": "テーブルの皿投入口に皿を入れます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_kura_table_2.mp3",
+  "text": "テーブルの皿投入口に皿を入れる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_kura_table_3.mp3",
+  "text": "テーブルの横のビッくらポンをします。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_kura_table_3.mp3",
+  "text": "テーブルの横のビッくらポンをする。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_room_kura_checkout.mp3",
+  "text": "いりぐち・レジ",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_kura_checkout_0.mp3",
+  "text": "入口・レジの受付機で番号をもらいます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_kura_checkout_0.mp3",
+  "text": "入口・レジの受付機で番号をもらう。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_kura_checkout_1.mp3",
+  "text": "入口・レジで順番を待ちます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_kura_checkout_1.mp3",
+  "text": "入口・レジで順番を待つ。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_kura_checkout_2.mp3",
+  "text": "入口・レジのセルフレジで払います。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_kura_checkout_2.mp3",
+  "text": "入口・レジのセルフレジで払う。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_kura_checkout_3.mp3",
+  "text": "入口・レジでテイクアウト寿司を受け取ります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_kura_checkout_3.mp3",
+  "text": "入口・レジでテイクアウト寿司を受け取る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_room_sukiya_counter.mp3",
+  "text": "カウンター",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_sukiya_counter_0.mp3",
+  "text": "カウンターのいすに座ります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_sukiya_counter_0.mp3",
+  "text": "カウンターのいすに座る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_sukiya_counter_1.mp3",
+  "text": "カウンターで注文タブレットを使います。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_sukiya_counter_1.mp3",
+  "text": "カウンターで注文タブレットを使う。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_sukiya_counter_2.mp3",
+  "text": "カウンターで牛丼を食べます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_sukiya_counter_2.mp3",
+  "text": "カウンターで牛丼を食べる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_sukiya_counter_3.mp3",
+  "text": "カウンターで味噌汁を飲みます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_sukiya_counter_3.mp3",
+  "text": "カウンターで味噌汁を飲む。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_room_sukiya_condiments.mp3",
+  "text": "やくみ",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_sukiya_condiments_0.mp3",
+  "text": "薬味の紅しょうがを牛丼にのせます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_sukiya_condiments_0.mp3",
+  "text": "薬味の紅しょうがを牛丼にのせる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_sukiya_condiments_1.mp3",
+  "text": "薬味の七味唐辛子を振ります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_sukiya_condiments_1.mp3",
+  "text": "薬味の七味唐辛子を振る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_sukiya_condiments_2.mp3",
+  "text": "薬味の横の麦茶ポットから麦茶を注ぎます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_sukiya_condiments_2.mp3",
+  "text": "薬味の横の麦茶ポットから麦茶を注ぐ。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_sukiya_condiments_3.mp3",
+  "text": "薬味を使ったあと、元の場所に戻します。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_sukiya_condiments_3.mp3",
+  "text": "薬味を使ったあと、元の場所に戻す。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_room_sukiya_takeout.mp3",
+  "text": "テイクアウト・レジ",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_sukiya_takeout_0.mp3",
+  "text": "テイクアウト・レジのテイクアウト注文機で注文します。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_sukiya_takeout_0.mp3",
+  "text": "テイクアウト・レジのテイクアウト注文機で注文する。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_sukiya_takeout_1.mp3",
+  "text": "テイクアウト・レジでテイクアウト袋を受け取ります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_sukiya_takeout_1.mp3",
+  "text": "テイクアウト・レジでテイクアウト袋を受け取る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_sukiya_takeout_2.mp3",
+  "text": "テイクアウト・レジの精算機で払います。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_sukiya_takeout_2.mp3",
+  "text": "テイクアウト・レジの精算機で払う。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_sukiya_takeout_3.mp3",
+  "text": "テイクアウト・レジの返却口にお盆を返します。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_sukiya_takeout_3.mp3",
+  "text": "テイクアウト・レジの返却口にお盆を返す。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
   "file": "ja/d_garden_1_0.mp3",
   "text": "きれいな花ですね。",
   "voice": "ja-JP-NanamiNeural"
@@ -10382,6 +11912,126 @@
  {
   "file": "ja/d_rest_checkout_1_3.mp3",
   "text": "トイレはこの奥です。洗面所の洗面台で手を洗えます。お持ち帰りもこちらです。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ {
+  "file": "ja/d_kura_checkin_1_0.mp3",
+  "text": "すみません、二人です。受付機で番号を取ります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/d_kura_checkin_1_1.mp3",
+  "text": "はい、受付機の画面で人数を選んでください。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ {
+  "file": "ja/d_kura_checkin_1_2.mp3",
+  "text": "番号は何番ですか。どれくらい待ちますか。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/d_kura_checkin_1_3.mp3",
+  "text": "十二番です。少しお待ちください。呼ばれたらボックス席へどうぞ。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ {
+  "file": "ja/d_kura_belt_1_0.mp3",
+  "text": "回転レーンの寿司カバーを開けて、この寿司皿を取ろう。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/d_kura_belt_1_1.mp3",
+  "text": "いいね。サーモンが食べたいから、タッチパネルで注文しよう。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ {
+  "file": "ja/d_kura_belt_1_2.mp3",
+  "text": "お湯の蛇口でお湯を出して、粉末緑茶をいれよう。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/d_kura_belt_1_3.mp3",
+  "text": "うん、熱い抹茶、おいしいね。醤油も取って。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ {
+  "file": "ja/d_kura_pay_1_0.mp3",
+  "text": "皿投入口に皿を五枚入れたら、ビッくらポンができます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/d_kura_pay_1_1.mp3",
+  "text": "やった、当たり！かわいいおもちゃだね。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ {
+  "file": "ja/d_kura_pay_1_2.mp3",
+  "text": "ごちそうさま。セルフレジで払いましょう。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/d_kura_pay_1_3.mp3",
+  "text": "はい、セルフレジに皿の数が出ています。カードで払います。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ {
+  "file": "ja/d_sukiya_order_1_0.mp3",
+  "text": "いらっしゃいませ。U字カウンターのお好きな席へどうぞ。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/d_sukiya_order_1_1.mp3",
+  "text": "ありがとうございます。注文タブレットで牛丼の大盛を頼みます。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ {
+  "file": "ja/d_sukiya_order_1_2.mp3",
+  "text": "味噌汁と温玉のセットにもできますよ。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/d_sukiya_order_1_3.mp3",
+  "text": "はい、そのセットでお願いします。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ {
+  "file": "ja/d_sukiya_cond_1_0.mp3",
+  "text": "牛丼に紅しょうがをのせてもいい？",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/d_sukiya_cond_1_1.mp3",
+  "text": "もちろん。七味唐辛子も少し振るとおいしいよ。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ {
+  "file": "ja/d_sukiya_cond_1_2.mp3",
+  "text": "麦茶ポットから冷たい麦茶を注ぐね。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/d_sukiya_cond_1_3.mp3",
+  "text": "ありがとう。箸・スプーン入れからスプーンも取って。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ {
+  "file": "ja/d_sukiya_pay_1_0.mp3",
+  "text": "テイクアウト注文機で牛丼を注文しました。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/d_sukiya_pay_1_1.mp3",
+  "text": "ありがとうございます。テイクアウト袋はこちらです。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ {
+  "file": "ja/d_sukiya_pay_1_2.mp3",
+  "text": "店内で食べた分は、精算機で払いますか。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/d_sukiya_pay_1_3.mp3",
+  "text": "はい、精算機で払ってください。お盆は返却口へお願いします。",
   "voice": "ja-JP-KeitaNeural"
  },
  {
@@ -15710,6 +17360,856 @@
   "voice": "id-ID-GadisNeural"
  },
  {
+  "file": "id/w_conveyor_belt.mp3",
+  "text": "ban berjalan",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_conveyor_belt_0.mp3",
+  "text": "Aku duduk di ban berjalan dan lihat sushi yang lewat.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_conveyor_belt_1.mp3",
+  "text": "Aku ambil sushi yang aku suka dari ban berjalan.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_conveyor_belt_2.mp3",
+  "text": "Aku makan sushi dari ban berjalan.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_conveyor_belt_3.mp3",
+  "text": "Kalau sushi yang aku mau belum ada, aku tunggu ban berjalan.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_sushi_cover.mp3",
+  "text": "tutup sushi",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_sushi_cover_0.mp3",
+  "text": "Tutup sushi menutupi sushi di atas piring.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_sushi_cover_1.mp3",
+  "text": "Aku angkat tutup sushi.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_sushi_cover_2.mp3",
+  "text": "Aku buka tutup sushi lalu ambil sushinya.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_sushi_cover_3.mp3",
+  "text": "Aku taruh tutup sushi di sebelah piring.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_sushi_plate.mp3",
+  "text": "piring sushi",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_sushi_plate_0.mp3",
+  "text": "Aku taruh piring sushi di meja.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_sushi_plate_1.mp3",
+  "text": "Aku celup sushi di piring sushi ke kecap asin.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_sushi_plate_2.mp3",
+  "text": "Aku makan sushi di piring sushi.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_sushi_plate_3.mp3",
+  "text": "Aku tumpuk piring sushi yang sudah kosong.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_touch_screen.mp3",
+  "text": "layar sentuh",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_touch_screen_0.mp3",
+  "text": "Aku cari sushi yang aku mau di layar sentuh.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_touch_screen_1.mp3",
+  "text": "Aku sentuh layar sentuh dan pesan salmon.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_touch_screen_2.mp3",
+  "text": "Aku juga pesan teh di layar sentuh.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_touch_screen_3.mp3",
+  "text": "Kalau sushi yang aku pesan sudah datang, aku cek di layar sentuh.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_booth_seat.mp3",
+  "text": "kursi booth",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_booth_seat_0.mp3",
+  "text": "Aku diantar ke kursi booth.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_booth_seat_1.mp3",
+  "text": "Aku duduk di kursi booth.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_booth_seat_2.mp3",
+  "text": "Aku duduk di kursi booth dan makan sushi bersama keluarga.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_booth_seat_3.mp3",
+  "text": "Setelah selesai makan, aku berdiri dari kursi booth.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_hot_water_tap.mp3",
+  "text": "keran air panas",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_hot_water_tap_0.mp3",
+  "text": "Aku lihat keran air panas di sebelah meja.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_hot_water_tap_1.mp3",
+  "text": "Aku taruh cangkir di bawah keran air panas.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_hot_water_tap_2.mp3",
+  "text": "Aku tekan keran air panas untuk mengeluarkan air panas.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_hot_water_tap_3.mp3",
+  "text": "Aku seduh teh dengan air panas dari keran air panas.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_matcha_powder.mp3",
+  "text": "bubuk matcha",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_matcha_powder_0.mp3",
+  "text": "Aku buka tutup bubuk matcha.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_matcha_powder_1.mp3",
+  "text": "Aku masukkan bubuk matcha ke cangkir.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_matcha_powder_2.mp3",
+  "text": "Aku tuang air panas ke bubuk matcha untuk menyeduh teh.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_matcha_powder_3.mp3",
+  "text": "Aku minum teh yang diseduh dari bubuk matcha.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_soy_sauce.mp3",
+  "text": "kecap asin",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_soy_sauce_0.mp3",
+  "text": "Aku tuang kecap asin ke piring kecil.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_soy_sauce_1.mp3",
+  "text": "Aku masukkan wasabi ke kecap asin.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_soy_sauce_2.mp3",
+  "text": "Aku celup sushi ke kecap asin.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_soy_sauce_3.mp3",
+  "text": "Setelah selesai pakai kecap asin, aku tutup botolnya.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_wasabi_ginger.mp3",
+  "text": "wasabi dan jahe",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_wasabi_ginger_0.mp3",
+  "text": "Aku ambil wasabi dan jahe ke piring kecil.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_wasabi_ginger_1.mp3",
+  "text": "Aku taruh wasabi dari wasabi dan jahe di atas sushi.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_wasabi_ginger_2.mp3",
+  "text": "Aku makan jahe dari wasabi dan jahe.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_wasabi_ginger_3.mp3",
+  "text": "Aku makan wasabi dan jahe supaya mulut terasa segar.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_plate_slot.mp3",
+  "text": "lubang piring",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_plate_slot_0.mp3",
+  "text": "Aku hitung piring yang sudah kosong di depan lubang piring.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_plate_slot_1.mp3",
+  "text": "Aku masukkan piring ke lubang piring.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_plate_slot_2.mp3",
+  "text": "Aku masukkan lima piring ke lubang piring.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_plate_slot_3.mp3",
+  "text": "Aku lihat jumlah piring yang sudah dimasukkan di layar sebelah lubang piring.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_gachapon.mp3",
+  "text": "mesin gacha",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_gachapon_0.mp3",
+  "text": "Kalau masukkan lima piring, aku bisa main mesin gacha.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_gachapon_1.mp3",
+  "text": "Aku tekan tombol mesin gacha.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_gachapon_2.mp3",
+  "text": "Kapsul keluar dari mesin gacha.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_gachapon_3.mp3",
+  "text": "Aku buka kapsul dari mesin gacha dan lihat hadiahnya.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_checkin_kiosk.mp3",
+  "text": "mesin antrean",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_checkin_kiosk_0.mp3",
+  "text": "Aku pilih jumlah orang di mesin antrean dekat pintu masuk.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_checkin_kiosk_1.mp3",
+  "text": "Aku tekan tombol di mesin antrean.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_checkin_kiosk_2.mp3",
+  "text": "Kertas nomor antrean keluar dari mesin antrean.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_checkin_kiosk_3.mp3",
+  "text": "Aku pegang kertas dari mesin antrean dan tunggu nomorku dipanggil.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_self_checkout.mp3",
+  "text": "kasir mandiri",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_self_checkout_0.mp3",
+  "text": "Setelah makan, aku pergi ke kasir mandiri.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_self_checkout_1.mp3",
+  "text": "Aku cek total di layar kasir mandiri.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_self_checkout_2.mp3",
+  "text": "Aku tap kartu di kasir mandiri untuk bayar.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_self_checkout_3.mp3",
+  "text": "Aku ambil struk di kasir mandiri.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_takeout_sushi.mp3",
+  "text": "sushi bawa pulang",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_takeout_sushi_0.mp3",
+  "text": "Aku pesan sushi bawa pulang.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_takeout_sushi_1.mp3",
+  "text": "Aku tunggu sampai sushi bawa pulang selesai dibuat.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_takeout_sushi_2.mp3",
+  "text": "Aku terima sushi bawa pulang.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_takeout_sushi_3.mp3",
+  "text": "Aku bawa sushi bawa pulang dan pulang ke rumah.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_u_counter.mp3",
+  "text": "konter bentuk U",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_u_counter_0.mp3",
+  "text": "Aku cari kursi di konter bentuk U.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_u_counter_1.mp3",
+  "text": "Aku duduk di kursi konter bentuk U.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_u_counter_2.mp3",
+  "text": "Aku pesan di konter bentuk U.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_u_counter_3.mp3",
+  "text": "Setelah selesai makan, aku berdiri dari konter bentuk U.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_sukiya_tablet.mp3",
+  "text": "tablet pesanan",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_sukiya_tablet_0.mp3",
+  "text": "Aku pilih gyudon di tablet pesanan.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_sukiya_tablet_1.mp3",
+  "text": "Aku pilih ukuran besar di tablet pesanan.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_sukiya_tablet_2.mp3",
+  "text": "Aku tambah paket sup miso dan telur onsen di tablet pesanan.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_sukiya_tablet_3.mp3",
+  "text": "Aku konfirmasi pesanan di tablet pesanan.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_gyudon_bowl.mp3",
+  "text": "gyudon",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_gyudon_bowl_0.mp3",
+  "text": "Pelayan membawakan gyudon.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_gyudon_bowl_1.mp3",
+  "text": "Aku taruh jahe merah di atas gyudon.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_gyudon_bowl_2.mp3",
+  "text": "Aku makan gyudon pakai sumpit.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_gyudon_bowl_3.mp3",
+  "text": "Aku sudah makan semua gyudon.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_miso_soup.mp3",
+  "text": "sup miso",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_miso_soup_0.mp3",
+  "text": "Sup miso datang bersama gyudon.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_miso_soup_1.mp3",
+  "text": "Aku pegang mangkuk sup miso.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_miso_soup_2.mp3",
+  "text": "Aku minum sup miso.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_miso_soup_3.mp3",
+  "text": "Aku juga makan tahu dan rumput laut di sup miso.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_onsen_egg.mp3",
+  "text": "telur onsen",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_onsen_egg_0.mp3",
+  "text": "Telur onsen dari paket datang di mangkuk kecil.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_onsen_egg_1.mp3",
+  "text": "Aku taruh telur onsen di atas gyudon.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_onsen_egg_2.mp3",
+  "text": "Aku pecahkan telur onsen dan campur dengan nasi.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_onsen_egg_3.mp3",
+  "text": "Aku makan telur onsen bersama gyudon.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_red_ginger.mp3",
+  "text": "jahe merah",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_red_ginger_0.mp3",
+  "text": "Aku ambil wadah jahe merah.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_red_ginger_1.mp3",
+  "text": "Aku tabur jahe merah ke gyudon.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_red_ginger_2.mp3",
+  "text": "Aku makan gyudon yang diberi jahe merah.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_red_ginger_3.mp3",
+  "text": "Aku kembalikan jahe merah ke tempatnya.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_shichimi.mp3",
+  "text": "bubuk cabai shichimi",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_shichimi_0.mp3",
+  "text": "Aku ambil bubuk cabai shichimi.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_shichimi_1.mp3",
+  "text": "Aku tabur sedikit bubuk cabai shichimi ke gyudon.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_shichimi_2.mp3",
+  "text": "Dengan bubuk cabai shichimi, gyudon jadi sedikit pedas.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_shichimi_3.mp3",
+  "text": "Aku kembalikan bubuk cabai shichimi ke tempatnya.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_dressing_bottle.mp3",
+  "text": "saus salad",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_dressing_bottle_0.mp3",
+  "text": "Aku pilih saus salad untuk salad.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_dressing_bottle_1.mp3",
+  "text": "Aku buka tutup saus salad.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_dressing_bottle_2.mp3",
+  "text": "Aku tuang saus salad ke salad.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_dressing_bottle_3.mp3",
+  "text": "Aku tutup saus salad lalu kembalikan.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_cold_tea_pitcher.mp3",
+  "text": "teko teh jelai",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_cold_tea_pitcher_0.mp3",
+  "text": "Ada teko teh jelai dingin di konter.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_cold_tea_pitcher_1.mp3",
+  "text": "Aku angkat teko teh jelai.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_cold_tea_pitcher_2.mp3",
+  "text": "Aku tuang teh jelai dari teko teh jelai ke gelas.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_cold_tea_pitcher_3.mp3",
+  "text": "Setelah minum teh jelai, aku kembalikan teko teh jelai.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_spoon_chopsticks.mp3",
+  "text": "tempat sumpit dan sendok",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_spoon_chopsticks_0.mp3",
+  "text": "Aku ambil sumpit dari tempat sumpit dan sendok.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_spoon_chopsticks_1.mp3",
+  "text": "Aku juga ambil sendok dari tempat sumpit dan sendok.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_spoon_chopsticks_2.mp3",
+  "text": "Aku taruh sumpit di sebelah tempat sumpit dan sendok.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_spoon_chopsticks_3.mp3",
+  "text": "Setelah makan, aku tidak kembalikan ke tempat sumpit dan sendok.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_takeout_kiosk.mp3",
+  "text": "mesin pesan bawa pulang",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_takeout_kiosk_0.mp3",
+  "text": "Aku berdiri di depan mesin pesan bawa pulang.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_takeout_kiosk_1.mp3",
+  "text": "Aku pilih gyudon di mesin pesan bawa pulang.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_takeout_kiosk_2.mp3",
+  "text": "Aku pilih cara bayar di mesin pesan bawa pulang.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_takeout_kiosk_3.mp3",
+  "text": "Aku ambil kertas pesanan dari mesin pesan bawa pulang.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_takeout_bag.mp3",
+  "text": "kantong bawa pulang",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_takeout_bag_0.mp3",
+  "text": "Pelayan masukkan gyudon ke kantong bawa pulang.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_takeout_bag_1.mp3",
+  "text": "Aku terima kantong bawa pulang.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_takeout_bag_2.mp3",
+  "text": "Aku cek isi kantong bawa pulang supaya tidak ada yang tertinggal.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_takeout_bag_3.mp3",
+  "text": "Aku bawa kantong bawa pulang pulang.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_sukiya_pay_machine.mp3",
+  "text": "mesin pembayaran",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_sukiya_pay_machine_0.mp3",
+  "text": "Setelah makan, aku pergi ke mesin pembayaran.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_sukiya_pay_machine_1.mp3",
+  "text": "Aku cek jumlahnya di layar mesin pembayaran.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_sukiya_pay_machine_2.mp3",
+  "text": "Aku masukkan uang ke mesin pembayaran.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_sukiya_pay_machine_3.mp3",
+  "text": "Aku ambil kembalian dan struk dari mesin pembayaran.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_tray_return.mp3",
+  "text": "tempat pengembalian nampan",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_tray_return_0.mp3",
+  "text": "Supaya bisa dikembalikan ke tempat pengembalian nampan, aku taruh piring kotor di nampan.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_tray_return_1.mp3",
+  "text": "Aku bawa nampan ke tempat pengembalian nampan.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_tray_return_2.mp3",
+  "text": "Aku taruh nampan di tempat pengembalian nampan.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_tray_return_3.mp3",
+  "text": "Setelah mengembalikan ke tempat pengembalian nampan, aku keluar dari restoran.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_room_kura_belt.mp3",
+  "text": "area ban berjalan",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_kura_belt_0.mp3",
+  "text": "Aku duduk di kursi area ban berjalan.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_kura_belt_1.mp3",
+  "text": "Aku ambil sushi di area ban berjalan.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_kura_belt_2.mp3",
+  "text": "Aku pakai layar sentuh di area ban berjalan.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_kura_belt_3.mp3",
+  "text": "Aku menikmati makan dengan santai di area ban berjalan.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_room_kura_table.mp3",
+  "text": "meja",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_kura_table_0.mp3",
+  "text": "Aku seduh teh dengan keran air panas di meja.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_kura_table_1.mp3",
+  "text": "Aku celup sushi ke kecap asin di meja.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_kura_table_2.mp3",
+  "text": "Aku masukkan piring ke lubang piring di meja.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_kura_table_3.mp3",
+  "text": "Aku main mesin gacha di sebelah meja.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_room_kura_checkout.mp3",
+  "text": "pintu masuk & kasir",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_kura_checkout_0.mp3",
+  "text": "Aku ambil nomor di mesin antrean di pintu masuk & kasir.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_kura_checkout_1.mp3",
+  "text": "Aku tunggu giliran di pintu masuk & kasir.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_kura_checkout_2.mp3",
+  "text": "Aku bayar di kasir mandiri di pintu masuk & kasir.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_kura_checkout_3.mp3",
+  "text": "Aku ambil sushi bawa pulang di pintu masuk & kasir.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_room_sukiya_counter.mp3",
+  "text": "konter",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_sukiya_counter_0.mp3",
+  "text": "Aku duduk di kursi konter.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_sukiya_counter_1.mp3",
+  "text": "Aku pakai tablet pesanan di konter.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_sukiya_counter_2.mp3",
+  "text": "Aku makan gyudon di konter.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_sukiya_counter_3.mp3",
+  "text": "Aku minum sup miso di konter.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_room_sukiya_condiments.mp3",
+  "text": "bumbu meja",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_sukiya_condiments_0.mp3",
+  "text": "Aku taruh jahe merah dari bumbu meja di atas gyudon.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_sukiya_condiments_1.mp3",
+  "text": "Aku tabur bubuk cabai shichimi dari bumbu meja.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_sukiya_condiments_2.mp3",
+  "text": "Aku tuang teh jelai dari teko di sebelah bumbu meja.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_sukiya_condiments_3.mp3",
+  "text": "Setelah pakai bumbu meja, aku kembalikan ke tempatnya.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_room_sukiya_takeout.mp3",
+  "text": "bawa pulang & kasir",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_sukiya_takeout_0.mp3",
+  "text": "Aku pesan di mesin pesan bawa pulang di area bawa pulang & kasir.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_sukiya_takeout_1.mp3",
+  "text": "Aku terima kantong bawa pulang di area bawa pulang & kasir.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_sukiya_takeout_2.mp3",
+  "text": "Aku bayar di mesin pembayaran di area bawa pulang & kasir.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_sukiya_takeout_3.mp3",
+  "text": "Aku kembalikan nampan ke tempat pengembalian nampan di area bawa pulang & kasir.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
   "file": "id/d_garden_1_0.mp3",
   "text": "Bunganya cantik, ya.",
   "voice": "id-ID-GadisNeural"
@@ -16517,6 +19017,126 @@
  {
   "file": "id/d_rest_checkout_1_3.mp3",
   "text": "Toiletnya di ujung sini. Kamu bisa cuci tangan di wastafel toilet. Bawa pulangnya juga di sini.",
+  "voice": "id-ID-ArdiNeural"
+ },
+ {
+  "file": "id/d_kura_checkin_1_0.mp3",
+  "text": "Permisi, kami berdua. Aku ambil nomor di mesin antrean.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/d_kura_checkin_1_1.mp3",
+  "text": "Baik, pilih jumlah orang di layar mesin antrean.",
+  "voice": "id-ID-ArdiNeural"
+ },
+ {
+  "file": "id/d_kura_checkin_1_2.mp3",
+  "text": "Nomornya berapa? Kira-kira berapa lama nunggunya?",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/d_kura_checkin_1_3.mp3",
+  "text": "Nomor dua belas. Tunggu sebentar, ya. Kalau dipanggil, silakan ke kursi booth.",
+  "voice": "id-ID-ArdiNeural"
+ },
+ {
+  "file": "id/d_kura_belt_1_0.mp3",
+  "text": "Aku buka penutup sushi di ban berjalan, lalu ambil piring sushi ini.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/d_kura_belt_1_1.mp3",
+  "text": "Bagus. Aku mau makan salmon, jadi aku pesan di layar sentuh.",
+  "voice": "id-ID-ArdiNeural"
+ },
+ {
+  "file": "id/d_kura_belt_1_2.mp3",
+  "text": "Aku keluarin air panas dari keran air panas, lalu seduh bubuk teh hijau.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/d_kura_belt_1_3.mp3",
+  "text": "Iya, matcha panasnya enak. Tolong ambilkan kecap asin juga.",
+  "voice": "id-ID-ArdiNeural"
+ },
+ {
+  "file": "id/d_kura_pay_1_0.mp3",
+  "text": "Kalau aku masukin lima piring ke lubang piring, aku bisa main mesin gacha.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/d_kura_pay_1_1.mp3",
+  "text": "Asyik, menang! Mainannya lucu, ya.",
+  "voice": "id-ID-ArdiNeural"
+ },
+ {
+  "file": "id/d_kura_pay_1_2.mp3",
+  "text": "Makasih makanannya. Ayo bayar di kasir mandiri.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/d_kura_pay_1_3.mp3",
+  "text": "Iya, jumlah piringnya muncul di kasir mandiri. Aku bayar pakai kartu.",
+  "voice": "id-ID-ArdiNeural"
+ },
+ {
+  "file": "id/d_sukiya_order_1_0.mp3",
+  "text": "Selamat datang. Silakan duduk di kursi U字カウンター yang kamu suka.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/d_sukiya_order_1_1.mp3",
+  "text": "Terima kasih. Aku pesan gyudon porsi besar di tablet pesanan.",
+  "voice": "id-ID-ArdiNeural"
+ },
+ {
+  "file": "id/d_sukiya_order_1_2.mp3",
+  "text": "Bisa juga jadi paket dengan sup miso dan telur setengah matang.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/d_sukiya_order_1_3.mp3",
+  "text": "Iya, aku mau paket itu.",
+  "voice": "id-ID-ArdiNeural"
+ },
+ {
+  "file": "id/d_sukiya_cond_1_0.mp3",
+  "text": "Boleh aku taruh jahe merah di atas gyudon?",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/d_sukiya_cond_1_1.mp3",
+  "text": "Tentu. Kalau ditabur sedikit bubuk cabai shichimi juga enak.",
+  "voice": "id-ID-ArdiNeural"
+ },
+ {
+  "file": "id/d_sukiya_cond_1_2.mp3",
+  "text": "Aku tuangin teh jelai dingin dari teko teh jelai, ya.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/d_sukiya_cond_1_3.mp3",
+  "text": "Makasih. Tolong ambil sendok dari tempat sumpit dan sendok juga.",
+  "voice": "id-ID-ArdiNeural"
+ },
+ {
+  "file": "id/d_sukiya_pay_1_0.mp3",
+  "text": "Aku sudah pesan gyudon di mesin pesan bawa pulang.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/d_sukiya_pay_1_1.mp3",
+  "text": "Terima kasih. Kantong bawa pulangnya di sini.",
+  "voice": "id-ID-ArdiNeural"
+ },
+ {
+  "file": "id/d_sukiya_pay_1_2.mp3",
+  "text": "Kalau yang dimakan di sini, bayarnya di mesin pembayaran?",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/d_sukiya_pay_1_3.mp3",
+  "text": "Iya, silakan bayar di mesin pembayaran. Tolong taruh nampannya di tempat pengembalian nampan.",
   "voice": "id-ID-ArdiNeural"
  },
  {
@@ -21830,6 +24450,856 @@
   "voice": "en-US-JennyNeural"
  },
  {
+  "file": "en/w_conveyor_belt.mp3",
+  "text": "conveyor belt",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_conveyor_belt_0.mp3",
+  "text": "I sit at the conveyor belt and watch the sushi go by.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_conveyor_belt_1.mp3",
+  "text": "I take the sushi I like from the conveyor belt.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_conveyor_belt_2.mp3",
+  "text": "I eat the sushi from the conveyor belt.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_conveyor_belt_3.mp3",
+  "text": "If the sushi I want isn't there, I wait for the conveyor belt.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_sushi_cover.mp3",
+  "text": "sushi cover",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_sushi_cover_0.mp3",
+  "text": "The sushi cover sits over the sushi.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_sushi_cover_1.mp3",
+  "text": "I lift the sushi cover.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_sushi_cover_2.mp3",
+  "text": "I take off the sushi cover and pick up the sushi.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_sushi_cover_3.mp3",
+  "text": "I put the sushi cover next to the plate.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_sushi_plate.mp3",
+  "text": "sushi plate",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_sushi_plate_0.mp3",
+  "text": "I put the sushi plate on the table.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_sushi_plate_1.mp3",
+  "text": "I dip the sushi on the sushi plate in soy sauce.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_sushi_plate_2.mp3",
+  "text": "I eat the sushi on the sushi plate.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_sushi_plate_3.mp3",
+  "text": "I stack the empty sushi plates.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_touch_screen.mp3",
+  "text": "touch screen",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_touch_screen_0.mp3",
+  "text": "I look for the sushi I want on the touch screen.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_touch_screen_1.mp3",
+  "text": "I tap the touch screen and order salmon.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_touch_screen_2.mp3",
+  "text": "I also order tea on the touch screen.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_touch_screen_3.mp3",
+  "text": "When the sushi I ordered arrives, I check it on the touch screen.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_booth_seat.mp3",
+  "text": "booth seat",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_booth_seat_0.mp3",
+  "text": "I'm shown to a booth seat.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_booth_seat_1.mp3",
+  "text": "I sit in the booth seat.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_booth_seat_2.mp3",
+  "text": "I sit in the booth seat and eat sushi with my family.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_booth_seat_3.mp3",
+  "text": "After the meal, I get up from the booth seat.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_hot_water_tap.mp3",
+  "text": "hot water tap",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_hot_water_tap_0.mp3",
+  "text": "I look at the hot water tap beside the table.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_hot_water_tap_1.mp3",
+  "text": "I put a tea cup under the hot water tap.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_hot_water_tap_2.mp3",
+  "text": "I press the hot water tap and get hot water.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_hot_water_tap_3.mp3",
+  "text": "I make tea with hot water from the hot water tap.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_matcha_powder.mp3",
+  "text": "matcha powder",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_matcha_powder_0.mp3",
+  "text": "I open the lid of the matcha powder.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_matcha_powder_1.mp3",
+  "text": "I put matcha powder into the tea cup.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_matcha_powder_2.mp3",
+  "text": "I pour hot water onto the matcha powder and make tea.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_matcha_powder_3.mp3",
+  "text": "I drink the tea made with the matcha powder.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_soy_sauce.mp3",
+  "text": "soy sauce",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_soy_sauce_0.mp3",
+  "text": "I pour soy sauce into a small dish.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_soy_sauce_1.mp3",
+  "text": "I add wasabi to the soy sauce.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_soy_sauce_2.mp3",
+  "text": "I dip the sushi in the soy sauce.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_soy_sauce_3.mp3",
+  "text": "When I'm done with the soy sauce, I close the lid.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_wasabi_ginger.mp3",
+  "text": "wasabi and ginger",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_wasabi_ginger_0.mp3",
+  "text": "I take some wasabi and ginger onto a small plate.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_wasabi_ginger_1.mp3",
+  "text": "I put wasabi from the wasabi and ginger on the sushi.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_wasabi_ginger_2.mp3",
+  "text": "I eat the ginger from the wasabi and ginger.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_wasabi_ginger_3.mp3",
+  "text": "I eat the wasabi and ginger to freshen my mouth.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_plate_slot.mp3",
+  "text": "plate slot",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_plate_slot_0.mp3",
+  "text": "I count the empty plates in front of the plate slot.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_plate_slot_1.mp3",
+  "text": "I put a plate into the plate slot.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_plate_slot_2.mp3",
+  "text": "I put five plates into the plate slot.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_plate_slot_3.mp3",
+  "text": "I check the number of plates on the screen next to the plate slot.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_gachapon.mp3",
+  "text": "gacha machine",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_gachapon_0.mp3",
+  "text": "When you put in five plates, you get to play the gacha machine.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_gachapon_1.mp3",
+  "text": "I press the button on the gacha machine.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_gachapon_2.mp3",
+  "text": "A capsule comes out of the gacha machine.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_gachapon_3.mp3",
+  "text": "I open the capsule from the gacha machine and look at the prize.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_checkin_kiosk.mp3",
+  "text": "check-in kiosk",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_checkin_kiosk_0.mp3",
+  "text": "I choose the number of people on the check-in kiosk at the entrance.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_checkin_kiosk_1.mp3",
+  "text": "I press the button on the check-in kiosk.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_checkin_kiosk_2.mp3",
+  "text": "A numbered ticket comes out of the check-in kiosk.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_checkin_kiosk_3.mp3",
+  "text": "I hold the ticket from the check-in kiosk and wait for my number to be called.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_self_checkout.mp3",
+  "text": "self-checkout",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_self_checkout_0.mp3",
+  "text": "After the meal, I go to the self-checkout.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_self_checkout_1.mp3",
+  "text": "I check the total on the self-checkout screen.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_self_checkout_2.mp3",
+  "text": "I tap my card on the self-checkout to pay.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_self_checkout_3.mp3",
+  "text": "I take the receipt from the self-checkout.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_takeout_sushi.mp3",
+  "text": "takeout sushi",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_takeout_sushi_0.mp3",
+  "text": "I order takeout sushi.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_takeout_sushi_1.mp3",
+  "text": "I wait until the takeout sushi is ready.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_takeout_sushi_2.mp3",
+  "text": "I pick up the takeout sushi.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_takeout_sushi_3.mp3",
+  "text": "I carry the takeout sushi and go home.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_u_counter.mp3",
+  "text": "U-shaped counter",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_u_counter_0.mp3",
+  "text": "I look for a seat at the U-shaped counter.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_u_counter_1.mp3",
+  "text": "I sit on a stool at the U-shaped counter.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_u_counter_2.mp3",
+  "text": "I order at the U-shaped counter.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_u_counter_3.mp3",
+  "text": "When I finish eating, I get up from the U-shaped counter.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_sukiya_tablet.mp3",
+  "text": "order tablet",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_sukiya_tablet_0.mp3",
+  "text": "I choose gyudon on the order tablet.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_sukiya_tablet_1.mp3",
+  "text": "I choose the large size on the order tablet.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_sukiya_tablet_2.mp3",
+  "text": "I add a miso soup and soft-boiled egg set on the order tablet.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_sukiya_tablet_3.mp3",
+  "text": "I confirm my order on the order tablet.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_gyudon_bowl.mp3",
+  "text": "gyudon",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_gyudon_bowl_0.mp3",
+  "text": "The staff brings the gyudon.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_gyudon_bowl_1.mp3",
+  "text": "I put red ginger on the gyudon.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_gyudon_bowl_2.mp3",
+  "text": "I eat the gyudon with chopsticks.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_gyudon_bowl_3.mp3",
+  "text": "I ate all of the gyudon.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_miso_soup.mp3",
+  "text": "miso soup",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_miso_soup_0.mp3",
+  "text": "The miso soup comes together with the gyudon.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_miso_soup_1.mp3",
+  "text": "I hold the bowl of miso soup.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_miso_soup_2.mp3",
+  "text": "I drink the miso soup.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_miso_soup_3.mp3",
+  "text": "I also eat the tofu and seaweed in the miso soup.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_onsen_egg.mp3",
+  "text": "soft-boiled egg",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_onsen_egg_0.mp3",
+  "text": "The soft-boiled egg from the set comes in a small bowl.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_onsen_egg_1.mp3",
+  "text": "I put the soft-boiled egg on top of the gyudon.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_onsen_egg_2.mp3",
+  "text": "I break the soft-boiled egg and mix it with the rice.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_onsen_egg_3.mp3",
+  "text": "I eat the soft-boiled egg together with the gyudon.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_red_ginger.mp3",
+  "text": "red ginger",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_red_ginger_0.mp3",
+  "text": "I pick up the red ginger container.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_red_ginger_1.mp3",
+  "text": "I sprinkle red ginger on the gyudon.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_red_ginger_2.mp3",
+  "text": "I eat the gyudon topped with red ginger.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_red_ginger_3.mp3",
+  "text": "I put the red ginger back where it was.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_shichimi.mp3",
+  "text": "shichimi pepper",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_shichimi_0.mp3",
+  "text": "I pick up the shichimi pepper.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_shichimi_1.mp3",
+  "text": "I sprinkle a little shichimi pepper on the gyudon.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_shichimi_2.mp3",
+  "text": "The shichimi pepper makes the gyudon a little spicy.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_shichimi_3.mp3",
+  "text": "I put the shichimi pepper back where it was.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_dressing_bottle.mp3",
+  "text": "dressing",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_dressing_bottle_0.mp3",
+  "text": "I choose a dressing for the salad.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_dressing_bottle_1.mp3",
+  "text": "I open the dressing bottle.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_dressing_bottle_2.mp3",
+  "text": "I pour dressing on the salad.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_dressing_bottle_3.mp3",
+  "text": "I close the dressing and put it back.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_cold_tea_pitcher.mp3",
+  "text": "barley tea pitcher",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_cold_tea_pitcher_0.mp3",
+  "text": "There's a cold barley tea pitcher on the counter.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_cold_tea_pitcher_1.mp3",
+  "text": "I lift the barley tea pitcher.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_cold_tea_pitcher_2.mp3",
+  "text": "I pour barley tea from the barley tea pitcher into a glass.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_cold_tea_pitcher_3.mp3",
+  "text": "After drinking the barley tea, I put the barley tea pitcher back.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_spoon_chopsticks.mp3",
+  "text": "chopstick and spoon holder",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_spoon_chopsticks_0.mp3",
+  "text": "I take chopsticks from the chopstick and spoon holder.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_spoon_chopsticks_1.mp3",
+  "text": "I also take a spoon from the chopstick and spoon holder.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_spoon_chopsticks_2.mp3",
+  "text": "I lay the chopsticks next to the chopstick and spoon holder.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_spoon_chopsticks_3.mp3",
+  "text": "When I finish eating, I don't put them back in the chopstick and spoon holder.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_takeout_kiosk.mp3",
+  "text": "takeout order machine",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_takeout_kiosk_0.mp3",
+  "text": "I stand in front of the takeout order machine.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_takeout_kiosk_1.mp3",
+  "text": "I choose gyudon on the takeout order machine.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_takeout_kiosk_2.mp3",
+  "text": "I choose how to pay on the takeout order machine.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_takeout_kiosk_3.mp3",
+  "text": "I take the order slip from the takeout order machine.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_takeout_bag.mp3",
+  "text": "takeout bag",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_takeout_bag_0.mp3",
+  "text": "The staff puts the gyudon into the takeout bag.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_takeout_bag_1.mp3",
+  "text": "I take the takeout bag.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_takeout_bag_2.mp3",
+  "text": "I check inside the takeout bag to make sure nothing is missing.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_takeout_bag_3.mp3",
+  "text": "I carry the takeout bag home.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_sukiya_pay_machine.mp3",
+  "text": "payment machine",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_sukiya_pay_machine_0.mp3",
+  "text": "After the meal, I go to the payment machine.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_sukiya_pay_machine_1.mp3",
+  "text": "I check the amount on the payment machine screen.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_sukiya_pay_machine_2.mp3",
+  "text": "I put money into the payment machine.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_sukiya_pay_machine_3.mp3",
+  "text": "I take the change and the receipt from the payment machine.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_tray_return.mp3",
+  "text": "tray return",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_tray_return_0.mp3",
+  "text": "To return it to the tray return, I put the used dishes on a tray.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_tray_return_1.mp3",
+  "text": "I carry the tray to the tray return.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_tray_return_2.mp3",
+  "text": "I put the tray on the tray return.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_tray_return_3.mp3",
+  "text": "After returning it to the tray return, I leave the restaurant.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_room_kura_belt.mp3",
+  "text": "conveyor belt area",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_kura_belt_0.mp3",
+  "text": "I sit down in the conveyor belt area.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_kura_belt_1.mp3",
+  "text": "I take sushi in the conveyor belt area.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_kura_belt_2.mp3",
+  "text": "I use the touch screen in the conveyor belt area.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_kura_belt_3.mp3",
+  "text": "I enjoy my meal slowly in the conveyor belt area.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_room_kura_table.mp3",
+  "text": "table",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_kura_table_0.mp3",
+  "text": "I make tea with the hot water tap at the table.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_kura_table_1.mp3",
+  "text": "I dip sushi in the soy sauce at the table.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_kura_table_2.mp3",
+  "text": "I put plates into the plate slot at the table.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_kura_table_3.mp3",
+  "text": "I play the gacha machine beside the table.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_room_kura_checkout.mp3",
+  "text": "entrance & checkout",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_kura_checkout_0.mp3",
+  "text": "I get a number from the check-in kiosk at the entrance & checkout.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_kura_checkout_1.mp3",
+  "text": "I wait for my turn at the entrance & checkout.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_kura_checkout_2.mp3",
+  "text": "I pay at the self-checkout in the entrance & checkout area.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_kura_checkout_3.mp3",
+  "text": "I pick up takeout sushi at the entrance & checkout.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_room_sukiya_counter.mp3",
+  "text": "counter",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_sukiya_counter_0.mp3",
+  "text": "I sit on a stool at the counter.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_sukiya_counter_1.mp3",
+  "text": "I use the order tablet at the counter.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_sukiya_counter_2.mp3",
+  "text": "I eat gyudon at the counter.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_sukiya_counter_3.mp3",
+  "text": "I drink miso soup at the counter.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_room_sukiya_condiments.mp3",
+  "text": "table condiments",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_sukiya_condiments_0.mp3",
+  "text": "I put red ginger from the table condiments on the gyudon.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_sukiya_condiments_1.mp3",
+  "text": "I sprinkle shichimi pepper from the table condiments.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_sukiya_condiments_2.mp3",
+  "text": "I pour barley tea from the pitcher beside the table condiments.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_sukiya_condiments_3.mp3",
+  "text": "After using the table condiments, I put them back.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_room_sukiya_takeout.mp3",
+  "text": "takeout & checkout",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_sukiya_takeout_0.mp3",
+  "text": "I order at the takeout order machine in the takeout & checkout area.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_sukiya_takeout_1.mp3",
+  "text": "I pick up the takeout bag at the takeout & checkout.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_sukiya_takeout_2.mp3",
+  "text": "I pay at the payment machine in the takeout & checkout area.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_sukiya_takeout_3.mp3",
+  "text": "I return the tray to the tray return in the takeout & checkout area.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
   "file": "en/d_garden_1_0.mp3",
   "text": "What pretty flowers!",
   "voice": "en-US-JennyNeural"
@@ -22637,6 +26107,126 @@
  {
   "file": "en/d_rest_checkout_1_3.mp3",
   "text": "The restroom is at the back here. You can wash your hands at the restroom sink. Takeout is here too.",
+  "voice": "en-US-GuyNeural"
+ },
+ {
+  "file": "en/d_kura_checkin_1_0.mp3",
+  "text": "Excuse me, two people. I'll take a number at the check-in kiosk.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/d_kura_checkin_1_1.mp3",
+  "text": "Sure, please choose the number of people on the check-in kiosk screen.",
+  "voice": "en-US-GuyNeural"
+ },
+ {
+  "file": "en/d_kura_checkin_1_2.mp3",
+  "text": "What's my number? About how long is the wait?",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/d_kura_checkin_1_3.mp3",
+  "text": "Number twelve. Please wait a little. When you're called, please go to a booth seat.",
+  "voice": "en-US-GuyNeural"
+ },
+ {
+  "file": "en/d_kura_belt_1_0.mp3",
+  "text": "I'll open the sushi cover on the conveyor belt and take this sushi plate.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/d_kura_belt_1_1.mp3",
+  "text": "Nice. I want salmon, so I'll order it on the touch screen.",
+  "voice": "en-US-GuyNeural"
+ },
+ {
+  "file": "en/d_kura_belt_1_2.mp3",
+  "text": "I'll get hot water from the hot water tap and make powdered green tea.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/d_kura_belt_1_3.mp3",
+  "text": "Yeah, hot matcha is delicious. Pass the soy sauce too.",
+  "voice": "en-US-GuyNeural"
+ },
+ {
+  "file": "en/d_kura_pay_1_0.mp3",
+  "text": "If I put five plates into the plate slot, I can play the gacha machine.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/d_kura_pay_1_1.mp3",
+  "text": "Yay, I won! What a cute toy.",
+  "voice": "en-US-GuyNeural"
+ },
+ {
+  "file": "en/d_kura_pay_1_2.mp3",
+  "text": "Thanks for the meal. Let's pay at the self-checkout.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/d_kura_pay_1_3.mp3",
+  "text": "Yes, the plate count is showing on the self-checkout. I'll pay by card.",
+  "voice": "en-US-GuyNeural"
+ },
+ {
+  "file": "en/d_sukiya_order_1_0.mp3",
+  "text": "Welcome. Please take any seat you like at the U-shaped counter.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/d_sukiya_order_1_1.mp3",
+  "text": "Thank you. I'll order a large gyudon on the order tablet.",
+  "voice": "en-US-GuyNeural"
+ },
+ {
+  "file": "en/d_sukiya_order_1_2.mp3",
+  "text": "You can also make it a set with miso soup and a soft-boiled egg.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/d_sukiya_order_1_3.mp3",
+  "text": "Yes, that set, please.",
+  "voice": "en-US-GuyNeural"
+ },
+ {
+  "file": "en/d_sukiya_cond_1_0.mp3",
+  "text": "Can I put red ginger on the gyudon?",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/d_sukiya_cond_1_1.mp3",
+  "text": "Of course. It's tasty if you sprinkle a little shichimi pepper too.",
+  "voice": "en-US-GuyNeural"
+ },
+ {
+  "file": "en/d_sukiya_cond_1_2.mp3",
+  "text": "I'll pour cold barley tea from the barley tea pitcher.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/d_sukiya_cond_1_3.mp3",
+  "text": "Thanks. Please grab a spoon from the chopstick and spoon holder too.",
+  "voice": "en-US-GuyNeural"
+ },
+ {
+  "file": "en/d_sukiya_pay_1_0.mp3",
+  "text": "I ordered gyudon at the takeout order machine.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/d_sukiya_pay_1_1.mp3",
+  "text": "Thank you. Your takeout bag is here.",
+  "voice": "en-US-GuyNeural"
+ },
+ {
+  "file": "en/d_sukiya_pay_1_2.mp3",
+  "text": "For what I ate inside, do I pay at the payment machine?",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/d_sukiya_pay_1_3.mp3",
+  "text": "Yes, please pay at the payment machine. Please put the tray in the tray return.",
   "voice": "en-US-GuyNeural"
  }
 ]

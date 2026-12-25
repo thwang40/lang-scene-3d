@@ -4,9 +4,11 @@ import { OrbitControls } from "three/examples/jsm/controls/OrbitControls.js";
 import { RoomEnvironment } from "three/examples/jsm/environments/RoomEnvironment.js";
 import { buildHome } from "./models/home.js";
 import { buildRestaurant } from "./models/restaurant.js";
+import { buildKurasushi } from "./models/kurasushi.js";
+import { buildSukiya } from "./models/sukiya.js";
 import { CATEGORY } from "./data/categories.js";
 import { createAnimator } from "./animations.js";
-const BUILDERS = { home: buildHome, restaurant: buildRestaurant }; // 新的大分類場景在這裡登錄
+const BUILDERS = { home: buildHome, restaurant: buildRestaurant, kurasushi: buildKurasushi, sukiya: buildSukiya }; // 新的大分類場景在這裡登錄
 
 export function createScene(canvas, category, { onPick, onHover } = {}) {
   const renderer = new THREE.WebGLRenderer({ canvas, antialias: true, alpha: true, preserveDrawingBuffer: false });
@@ -62,7 +64,7 @@ export function createScene(canvas, category, { onPick, onHover } = {}) {
     activeFloor = floor || null; activeRoom = roomId || null; setOpenBuilding(null); applyFloor(activeFloor);
     const r = category.rooms.find((x) => x.id === roomId);
     if (r) { const v = roomView(r); flyTo(v.pos, v.target); const [x0, z0, x1, z1] = r.bounds; const y = floorY(r.floor) + 0.04; outline.geometry.setFromPoints([[x0, z0], [x1, z0], [x1, z1], [x0, z1]].map(([x, z]) => v3(x, y, z))); outline.visible = true; }
-    else { const v = viewsOf()[floor || "all"] || viewsOf().all; flyTo(v.pos.clone(), v.target.clone()); outline.visible = false; }
+    else { const v = viewsOf()[floor || "all"] || viewsOf().all; const pos = v.pos.clone(), tgt = v.target.clone(); if (innerWidth <= 860 && (catId === "kurasushi" || catId === "sukiya")) pos.sub(tgt).multiplyScalar(1.38).add(tgt); flyTo(pos, tgt); outline.visible = false; }
     dimT = r ? 1 : 0;
   }
   const shown = (o) => { for (let p = o; p; p = p.parent) if (!p.visible) return false; return true; };
@@ -154,6 +156,8 @@ export function createScene(canvas, category, { onPick, onHover } = {}) {
           if (st.tf !== tf) { el.style.transform = tf; st.tf = tf; }
           const sel = id === selected, mk = marked.has(id); if (st.sel !== sel) { el.classList.toggle("sel", sel); st.sel = sel; } if (st.mk !== mk) { el.classList.toggle("mark", mk); st.mk = mk; }
           const z = String(1000 - Math.round(tmp.z * 900)); if (st.z !== z) { el.style.zIndex = z; st.z = z; } } } }
+    // 迴轉輸送帶：壽司盤持續移動（只改位置，不重算陰影貼圖，轉視角仍順暢）
+    const belt = roots[catId] && roots[catId].userData.belt; if (belt && roots[catId].visible) belt.place(now / 1000 * belt.speed);
     const moving = anim.isPlaying() || anim.particleCount > 0;
     if (shadowDirty || moving || frame.wasMoving) renderer.shadowMap.needsUpdate = true; shadowDirty = false; frame.wasMoving = moving;
     renderer.render(scene, camera); requestAnimationFrame(frame);
@@ -173,7 +177,7 @@ export function createScene(canvas, category, { onPick, onHover } = {}) {
     outline.visible = false; hoverId = null;
     for (const [id, el] of Object.entries(pins)) { el.style.display = "none"; pinState[id].disp = "none"; }
     labelVer++; shadowDirty = true; renderer.shadowMap.needsUpdate = true;
-    const v = viewsOf().all; camera.position.copy(v.pos); controls.target.copy(v.target); controls.update();
+    const v = viewsOf().all; const pos = v.pos.clone(), tgt = v.target.clone(); if (innerWidth <= 860 && (cid === "kurasushi" || cid === "sukiya")) pos.sub(tgt).multiplyScalar(1.45).add(tgt); camera.position.copy(pos); controls.target.copy(tgt); controls.update();
   }
   let curLang = null;
   return { setCategory, get category() { return catId; }, get roots() { return roots; }, setView, setIsolate, setLang, get isolate() { return isolate; }, focusObject, clearSelection, highlightRoom, mark, flash, setLabels, setLabelsVisible, setLabelFilter, objects, floors, anim, roomFloor, get activeRoom() { return activeRoom; }, get activeFloor() { return activeFloor; }, get openBuilding() { return openBuilding; }, updateMobileOffset, get viewShift() { return viewShift; }, setOpenBuilding, enterBuilding, exitBuilding, camera, controls, renderer };

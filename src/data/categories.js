@@ -34,7 +34,7 @@ export const CATEGORIES = [
     ],
   },
   {
-    id: "restaurant", zh: "餐廳", emoji: "🍜", builder: "restaurant", singleFloor: true, overviewZh: "全廳總覽",
+    id: "restaurant", zh: "餐廳", emoji: "🍜", builder: "restaurant", parent: "restaurant", switchZh: "🍜 拉麵食堂", singleFloor: true, overviewZh: "全廳總覽",
     subtitle: "入口候位＋用餐座位＋料理餐點＋吧台出餐＋結帳洗手間",
     name: { ja: J("レストラン", "レストラン", "resutoran"), id: { text: "Restoran" }, en: { text: "Restaurant" } },
     views: { all: { pos: [11, 13.5, 19], target: [0, 0.4, 0.3] }, R: { pos: [11, 13.5, 19], target: [0, 0.4, 0.3] } },
@@ -47,5 +47,32 @@ export const CATEGORIES = [
       { id: "rest_checkout", floor: "R", zh: "結帳櫃檯・洗手間", emoji: "🧾", bounds: [4.4, -6, 8, 5.4], view: { pos: [1.0, 8.2, 4.6], target: [6.3, 0.5, -0.8] }, name: { ja: J("レジ・トイレ", "レジ・トイレ", "reji toire"), id: { text: "Kasir & Toilet" }, en: { text: "Checkout & Restroom" } } },
     ],
   },
+  {
+    id: "kurasushi", parent: "restaurant", zh: "藏壽司", emoji: "🍣", switchZh: "🍣 藏壽司 Kura", builder: "kurasushi", singleFloor: true, overviewZh: "全廳總覽",
+    subtitle: "迴轉軌道座位＋桌邊自助調味料＋入口自助結帳",
+    name: { ja: J("くら寿司", "くら寿司", "kura sushi"), id: { text: "Kura Sushi" }, en: { text: "Kura Sushi" } },
+    views: { all: { pos: [0.6, 15.2, 16.8], target: [0, 0.3, 0.1] }, K: { pos: [0.6, 15.2, 16.8], target: [0, 0.3, 0.1] } },
+    floors: [{ id: "K", zh: "藏壽司", emoji: "🍣", level: 0 }],
+    rooms: [
+      { id: "kura_belt", floor: "K", zh: "迴轉軌道・座位區", emoji: "🍣", bounds: [-7, -2.6, 7, 3.8], view: { pos: [0.5, 6.2, 7.6], target: [0, 0.8, -0.3] }, name: { ja: J("回転レーン", "かいてんレーン", "kaiten reen"), id: { text: "Area Ban Berjalan" }, en: { text: "Conveyor Belt Area" } } },
+      { id: "kura_table", floor: "K", zh: "桌邊自助・調味料區", emoji: "🍵", bounds: [-4.6, 0.6, 6.4, 1.8], view: { pos: [0.6, 3.6, 5.4], target: [0.4, 0.9, 1.2] }, name: { ja: J("テーブル", "テーブル", "teeburu"), id: { text: "Meja" }, en: { text: "Table Condiments" } } },
+      { id: "kura_checkout", floor: "K", zh: "入口・自助結帳區", emoji: "🧾", bounds: [-7, 3.6, 7, 5.2], view: { pos: [0.2, 5.4, -0.6], target: [0.2, 0.6, 4.4] }, name: { ja: J("入口・レジ", "いりぐち・レジ", "iriguchi reji"), id: { text: "Pintu Masuk & Kasir" }, en: { text: "Entrance & Checkout" } } },
+    ],
+  },
+  {
+    id: "sukiya", parent: "restaurant", zh: "すき家", emoji: "🍛", switchZh: "🍛 すき家 Sukiya", builder: "sukiya", singleFloor: true, overviewZh: "全廳總覽",
+    subtitle: "U 型吧台點餐＋桌邊配料飲水＋外帶自助收銀",
+    name: { ja: J("すき家", "すきや", "sukiya"), id: { text: "Sukiya" }, en: { text: "Sukiya" } },
+    views: { all: { pos: [0.4, 15.4, 16.6], target: [-0.2, 0.3, -0.2] }, S: { pos: [0.4, 15.4, 16.6], target: [-0.2, 0.3, -0.2] } },
+    floors: [{ id: "S", zh: "すき家", emoji: "🍛", level: 0 }],
+    rooms: [
+      { id: "sukiya_counter", floor: "S", zh: "U 型吧台・點餐區", emoji: "🍛", bounds: [-4.6, -4.4, 3.2, -0.2], view: { pos: [-0.6, 5.2, 3.2], target: [-0.6, 0.8, -2.8] }, name: { ja: J("カウンター", "カウンター", "kauntaa"), id: { text: "Konter" }, en: { text: "Counter" } } },
+      { id: "sukiya_condiments", floor: "S", zh: "桌邊配料・飲水區", emoji: "🫚", bounds: [-4.0, -3.0, 2.8, -0.8], view: { pos: [-0.6, 4.2, 1.6], target: [-0.8, 1.0, -2.2] }, name: { ja: J("薬味", "やくみ", "yakumi"), id: { text: "Bumbu Meja" }, en: { text: "Table Condiments" } } },
+      { id: "sukiya_takeout", floor: "S", zh: "外帶・自助收銀區", emoji: "🥡", bounds: [-7, 2.8, 7, 5.2], view: { pos: [0.4, 5.6, -0.4], target: [0.4, 0.6, 4.0] }, name: { ja: J("テイクアウト・レジ", "テイクアウト・レジ", "teikuauto reji"), id: { text: "Bawa Pulang & Kasir" }, en: { text: "Takeout & Checkout" } } },
+    ],
+  },
 ];
 export const CATEGORY = Object.fromEntries(CATEGORIES.map((c) => [c.id, c]));
+// 🍜 餐廳的店型（拉麵食堂／藏壽司／すき家…）。新店型：加一個 parent: "restaurant" 的分類＋場景建構器即可。
+export const RESTAURANT_TYPES = CATEGORIES.filter((c) => c.parent === "restaurant");
+export const TOP_CATEGORIES = CATEGORIES.filter((c) => !c.parent || c.parent === c.id);

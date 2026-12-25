@@ -567,6 +567,17 @@ curl -s -o /dev/null -w "%{http_code}\n" https://thwang40.github.io/lang-scene-3
 
 | 2026-12-25 | Grok Bot | v11：新增大分類 **🍜 餐廳（restaurant）**。`大分類` 下拉可在 🏠 家裡 ↔ 🍜 餐廳 切換（🚉 車站、🛒 超市、🏢 辦公室仍為「即將推出」）。餐廳為單層開放剖面日式休閒餐廳，5 個分區：入口・候位區、用餐座位區、料理・餐點區、吧台・出餐口、結帳櫃檯・洗手間；新增 29 個 3D 物品＋5 張空間卡＝34 個單字、136 句短句（每項 4 句，日文皆有ます形＋辞書形與 grammar）、5 段情境對話。與家裡撞名的三個 id 改為 `rest_menu`、`rest_cash_register`、`rest_receipt`，其餘新 id 皆唯一，既有家裡的 🏷 註記、⭐ 複習、已學習紀錄不受影響。新增 706 個 MP3。`scripts/verify/live-check.mjs` 增加餐廳切換檢查。 | （本次 commit） |
 
+| 2026-12-25 | Grok Bot | v12：🍜 餐廳 內新增店型 **🍣 藏壽司（kurasushi）** 與 **🍛 すき家（sukiya）**，與原本的 **🍜 拉麵食堂（restaurant）** 並列。店型列在底部導覽 `#rtypes`：🍜 拉麵食堂｜🍣 藏壽司 Kura｜🍛 すき家 Sukiya；手機收合膠囊顯示目前店型，例如「🍣 藏壽司・全廳總覽 ▾」。每個店型是獨立的延遲建立 3D 場景（`src/models/kurasushi.js`、`src/models/sukiya.js`），在 `categories.js` 以 `parent: "restaurant"` 掛在餐廳底下，不會出現在大分類下拉。藏壽司 14 個 3D 物品＋3 張空間卡＝17；すき家同樣 17。合計新增 34 個單字、136 句短句、6 段情境對話、718 個 MP3。迴轉輸送帶只在藏壽司場景可見時移動裝飾盤，不會每幀把 shadowMap 標髒。🏷／⭐ 的 🎬 看 3D 會經 `ensureCatOfRoom` 同時切到對應大分類與店型。既有家裡與拉麵食堂 id、註記、複習與已學習進度不變。 | （本次 commit） |
+
+### 13.5 餐廳店型架構（v12）
+
+- `CATEGORIES` 裡，拉麵食堂、藏壽司、すき家都有 `parent: "restaurant"`。`TOP_CATEGORIES` 只列出沒有 parent、或 parent 等於自己的分類，所以大分類下拉仍是 🏠 家裡 / 🍜 餐廳。`RESTAURANT_TYPES` 是 parent 為 restaurant 的店型，用來畫 `#rtypes`。
+- `state.cat` 是實際場景 id（`home` / `restaurant` / `kurasushi` / `sukiya`）。下拉選單顯示 `category.parent || cid`，所以在店型裡大分類仍顯示 🍜 餐廳。若使用者在店型裡再選一次「餐廳」，會留在目前店型。
+- `catOfRoom(room)` 回傳店型 id，因此側欄單字、情境對話、找物品測驗、`✅ 已學習 X / Y` 都只算目前店型。已學習 key 仍是 `<lang>:<objectId>`，新 id 全部唯一。
+- 之後要加居酒屋、燒肉、速食、咖啡廳、Padang：新增 `src/models/<id>.js`、在 `BUILDERS` 註冊、在 `categories.js` 加一筆 `parent: "restaurant"` 的分類與分區即可，店型列會自動出現。
+- 手機總覽：寬度 ≤ 860 時，藏壽司與すき家的總覽相機會拉遠約 1.45 倍，讓場景置中。
+
+
 ### 13.4 多大分類架構（v11）
 
 - `src/data/categories.js`：`CATEGORIES` 目前有 `home` 與 `restaurant`。餐廳欄位：`singleFloor: true`（底部導覽只顯示「🍜 全廳總覽」＋5 個分區，不顯示 B1/1F/2F/3F／只看單層；手機膠囊同樣）、`overviewZh`、`subtitle`、`views`（總覽鏡頭）、每個 room 可給 `view: { pos, target }` 指定分區鏡頭。

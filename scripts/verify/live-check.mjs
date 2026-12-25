@@ -33,6 +33,20 @@ for (const [name, w, h] of [["desktop", 1440, 900], ["m375", 375, 667], ["m390",
   ok(rest.rooms === 5 && !/B1|1F|2F|3F|只看單層/.test(rest.floors), name + ": 餐廳 nav shows 5 zones without floor buttons (" + rest.floors.replace(/\n/g, " ") + ")");
   ok(restPins.length > 0 && await p.evaluate((ids) => ids.every((id) => window.__lang.OBJECTS.find((o) => o.id === id)?.room.startsWith("rest_")), restPins), name + ": 餐廳 labels only (" + restPins.length + ")");
   await p.screenshot({ path: out + "/" + name + "-restaurant.png" });
+
+  // v12：餐廳店型 🍜 拉麵食堂 → 🍣 藏壽司 → 🍛 すき家 → 🏠 家裡
+  await p.selectOption("#cat", "restaurant"); await p.waitForTimeout(1800);
+  const typeBtns = await p.evaluate(() => [...document.querySelectorAll("#rtypes [data-rtype]")].map((b) => b.dataset.rtype));
+  ok(typeBtns.join(",") === "restaurant,kurasushi,sukiya", name + ": restaurant type switcher lists 拉麵食堂 / 藏壽司 / すき家 (" + typeBtns.join(",") + ")");
+  for (const [tid, prefix, total] of [["kurasushi", "kura_", 17], ["sukiya", "sukiya_", 17]]) {
+    await p.$eval('[data-rtype="' + tid + '"]', (e) => e.click()); await p.waitForTimeout(2200);
+    const st = await p.evaluate(() => ({ cat: window.__lang.state.cat, sel: document.querySelector("#cat")?.value, learned: document.querySelector("#learned-count")?.textContent || "", roots: Object.fromEntries(Object.entries(window.__lang.sc.roots).map(([k, v]) => [k, v.visible])), pill: document.querySelector("#nav-toggle")?.innerText || "" }));
+    const pins = await visPins();
+    ok(st.cat === tid && st.sel === "restaurant" && st.roots[tid] === true && !st.roots.home && !st.roots.restaurant, name + ": switch to " + tid + " swaps scene and keeps 大分類 = 餐廳");
+    ok(new RegExp("/ " + total + "$") .test(st.learned.trim()), name + ": " + tid + " learned counter is out of " + total + " (" + st.learned + ")");
+    ok(pins.length > 0 && await p.evaluate(([ids, pre]) => ids.every((id) => (window.__lang.OBJECTS.find((o) => o.id === id)?.room || "").startsWith(pre)), [pins, prefix]), name + ": " + tid + " labels only (" + pins.length + ")");
+    if (w <= 860) ok(/藏壽司|すき家/.test(st.pill), name + ": mobile pill shows restaurant type (" + st.pill + ")");
+  }
   await p.selectOption("#cat", "home"); await p.waitForTimeout(2000);
   const home = await p.evaluate(() => ({ cat: window.__lang.state.cat, learned: document.querySelector("#learned-count")?.textContent || "", floors: document.querySelector("#floors")?.innerText || "", roots: Object.fromEntries(Object.entries(window.__lang.sc.roots).map(([k, v]) => [k, v.visible])) }));
   const homePins = await visPins();

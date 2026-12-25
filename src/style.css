@@ -302,3 +302,11 @@ h3.sec{margin:16px 0 8px;font-size:11.5px;letter-spacing:.09em;color:var(--acc);
 .obj-chip{min-width:0}
 .obj-chip.learned .t b{white-space:normal;overflow:visible;text-overflow:clip}
 .obj-chip .learned-pill{display:block;width:max-content;margin:2px 0 0}
+
+/* 🍜 餐廳店型切換 */
+.rtypes{display:flex;gap:4px;justify-content:center;align-items:center;flex-wrap:wrap}
+.rtypes[hidden]{display:none}
+.rtype-label{font-size:11.5px;color:#9fb0c8;padding:0 4px}
+.floor-btn.rtype{border-color:rgba(255,195,90,.35)}
+.floor-btn.rtype.active{background:rgba(255,150,60,.28);border-color:#ffb347;color:#fff}
+@media (max-width:860px){.rtypes{flex-wrap:nowrap;justify-content:flex-start;overflow-x:auto;width:100%;scrollbar-width:none}.rtypes .floor-btn{flex:0 0 auto}.views .rtypes{display:none}body.nav-open .views .rtypes{display:flex}body.nav-open .views .rtypes[hidden]{display:none}}
