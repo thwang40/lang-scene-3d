@@ -227,6 +227,30 @@ export const CATEGORIES = [
       { id: "ar_arrival", floor: "Q", zh: "登機門・入境領行李區", emoji: "🛫", bounds: [-6.5, -1.6, 1.6, 5.2], view: { pos: [0.4, 4.8, 7.4], target: [-2.8, 0.9, 2.2] }, name: { ja: J("搭乗口・到着", "とうじょうぐち・とうちゃく", "toujouguchi touchaku"), id: { text: "Gerbang & Kedatangan" }, en: { text: "Gate & Arrival" } } },
     ],
   },
+  {
+    id: "taxi", parent: "transit", zh: "計程車・叫車", emoji: "🚕", switchZh: "🚕 計程車・叫車", builder: "taxi", singleFloor: true, overviewZh: "全區總覽",
+    subtitle: "黃色 TAXI のりば 招牌＋計程車・タクシー乗り場・配車アプリ・ベンチ＋自動ドア・後部座席・運転席・トランク＋料金メーター・カーナビ・決済端末・領収書",
+    name: { ja: J("タクシー", "タクシー", "takushii"), id: { text: "Taksi" }, en: { text: "Taxi" } },
+    views: { all: { pos: [9.2, 11.6, 16.0], target: [0.2, 0.8, -0.2] }, X: { pos: [9.2, 11.6, 16.0], target: [0.2, 0.8, -0.2] } },
+    floors: [{ id: "X", zh: "計程車・叫車", emoji: "🚕", level: 0 }],
+    rooms: [
+      { id: "tx_stand", floor: "X", zh: "招呼站・叫車區", emoji: "🚕", bounds: [-6.5, 1.4, 6.5, 5.2], view: { pos: [0.4, 5.0, 8.6], target: [-0.2, 1.0, 2.2] }, name: { ja: J("乗り場・配車", "のりば・はいしゃ", "noriba haisha"), id: { text: "Pangkalan & Pesan Taksi" }, en: { text: "Taxi Stand & Ride-hail" } } },
+      { id: "tx_cabin", floor: "X", zh: "上車・座位區", emoji: "💺", bounds: [-3.2, -2.2, 3.0, 1.4], view: { pos: [1.2, 4.4, 4.2], target: [-0.2, 0.9, -0.8] }, name: { ja: J("乗車・座席", "じょうしゃ・ざせき", "jousha zaseki"), id: { text: "Naik & Tempat Duduk" }, en: { text: "Boarding & Seats" } } },
+      { id: "tx_pay", floor: "X", zh: "車資・付款區", emoji: "💴", bounds: [-2.2, -1.8, 1.4, 0.4], view: { pos: [0.8, 3.6, 2.6], target: [-0.4, 1.0, -0.7] }, name: { ja: J("料金・支払い", "りょうきん・しはらい", "ryoukin shiharai"), id: { text: "Tarif & Pembayaran" }, en: { text: "Fare & Payment" } } },
+    ],
+  },
+  {
+    id: "bus", parent: "transit", zh: "公車・巴士站", emoji: "🚌", switchZh: "🚌 公車・巴士站", builder: "bus", singleFloor: true, overviewZh: "全區總覽",
+    subtitle: "藍白 BUS STOP バス停 招牌＋公車・バス停・時刻表・ベンチ＋運転席・整理券・ICカードリーダー・運賃箱＋運賃表・降車ボタン・つり革・優先席",
+    name: { ja: J("バス", "バス", "basu"), id: { text: "Bus" }, en: { text: "Bus" } },
+    views: { all: { pos: [9.2, 11.6, 16.0], target: [0.2, 0.8, -0.2] }, Y: { pos: [9.2, 11.6, 16.0], target: [0.2, 0.8, -0.2] } },
+    floors: [{ id: "Y", zh: "公車・巴士站", emoji: "🚌", level: 0 }],
+    rooms: [
+      { id: "bs_stop", floor: "Y", zh: "公車站・候車區", emoji: "🚏", bounds: [-6.5, 0.9, 6.5, 5.2], view: { pos: [1.0, 7.0, 8.6], target: [-0.4, 1.0, 1.6] }, name: { ja: J("バス停・待合", "バスてい・まちあい", "basutei machiai"), id: { text: "Halte & Ruang Tunggu" }, en: { text: "Bus Stop & Waiting" } } },
+      { id: "bs_board", floor: "Y", zh: "上車・整理券區", emoji: "🎫", bounds: [-4.6, -2.0, 3.8, 0.9], view: { pos: [1.6, 7.6, 5.2], target: [-0.3, 0.9, -0.6] }, name: { ja: J("乗車・整理券", "じょうしゃ・せいりけん", "jousha seiriken"), id: { text: "Naik & Tiket Nomor" }, en: { text: "Boarding & Numbered Ticket" } } },
+      { id: "bs_ride", floor: "Y", zh: "車內・下車區", emoji: "🔔", bounds: [-3.4, -1.9, 2.4, 0.9], view: { pos: [1.2, 7.2, 4.6], target: [-0.4, 1.0, -0.6] }, name: { ja: J("車内・降車", "しゃない・こうしゃ", "shanai kousha"), id: { text: "Dalam Bus & Turun" }, en: { text: "Inside the Bus & Getting Off" } } },
+    ],
+  },
 ];
 export const CATEGORY = Object.fromEntries(CATEGORIES.map((c) => [c.id, c]));
 // 🍜 餐廳的店型（拉麵食堂／藏壽司／すき家…）。新店型：加一個 parent: "restaurant" 的分類＋場景建構器即可。

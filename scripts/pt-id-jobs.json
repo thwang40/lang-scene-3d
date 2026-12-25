@@ -15190,6 +15190,1056 @@
   "voice": 1
  },
  {
+  "out": "id/w_tx_taxi",
+  "segs": [
+   "taksi"
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_tx_taxi_0",
+  "segs": [
+   "Aku lihat taksi hitam yang datang ke pangkalan."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_tx_taxi_1",
+  "segs": [
+   "Aku angkat tangan ke taksi dan menghentikannya."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_tx_taxi_2",
+  "segs": [
+   "Pintu belakang taksi terbuka otomatis."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_tx_taxi_3",
+  "segs": [
+   "Aku naik taksi dan bilang tujuan ke sopir."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/w_tx_pole",
+  "segs": [
+   "pangkalan taksi"
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_tx_pole_0",
+  "segs": [
+   "Aku lihat papan pangkalan taksi di trotoar."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_tx_pole_1",
+  "segs": [
+   "Aku jalan kaki ke pangkalan taksi."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_tx_pole_2",
+  "segs": [
+   "Aku antre di pangkalan taksi dan menunggu taksi."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_tx_pole_3",
+  "segs": [
+   "Aku naik taksi paling depan di pangkalan taksi."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/w_tx_app",
+  "segs": [
+   "aplikasi pesan taksi"
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_tx_app_0",
+  "segs": [
+   "Aku buka aplikasi pesan taksi di HP."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_tx_app_1",
+  "segs": [
+   "Aku masukkan tujuan di aplikasi pesan taksi dan panggil taksi."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_tx_app_2",
+  "segs": [
+   "Aku lihat taksi datang di peta aplikasi pesan taksi."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_tx_app_3",
+  "segs": [
+   "Aku tunggu taksi di depan papan titik jemput aplikasi pesan taksi."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/w_tx_bench",
+  "segs": [
+   "bangku"
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_tx_bench_0",
+  "segs": [
+   "Aku lihat bangku di sebelah pangkalan taksi."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_tx_bench_1",
+  "segs": [
+   "Aku jalan kaki ke bangku."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_tx_bench_2",
+  "segs": [
+   "Aku duduk di bangku dan menunggu taksi."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_tx_bench_3",
+  "segs": [
+   "Taksi sudah datang, jadi aku berdiri dari bangku."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/w_room_tx_stand",
+  "segs": [
+   "pangkalan & pesan taksi"
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_room_tx_stand_0",
+  "segs": [
+   "Aku lihat taksi yang datang ke pangkalan & pesan taksi."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_room_tx_stand_1",
+  "segs": [
+   "Aku antre di pangkalan taksi area pangkalan & pesan taksi."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_room_tx_stand_2",
+  "segs": [
+   "Aku panggil taksi lewat aplikasi pesan taksi di area pangkalan & pesan taksi."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_room_tx_stand_3",
+  "segs": [
+   "Aku tunggu taksi di bangku area pangkalan & pesan taksi."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/w_tx_door",
+  "segs": [
+   "pintu otomatis"
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_tx_door_0",
+  "segs": [
+   "Aku lihat pintu otomatis di belakang taksi."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_tx_door_1",
+  "segs": [
+   "Sopir membuka pintu otomatis."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_tx_door_2",
+  "segs": [
+   "Aku naik taksi lewat pintu otomatis yang terbuka."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_tx_door_3",
+  "segs": [
+   "Setelah aku turun, pintu otomatis tertutup sendiri."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/w_tx_rear_seat",
+  "segs": [
+   "kursi belakang"
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_tx_rear_seat_0",
+  "segs": [
+   "Aku lihat kursi belakang putih di taksi."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_tx_rear_seat_1",
+  "segs": [
+   "Aku duduk di kursi belakang taksi."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_tx_rear_seat_2",
+  "segs": [
+   "Aku pasang sabuk pengaman di kursi belakang."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_tx_rear_seat_3",
+  "segs": [
+   "Setelah sampai, aku turun dari kursi belakang."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/w_tx_driver",
+  "segs": [
+   "kursi pengemudi"
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_tx_driver_0",
+  "segs": [
+   "Aku lihat sopir yang duduk di kursi pengemudi depan."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_tx_driver_1",
+  "segs": [
+   "Aku kasih tahu tujuan ke sopir di kursi pengemudi."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_tx_driver_2",
+  "segs": [
+   "Sopir di kursi pengemudi mulai menjalankan mobil."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_tx_driver_3",
+  "segs": [
+   "Aku bilang \"tolong berhenti di sini\" ke sopir di kursi pengemudi."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/w_tx_trunk",
+  "segs": [
+   "bagasi mobil"
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_tx_trunk_0",
+  "segs": [
+   "Bagasi mobil di belakang taksi terbuka."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_tx_trunk_1",
+  "segs": [
+   "Aku masukkan koper ke bagasi mobil."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_tx_trunk_2",
+  "segs": [
+   "Sopir menutup bagasi mobil."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_tx_trunk_3",
+  "segs": [
+   "Setelah sampai, aku keluarkan koper dari bagasi mobil."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/w_room_tx_cabin",
+  "segs": [
+   "naik & tempat duduk"
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_room_tx_cabin_0",
+  "segs": [
+   "Aku naik taksi lewat pintu otomatis di area naik & tempat duduk."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_room_tx_cabin_1",
+  "segs": [
+   "Aku duduk di kursi belakang area naik & tempat duduk."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_room_tx_cabin_2",
+  "segs": [
+   "Aku bilang tujuan ke sopir di kursi pengemudi area naik & tempat duduk."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_room_tx_cabin_3",
+  "segs": [
+   "Aku masukkan koper ke bagasi mobil di area naik & tempat duduk."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/w_tx_meter",
+  "segs": [
+   "argo"
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_tx_meter_0",
+  "segs": [
+   "Aku lihat argo di sebelah kursi pengemudi."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_tx_meter_1",
+  "segs": [
+   "Begitu jalan, argo mulai berjalan."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_tx_meter_2",
+  "segs": [
+   "Waktu sampai, argo menunjukkan seribu dua ratus yen."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_tx_meter_3",
+  "segs": [
+   "Aku lihat argo, lalu bayar."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/w_tx_gps",
+  "segs": [
+   "navigasi mobil"
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_tx_gps_0",
+  "segs": [
+   "Aku lihat navigasi mobil di dasbor."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_tx_gps_1",
+  "segs": [
+   "Sopir memasukkan tujuan ke navigasi mobil."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_tx_gps_2",
+  "segs": [
+   "Aku cek posisiku sekarang di peta navigasi mobil."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_tx_gps_3",
+  "segs": [
+   "Sesuai petunjuk navigasi mobil, taksi sampai di tujuan."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/w_tx_payment",
+  "segs": [
+   "mesin pembayaran"
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_tx_payment_0",
+  "segs": [
+   "Aku lihat mesin pembayaran di depan kursi belakang."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_tx_payment_1",
+  "segs": [
+   "Aku masukkan kartu kredit ke mesin pembayaran."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_tx_payment_2",
+  "segs": [
+   "Aku juga bisa bayar pakai kode QR di mesin pembayaran."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_tx_payment_3",
+  "segs": [
+   "Setelah selesai bayar di mesin pembayaran, aku cabut kartunya."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/w_tx_receipt",
+  "segs": [
+   "kuitansi"
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_tx_receipt_0",
+  "segs": [
+   "Setelah bayar, aku minta kuitansi ke sopir."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_tx_receipt_1",
+  "segs": [
+   "Aku terima kuitansi dari sopir."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_tx_receipt_2",
+  "segs": [
+   "Aku cek jumlah yang tertulis di kuitansi."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_tx_receipt_3",
+  "segs": [
+   "Aku simpan kuitansi di dompet."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/w_room_tx_pay",
+  "segs": [
+   "tarif & pembayaran"
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_room_tx_pay_0",
+  "segs": [
+   "Aku lihat argo di area tarif & pembayaran."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_room_tx_pay_1",
+  "segs": [
+   "Aku cek jalan di navigasi mobil area tarif & pembayaran."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_room_tx_pay_2",
+  "segs": [
+   "Aku masukkan kartu ke mesin pembayaran di area tarif & pembayaran."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_room_tx_pay_3",
+  "segs": [
+   "Aku dapat kuitansi di area tarif & pembayaran."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/w_bs_bus",
+  "segs": [
+   "bus"
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_bs_bus_0",
+  "segs": [
+   "Aku lihat bus biru yang datang ke halte."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_bs_bus_1",
+  "segs": [
+   "Bus berhenti, lalu pintunya terbuka."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_bs_bus_2",
+  "segs": [
+   "Aku naik bus lewat pintu belakang."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_bs_bus_3",
+  "segs": [
+   "Aku turun dari bus di depan stasiun."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/w_bs_pole",
+  "segs": [
+   "halte bus"
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_bs_pole_0",
+  "segs": [
+   "Aku lihat rambu halte bus di trotoar."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_bs_pole_1",
+  "segs": [
+   "Aku cek nomor bus di rambu halte bus."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_bs_pole_2",
+  "segs": [
+   "Aku antre di halte bus dan menunggu bus."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_bs_pole_3",
+  "segs": [
+   "Kalau bus datang, aku naik dari halte bus."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/w_bs_timetable",
+  "segs": [
+   "jadwal bus"
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_bs_timetable_0",
+  "segs": [
+   "Aku lihat jadwal bus di halte."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_bs_timetable_1",
+  "segs": [
+   "Aku cari jam bus berikutnya di jadwal bus."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_bs_timetable_2",
+  "segs": [
+   "Aku lihat jadwal bus dan bandingkan jam hari kerja dan hari libur."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_bs_timetable_3",
+  "segs": [
+   "Setelah cek jadwal bus, aku tunggu bus di bangku."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/w_bs_bench",
+  "segs": [
+   "bangku"
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_bs_bench_0",
+  "segs": [
+   "Aku lihat bangku di halte bus."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_bs_bench_1",
+  "segs": [
+   "Aku duduk di bangku dan menunggu bus."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_bs_bench_2",
+  "segs": [
+   "Aku taruh tas di bangku."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_bs_bench_3",
+  "segs": [
+   "Bus sudah datang, jadi aku berdiri dari bangku."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/w_room_bs_stop",
+  "segs": [
+   "halte & ruang tunggu"
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_room_bs_stop_0",
+  "segs": [
+   "Aku lihat bus yang datang ke halte & ruang tunggu."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_room_bs_stop_1",
+  "segs": [
+   "Aku cek nomor di rambu halte bus area halte & ruang tunggu."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_room_bs_stop_2",
+  "segs": [
+   "Aku cek bus berikutnya di jadwal bus area halte & ruang tunggu."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_room_bs_stop_3",
+  "segs": [
+   "Aku tunggu bus di bangku area halte & ruang tunggu."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/w_bs_driver",
+  "segs": [
+   "kursi pengemudi"
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_bs_driver_0",
+  "segs": [
+   "Aku lihat kursi pengemudi di depan bus."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_bs_driver_1",
+  "segs": [
+   "Waktu turun, aku bilang tujuan ke sopir di kursi pengemudi."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_bs_driver_2",
+  "segs": [
+   "Aku tanya sopir di kursi pengemudi apakah bus ini pergi ke stasiun."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_bs_driver_3",
+  "segs": [
+   "Sopir di kursi pengemudi menutup pintu dan menjalankan bus."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/w_bs_ticket",
+  "segs": [
+   "tiket nomor"
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_bs_ticket_0",
+  "segs": [
+   "Aku lihat mesin tiket nomor di sebelah pintu belakang."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_bs_ticket_1",
+  "segs": [
+   "Aku naik bus dan ambil tiket nomor."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_bs_ticket_2",
+  "segs": [
+   "Aku cek nomor di tiket nomor."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_bs_ticket_3",
+  "segs": [
+   "Waktu turun, aku masukkan tiket nomor dan uang ke kotak tarif."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/w_bs_ic",
+  "segs": [
+   "pembaca kartu IC"
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_bs_ic_0",
+  "segs": [
+   "Aku lihat pembaca kartu IC di sebelah pintu."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_bs_ic_1",
+  "segs": [
+   "Waktu naik, aku tempel kartu IC di pembaca kartu IC."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_bs_ic_2",
+  "segs": [
+   "Pembaca kartu IC berbunyi \"bip\"."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_bs_ic_3",
+  "segs": [
+   "Waktu turun juga, aku tempel kartu di pembaca kartu IC."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/w_bs_farebox",
+  "segs": [
+   "kotak tarif"
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_bs_farebox_0",
+  "segs": [
+   "Aku lihat kotak tarif di sebelah pintu depan."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_bs_farebox_1",
+  "segs": [
+   "Aku masukkan uang ke kotak tarif."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_bs_farebox_2",
+  "segs": [
+   "Uang kertas seribu yen bisa ditukar di kotak tarif."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_bs_farebox_3",
+  "segs": [
+   "Aku ambil kembalian dari kotak tarif."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/w_room_bs_board",
+  "segs": [
+   "naik & tiket nomor"
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_room_bs_board_0",
+  "segs": [
+   "Aku bertanya ke sopir di kursi pengemudi di area naik & tiket nomor."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_room_bs_board_1",
+  "segs": [
+   "Aku ambil tiket nomor di area naik & tiket nomor."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_room_bs_board_2",
+  "segs": [
+   "Aku tempel kartu di pembaca kartu IC area naik & tiket nomor."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_room_bs_board_3",
+  "segs": [
+   "Aku bayar ongkos di kotak tarif area naik & tiket nomor."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/w_bs_fare_display",
+  "segs": [
+   "papan tarif"
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_bs_fare_display_0",
+  "segs": [
+   "Aku lihat papan tarif di atas bagian depan bus."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_bs_fare_display_1",
+  "segs": [
+   "Aku cari ongkos sesuai nomor tiket di papan tarif."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_bs_fare_display_2",
+  "segs": [
+   "Setelah lihat papan tarif, aku tahu harus bayar dua ratus dua puluh yen."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_bs_fare_display_3",
+  "segs": [
+   "Saat halte berikutnya dekat, petunjuk di bawah papan tarif berubah."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/w_bs_button",
+  "segs": [
+   "tombol turun"
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_bs_button_0",
+  "segs": [
+   "Aku lihat tombol turun di sebelah pegangan."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_bs_button_1",
+  "segs": [
+   "Karena mau turun di halte berikutnya, aku tekan tombol turun."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_bs_button_2",
+  "segs": [
+   "Kalau tekan tombol turun, ada pengumuman \"berhenti di halte berikutnya\"."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_bs_button_3",
+  "segs": [
+   "Setelah tekan tombol turun, aku siap-siap turun."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/w_bs_strap",
+  "segs": [
+   "pegangan gantung"
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_bs_strap_0",
+  "segs": [
+   "Aku lihat pegangan gantung yang turun dari langit-langit bus."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_bs_strap_1",
+  "segs": [
+   "Waktu berdiri, aku pegang pegangan gantung."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_bs_strap_2",
+  "segs": [
+   "Walaupun bus goyang, aman kalau pegang pegangan gantung."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_bs_strap_3",
+  "segs": [
+   "Waktu turun, aku lepas tangan dari pegangan gantung."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/w_bs_priority",
+  "segs": [
+   "kursi prioritas"
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_bs_priority_0",
+  "segs": [
+   "Aku lihat kursi prioritas di bagian depan bus."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_bs_priority_1",
+  "segs": [
+   "Di dekat kursi prioritas, aku matikan HP."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_bs_priority_2",
+  "segs": [
+   "Kalau ada orang tua datang, aku kasih kursi prioritas."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_bs_priority_3",
+  "segs": [
+   "Karena kursi prioritas kosong, aku duduk sebentar."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/w_room_bs_ride",
+  "segs": [
+   "dalam bus & turun"
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_room_bs_ride_0",
+  "segs": [
+   "Aku cek ongkos di papan tarif area dalam bus & turun."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_room_bs_ride_1",
+  "segs": [
+   "Aku tekan tombol turun di area dalam bus & turun."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_room_bs_ride_2",
+  "segs": [
+   "Aku pegang pegangan gantung di area dalam bus & turun."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_room_bs_ride_3",
+  "segs": [
+   "Aku kasih kursi prioritas ke orang tua di area dalam bus & turun."
+  ],
+  "voice": 3
+ },
+ {
   "out": "id/d_garden_1_0",
   "segs": [
    "Bunganya cantik, ya."
@@ -17225,5 +18275,138 @@
    "Tanya aja di pusat informasi di lobi kedatangan. Tempat naik bus bandara juga bisa kamu tahu di sana."
   ],
   "voice": 2
+ },
+ {
+  "out": "id/d_taxi_stand_1_0",
+  "segs": [
+   "Permisi, aku sudah panggil taksi lewat aplikasi pesan taksi, aku tunggu di mana, ya?"
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/d_taxi_stand_1_1",
+  "segs": [
+   "Tolong tunggu di depan pangkalan taksi. Duduk di bangku juga boleh."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/d_taxi_stand_1_2",
+  "segs": [
+   "Makasih. Eh, taksinya datang. Bisa tolong masukkan koper ke bagasi mobil?"
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/d_taxi_stand_1_3",
+  "segs": [
+   "Iya, silakan. Naik lewat pintu otomatis dan duduk di kursi belakang. Mau ke mana?"
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/d_taxi_stand_1_4",
+  "segs": [
+   "Ke Stasiun Tokyo, tolong."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/d_taxi_pay_1_0",
+  "segs": [
+   "Permisi, menurut navigasi mobil, masih berapa lama lagi?"
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/d_taxi_pay_1_1",
+  "segs": [
+   "Sekitar lima menit lagi. Argo sekarang seribu yen."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/d_taxi_pay_1_2",
+  "segs": [
+   "Oke. Tolong berhenti di depan tikungan itu. Aku turun di sini."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/d_taxi_pay_1_3",
+  "segs": [
+   "Baik. Seribu dua ratus yen. Bisa bayar pakai kartu di mesin pembayaran juga, lho."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/d_taxi_pay_1_4",
+  "segs": [
+   "Kalau gitu, aku bayar pakai kartu. Kuitansinya juga, ya."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/d_bus_stop_1_0",
+  "segs": [
+   "Permisi, bus yang ke depan stasiun yang mana? Aku sudah lihat jadwal bus, tapi masih kurang jelas."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/d_bus_stop_1_1",
+  "segs": [
+   "Bus nomor dua belas. Nomornya tertulis di rambu halte bus. Berikutnya jam sepuluh lewat dua puluh."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/d_bus_stop_1_2",
+  "segs": [
+   "Makasih. Aku tunggu di bangku. Waktu naik, aku ambil tiket nomor, ya?"
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/d_bus_stop_1_3",
+  "segs": [
+   "Iya, naik lewat pintu belakang dan ambil tiket nomor. Kalau pakai kartu IC, tempel di pembaca kartu IC."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/d_bus_ride_1_0",
+  "segs": [
+   "Permisi, aku sudah lihat papan tarif, tapi tetap nggak tahu harus bayar berapa."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/d_bus_ride_1_1",
+  "segs": [
+   "Cari nomor yang sama dengan nomor tiket di papan tarif. Kalau nomor tiga, dua ratus dua puluh yen."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/d_bus_ride_1_2",
+  "segs": [
+   "Oke. Aku mau turun di halte berikutnya, tombol turun di mana?"
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/d_bus_ride_1_3",
+  "segs": [
+   "Ada di pegangan dekat pegangan gantung. Kalau berdiri, pegang pegangan gantung, ya. Kursi prioritas kita kosongkan untuk orang yang butuh."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/d_bus_ride_1_4",
+  "segs": [
+   "Baik. Waktu turun, aku bayar di kotak tarif depan, ya?"
+  ],
+  "voice": 3
  }
 ]

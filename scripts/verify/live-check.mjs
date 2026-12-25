@@ -105,29 +105,29 @@ for (const [name, w, h] of [["desktop", 1440, 900], ["m375", 375, 667], ["m390",
   const jump3 = await p.evaluate(() => ({ cat: window.__lang.state.cat, sel: document.querySelector("#cat")?.value, room: window.__lang.state.room, types: [...document.querySelectorAll("#rtypes [data-rtype]")].map((b) => b.dataset.rtype).join(",") }));
   ok(jump3.cat === "shopping" && jump3.sel === "shopping" && jump3.room === "mk_taxfree" && jump3.types === "shopping,apparel", name + ": jumping to a 松本清 zone from UNIQLO switches store, 大分類 and switcher (" + JSON.stringify(jump3) + ")");
 
-  // v19：大分類 🚆 交通 → 🚆 JR／地鐵車站（transit）→ ✈️ 機場報到登機（airport）
+  // v19/v20：大分類 🚆 交通 → 🚆 JR／地鐵車站（transit）→ ✈️ 機場報到登機（airport）→ 🚕 計程車・叫車（taxi）→ 🚌 公車・巴士站（bus）
   const topOpts3 = await p.evaluate(() => [...document.querySelectorAll("#cat option")].map((o) => o.value + ":" + o.textContent.trim()));
   ok(topOpts3.some((o) => o.startsWith("transit:") && o.includes("交通")) && !topOpts3.some((o) => o.includes("車站（即將推出）")), name + ": 大分類 lists 🚆 交通 and no 車站（即將推出） (" + topOpts3.join(" | ") + ")");
   await p.selectOption("#cat", "transit"); await p.waitForTimeout(2200);
   const trTypes = await p.evaluate(() => [...document.querySelectorAll("#rtypes [data-rtype]")].map((b) => b.dataset.rtype));
   const trHidden = await p.evaluate(() => document.querySelector("#rtypes")?.hidden);
-  ok(trTypes.join(",") === "transit,airport" && trHidden === false, name + ": 交通 sub-type switcher lists transit,airport (" + trTypes.join(",") + ")");
-  for (const [tid, prefixes, total] of [["transit", ["tr_"], 15], ["airport", ["ar_"], 15]]) {
+  ok(trTypes.join(",") === "transit,airport,taxi,bus" && trHidden === false, name + ": 交通 sub-type switcher lists transit,airport,taxi,bus (" + trTypes.join(",") + ")");
+  for (const [tid, prefixes, total] of [["transit", ["tr_"], 15], ["airport", ["ar_"], 15], ["taxi", ["tx_"], 15], ["bus", ["bs_"], 15]]) {
     if (tid !== "transit") { await p.$eval('[data-rtype="' + tid + '"]', (e) => e.click()); await p.waitForTimeout(2200); }
     const st = await p.evaluate(() => ({ cat: window.__lang.state.cat, sel: document.querySelector("#cat")?.value, learned: document.querySelector("#learned-count")?.textContent || "", roots: Object.fromEntries(Object.entries(window.__lang.sc.roots).map(([k, v]) => [k, v.visible])), pill: document.querySelector("#nav-toggle")?.innerText || "", rooms: document.querySelectorAll("#rooms .view-btn").length }));
     const pins = await visPins();
-    ok(st.cat === tid && st.sel === "transit" && st.roots[tid] === true && !st.roots.home && !st.roots.restaurant && !st.roots.convenience && !st.roots.shopping && !st.roots.apparel && !st.roots[tid === "transit" ? "airport" : "transit"], name + ": switch to " + tid + " swaps scene and keeps 大分類 = 交通");
+    ok(st.cat === tid && st.sel === "transit" && st.roots[tid] === true && !st.roots.home && !st.roots.restaurant && !st.roots.convenience && !st.roots.shopping && !st.roots.apparel && ["transit", "airport", "taxi", "bus"].every((k) => k === tid || !st.roots[k]), name + ": switch to " + tid + " swaps scene and keeps 大分類 = 交通");
     ok(new RegExp("/ " + total + "$").test(st.learned.trim()), name + ": " + tid + " learned counter is out of " + total + " (" + st.learned + ")");
     ok(st.rooms === 3, name + ": " + tid + " nav shows 3 zones (" + st.rooms + ")");
     ok(pins.length > 0 && await p.evaluate(([ids, pre]) => ids.every((id) => pre.some((x) => (window.__lang.OBJECTS.find((o) => o.id === id)?.room || "").startsWith(x))), [pins, prefixes]), name + ": " + tid + " labels only (" + pins.length + ")");
-    if (w <= 860) ok(/JR|地鐵車站|機場|交通/.test(st.pill), name + ": mobile pill shows transit type (" + st.pill + ")");
+    if (w <= 860) ok(/JR|地鐵車站|機場|計程車|公車|巴士|交通/.test(st.pill), name + ": mobile pill shows transit type (" + st.pill + ")");
     await p.screenshot({ path: out + "/" + name + "-" + tid + ".png" });
   }
   await p.selectOption("#cat", "transit"); await p.waitForTimeout(800);
-  ok(await p.evaluate(() => window.__lang.state.cat === "airport"), name + ": re-selecting 交通 keeps the current scene (airport)");
+  ok(await p.evaluate(() => window.__lang.state.cat === "bus"), name + ": re-selecting 交通 keeps the current scene (bus)");
   await p.evaluate(() => window.__lang.setRoom("tr_platform")); await p.waitForTimeout(1500);
   const jump4 = await p.evaluate(() => ({ cat: window.__lang.state.cat, sel: document.querySelector("#cat")?.value, room: window.__lang.state.room, types: [...document.querySelectorAll("#rtypes [data-rtype]")].map((b) => b.dataset.rtype).join(",") }));
-  ok(jump4.cat === "transit" && jump4.sel === "transit" && jump4.room === "tr_platform" && jump4.types === "transit,airport", name + ": jumping to a JR station zone from airport switches scene, 大分類 and switcher (" + JSON.stringify(jump4) + ")");
+  ok(jump4.cat === "transit" && jump4.sel === "transit" && jump4.room === "tr_platform" && jump4.types === "transit,airport,taxi,bus", name + ": jumping to a JR station zone from bus switches scene, 大分類 and switcher (" + JSON.stringify(jump4) + ")");
   await p.evaluate(() => window.__lang.setRoom("mk_taxfree")); await p.waitForTimeout(1500);
   const jump5 = await p.evaluate(() => ({ cat: window.__lang.state.cat, sel: document.querySelector("#cat")?.value, types: [...document.querySelectorAll("#rtypes [data-rtype]")].map((b) => b.dataset.rtype).join(",") }));
   ok(jump5.cat === "shopping" && jump5.sel === "shopping" && jump5.types === "shopping,apparel", name + ": jumping to a 松本清 zone from 交通 switches to 藥妝・購物 (" + JSON.stringify(jump5) + ")");
@@ -136,7 +136,7 @@ for (const [name, w, h] of [["desktop", 1440, 900], ["m375", 375, 667], ["m390",
   await p.selectOption("#cat", "home"); await p.waitForTimeout(2000);
   const home = await p.evaluate(() => ({ rtypesHidden: document.querySelector("#rtypes")?.hidden, cat: window.__lang.state.cat, learned: document.querySelector("#learned-count")?.textContent || "", floors: document.querySelector("#floors")?.innerText || "", roots: Object.fromEntries(Object.entries(window.__lang.sc.roots).map(([k, v]) => [k, v.visible])) }));
   const homePins = await visPins();
-  ok(home.cat === "home" && home.roots.home === true && home.roots.restaurant === false && !home.roots.convenience && !home.roots.seven && !home.roots.indomaret && !home.roots.shopping && !home.roots.apparel && !home.roots.transit && !home.roots.airport && home.rtypesHidden, name + ": switch back to 🏠 家裡 (no store switcher)");
+  ok(home.cat === "home" && home.roots.home === true && home.roots.restaurant === false && !home.roots.convenience && !home.roots.seven && !home.roots.indomaret && !home.roots.shopping && !home.roots.apparel && !home.roots.transit && !home.roots.airport && !home.roots.taxi && !home.roots.bus && home.rtypesHidden, name + ": switch back to 🏠 家裡 (no store switcher)");
   ok(/\/ 178$/.test(home.learned.trim()) && /B1/.test(home.floors) && /3F/.test(home.floors), name + ": 家裡 counter /178 and floor bar restored (" + home.learned + ")");
   ok(homePins.length > 0 && !homePins.some((id) => restPins.includes(id)), name + ": no leftover 餐廳 labels in 家裡 (" + homePins.length + ")");
   await p.screenshot({ path: out + "/" + name + ".png" }); ok(errs.length === 0, name + ": 0 console/page errors" + (errs.length ? " -> " + errs.slice(0, 3).join(" | ") : ""));

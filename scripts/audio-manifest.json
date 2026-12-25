@@ -19520,6 +19520,1356 @@
   "voice": "ja-JP-NanamiNeural"
  },
  {
+  "file": "ja/w_tx_taxi.mp3",
+  "text": "タクシー",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_tx_taxi_0.mp3",
+  "text": "乗り場に来た黒いタクシーを見ます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_tx_taxi_0.mp3",
+  "text": "乗り場に来た黒いタクシーを見る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_tx_taxi_1.mp3",
+  "text": "タクシーに手を上げて、止めます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_tx_taxi_1.mp3",
+  "text": "タクシーに手を上げて、止める。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_tx_taxi_2.mp3",
+  "text": "タクシーの後ろのドアが自動で開きます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_tx_taxi_2.mp3",
+  "text": "タクシーの後ろのドアが自動で開く。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_tx_taxi_3.mp3",
+  "text": "タクシーに乗って、運転手に行き先を言います。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_tx_taxi_3.mp3",
+  "text": "タクシーに乗って、運転手に行き先を言う。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_tx_pole.mp3",
+  "text": "タクシーのりば",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_tx_pole_0.mp3",
+  "text": "歩道にあるタクシー乗り場の看板を見ます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_tx_pole_0.mp3",
+  "text": "歩道にあるタクシー乗り場の看板を見る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_tx_pole_1.mp3",
+  "text": "タクシー乗り場まで歩いて行きます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_tx_pole_1.mp3",
+  "text": "タクシー乗り場まで歩いて行く。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_tx_pole_2.mp3",
+  "text": "タクシー乗り場に並んで、タクシーを待ちます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_tx_pole_2.mp3",
+  "text": "タクシー乗り場に並んで、タクシーを待つ。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_tx_pole_3.mp3",
+  "text": "タクシー乗り場で一番前のタクシーに乗ります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_tx_pole_3.mp3",
+  "text": "タクシー乗り場で一番前のタクシーに乗る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_tx_app.mp3",
+  "text": "はいしゃアプリ",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_tx_app_0.mp3",
+  "text": "スマホで配車アプリを開きます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_tx_app_0.mp3",
+  "text": "スマホで配車アプリを開く。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_tx_app_1.mp3",
+  "text": "配車アプリで行き先を入れて、タクシーを呼びます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_tx_app_1.mp3",
+  "text": "配車アプリで行き先を入れて、タクシーを呼ぶ。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_tx_app_2.mp3",
+  "text": "配車アプリの地図で、タクシーが来るのを見ます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_tx_app_2.mp3",
+  "text": "配車アプリの地図で、タクシーが来るのを見る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_tx_app_3.mp3",
+  "text": "配車アプリの乗り場の看板の前で、タクシーを待ちます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_tx_app_3.mp3",
+  "text": "配車アプリの乗り場の看板の前で、タクシーを待つ。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_tx_bench.mp3",
+  "text": "ベンチ",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_tx_bench_0.mp3",
+  "text": "タクシー乗り場の横のベンチを見ます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_tx_bench_0.mp3",
+  "text": "タクシー乗り場の横のベンチを見る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_tx_bench_1.mp3",
+  "text": "ベンチまで歩いて行きます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_tx_bench_1.mp3",
+  "text": "ベンチまで歩いて行く。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_tx_bench_2.mp3",
+  "text": "ベンチに座って、タクシーを待ちます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_tx_bench_2.mp3",
+  "text": "ベンチに座って、タクシーを待つ。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_tx_bench_3.mp3",
+  "text": "タクシーが来たので、ベンチから立ちます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_tx_bench_3.mp3",
+  "text": "タクシーが来たので、ベンチから立つ。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_room_tx_stand.mp3",
+  "text": "のりば・はいしゃ",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_tx_stand_0.mp3",
+  "text": "乗り場・配車に来たタクシーを見ます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_tx_stand_0.mp3",
+  "text": "乗り場・配車に来たタクシーを見る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_tx_stand_1.mp3",
+  "text": "乗り場・配車のタクシー乗り場に並びます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_tx_stand_1.mp3",
+  "text": "乗り場・配車のタクシー乗り場に並ぶ。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_tx_stand_2.mp3",
+  "text": "乗り場・配車で配車アプリからタクシーを呼びます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_tx_stand_2.mp3",
+  "text": "乗り場・配車で配車アプリからタクシーを呼ぶ。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_tx_stand_3.mp3",
+  "text": "乗り場・配車のベンチでタクシーを待ちます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_tx_stand_3.mp3",
+  "text": "乗り場・配車のベンチでタクシーを待つ。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_tx_door.mp3",
+  "text": "じどうドア",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_tx_door_0.mp3",
+  "text": "タクシーの後ろの自動ドアを見ます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_tx_door_0.mp3",
+  "text": "タクシーの後ろの自動ドアを見る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_tx_door_1.mp3",
+  "text": "運転手が自動ドアを開けます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_tx_door_1.mp3",
+  "text": "運転手が自動ドアを開ける。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_tx_door_2.mp3",
+  "text": "開いた自動ドアからタクシーに乗ります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_tx_door_2.mp3",
+  "text": "開いた自動ドアからタクシーに乗る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_tx_door_3.mp3",
+  "text": "降りると、自動ドアが自動で閉まります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_tx_door_3.mp3",
+  "text": "降りると、自動ドアが自動で閉まる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_tx_rear_seat.mp3",
+  "text": "こうぶざせき",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_tx_rear_seat_0.mp3",
+  "text": "タクシーの白い後部座席を見ます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_tx_rear_seat_0.mp3",
+  "text": "タクシーの白い後部座席を見る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_tx_rear_seat_1.mp3",
+  "text": "タクシーの後部座席に座ります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_tx_rear_seat_1.mp3",
+  "text": "タクシーの後部座席に座る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_tx_rear_seat_2.mp3",
+  "text": "後部座席でシートベルトを締めます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_tx_rear_seat_2.mp3",
+  "text": "後部座席でシートベルトを締める。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_tx_rear_seat_3.mp3",
+  "text": "着いたら、後部座席から降ります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_tx_rear_seat_3.mp3",
+  "text": "着いたら、後部座席から降りる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_tx_driver.mp3",
+  "text": "うんてんせき",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_tx_driver_0.mp3",
+  "text": "前の運転席に座っている運転手を見ます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_tx_driver_0.mp3",
+  "text": "前の運転席に座っている運転手を見る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_tx_driver_1.mp3",
+  "text": "運転席の運転手に行き先を伝えます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_tx_driver_1.mp3",
+  "text": "運転席の運転手に行き先を伝える。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_tx_driver_2.mp3",
+  "text": "運転席の運転手が車を出発させます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_tx_driver_2.mp3",
+  "text": "運転席の運転手が車を出発させる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_tx_driver_3.mp3",
+  "text": "運転席の運転手に「ここで止めてください」と言います。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_tx_driver_3.mp3",
+  "text": "運転席の運転手に「ここで止めてください」と言う。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_tx_trunk.mp3",
+  "text": "トランク",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_tx_trunk_0.mp3",
+  "text": "タクシーの後ろのトランクが開きます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_tx_trunk_0.mp3",
+  "text": "タクシーの後ろのトランクが開く。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_tx_trunk_1.mp3",
+  "text": "トランクにスーツケースを入れます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_tx_trunk_1.mp3",
+  "text": "トランクにスーツケースを入れる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_tx_trunk_2.mp3",
+  "text": "運転手がトランクを閉めます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_tx_trunk_2.mp3",
+  "text": "運転手がトランクを閉める。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_tx_trunk_3.mp3",
+  "text": "着いたら、トランクからスーツケースを出します。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_tx_trunk_3.mp3",
+  "text": "着いたら、トランクからスーツケースを出す。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_room_tx_cabin.mp3",
+  "text": "じょうしゃ・ざせき",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_tx_cabin_0.mp3",
+  "text": "乗車・座席の自動ドアからタクシーに乗ります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_tx_cabin_0.mp3",
+  "text": "乗車・座席の自動ドアからタクシーに乗る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_tx_cabin_1.mp3",
+  "text": "乗車・座席の後部座席に座ります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_tx_cabin_1.mp3",
+  "text": "乗車・座席の後部座席に座る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_tx_cabin_2.mp3",
+  "text": "乗車・座席の運転席の運転手に行き先を言います。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_tx_cabin_2.mp3",
+  "text": "乗車・座席の運転席の運転手に行き先を言う。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_tx_cabin_3.mp3",
+  "text": "乗車・座席のトランクにスーツケースを入れます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_tx_cabin_3.mp3",
+  "text": "乗車・座席のトランクにスーツケースを入れる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_tx_meter.mp3",
+  "text": "りょうきんメーター",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_tx_meter_0.mp3",
+  "text": "運転席の横の料金メーターを見ます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_tx_meter_0.mp3",
+  "text": "運転席の横の料金メーターを見る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_tx_meter_1.mp3",
+  "text": "走り出すと、料金メーターが動き始めます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_tx_meter_1.mp3",
+  "text": "走り出すと、料金メーターが動き始める。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_tx_meter_2.mp3",
+  "text": "着いたとき、料金メーターは千二百円でした。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_tx_meter_2.mp3",
+  "text": "着いたとき、料金メーターは千二百円だ。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_tx_meter_3.mp3",
+  "text": "料金メーターを見て、お金を払います。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_tx_meter_3.mp3",
+  "text": "料金メーターを見て、お金を払う。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_tx_gps.mp3",
+  "text": "カーナビ",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_tx_gps_0.mp3",
+  "text": "ダッシュボードのカーナビを見ます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_tx_gps_0.mp3",
+  "text": "ダッシュボードのカーナビを見る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_tx_gps_1.mp3",
+  "text": "運転手がカーナビに行き先を入れます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_tx_gps_1.mp3",
+  "text": "運転手がカーナビに行き先を入れる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_tx_gps_2.mp3",
+  "text": "カーナビの地図で、今いる場所を確かめます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_tx_gps_2.mp3",
+  "text": "カーナビの地図で、今いる場所を確かめる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_tx_gps_3.mp3",
+  "text": "カーナビの案内どおりに、タクシーが目的地に着きます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_tx_gps_3.mp3",
+  "text": "カーナビの案内どおりに、タクシーが目的地に着く。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_tx_payment.mp3",
+  "text": "けっさいたんまつ",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_tx_payment_0.mp3",
+  "text": "後部座席の前にある決済端末を見ます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_tx_payment_0.mp3",
+  "text": "後部座席の前にある決済端末を見る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_tx_payment_1.mp3",
+  "text": "決済端末にクレジットカードを入れます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_tx_payment_1.mp3",
+  "text": "決済端末にクレジットカードを入れる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_tx_payment_2.mp3",
+  "text": "決済端末のQRコードで払うこともできます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_tx_payment_2.mp3",
+  "text": "決済端末のQRコードで払うこともできる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_tx_payment_3.mp3",
+  "text": "決済端末で払い終わったら、カードを抜きます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_tx_payment_3.mp3",
+  "text": "決済端末で払い終わったら、カードを抜く。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_tx_receipt.mp3",
+  "text": "りょうしゅうしょ",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_tx_receipt_0.mp3",
+  "text": "払ったあと、運転手に領収書をお願いします。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_tx_receipt_0.mp3",
+  "text": "払ったあと、運転手に領収書をお願いする。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_tx_receipt_1.mp3",
+  "text": "運転手から領収書を受け取ります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_tx_receipt_1.mp3",
+  "text": "運転手から領収書を受け取る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_tx_receipt_2.mp3",
+  "text": "領収書に書いてある金額を確かめます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_tx_receipt_2.mp3",
+  "text": "領収書に書いてある金額を確かめる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_tx_receipt_3.mp3",
+  "text": "領収書を財布にしまいます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_tx_receipt_3.mp3",
+  "text": "領収書を財布にしまう。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_room_tx_pay.mp3",
+  "text": "りょうきん・しはらい",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_tx_pay_0.mp3",
+  "text": "料金・支払いで料金メーターを見ます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_tx_pay_0.mp3",
+  "text": "料金・支払いで料金メーターを見る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_tx_pay_1.mp3",
+  "text": "料金・支払いのカーナビで道を確かめます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_tx_pay_1.mp3",
+  "text": "料金・支払いのカーナビで道を確かめる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_tx_pay_2.mp3",
+  "text": "料金・支払いで決済端末にカードを入れます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_tx_pay_2.mp3",
+  "text": "料金・支払いで決済端末にカードを入れる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_tx_pay_3.mp3",
+  "text": "料金・支払いで領収書をもらいます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_tx_pay_3.mp3",
+  "text": "料金・支払いで領収書をもらう。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_bs_bus.mp3",
+  "text": "バス",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_bs_bus_0.mp3",
+  "text": "バス停に来る青いバスを見ます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_bs_bus_0.mp3",
+  "text": "バス停に来る青いバスを見る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_bs_bus_1.mp3",
+  "text": "バスが止まって、ドアが開きます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_bs_bus_1.mp3",
+  "text": "バスが止まって、ドアが開く。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_bs_bus_2.mp3",
+  "text": "後ろのドアからバスに乗ります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_bs_bus_2.mp3",
+  "text": "後ろのドアからバスに乗る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_bs_bus_3.mp3",
+  "text": "駅前でバスを降ります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_bs_bus_3.mp3",
+  "text": "駅前でバスを降りる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_bs_pole.mp3",
+  "text": "バスてい",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_bs_pole_0.mp3",
+  "text": "歩道にあるバス停の標識を見ます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_bs_pole_0.mp3",
+  "text": "歩道にあるバス停の標識を見る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_bs_pole_1.mp3",
+  "text": "バス停の標識で、バスの番号を確かめます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_bs_pole_1.mp3",
+  "text": "バス停の標識で、バスの番号を確かめる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_bs_pole_2.mp3",
+  "text": "バス停に並んで、バスを待ちます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_bs_pole_2.mp3",
+  "text": "バス停に並んで、バスを待つ。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_bs_pole_3.mp3",
+  "text": "バスが来たら、バス停から乗ります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_bs_pole_3.mp3",
+  "text": "バスが来たら、バス停から乗る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_bs_timetable.mp3",
+  "text": "じこくひょう",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_bs_timetable_0.mp3",
+  "text": "バス停の時刻表を見ます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_bs_timetable_0.mp3",
+  "text": "バス停の時刻表を見る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_bs_timetable_1.mp3",
+  "text": "時刻表で次のバスの時間を探します。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_bs_timetable_1.mp3",
+  "text": "時刻表で次のバスの時間を探す。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_bs_timetable_2.mp3",
+  "text": "時刻表を見て、平日と休日の時間を比べます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_bs_timetable_2.mp3",
+  "text": "時刻表を見て、平日と休日の時間を比べる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_bs_timetable_3.mp3",
+  "text": "時刻表で確かめてから、ベンチでバスを待ちます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_bs_timetable_3.mp3",
+  "text": "時刻表で確かめてから、ベンチでバスを待つ。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_bs_bench.mp3",
+  "text": "ベンチ",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_bs_bench_0.mp3",
+  "text": "バス停のベンチを見ます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_bs_bench_0.mp3",
+  "text": "バス停のベンチを見る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_bs_bench_1.mp3",
+  "text": "ベンチに座って、バスを待ちます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_bs_bench_1.mp3",
+  "text": "ベンチに座って、バスを待つ。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_bs_bench_2.mp3",
+  "text": "ベンチにかばんを置きます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_bs_bench_2.mp3",
+  "text": "ベンチにかばんを置く。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_bs_bench_3.mp3",
+  "text": "バスが来たので、ベンチから立ちます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_bs_bench_3.mp3",
+  "text": "バスが来たので、ベンチから立つ。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_room_bs_stop.mp3",
+  "text": "バスてい・まちあい",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_bs_stop_0.mp3",
+  "text": "バス停・待合に来るバスを見ます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_bs_stop_0.mp3",
+  "text": "バス停・待合に来るバスを見る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_bs_stop_1.mp3",
+  "text": "バス停・待合のバス停の標識で番号を確かめます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_bs_stop_1.mp3",
+  "text": "バス停・待合のバス停の標識で番号を確かめる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_bs_stop_2.mp3",
+  "text": "バス停・待合の時刻表で次のバスを調べます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_bs_stop_2.mp3",
+  "text": "バス停・待合の時刻表で次のバスを調べる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_bs_stop_3.mp3",
+  "text": "バス停・待合のベンチでバスを待ちます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_bs_stop_3.mp3",
+  "text": "バス停・待合のベンチでバスを待つ。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_bs_driver.mp3",
+  "text": "うんてんせき",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_bs_driver_0.mp3",
+  "text": "バスの前の運転席を見ます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_bs_driver_0.mp3",
+  "text": "バスの前の運転席を見る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_bs_driver_1.mp3",
+  "text": "降りるとき、運転席の運転手に行き先を言います。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_bs_driver_1.mp3",
+  "text": "降りるとき、運転席の運転手に行き先を言う。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_bs_driver_2.mp3",
+  "text": "運転席の運転手に、このバスが駅に行くか聞きます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_bs_driver_2.mp3",
+  "text": "運転席の運転手に、このバスが駅に行くか聞く。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_bs_driver_3.mp3",
+  "text": "運転席の運転手がドアを閉めて、バスを出発させます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_bs_driver_3.mp3",
+  "text": "運転席の運転手がドアを閉めて、バスを出発させる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_bs_ticket.mp3",
+  "text": "せいりけん",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_bs_ticket_0.mp3",
+  "text": "後ろのドアの横にある整理券の機械を見ます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_bs_ticket_0.mp3",
+  "text": "後ろのドアの横にある整理券の機械を見る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_bs_ticket_1.mp3",
+  "text": "バスに乗って、整理券を取ります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_bs_ticket_1.mp3",
+  "text": "バスに乗って、整理券を取る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_bs_ticket_2.mp3",
+  "text": "整理券の番号を確かめます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_bs_ticket_2.mp3",
+  "text": "整理券の番号を確かめる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_bs_ticket_3.mp3",
+  "text": "降りるとき、整理券とお金を運賃箱に入れます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_bs_ticket_3.mp3",
+  "text": "降りるとき、整理券とお金を運賃箱に入れる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_bs_ic.mp3",
+  "text": "アイシーカードリーダー",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_bs_ic_0.mp3",
+  "text": "ドアの横のICカードリーダーを見ます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_bs_ic_0.mp3",
+  "text": "ドアの横のICカードリーダーを見る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_bs_ic_1.mp3",
+  "text": "乗るとき、ICカードリーダーにICカードをタッチします。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_bs_ic_1.mp3",
+  "text": "乗るとき、ICカードリーダーにICカードをタッチする。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_bs_ic_2.mp3",
+  "text": "ICカードリーダーが「ピッ」と鳴ります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_bs_ic_2.mp3",
+  "text": "ICカードリーダーが「ピッ」と鳴る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_bs_ic_3.mp3",
+  "text": "降りるときも、ICカードリーダーにタッチします。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_bs_ic_3.mp3",
+  "text": "降りるときも、ICカードリーダーにタッチする。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_bs_farebox.mp3",
+  "text": "うんちんばこ",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_bs_farebox_0.mp3",
+  "text": "前のドアの横にある運賃箱を見ます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_bs_farebox_0.mp3",
+  "text": "前のドアの横にある運賃箱を見る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_bs_farebox_1.mp3",
+  "text": "運賃箱にお金を入れます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_bs_farebox_1.mp3",
+  "text": "運賃箱にお金を入れる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_bs_farebox_2.mp3",
+  "text": "千円札は運賃箱で両替できます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_bs_farebox_2.mp3",
+  "text": "千円札は運賃箱で両替できる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_bs_farebox_3.mp3",
+  "text": "運賃箱からおつりを取ります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_bs_farebox_3.mp3",
+  "text": "運賃箱からおつりを取る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_room_bs_board.mp3",
+  "text": "じょうしゃ・せいりけん",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_bs_board_0.mp3",
+  "text": "乗車・整理券で運転席の運転手に聞きます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_bs_board_0.mp3",
+  "text": "乗車・整理券で運転席の運転手に聞く。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_bs_board_1.mp3",
+  "text": "乗車・整理券で整理券を取ります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_bs_board_1.mp3",
+  "text": "乗車・整理券で整理券を取る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_bs_board_2.mp3",
+  "text": "乗車・整理券のICカードリーダーにタッチします。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_bs_board_2.mp3",
+  "text": "乗車・整理券のICカードリーダーにタッチする。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_bs_board_3.mp3",
+  "text": "乗車・整理券の運賃箱で運賃を払います。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_bs_board_3.mp3",
+  "text": "乗車・整理券の運賃箱で運賃を払う。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_bs_fare_display.mp3",
+  "text": "うんちんひょう",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_bs_fare_display_0.mp3",
+  "text": "バスの前の上にある運賃表を見ます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_bs_fare_display_0.mp3",
+  "text": "バスの前の上にある運賃表を見る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_bs_fare_display_1.mp3",
+  "text": "運賃表で、整理券の番号の運賃を探します。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_bs_fare_display_1.mp3",
+  "text": "運賃表で、整理券の番号の運賃を探す。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_bs_fare_display_2.mp3",
+  "text": "運賃表を見て、二百二十円払うとわかります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_bs_fare_display_2.mp3",
+  "text": "運賃表を見て、二百二十円払うとわかる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_bs_fare_display_3.mp3",
+  "text": "次の停留所が近づくと、運賃表の下の案内が変わります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_bs_fare_display_3.mp3",
+  "text": "次の停留所が近づくと、運賃表の下の案内が変わる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_bs_button.mp3",
+  "text": "こうしゃボタン",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_bs_button_0.mp3",
+  "text": "手すりの横にある降車ボタンを見ます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_bs_button_0.mp3",
+  "text": "手すりの横にある降車ボタンを見る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_bs_button_1.mp3",
+  "text": "次の停留所で降りるので、降車ボタンを押します。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_bs_button_1.mp3",
+  "text": "次の停留所で降りるので、降車ボタンを押す。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_bs_button_2.mp3",
+  "text": "降車ボタンを押すと、「次止まります」とアナウンスがあります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_bs_button_2.mp3",
+  "text": "降車ボタンを押すと、「次止まります」とアナウンスがある。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_bs_button_3.mp3",
+  "text": "降車ボタンを押したあと、降りる準備をします。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_bs_button_3.mp3",
+  "text": "降車ボタンを押したあと、降りる準備をする。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_bs_strap.mp3",
+  "text": "つりかわ",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_bs_strap_0.mp3",
+  "text": "バスの天井から下がっているつり革を見ます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_bs_strap_0.mp3",
+  "text": "バスの天井から下がっているつり革を見る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_bs_strap_1.mp3",
+  "text": "立っているとき、つり革をつかみます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_bs_strap_1.mp3",
+  "text": "立っているとき、つり革をつかむ。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_bs_strap_2.mp3",
+  "text": "バスが揺れても、つり革を持っていれば大丈夫です。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_bs_strap_2.mp3",
+  "text": "バスが揺れても、つり革を持っていれば大丈夫だ。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_bs_strap_3.mp3",
+  "text": "降りるとき、つり革から手を離します。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_bs_strap_3.mp3",
+  "text": "降りるとき、つり革から手を離す。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_bs_priority.mp3",
+  "text": "ゆうせんせき",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_bs_priority_0.mp3",
+  "text": "バスの前の方にある優先席を見ます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_bs_priority_0.mp3",
+  "text": "バスの前の方にある優先席を見る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_bs_priority_1.mp3",
+  "text": "優先席の近くでは、スマホの電源を切ります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_bs_priority_1.mp3",
+  "text": "優先席の近くでは、スマホの電源を切る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_bs_priority_2.mp3",
+  "text": "お年寄りが来たら、優先席をゆずります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_bs_priority_2.mp3",
+  "text": "お年寄りが来たら、優先席をゆずる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_bs_priority_3.mp3",
+  "text": "優先席が空いていたので、少し座りました。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_bs_priority_3.mp3",
+  "text": "優先席が空いていたので、少し座る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_room_bs_ride.mp3",
+  "text": "しゃない・こうしゃ",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_bs_ride_0.mp3",
+  "text": "車内・降車の運賃表で運賃を確かめます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_bs_ride_0.mp3",
+  "text": "車内・降車の運賃表で運賃を確かめる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_bs_ride_1.mp3",
+  "text": "車内・降車で降車ボタンを押します。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_bs_ride_1.mp3",
+  "text": "車内・降車で降車ボタンを押す。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_bs_ride_2.mp3",
+  "text": "車内・降車でつり革をつかみます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_bs_ride_2.mp3",
+  "text": "車内・降車でつり革をつかむ。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_bs_ride_3.mp3",
+  "text": "車内・降車の優先席をお年寄りにゆずります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_bs_ride_3.mp3",
+  "text": "車内・降車の優先席をお年寄りにゆずる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
   "file": "ja/d_garden_1_0.mp3",
   "text": "きれいな花ですね。",
   "voice": "ja-JP-NanamiNeural"
@@ -20973,6 +22323,101 @@
   "file": "ja/d_airport_gate_1_3.mp3",
   "text": "到着ロビーの案内所で聞いてください。空港バスの乗り場もそこでわかりますよ。",
   "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/d_taxi_stand_1_0.mp3",
+  "text": "すみません、配車アプリでタクシーを呼んだんですが、どこで待てばいいですか。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ {
+  "file": "ja/d_taxi_stand_1_1.mp3",
+  "text": "タクシー乗り場の前で待ってください。ベンチに座っていてもいいですよ。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/d_taxi_stand_1_2.mp3",
+  "text": "ありがとうございます。あ、タクシーが来ました。スーツケースをトランクに入れてもらえますか。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ {
+  "file": "ja/d_taxi_stand_1_3.mp3",
+  "text": "はい、どうぞ。自動ドアから乗って、後部座席に座ってください。行き先はどちらですか。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/d_taxi_stand_1_4.mp3",
+  "text": "東京駅までお願いします。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ {
+  "file": "ja/d_taxi_pay_1_0.mp3",
+  "text": "すみません、カーナビだと、あとどのくらいかかりますか。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ {
+  "file": "ja/d_taxi_pay_1_1.mp3",
+  "text": "あと五分くらいです。料金メーターは今、千円です。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/d_taxi_pay_1_2.mp3",
+  "text": "わかりました。あの角の前で止めてください。ここで降ります。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ {
+  "file": "ja/d_taxi_pay_1_3.mp3",
+  "text": "はい。千二百円です。決済端末でカードでも払えますよ。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/d_taxi_pay_1_4.mp3",
+  "text": "じゃあ、カードで払います。領収書もください。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ {
+  "file": "ja/d_bus_stop_1_0.mp3",
+  "text": "すみません、駅前に行くバスはどれですか。時刻表を見てもよくわかりません。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ {
+  "file": "ja/d_bus_stop_1_1.mp3",
+  "text": "十二番のバスです。バス停の標識に番号が書いてありますよ。次は十時二十分です。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/d_bus_stop_1_2.mp3",
+  "text": "ありがとうございます。ベンチで待っています。乗るとき、整理券を取ればいいですか。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ {
+  "file": "ja/d_bus_stop_1_3.mp3",
+  "text": "はい、後ろのドアから乗って、整理券を取ってください。ICカードなら、ICカードリーダーにタッチしてください。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/d_bus_ride_1_0.mp3",
+  "text": "すみません、運賃表を見ても、いくら払えばいいかわかりません。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ {
+  "file": "ja/d_bus_ride_1_1.mp3",
+  "text": "整理券の番号と同じ番号を運賃表で探してください。三番なら、二百二十円です。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/d_bus_ride_1_2.mp3",
+  "text": "わかりました。次で降りたいんですが、降車ボタンはどこですか。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ {
+  "file": "ja/d_bus_ride_1_3.mp3",
+  "text": "つり革の近くの手すりにありますよ。立つときは、つり革を持ってください。優先席は必要な人のために空けておきましょう。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/d_bus_ride_1_4.mp3",
+  "text": "はい。降りるとき、前の運賃箱で払えばいいですか。",
+  "voice": "ja-JP-KeitaNeural"
  },
  {
   "file": "id/w_flower.mp3",
@@ -31825,6 +33270,756 @@
   "voice": "id-ID-GadisNeural"
  },
  {
+  "file": "id/w_tx_taxi.mp3",
+  "text": "taksi",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_tx_taxi_0.mp3",
+  "text": "Aku lihat taksi hitam yang datang ke pangkalan.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_tx_taxi_1.mp3",
+  "text": "Aku angkat tangan ke taksi dan menghentikannya.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_tx_taxi_2.mp3",
+  "text": "Pintu belakang taksi terbuka otomatis.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_tx_taxi_3.mp3",
+  "text": "Aku naik taksi dan bilang tujuan ke sopir.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_tx_pole.mp3",
+  "text": "pangkalan taksi",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_tx_pole_0.mp3",
+  "text": "Aku lihat papan pangkalan taksi di trotoar.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_tx_pole_1.mp3",
+  "text": "Aku jalan kaki ke pangkalan taksi.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_tx_pole_2.mp3",
+  "text": "Aku antre di pangkalan taksi dan menunggu taksi.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_tx_pole_3.mp3",
+  "text": "Aku naik taksi paling depan di pangkalan taksi.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_tx_app.mp3",
+  "text": "aplikasi pesan taksi",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_tx_app_0.mp3",
+  "text": "Aku buka aplikasi pesan taksi di HP.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_tx_app_1.mp3",
+  "text": "Aku masukkan tujuan di aplikasi pesan taksi dan panggil taksi.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_tx_app_2.mp3",
+  "text": "Aku lihat taksi datang di peta aplikasi pesan taksi.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_tx_app_3.mp3",
+  "text": "Aku tunggu taksi di depan papan titik jemput aplikasi pesan taksi.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_tx_bench.mp3",
+  "text": "bangku",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_tx_bench_0.mp3",
+  "text": "Aku lihat bangku di sebelah pangkalan taksi.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_tx_bench_1.mp3",
+  "text": "Aku jalan kaki ke bangku.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_tx_bench_2.mp3",
+  "text": "Aku duduk di bangku dan menunggu taksi.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_tx_bench_3.mp3",
+  "text": "Taksi sudah datang, jadi aku berdiri dari bangku.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_room_tx_stand.mp3",
+  "text": "pangkalan & pesan taksi",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_tx_stand_0.mp3",
+  "text": "Aku lihat taksi yang datang ke pangkalan & pesan taksi.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_tx_stand_1.mp3",
+  "text": "Aku antre di pangkalan taksi area pangkalan & pesan taksi.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_tx_stand_2.mp3",
+  "text": "Aku panggil taksi lewat aplikasi pesan taksi di area pangkalan & pesan taksi.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_tx_stand_3.mp3",
+  "text": "Aku tunggu taksi di bangku area pangkalan & pesan taksi.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_tx_door.mp3",
+  "text": "pintu otomatis",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_tx_door_0.mp3",
+  "text": "Aku lihat pintu otomatis di belakang taksi.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_tx_door_1.mp3",
+  "text": "Sopir membuka pintu otomatis.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_tx_door_2.mp3",
+  "text": "Aku naik taksi lewat pintu otomatis yang terbuka.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_tx_door_3.mp3",
+  "text": "Setelah aku turun, pintu otomatis tertutup sendiri.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_tx_rear_seat.mp3",
+  "text": "kursi belakang",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_tx_rear_seat_0.mp3",
+  "text": "Aku lihat kursi belakang putih di taksi.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_tx_rear_seat_1.mp3",
+  "text": "Aku duduk di kursi belakang taksi.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_tx_rear_seat_2.mp3",
+  "text": "Aku pasang sabuk pengaman di kursi belakang.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_tx_rear_seat_3.mp3",
+  "text": "Setelah sampai, aku turun dari kursi belakang.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_tx_driver.mp3",
+  "text": "kursi pengemudi",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_tx_driver_0.mp3",
+  "text": "Aku lihat sopir yang duduk di kursi pengemudi depan.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_tx_driver_1.mp3",
+  "text": "Aku kasih tahu tujuan ke sopir di kursi pengemudi.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_tx_driver_2.mp3",
+  "text": "Sopir di kursi pengemudi mulai menjalankan mobil.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_tx_driver_3.mp3",
+  "text": "Aku bilang \"tolong berhenti di sini\" ke sopir di kursi pengemudi.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_tx_trunk.mp3",
+  "text": "bagasi mobil",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_tx_trunk_0.mp3",
+  "text": "Bagasi mobil di belakang taksi terbuka.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_tx_trunk_1.mp3",
+  "text": "Aku masukkan koper ke bagasi mobil.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_tx_trunk_2.mp3",
+  "text": "Sopir menutup bagasi mobil.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_tx_trunk_3.mp3",
+  "text": "Setelah sampai, aku keluarkan koper dari bagasi mobil.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_room_tx_cabin.mp3",
+  "text": "naik & tempat duduk",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_tx_cabin_0.mp3",
+  "text": "Aku naik taksi lewat pintu otomatis di area naik & tempat duduk.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_tx_cabin_1.mp3",
+  "text": "Aku duduk di kursi belakang area naik & tempat duduk.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_tx_cabin_2.mp3",
+  "text": "Aku bilang tujuan ke sopir di kursi pengemudi area naik & tempat duduk.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_tx_cabin_3.mp3",
+  "text": "Aku masukkan koper ke bagasi mobil di area naik & tempat duduk.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_tx_meter.mp3",
+  "text": "argo",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_tx_meter_0.mp3",
+  "text": "Aku lihat argo di sebelah kursi pengemudi.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_tx_meter_1.mp3",
+  "text": "Begitu jalan, argo mulai berjalan.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_tx_meter_2.mp3",
+  "text": "Waktu sampai, argo menunjukkan seribu dua ratus yen.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_tx_meter_3.mp3",
+  "text": "Aku lihat argo, lalu bayar.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_tx_gps.mp3",
+  "text": "navigasi mobil",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_tx_gps_0.mp3",
+  "text": "Aku lihat navigasi mobil di dasbor.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_tx_gps_1.mp3",
+  "text": "Sopir memasukkan tujuan ke navigasi mobil.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_tx_gps_2.mp3",
+  "text": "Aku cek posisiku sekarang di peta navigasi mobil.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_tx_gps_3.mp3",
+  "text": "Sesuai petunjuk navigasi mobil, taksi sampai di tujuan.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_tx_payment.mp3",
+  "text": "mesin pembayaran",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_tx_payment_0.mp3",
+  "text": "Aku lihat mesin pembayaran di depan kursi belakang.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_tx_payment_1.mp3",
+  "text": "Aku masukkan kartu kredit ke mesin pembayaran.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_tx_payment_2.mp3",
+  "text": "Aku juga bisa bayar pakai kode QR di mesin pembayaran.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_tx_payment_3.mp3",
+  "text": "Setelah selesai bayar di mesin pembayaran, aku cabut kartunya.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_tx_receipt.mp3",
+  "text": "kuitansi",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_tx_receipt_0.mp3",
+  "text": "Setelah bayar, aku minta kuitansi ke sopir.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_tx_receipt_1.mp3",
+  "text": "Aku terima kuitansi dari sopir.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_tx_receipt_2.mp3",
+  "text": "Aku cek jumlah yang tertulis di kuitansi.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_tx_receipt_3.mp3",
+  "text": "Aku simpan kuitansi di dompet.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_room_tx_pay.mp3",
+  "text": "tarif & pembayaran",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_tx_pay_0.mp3",
+  "text": "Aku lihat argo di area tarif & pembayaran.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_tx_pay_1.mp3",
+  "text": "Aku cek jalan di navigasi mobil area tarif & pembayaran.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_tx_pay_2.mp3",
+  "text": "Aku masukkan kartu ke mesin pembayaran di area tarif & pembayaran.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_tx_pay_3.mp3",
+  "text": "Aku dapat kuitansi di area tarif & pembayaran.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_bs_bus.mp3",
+  "text": "bus",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_bs_bus_0.mp3",
+  "text": "Aku lihat bus biru yang datang ke halte.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_bs_bus_1.mp3",
+  "text": "Bus berhenti, lalu pintunya terbuka.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_bs_bus_2.mp3",
+  "text": "Aku naik bus lewat pintu belakang.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_bs_bus_3.mp3",
+  "text": "Aku turun dari bus di depan stasiun.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_bs_pole.mp3",
+  "text": "halte bus",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_bs_pole_0.mp3",
+  "text": "Aku lihat rambu halte bus di trotoar.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_bs_pole_1.mp3",
+  "text": "Aku cek nomor bus di rambu halte bus.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_bs_pole_2.mp3",
+  "text": "Aku antre di halte bus dan menunggu bus.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_bs_pole_3.mp3",
+  "text": "Kalau bus datang, aku naik dari halte bus.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_bs_timetable.mp3",
+  "text": "jadwal bus",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_bs_timetable_0.mp3",
+  "text": "Aku lihat jadwal bus di halte.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_bs_timetable_1.mp3",
+  "text": "Aku cari jam bus berikutnya di jadwal bus.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_bs_timetable_2.mp3",
+  "text": "Aku lihat jadwal bus dan bandingkan jam hari kerja dan hari libur.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_bs_timetable_3.mp3",
+  "text": "Setelah cek jadwal bus, aku tunggu bus di bangku.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_bs_bench.mp3",
+  "text": "bangku",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_bs_bench_0.mp3",
+  "text": "Aku lihat bangku di halte bus.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_bs_bench_1.mp3",
+  "text": "Aku duduk di bangku dan menunggu bus.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_bs_bench_2.mp3",
+  "text": "Aku taruh tas di bangku.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_bs_bench_3.mp3",
+  "text": "Bus sudah datang, jadi aku berdiri dari bangku.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_room_bs_stop.mp3",
+  "text": "halte & ruang tunggu",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_bs_stop_0.mp3",
+  "text": "Aku lihat bus yang datang ke halte & ruang tunggu.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_bs_stop_1.mp3",
+  "text": "Aku cek nomor di rambu halte bus area halte & ruang tunggu.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_bs_stop_2.mp3",
+  "text": "Aku cek bus berikutnya di jadwal bus area halte & ruang tunggu.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_bs_stop_3.mp3",
+  "text": "Aku tunggu bus di bangku area halte & ruang tunggu.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_bs_driver.mp3",
+  "text": "kursi pengemudi",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_bs_driver_0.mp3",
+  "text": "Aku lihat kursi pengemudi di depan bus.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_bs_driver_1.mp3",
+  "text": "Waktu turun, aku bilang tujuan ke sopir di kursi pengemudi.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_bs_driver_2.mp3",
+  "text": "Aku tanya sopir di kursi pengemudi apakah bus ini pergi ke stasiun.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_bs_driver_3.mp3",
+  "text": "Sopir di kursi pengemudi menutup pintu dan menjalankan bus.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_bs_ticket.mp3",
+  "text": "tiket nomor",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_bs_ticket_0.mp3",
+  "text": "Aku lihat mesin tiket nomor di sebelah pintu belakang.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_bs_ticket_1.mp3",
+  "text": "Aku naik bus dan ambil tiket nomor.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_bs_ticket_2.mp3",
+  "text": "Aku cek nomor di tiket nomor.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_bs_ticket_3.mp3",
+  "text": "Waktu turun, aku masukkan tiket nomor dan uang ke kotak tarif.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_bs_ic.mp3",
+  "text": "pembaca kartu IC",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_bs_ic_0.mp3",
+  "text": "Aku lihat pembaca kartu IC di sebelah pintu.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_bs_ic_1.mp3",
+  "text": "Waktu naik, aku tempel kartu IC di pembaca kartu IC.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_bs_ic_2.mp3",
+  "text": "Pembaca kartu IC berbunyi \"bip\".",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_bs_ic_3.mp3",
+  "text": "Waktu turun juga, aku tempel kartu di pembaca kartu IC.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_bs_farebox.mp3",
+  "text": "kotak tarif",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_bs_farebox_0.mp3",
+  "text": "Aku lihat kotak tarif di sebelah pintu depan.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_bs_farebox_1.mp3",
+  "text": "Aku masukkan uang ke kotak tarif.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_bs_farebox_2.mp3",
+  "text": "Uang kertas seribu yen bisa ditukar di kotak tarif.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_bs_farebox_3.mp3",
+  "text": "Aku ambil kembalian dari kotak tarif.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_room_bs_board.mp3",
+  "text": "naik & tiket nomor",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_bs_board_0.mp3",
+  "text": "Aku bertanya ke sopir di kursi pengemudi di area naik & tiket nomor.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_bs_board_1.mp3",
+  "text": "Aku ambil tiket nomor di area naik & tiket nomor.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_bs_board_2.mp3",
+  "text": "Aku tempel kartu di pembaca kartu IC area naik & tiket nomor.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_bs_board_3.mp3",
+  "text": "Aku bayar ongkos di kotak tarif area naik & tiket nomor.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_bs_fare_display.mp3",
+  "text": "papan tarif",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_bs_fare_display_0.mp3",
+  "text": "Aku lihat papan tarif di atas bagian depan bus.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_bs_fare_display_1.mp3",
+  "text": "Aku cari ongkos sesuai nomor tiket di papan tarif.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_bs_fare_display_2.mp3",
+  "text": "Setelah lihat papan tarif, aku tahu harus bayar dua ratus dua puluh yen.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_bs_fare_display_3.mp3",
+  "text": "Saat halte berikutnya dekat, petunjuk di bawah papan tarif berubah.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_bs_button.mp3",
+  "text": "tombol turun",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_bs_button_0.mp3",
+  "text": "Aku lihat tombol turun di sebelah pegangan.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_bs_button_1.mp3",
+  "text": "Karena mau turun di halte berikutnya, aku tekan tombol turun.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_bs_button_2.mp3",
+  "text": "Kalau tekan tombol turun, ada pengumuman \"berhenti di halte berikutnya\".",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_bs_button_3.mp3",
+  "text": "Setelah tekan tombol turun, aku siap-siap turun.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_bs_strap.mp3",
+  "text": "pegangan gantung",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_bs_strap_0.mp3",
+  "text": "Aku lihat pegangan gantung yang turun dari langit-langit bus.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_bs_strap_1.mp3",
+  "text": "Waktu berdiri, aku pegang pegangan gantung.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_bs_strap_2.mp3",
+  "text": "Walaupun bus goyang, aman kalau pegang pegangan gantung.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_bs_strap_3.mp3",
+  "text": "Waktu turun, aku lepas tangan dari pegangan gantung.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_bs_priority.mp3",
+  "text": "kursi prioritas",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_bs_priority_0.mp3",
+  "text": "Aku lihat kursi prioritas di bagian depan bus.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_bs_priority_1.mp3",
+  "text": "Di dekat kursi prioritas, aku matikan HP.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_bs_priority_2.mp3",
+  "text": "Kalau ada orang tua datang, aku kasih kursi prioritas.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_bs_priority_3.mp3",
+  "text": "Karena kursi prioritas kosong, aku duduk sebentar.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_room_bs_ride.mp3",
+  "text": "dalam bus & turun",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_bs_ride_0.mp3",
+  "text": "Aku cek ongkos di papan tarif area dalam bus & turun.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_bs_ride_1.mp3",
+  "text": "Aku tekan tombol turun di area dalam bus & turun.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_bs_ride_2.mp3",
+  "text": "Aku pegang pegangan gantung di area dalam bus & turun.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_bs_ride_3.mp3",
+  "text": "Aku kasih kursi prioritas ke orang tua di area dalam bus & turun.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
   "file": "id/d_garden_1_0.mp3",
   "text": "Bunganya cantik, ya.",
   "voice": "id-ID-GadisNeural"
@@ -33278,6 +35473,101 @@
   "file": "id/d_airport_gate_1_3.mp3",
   "text": "Tanya aja di pusat informasi di lobi kedatangan. Tempat naik bus bandara juga bisa kamu tahu di sana.",
   "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/d_taxi_stand_1_0.mp3",
+  "text": "Permisi, aku sudah panggil taksi lewat aplikasi pesan taksi, aku tunggu di mana, ya?",
+  "voice": "id-ID-ArdiNeural"
+ },
+ {
+  "file": "id/d_taxi_stand_1_1.mp3",
+  "text": "Tolong tunggu di depan pangkalan taksi. Duduk di bangku juga boleh.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/d_taxi_stand_1_2.mp3",
+  "text": "Makasih. Eh, taksinya datang. Bisa tolong masukkan koper ke bagasi mobil?",
+  "voice": "id-ID-ArdiNeural"
+ },
+ {
+  "file": "id/d_taxi_stand_1_3.mp3",
+  "text": "Iya, silakan. Naik lewat pintu otomatis dan duduk di kursi belakang. Mau ke mana?",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/d_taxi_stand_1_4.mp3",
+  "text": "Ke Stasiun Tokyo, tolong.",
+  "voice": "id-ID-ArdiNeural"
+ },
+ {
+  "file": "id/d_taxi_pay_1_0.mp3",
+  "text": "Permisi, menurut navigasi mobil, masih berapa lama lagi?",
+  "voice": "id-ID-ArdiNeural"
+ },
+ {
+  "file": "id/d_taxi_pay_1_1.mp3",
+  "text": "Sekitar lima menit lagi. Argo sekarang seribu yen.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/d_taxi_pay_1_2.mp3",
+  "text": "Oke. Tolong berhenti di depan tikungan itu. Aku turun di sini.",
+  "voice": "id-ID-ArdiNeural"
+ },
+ {
+  "file": "id/d_taxi_pay_1_3.mp3",
+  "text": "Baik. Seribu dua ratus yen. Bisa bayar pakai kartu di mesin pembayaran juga, lho.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/d_taxi_pay_1_4.mp3",
+  "text": "Kalau gitu, aku bayar pakai kartu. Kuitansinya juga, ya.",
+  "voice": "id-ID-ArdiNeural"
+ },
+ {
+  "file": "id/d_bus_stop_1_0.mp3",
+  "text": "Permisi, bus yang ke depan stasiun yang mana? Aku sudah lihat jadwal bus, tapi masih kurang jelas.",
+  "voice": "id-ID-ArdiNeural"
+ },
+ {
+  "file": "id/d_bus_stop_1_1.mp3",
+  "text": "Bus nomor dua belas. Nomornya tertulis di rambu halte bus. Berikutnya jam sepuluh lewat dua puluh.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/d_bus_stop_1_2.mp3",
+  "text": "Makasih. Aku tunggu di bangku. Waktu naik, aku ambil tiket nomor, ya?",
+  "voice": "id-ID-ArdiNeural"
+ },
+ {
+  "file": "id/d_bus_stop_1_3.mp3",
+  "text": "Iya, naik lewat pintu belakang dan ambil tiket nomor. Kalau pakai kartu IC, tempel di pembaca kartu IC.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/d_bus_ride_1_0.mp3",
+  "text": "Permisi, aku sudah lihat papan tarif, tapi tetap nggak tahu harus bayar berapa.",
+  "voice": "id-ID-ArdiNeural"
+ },
+ {
+  "file": "id/d_bus_ride_1_1.mp3",
+  "text": "Cari nomor yang sama dengan nomor tiket di papan tarif. Kalau nomor tiga, dua ratus dua puluh yen.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/d_bus_ride_1_2.mp3",
+  "text": "Oke. Aku mau turun di halte berikutnya, tombol turun di mana?",
+  "voice": "id-ID-ArdiNeural"
+ },
+ {
+  "file": "id/d_bus_ride_1_3.mp3",
+  "text": "Ada di pegangan dekat pegangan gantung. Kalau berdiri, pegang pegangan gantung, ya. Kursi prioritas kita kosongkan untuk orang yang butuh.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/d_bus_ride_1_4.mp3",
+  "text": "Baik. Waktu turun, aku bayar di kotak tarif depan, ya?",
+  "voice": "id-ID-ArdiNeural"
  },
  {
   "file": "en/w_flower.mp3",
@@ -44115,6 +46405,756 @@
   "voice": "en-US-JennyNeural"
  },
  {
+  "file": "en/w_tx_taxi.mp3",
+  "text": "taxi",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_tx_taxi_0.mp3",
+  "text": "I look at the black taxi that came to the stand.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_tx_taxi_1.mp3",
+  "text": "I raise my hand to the taxi and stop it.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_tx_taxi_2.mp3",
+  "text": "The taxi's rear door opens automatically.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_tx_taxi_3.mp3",
+  "text": "I get in the taxi and tell the driver where I'm going.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_tx_pole.mp3",
+  "text": "taxi stand",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_tx_pole_0.mp3",
+  "text": "I look at the taxi stand sign on the sidewalk.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_tx_pole_1.mp3",
+  "text": "I walk over to the taxi stand.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_tx_pole_2.mp3",
+  "text": "I line up at the taxi stand and wait for a taxi.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_tx_pole_3.mp3",
+  "text": "I get into the first taxi at the taxi stand.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_tx_app.mp3",
+  "text": "ride-hail app",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_tx_app_0.mp3",
+  "text": "I open the ride-hail app on my phone.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_tx_app_1.mp3",
+  "text": "I enter my destination in the ride-hail app and call a taxi.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_tx_app_2.mp3",
+  "text": "I watch the taxi coming on the ride-hail app map.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_tx_app_3.mp3",
+  "text": "I wait for the taxi in front of the ride-hail app pickup sign.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_tx_bench.mp3",
+  "text": "bench",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_tx_bench_0.mp3",
+  "text": "I look at the bench beside the taxi stand.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_tx_bench_1.mp3",
+  "text": "I walk over to the bench.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_tx_bench_2.mp3",
+  "text": "I sit on the bench and wait for a taxi.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_tx_bench_3.mp3",
+  "text": "The taxi has come, so I stand up from the bench.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_room_tx_stand.mp3",
+  "text": "taxi stand & ride-hail",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_tx_stand_0.mp3",
+  "text": "I look at the taxi that came to the taxi stand & ride-hail area.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_tx_stand_1.mp3",
+  "text": "I line up at the taxi stand in the taxi stand & ride-hail area.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_tx_stand_2.mp3",
+  "text": "I call a taxi with the ride-hail app in the taxi stand & ride-hail area.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_tx_stand_3.mp3",
+  "text": "I wait for a taxi on the bench in the taxi stand & ride-hail area.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_tx_door.mp3",
+  "text": "automatic door",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_tx_door_0.mp3",
+  "text": "I look at the automatic door at the back of the taxi.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_tx_door_1.mp3",
+  "text": "The driver opens the automatic door.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_tx_door_2.mp3",
+  "text": "I get into the taxi through the open automatic door.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_tx_door_3.mp3",
+  "text": "When I get out, the automatic door closes by itself.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_tx_rear_seat.mp3",
+  "text": "rear seat",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_tx_rear_seat_0.mp3",
+  "text": "I look at the white rear seat in the taxi.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_tx_rear_seat_1.mp3",
+  "text": "I sit in the rear seat of the taxi.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_tx_rear_seat_2.mp3",
+  "text": "I fasten my seatbelt in the rear seat.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_tx_rear_seat_3.mp3",
+  "text": "When we arrive, I get out of the rear seat.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_tx_driver.mp3",
+  "text": "driver's seat",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_tx_driver_0.mp3",
+  "text": "I look at the driver sitting in the driver's seat in front.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_tx_driver_1.mp3",
+  "text": "I tell the driver in the driver's seat where I'm going.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_tx_driver_2.mp3",
+  "text": "The driver in the driver's seat starts driving.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_tx_driver_3.mp3",
+  "text": "I say \"please stop here\" to the driver in the driver's seat.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_tx_trunk.mp3",
+  "text": "trunk",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_tx_trunk_0.mp3",
+  "text": "The trunk at the back of the taxi opens.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_tx_trunk_1.mp3",
+  "text": "I put my suitcase in the trunk.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_tx_trunk_2.mp3",
+  "text": "The driver closes the trunk.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_tx_trunk_3.mp3",
+  "text": "When we arrive, I take my suitcase out of the trunk.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_room_tx_cabin.mp3",
+  "text": "boarding & seats",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_tx_cabin_0.mp3",
+  "text": "I get into the taxi through the automatic door in the boarding & seats area.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_tx_cabin_1.mp3",
+  "text": "I sit in the rear seat in the boarding & seats area.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_tx_cabin_2.mp3",
+  "text": "I tell the driver in the driver's seat where I'm going in the boarding & seats area.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_tx_cabin_3.mp3",
+  "text": "I put my suitcase in the trunk in the boarding & seats area.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_tx_meter.mp3",
+  "text": "fare meter",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_tx_meter_0.mp3",
+  "text": "I look at the fare meter beside the driver's seat.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_tx_meter_1.mp3",
+  "text": "When the taxi starts moving, the fare meter starts running.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_tx_meter_2.mp3",
+  "text": "When we arrived, the fare meter showed 1,200 yen.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_tx_meter_3.mp3",
+  "text": "I look at the fare meter and pay.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_tx_gps.mp3",
+  "text": "car navigation",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_tx_gps_0.mp3",
+  "text": "I look at the car navigation on the dashboard.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_tx_gps_1.mp3",
+  "text": "The driver enters the destination into the car navigation.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_tx_gps_2.mp3",
+  "text": "I check where we are now on the car navigation map.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_tx_gps_3.mp3",
+  "text": "Following the car navigation directions, the taxi arrives at the destination.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_tx_payment.mp3",
+  "text": "payment terminal",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_tx_payment_0.mp3",
+  "text": "I look at the payment terminal in front of the rear seat.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_tx_payment_1.mp3",
+  "text": "I insert my credit card into the payment terminal.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_tx_payment_2.mp3",
+  "text": "I can also pay with the QR code on the payment terminal.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_tx_payment_3.mp3",
+  "text": "When I'm done paying at the payment terminal, I pull out my card.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_tx_receipt.mp3",
+  "text": "receipt",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_tx_receipt_0.mp3",
+  "text": "After paying, I ask the driver for a receipt.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_tx_receipt_1.mp3",
+  "text": "I receive the receipt from the driver.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_tx_receipt_2.mp3",
+  "text": "I check the amount written on the receipt.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_tx_receipt_3.mp3",
+  "text": "I put the receipt in my wallet.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_room_tx_pay.mp3",
+  "text": "fare & payment",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_tx_pay_0.mp3",
+  "text": "I look at the fare meter in the fare & payment area.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_tx_pay_1.mp3",
+  "text": "I check the route on the car navigation in the fare & payment area.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_tx_pay_2.mp3",
+  "text": "I insert my card into the payment terminal in the fare & payment area.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_tx_pay_3.mp3",
+  "text": "I get a receipt in the fare & payment area.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_bs_bus.mp3",
+  "text": "bus",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_bs_bus_0.mp3",
+  "text": "I look at the blue bus coming to the bus stop.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_bs_bus_1.mp3",
+  "text": "The bus stops and the doors open.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_bs_bus_2.mp3",
+  "text": "I get on the bus through the rear door.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_bs_bus_3.mp3",
+  "text": "I get off the bus in front of the station.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_bs_pole.mp3",
+  "text": "bus stop",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_bs_pole_0.mp3",
+  "text": "I look at the bus stop sign on the sidewalk.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_bs_pole_1.mp3",
+  "text": "I check the bus number on the bus stop sign.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_bs_pole_2.mp3",
+  "text": "I line up at the bus stop and wait for the bus.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_bs_pole_3.mp3",
+  "text": "When the bus comes, I board from the bus stop.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_bs_timetable.mp3",
+  "text": "timetable",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_bs_timetable_0.mp3",
+  "text": "I look at the timetable at the bus stop.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_bs_timetable_1.mp3",
+  "text": "I look for the next bus time on the timetable.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_bs_timetable_2.mp3",
+  "text": "I look at the timetable and compare the weekday and holiday times.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_bs_timetable_3.mp3",
+  "text": "After checking the timetable, I wait for the bus on the bench.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_bs_bench.mp3",
+  "text": "bench",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_bs_bench_0.mp3",
+  "text": "I look at the bench at the bus stop.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_bs_bench_1.mp3",
+  "text": "I sit on the bench and wait for the bus.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_bs_bench_2.mp3",
+  "text": "I put my bag on the bench.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_bs_bench_3.mp3",
+  "text": "The bus has come, so I stand up from the bench.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_room_bs_stop.mp3",
+  "text": "bus stop & waiting",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_bs_stop_0.mp3",
+  "text": "I look at the bus coming to the bus stop & waiting area.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_bs_stop_1.mp3",
+  "text": "I check the number on the bus stop sign in the bus stop & waiting area.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_bs_stop_2.mp3",
+  "text": "I check the next bus on the timetable in the bus stop & waiting area.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_bs_stop_3.mp3",
+  "text": "I wait for the bus on the bench in the bus stop & waiting area.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_bs_driver.mp3",
+  "text": "driver's seat",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_bs_driver_0.mp3",
+  "text": "I look at the driver's seat at the front of the bus.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_bs_driver_1.mp3",
+  "text": "When I get off, I tell the driver in the driver's seat where I'm going.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_bs_driver_2.mp3",
+  "text": "I ask the driver in the driver's seat if this bus goes to the station.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_bs_driver_3.mp3",
+  "text": "The driver in the driver's seat closes the doors and starts the bus.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_bs_ticket.mp3",
+  "text": "numbered ticket",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_bs_ticket_0.mp3",
+  "text": "I look at the numbered ticket machine beside the rear door.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_bs_ticket_1.mp3",
+  "text": "I get on the bus and take a numbered ticket.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_bs_ticket_2.mp3",
+  "text": "I check the number on the numbered ticket.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_bs_ticket_3.mp3",
+  "text": "When I get off, I put the numbered ticket and the money into the fare box.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_bs_ic.mp3",
+  "text": "IC card reader",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_bs_ic_0.mp3",
+  "text": "I look at the IC card reader beside the door.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_bs_ic_1.mp3",
+  "text": "When I get on, I tap my IC card on the IC card reader.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_bs_ic_2.mp3",
+  "text": "The IC card reader beeps.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_bs_ic_3.mp3",
+  "text": "When I get off too, I tap my card on the IC card reader.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_bs_farebox.mp3",
+  "text": "fare box",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_bs_farebox_0.mp3",
+  "text": "I look at the fare box beside the front door.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_bs_farebox_1.mp3",
+  "text": "I put money into the fare box.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_bs_farebox_2.mp3",
+  "text": "You can change a thousand-yen bill at the fare box.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_bs_farebox_3.mp3",
+  "text": "I take the change from the fare box.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_room_bs_board.mp3",
+  "text": "boarding & numbered ticket",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_bs_board_0.mp3",
+  "text": "I ask the driver in the driver's seat in the boarding & numbered ticket area.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_bs_board_1.mp3",
+  "text": "I take a numbered ticket in the boarding & numbered ticket area.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_bs_board_2.mp3",
+  "text": "I tap my card on the IC card reader in the boarding & numbered ticket area.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_bs_board_3.mp3",
+  "text": "I pay the fare at the fare box in the boarding & numbered ticket area.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_bs_fare_display.mp3",
+  "text": "fare display",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_bs_fare_display_0.mp3",
+  "text": "I look at the fare display above the front of the bus.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_bs_fare_display_1.mp3",
+  "text": "I look for the fare for my ticket number on the fare display.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_bs_fare_display_2.mp3",
+  "text": "I look at the fare display and see that I pay 220 yen.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_bs_fare_display_3.mp3",
+  "text": "When the next stop gets close, the notice under the fare display changes.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_bs_button.mp3",
+  "text": "stop button",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_bs_button_0.mp3",
+  "text": "I look at the stop button beside the handrail.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_bs_button_1.mp3",
+  "text": "I'm getting off at the next stop, so I press the stop button.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_bs_button_2.mp3",
+  "text": "When you press the stop button, there's an announcement saying \"stopping next\".",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_bs_button_3.mp3",
+  "text": "After pressing the stop button, I get ready to get off.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_bs_strap.mp3",
+  "text": "hand strap",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_bs_strap_0.mp3",
+  "text": "I look at the hand straps hanging from the ceiling of the bus.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_bs_strap_1.mp3",
+  "text": "When I'm standing, I hold a hand strap.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_bs_strap_2.mp3",
+  "text": "Even if the bus shakes, it's fine if you hold a hand strap.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_bs_strap_3.mp3",
+  "text": "When I get off, I let go of the hand strap.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_bs_priority.mp3",
+  "text": "priority seat",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_bs_priority_0.mp3",
+  "text": "I look at the priority seat near the front of the bus.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_bs_priority_1.mp3",
+  "text": "Near the priority seat, I turn off my phone.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_bs_priority_2.mp3",
+  "text": "If an elderly person comes, I give up the priority seat.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_bs_priority_3.mp3",
+  "text": "The priority seat was empty, so I sat there for a bit.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_room_bs_ride.mp3",
+  "text": "inside the bus & getting off",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_bs_ride_0.mp3",
+  "text": "I check the fare on the fare display in the inside the bus & getting off area.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_bs_ride_1.mp3",
+  "text": "I press the stop button in the inside the bus & getting off area.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_bs_ride_2.mp3",
+  "text": "I hold a hand strap in the inside the bus & getting off area.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_bs_ride_3.mp3",
+  "text": "I give up the priority seat to an elderly person in the inside the bus & getting off area.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
   "file": "en/d_garden_1_0.mp3",
   "text": "What pretty flowers!",
   "voice": "en-US-JennyNeural"
@@ -45568,5 +48608,100 @@
   "file": "en/d_airport_gate_1_3.mp3",
   "text": "Please ask at the information desk in the arrival lobby. You can also find out where the airport bus stop is there.",
   "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/d_taxi_stand_1_0.mp3",
+  "text": "Excuse me, I called a taxi with the ride-hail app. Where should I wait?",
+  "voice": "en-US-GuyNeural"
+ },
+ {
+  "file": "en/d_taxi_stand_1_1.mp3",
+  "text": "Please wait in front of the taxi stand. You can sit on the bench too.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/d_taxi_stand_1_2.mp3",
+  "text": "Thank you. Oh, the taxi is here. Could you put my suitcase in the trunk?",
+  "voice": "en-US-GuyNeural"
+ },
+ {
+  "file": "en/d_taxi_stand_1_3.mp3",
+  "text": "Yes, go ahead. Please get in through the automatic door and sit in the rear seat. Where are you going?",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/d_taxi_stand_1_4.mp3",
+  "text": "To Tokyo Station, please.",
+  "voice": "en-US-GuyNeural"
+ },
+ {
+  "file": "en/d_taxi_pay_1_0.mp3",
+  "text": "Excuse me, according to the car navigation, how much longer will it take?",
+  "voice": "en-US-GuyNeural"
+ },
+ {
+  "file": "en/d_taxi_pay_1_1.mp3",
+  "text": "About five more minutes. The fare meter is at one thousand yen now.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/d_taxi_pay_1_2.mp3",
+  "text": "Okay. Please stop in front of that corner. I'll get off here.",
+  "voice": "en-US-GuyNeural"
+ },
+ {
+  "file": "en/d_taxi_pay_1_3.mp3",
+  "text": "Sure. That's 1,200 yen. You can also pay by card at the payment terminal.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/d_taxi_pay_1_4.mp3",
+  "text": "Then I'll pay by card. A receipt too, please.",
+  "voice": "en-US-GuyNeural"
+ },
+ {
+  "file": "en/d_bus_stop_1_0.mp3",
+  "text": "Excuse me, which bus goes to the station? I looked at the timetable, but I still don't quite get it.",
+  "voice": "en-US-GuyNeural"
+ },
+ {
+  "file": "en/d_bus_stop_1_1.mp3",
+  "text": "It's bus number twelve. The number is written on the bus stop sign. The next one is at 10:20.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/d_bus_stop_1_2.mp3",
+  "text": "Thank you. I'll wait on the bench. When I get on, should I take a numbered ticket?",
+  "voice": "en-US-GuyNeural"
+ },
+ {
+  "file": "en/d_bus_stop_1_3.mp3",
+  "text": "Yes, get on through the rear door and take a numbered ticket. If you use an IC card, tap it on the IC card reader.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/d_bus_ride_1_0.mp3",
+  "text": "Excuse me, I looked at the fare display, but I still don't know how much to pay.",
+  "voice": "en-US-GuyNeural"
+ },
+ {
+  "file": "en/d_bus_ride_1_1.mp3",
+  "text": "Look for the same number as your numbered ticket on the fare display. If it's number three, it's 220 yen.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/d_bus_ride_1_2.mp3",
+  "text": "Got it. I'd like to get off at the next stop. Where is the stop button?",
+  "voice": "en-US-GuyNeural"
+ },
+ {
+  "file": "en/d_bus_ride_1_3.mp3",
+  "text": "It's on the handrail near the hand straps. When you stand, please hold a hand strap. Let's keep the priority seat free for people who need it.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/d_bus_ride_1_4.mp3",
+  "text": "Okay. When I get off, should I pay at the fare box in the front?",
+  "voice": "en-US-GuyNeural"
  }
 ]
