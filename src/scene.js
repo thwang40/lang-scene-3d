@@ -8,9 +8,11 @@ import { buildKurasushi } from "./models/kurasushi.js";
 import { buildSukiya } from "./models/sukiya.js";
 import { buildIchiran } from "./models/ichiran.js";
 import { buildIzakaya } from "./models/izakaya.js";
+import { buildYakiniku } from "./models/yakiniku.js";
+import { buildFamires } from "./models/famires.js";
 import { CATEGORY } from "./data/categories.js";
 import { createAnimator } from "./animations.js";
-const BUILDERS = { home: buildHome, restaurant: buildRestaurant, kurasushi: buildKurasushi, sukiya: buildSukiya, ichiran: buildIchiran, izakaya: buildIzakaya }; // 新的大分類場景在這裡登錄
+const BUILDERS = { home: buildHome, restaurant: buildRestaurant, kurasushi: buildKurasushi, sukiya: buildSukiya, ichiran: buildIchiran, izakaya: buildIzakaya, yakiniku: buildYakiniku, famires: buildFamires }; // 新的大分類場景在這裡登錄
 
 export function createScene(canvas, category, { onPick, onHover } = {}) {
   const renderer = new THREE.WebGLRenderer({ canvas, antialias: true, alpha: true, preserveDrawingBuffer: false });
@@ -66,7 +68,7 @@ export function createScene(canvas, category, { onPick, onHover } = {}) {
     activeFloor = floor || null; activeRoom = roomId || null; setOpenBuilding(null); applyFloor(activeFloor);
     const r = category.rooms.find((x) => x.id === roomId);
     if (r) { const v = roomView(r); flyTo(v.pos, v.target); const [x0, z0, x1, z1] = r.bounds; const y = floorY(r.floor) + 0.04; outline.geometry.setFromPoints([[x0, z0], [x1, z0], [x1, z1], [x0, z1]].map(([x, z]) => v3(x, y, z))); outline.visible = true; }
-    else { const v = viewsOf()[floor || "all"] || viewsOf().all; const pos = v.pos.clone(), tgt = v.target.clone(); if (innerWidth <= 860 && (catId === "kurasushi" || catId === "sukiya" || catId === "ichiran" || catId === "izakaya")) pos.sub(tgt).multiplyScalar(1.38).add(tgt); flyTo(pos, tgt); outline.visible = false; }
+    else { const v = viewsOf()[floor || "all"] || viewsOf().all; const pos = v.pos.clone(), tgt = v.target.clone(); if (innerWidth <= 860 && (catId === "kurasushi" || catId === "sukiya" || catId === "ichiran" || catId === "izakaya" || catId === "yakiniku" || catId === "famires")) pos.sub(tgt).multiplyScalar(1.38).add(tgt); flyTo(pos, tgt); outline.visible = false; }
     dimT = r ? 1 : 0;
   }
   const shown = (o) => { for (let p = o; p; p = p.parent) if (!p.visible) return false; return true; };
@@ -179,7 +181,7 @@ export function createScene(canvas, category, { onPick, onHover } = {}) {
     outline.visible = false; hoverId = null;
     for (const [id, el] of Object.entries(pins)) { el.style.display = "none"; pinState[id].disp = "none"; }
     labelVer++; shadowDirty = true; renderer.shadowMap.needsUpdate = true;
-    const v = viewsOf().all; const pos = v.pos.clone(), tgt = v.target.clone(); if (innerWidth <= 860 && (cid === "kurasushi" || cid === "sukiya" || cid === "ichiran" || cid === "izakaya")) pos.sub(tgt).multiplyScalar(1.45).add(tgt); camera.position.copy(pos); controls.target.copy(tgt); controls.update();
+    const v = viewsOf().all; const pos = v.pos.clone(), tgt = v.target.clone(); if (innerWidth <= 860 && (cid === "kurasushi" || cid === "sukiya" || cid === "ichiran" || cid === "izakaya" || cid === "yakiniku" || cid === "famires")) pos.sub(tgt).multiplyScalar(1.45).add(tgt); camera.position.copy(pos); controls.target.copy(tgt); controls.update();
   }
   let curLang = null;
   return { setCategory, get category() { return catId; }, get roots() { return roots; }, setView, setIsolate, setLang, get isolate() { return isolate; }, focusObject, clearSelection, highlightRoom, mark, flash, setLabels, setLabelsVisible, setLabelFilter, objects, floors, anim, roomFloor, get activeRoom() { return activeRoom; }, get activeFloor() { return activeFloor; }, get openBuilding() { return openBuilding; }, updateMobileOffset, get viewShift() { return viewShift; }, setOpenBuilding, enterBuilding, exitBuilding, camera, controls, renderer };

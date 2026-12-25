@@ -5525,6 +5525,951 @@
   "voice": "ja-JP-NanamiNeural"
  },
  {
+  "file": "ja/w_grill_net.mp3",
+  "text": "やきあみ",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_grill_net_0.mp3",
+  "text": "テーブルの焼き網を見ます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_grill_net_0.mp3",
+  "text": "テーブルの焼き網を見る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_grill_net_1.mp3",
+  "text": "焼き網の下の火が赤く光ります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_grill_net_1.mp3",
+  "text": "焼き網の下の火が赤く光る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_grill_net_2.mp3",
+  "text": "焼き網の上に肉をのせます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_grill_net_2.mp3",
+  "text": "焼き網の上に肉をのせる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_grill_net_3.mp3",
+  "text": "焼き網で肉を焼きます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_grill_net_3.mp3",
+  "text": "焼き網で肉を焼く。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_exhaust_duct.mp3",
+  "text": "ダクト",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_exhaust_duct_0.mp3",
+  "text": "テーブルの上のダクトを見ます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_exhaust_duct_0.mp3",
+  "text": "テーブルの上のダクトを見る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_exhaust_duct_1.mp3",
+  "text": "ダクトを焼き網の上まで下げます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_exhaust_duct_1.mp3",
+  "text": "ダクトを焼き網の上まで下げる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_exhaust_duct_2.mp3",
+  "text": "ダクトが肉の煙を吸います。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_exhaust_duct_2.mp3",
+  "text": "ダクトが肉の煙を吸う。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_exhaust_duct_3.mp3",
+  "text": "食事のあとでダクトを上げます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_exhaust_duct_3.mp3",
+  "text": "食事のあとでダクトを上げる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_yakiniku_tongs.mp3",
+  "text": "トング",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_yakiniku_tongs_0.mp3",
+  "text": "テーブルのトングを取ります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_yakiniku_tongs_0.mp3",
+  "text": "テーブルのトングを取る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_yakiniku_tongs_1.mp3",
+  "text": "トングで肉をはさみます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_yakiniku_tongs_1.mp3",
+  "text": "トングで肉をはさむ。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_yakiniku_tongs_2.mp3",
+  "text": "トングで肉を裏返します。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_yakiniku_tongs_2.mp3",
+  "text": "トングで肉を裏返す。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_yakiniku_tongs_3.mp3",
+  "text": "焼けた肉をトングで取り皿にのせます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_yakiniku_tongs_3.mp3",
+  "text": "焼けた肉をトングで取り皿にのせる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_yakiniku_tablet.mp3",
+  "text": "ちゅうもんパネル",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_yakiniku_tablet_0.mp3",
+  "text": "テーブルの注文パネルを見ます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_yakiniku_tablet_0.mp3",
+  "text": "テーブルの注文パネルを見る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_yakiniku_tablet_1.mp3",
+  "text": "注文パネルで焼肉セットを選びます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_yakiniku_tablet_1.mp3",
+  "text": "注文パネルで焼肉セットを選ぶ。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_yakiniku_tablet_2.mp3",
+  "text": "注文パネルで人数分の肉を注文します。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_yakiniku_tablet_2.mp3",
+  "text": "注文パネルで人数分の肉を注文する。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_yakiniku_tablet_3.mp3",
+  "text": "追加の注文も注文パネルでします。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_yakiniku_tablet_3.mp3",
+  "text": "追加の注文も注文パネルでする。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_meat_platter.mp3",
+  "text": "にくの もりあわせ",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_meat_platter_0.mp3",
+  "text": "店員が肉の盛り合わせを持ってきます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_meat_platter_0.mp3",
+  "text": "店員が肉の盛り合わせを持ってくる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_meat_platter_1.mp3",
+  "text": "肉の盛り合わせにはカルビとハラミがあります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_meat_platter_1.mp3",
+  "text": "肉の盛り合わせにはカルビとハラミがある。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_meat_platter_2.mp3",
+  "text": "肉の盛り合わせのレモンをしぼります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_meat_platter_2.mp3",
+  "text": "肉の盛り合わせのレモンをしぼる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_meat_platter_3.mp3",
+  "text": "肉の盛り合わせから肉を取って焼きます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_meat_platter_3.mp3",
+  "text": "肉の盛り合わせから肉を取って焼く。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_sauce_dish.mp3",
+  "text": "タレざら",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_sauce_dish_0.mp3",
+  "text": "テーブルにタレ皿があります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_sauce_dish_0.mp3",
+  "text": "テーブルにタレ皿がある。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_sauce_dish_1.mp3",
+  "text": "タレ皿には三種類のタレが入っています。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_sauce_dish_1.mp3",
+  "text": "タレ皿には三種類のタレが入っている。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_sauce_dish_2.mp3",
+  "text": "焼けた肉をタレ皿のタレにつけます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_sauce_dish_2.mp3",
+  "text": "焼けた肉をタレ皿のタレにつける。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_sauce_dish_3.mp3",
+  "text": "タレ皿のレモンと塩も使います。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_sauce_dish_3.mp3",
+  "text": "タレ皿のレモンと塩も使う。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_rice_kimchi.mp3",
+  "text": "ごはん・キムチ",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_rice_kimchi_0.mp3",
+  "text": "ご飯・キムチを注文します。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_rice_kimchi_0.mp3",
+  "text": "ご飯・キムチを注文する。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_rice_kimchi_1.mp3",
+  "text": "ご飯・キムチがテーブルに来ます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_rice_kimchi_1.mp3",
+  "text": "ご飯・キムチがテーブルに来る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_rice_kimchi_2.mp3",
+  "text": "ご飯・キムチのご飯をよそいます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_rice_kimchi_2.mp3",
+  "text": "ご飯・キムチのご飯をよそる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_rice_kimchi_3.mp3",
+  "text": "ご飯・キムチを肉と一緒に食べます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_rice_kimchi_3.mp3",
+  "text": "ご飯・キムチを肉と一緒に食べる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_lettuce_wrap.mp3",
+  "text": "サンチュ",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_lettuce_wrap_0.mp3",
+  "text": "サンチュの皿をテーブルに置きます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_lettuce_wrap_0.mp3",
+  "text": "サンチュの皿をテーブルに置く。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_lettuce_wrap_1.mp3",
+  "text": "サンチュを一枚取ります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_lettuce_wrap_1.mp3",
+  "text": "サンチュを一枚取る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_lettuce_wrap_2.mp3",
+  "text": "サンチュに肉とタレをのせます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_lettuce_wrap_2.mp3",
+  "text": "サンチュに肉とタレをのせる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_lettuce_wrap_3.mp3",
+  "text": "サンチュで肉を包んで食べます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_lettuce_wrap_3.mp3",
+  "text": "サンチュで肉を包んで食べる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_paper_apron.mp3",
+  "text": "かみエプロン",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_paper_apron_0.mp3",
+  "text": "入口の紙エプロンを見ます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_paper_apron_0.mp3",
+  "text": "入口の紙エプロンを見る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_paper_apron_1.mp3",
+  "text": "紙エプロンを一枚取ります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_paper_apron_1.mp3",
+  "text": "紙エプロンを一枚取る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_paper_apron_2.mp3",
+  "text": "服がよごれないように紙エプロンをつけます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_paper_apron_2.mp3",
+  "text": "服がよごれないように紙エプロンをつける。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_paper_apron_3.mp3",
+  "text": "食事のあとで紙エプロンをはずします。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_paper_apron_3.mp3",
+  "text": "食事のあとで紙エプロンをはずす。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_yakiniku_checkout.mp3",
+  "text": "おかいけいレジ",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_yakiniku_checkout_0.mp3",
+  "text": "出口の近くにお会計レジがあります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_yakiniku_checkout_0.mp3",
+  "text": "出口の近くにお会計レジがある。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_yakiniku_checkout_1.mp3",
+  "text": "お会計レジに伝票を持って行きます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_yakiniku_checkout_1.mp3",
+  "text": "お会計レジに伝票を持って行く。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_yakiniku_checkout_2.mp3",
+  "text": "お会計レジで焼肉の代金を払います。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_yakiniku_checkout_2.mp3",
+  "text": "お会計レジで焼肉の代金を払う。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_yakiniku_checkout_3.mp3",
+  "text": "お会計レジのミントをもらって帰ります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_yakiniku_checkout_3.mp3",
+  "text": "お会計レジのミントをもらって帰る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_drink_bar.mp3",
+  "text": "ドリンクバー",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_drink_bar_0.mp3",
+  "text": "ドリンクバーの前に行きます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_drink_bar_0.mp3",
+  "text": "ドリンクバーの前に行く。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_drink_bar_1.mp3",
+  "text": "ドリンクバーのグラスを取ります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_drink_bar_1.mp3",
+  "text": "ドリンクバーのグラスを取る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_drink_bar_2.mp3",
+  "text": "ドリンクバーのボタンを押してジュースを入れます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_drink_bar_2.mp3",
+  "text": "ドリンクバーのボタンを押してジュースを入れる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_drink_bar_3.mp3",
+  "text": "ドリンクバーのジュースをテーブルに持って行きます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_drink_bar_3.mp3",
+  "text": "ドリンクバーのジュースをテーブルに持って行く。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_coffee_machine.mp3",
+  "text": "コーヒーマシン",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_coffee_machine_0.mp3",
+  "text": "ドリンクバーの横にコーヒーマシンがあります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_coffee_machine_0.mp3",
+  "text": "ドリンクバーの横にコーヒーマシンがある。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_coffee_machine_1.mp3",
+  "text": "コーヒーマシンの下にカップを置きます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_coffee_machine_1.mp3",
+  "text": "コーヒーマシンの下にカップを置く。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_coffee_machine_2.mp3",
+  "text": "コーヒーマシンのボタンを押します。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_coffee_machine_2.mp3",
+  "text": "コーヒーマシンのボタンを押す。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_coffee_machine_3.mp3",
+  "text": "コーヒーマシンで入れたコーヒーを飲みます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_coffee_machine_3.mp3",
+  "text": "コーヒーマシンで入れたコーヒーを飲む。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_ice_dispenser.mp3",
+  "text": "せいひょうき",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_ice_dispenser_0.mp3",
+  "text": "ドリンクバーの製氷機を見ます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_ice_dispenser_0.mp3",
+  "text": "ドリンクバーの製氷機を見る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_ice_dispenser_1.mp3",
+  "text": "製氷機の前にグラスを置きます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_ice_dispenser_1.mp3",
+  "text": "製氷機の前にグラスを置く。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_ice_dispenser_2.mp3",
+  "text": "製氷機のレバーを押して氷を出します。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_ice_dispenser_2.mp3",
+  "text": "製氷機のレバーを押して氷を出す。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_ice_dispenser_3.mp3",
+  "text": "氷が入ったグラスに製氷機の横のジュースを入れます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_ice_dispenser_3.mp3",
+  "text": "氷が入ったグラスに製氷機の横のジュースを入れる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_soup_bar.mp3",
+  "text": "スープバー",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_soup_bar_0.mp3",
+  "text": "ドリンクバーの隣にスープバーがあります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_soup_bar_0.mp3",
+  "text": "ドリンクバーの隣にスープバーがある。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_soup_bar_1.mp3",
+  "text": "スープバーのカップを取ります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_soup_bar_1.mp3",
+  "text": "スープバーのカップを取る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_soup_bar_2.mp3",
+  "text": "スープバーのおたまを使ってスープを入れます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_soup_bar_2.mp3",
+  "text": "スープバーのおたまを使ってスープを入れる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_soup_bar_3.mp3",
+  "text": "スープバーのスープをテーブルで飲みます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_soup_bar_3.mp3",
+  "text": "スープバーのスープをテーブルで飲む。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_delivery_robot.mp3",
+  "text": "はいぜんロボット",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_delivery_robot_0.mp3",
+  "text": "通路を配膳ロボットが来ます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_delivery_robot_0.mp3",
+  "text": "通路を配膳ロボットが来る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_delivery_robot_1.mp3",
+  "text": "配膳ロボットの顔がにこにこしています。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_delivery_robot_1.mp3",
+  "text": "配膳ロボットの顔がにこにこしている。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_delivery_robot_2.mp3",
+  "text": "配膳ロボットがテーブルの前で止まります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_delivery_robot_2.mp3",
+  "text": "配膳ロボットがテーブルの前で止まる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_delivery_robot_3.mp3",
+  "text": "配膳ロボットのトレーから料理を取ります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_delivery_robot_3.mp3",
+  "text": "配膳ロボットのトレーから料理を取る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_famires_bell.mp3",
+  "text": "よびだしベル",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_famires_bell_0.mp3",
+  "text": "テーブルの呼び出しベルを見ます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_famires_bell_0.mp3",
+  "text": "テーブルの呼び出しベルを見る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_famires_bell_1.mp3",
+  "text": "追加の注文をするために呼び出しベルを押します。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_famires_bell_1.mp3",
+  "text": "追加の注文をするために呼び出しベルを押す。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_famires_bell_2.mp3",
+  "text": "呼び出しベルを押すと店員が来ます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_famires_bell_2.mp3",
+  "text": "呼び出しベルを押すと店員が来る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_famires_bell_3.mp3",
+  "text": "店員に呼び出しベルで呼んだことを伝えます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_famires_bell_3.mp3",
+  "text": "店員に呼び出しベルで呼んだことを伝える。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_famires_waiting.mp3",
+  "text": "うけつけタブレット",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_famires_waiting_0.mp3",
+  "text": "入口の受付タブレットを見ます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_famires_waiting_0.mp3",
+  "text": "入口の受付タブレットを見る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_famires_waiting_1.mp3",
+  "text": "受付タブレットで人数を入力します。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_famires_waiting_1.mp3",
+  "text": "受付タブレットで人数を入力する。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_famires_waiting_2.mp3",
+  "text": "受付タブレットから順番待ちの紙が出ます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_famires_waiting_2.mp3",
+  "text": "受付タブレットから順番待ちの紙が出る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_famires_waiting_3.mp3",
+  "text": "順番が来たら受付タブレットの番号で席に案内されます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_famires_waiting_3.mp3",
+  "text": "順番が来たら受付タブレットの番号で席に案内される。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_hamburg_steak.mp3",
+  "text": "ハンバーグ",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_hamburg_steak_0.mp3",
+  "text": "店員がハンバーグをテーブルに置きます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_hamburg_steak_0.mp3",
+  "text": "店員がハンバーグをテーブルに置く。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_hamburg_steak_1.mp3",
+  "text": "ハンバーグの鉄板がジュージュー音を立てます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_hamburg_steak_1.mp3",
+  "text": "ハンバーグの鉄板がジュージュー音を立てる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_hamburg_steak_2.mp3",
+  "text": "ハンバーグにデミグラスソースをかけます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_hamburg_steak_2.mp3",
+  "text": "ハンバーグにデミグラスソースをかける。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_hamburg_steak_3.mp3",
+  "text": "熱いハンバーグを目玉焼きと一緒に食べます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_hamburg_steak_3.mp3",
+  "text": "熱いハンバーグを目玉焼きと一緒に食べる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_famires_salad.mp3",
+  "text": "サラダ",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_famires_salad_0.mp3",
+  "text": "サラダバーからサラダを持ってきます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_famires_salad_0.mp3",
+  "text": "サラダバーからサラダを持ってくる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_famires_salad_1.mp3",
+  "text": "サラダに好きな野菜を入れます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_famires_salad_1.mp3",
+  "text": "サラダに好きな野菜を入れる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_famires_salad_2.mp3",
+  "text": "サラダにドレッシングをかけます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_famires_salad_2.mp3",
+  "text": "サラダにドレッシングをかける。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_famires_salad_3.mp3",
+  "text": "サラダをハンバーグの前に食べます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_famires_salad_3.mp3",
+  "text": "サラダをハンバーグの前に食べる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_parfait_glass.mp3",
+  "text": "パフェ",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_parfait_glass_0.mp3",
+  "text": "デザートメニューでパフェを注文します。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_parfait_glass_0.mp3",
+  "text": "デザートメニューでパフェを注文する。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_parfait_glass_1.mp3",
+  "text": "パフェがテーブルに来ます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_parfait_glass_1.mp3",
+  "text": "パフェがテーブルに来る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_parfait_glass_2.mp3",
+  "text": "パフェの上のホイップクリームをスプーンですくいます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_parfait_glass_2.mp3",
+  "text": "パフェの上のホイップクリームをスプーンですくう。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_parfait_glass_3.mp3",
+  "text": "パフェのフルーツとアイスを一緒に食べます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_parfait_glass_3.mp3",
+  "text": "パフェのフルーツとアイスを一緒に食べる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_famires_register.mp3",
+  "text": "レジ",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_famires_register_0.mp3",
+  "text": "入口の近くにレジがあります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_famires_register_0.mp3",
+  "text": "入口の近くにレジがある。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_famires_register_1.mp3",
+  "text": "レジに伝票を持って行きます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_famires_register_1.mp3",
+  "text": "レジに伝票を持って行く。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_famires_register_2.mp3",
+  "text": "レジで伝票のバーコードを読んでもらいます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_famires_register_2.mp3",
+  "text": "レジで伝票のバーコードを読んでもらう。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_famires_register_3.mp3",
+  "text": "レジでお金を払って店を出ます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_famires_register_3.mp3",
+  "text": "レジでお金を払って店を出る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
   "file": "ja/w_room_parking.mp3",
   "text": "ちゅうしゃじょう",
   "voice": "ja-JP-NanamiNeural"
@@ -12320,6 +13265,276 @@
   "voice": "ja-JP-NanamiNeural"
  },
  {
+  "file": "ja/w_room_yakiniku_grill.mp3",
+  "text": "やきあみ・ダクト",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_yakiniku_grill_0.mp3",
+  "text": "焼き網・ダクトの席に座ります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_yakiniku_grill_0.mp3",
+  "text": "焼き網・ダクトの席に座る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_yakiniku_grill_1.mp3",
+  "text": "焼き網・ダクトの注文パネルで注文します。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_yakiniku_grill_1.mp3",
+  "text": "焼き網・ダクトの注文パネルで注文する。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_yakiniku_grill_2.mp3",
+  "text": "焼き網・ダクトでトングを使って肉を焼きます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_yakiniku_grill_2.mp3",
+  "text": "焼き網・ダクトでトングを使って肉を焼く。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_yakiniku_grill_3.mp3",
+  "text": "焼き網・ダクトのダクトが煙を吸います。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_yakiniku_grill_3.mp3",
+  "text": "焼き網・ダクトのダクトが煙を吸う。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_room_yakiniku_meat.mp3",
+  "text": "にく・タレ",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_yakiniku_meat_0.mp3",
+  "text": "肉・タレの肉の盛り合わせを見ます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_yakiniku_meat_0.mp3",
+  "text": "肉・タレの肉の盛り合わせを見る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_yakiniku_meat_1.mp3",
+  "text": "肉・タレのタレ皿にタレをつけます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_yakiniku_meat_1.mp3",
+  "text": "肉・タレのタレ皿にタレをつける。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_yakiniku_meat_2.mp3",
+  "text": "肉・タレのご飯・キムチを食べます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_yakiniku_meat_2.mp3",
+  "text": "肉・タレのご飯・キムチを食べる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_yakiniku_meat_3.mp3",
+  "text": "肉・タレのサンチュで肉を包みます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_yakiniku_meat_3.mp3",
+  "text": "肉・タレのサンチュで肉を包む。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_room_yakiniku_service.mp3",
+  "text": "セルフ・かいけい",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_yakiniku_service_0.mp3",
+  "text": "セルフ・会計で紙エプロンを取ります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_yakiniku_service_0.mp3",
+  "text": "セルフ・会計で紙エプロンを取る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_yakiniku_service_1.mp3",
+  "text": "セルフ・会計でご飯を追加します。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_yakiniku_service_1.mp3",
+  "text": "セルフ・会計でご飯を追加する。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_yakiniku_service_2.mp3",
+  "text": "セルフ・会計のお会計レジで払います。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_yakiniku_service_2.mp3",
+  "text": "セルフ・会計のお会計レジで払う。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_yakiniku_service_3.mp3",
+  "text": "セルフ・会計を出て店を出ます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_yakiniku_service_3.mp3",
+  "text": "セルフ・会計を出て店を出る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_room_famires_bar.mp3",
+  "text": "ドリンクバー・スープバー",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_famires_bar_0.mp3",
+  "text": "ドリンクバー・スープバーへ行きます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_famires_bar_0.mp3",
+  "text": "ドリンクバー・スープバーへ行く。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_famires_bar_1.mp3",
+  "text": "ドリンクバー・スープバーでジュースを入れます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_famires_bar_1.mp3",
+  "text": "ドリンクバー・スープバーでジュースを入れる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_famires_bar_2.mp3",
+  "text": "ドリンクバー・スープバーのコーヒーマシンでコーヒーを入れます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_famires_bar_2.mp3",
+  "text": "ドリンクバー・スープバーのコーヒーマシンでコーヒーを入れる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_famires_bar_3.mp3",
+  "text": "ドリンクバー・スープバーでスープも入れます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_famires_bar_3.mp3",
+  "text": "ドリンクバー・スープバーでスープも入れる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_room_famires_seat.mp3",
+  "text": "ボックスせき・ロボット",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_famires_seat_0.mp3",
+  "text": "ボックス席・ロボットの受付タブレットで順番を取ります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_famires_seat_0.mp3",
+  "text": "ボックス席・ロボットの受付タブレットで順番を取る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_famires_seat_1.mp3",
+  "text": "ボックス席・ロボットの席に座ります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_famires_seat_1.mp3",
+  "text": "ボックス席・ロボットの席に座る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_famires_seat_2.mp3",
+  "text": "ボックス席・ロボットの呼び出しベルを押します。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_famires_seat_2.mp3",
+  "text": "ボックス席・ロボットの呼び出しベルを押す。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_famires_seat_3.mp3",
+  "text": "ボックス席・ロボットに配膳ロボットが料理を運びます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_famires_seat_3.mp3",
+  "text": "ボックス席・ロボットに配膳ロボットが料理を運ぶ。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_room_famires_food.mp3",
+  "text": "てっぱん・デザート・かいけい",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_famires_food_0.mp3",
+  "text": "鉄板・デザート・会計でハンバーグを注文します。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_famires_food_0.mp3",
+  "text": "鉄板・デザート・会計でハンバーグを注文する。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_famires_food_1.mp3",
+  "text": "鉄板・デザート・会計のサラダを食べます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_famires_food_1.mp3",
+  "text": "鉄板・デザート・会計のサラダを食べる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_famires_food_2.mp3",
+  "text": "鉄板・デザート・会計でパフェを食べます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_famires_food_2.mp3",
+  "text": "鉄板・デザート・会計でパフェを食べる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_famires_food_3.mp3",
+  "text": "鉄板・デザート・会計のレジで払います。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_famires_food_3.mp3",
+  "text": "鉄板・デザート・会計のレジで払う。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
   "file": "ja/d_garden_1_0.mp3",
   "text": "きれいな花ですね。",
   "voice": "ja-JP-NanamiNeural"
@@ -13327,6 +14542,86 @@
  {
   "file": "ja/d_izakaya_bill_1_3.mp3",
   "text": "うん、伝票を見て割り勘にしよう。一人千六百二十円だね。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ {
+  "file": "ja/d_yakiniku_order_1_0.mp3",
+  "text": "いらっしゃいませ。ご注文はテーブルの注文パネルでどうぞ。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/d_yakiniku_order_1_1.mp3",
+  "text": "はい、注文パネルで焼肉セットを注文します。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ {
+  "file": "ja/d_yakiniku_order_1_2.mp3",
+  "text": "お待たせしました。肉の盛り合わせです。焼き網の上でトングを使って焼いてください。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/d_yakiniku_order_1_3.mp3",
+  "text": "ありがとう。焼けた肉はタレ皿のタレにつけて食べます。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ {
+  "file": "ja/d_yakiniku_checkout_1_0.mp3",
+  "text": "すみません、焼き網を交換してください。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ {
+  "file": "ja/d_yakiniku_checkout_1_1.mp3",
+  "text": "はい、新しい焼き網に替えます。ほかにご注文はありますか。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/d_yakiniku_checkout_1_2.mp3",
+  "text": "ご飯・キムチとサンチュを追加してください。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ {
+  "file": "ja/d_yakiniku_checkout_1_3.mp3",
+  "text": "かしこまりました。お帰りの際は、紙エプロンをはずして、お会計レジでお支払いください。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/d_famires_seat_1_0.mp3",
+  "text": "いらっしゃいませ。入口の受付タブレットで人数を入力してください。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/d_famires_seat_1_1.mp3",
+  "text": "はい、二人です。受付タブレットから順番待ちの紙を取ります。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ {
+  "file": "ja/d_famires_seat_1_2.mp3",
+  "text": "お席にご案内します。ご注文はテーブルの呼び出しベルを押してください。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/d_famires_seat_1_3.mp3",
+  "text": "ハンバーグとドリンクバーをお願いします。ドリンクバーでジュースを入れます。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ {
+  "file": "ja/d_famires_robot_1_0.mp3",
+  "text": "配膳ロボットがハンバーグをお持ちしました。トレーからお取りください。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/d_famires_robot_1_1.mp3",
+  "text": "ありがとう。あとでドリンクバーのコーヒーマシンでコーヒーを入れて、スープバーでスープも入れます。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ {
+  "file": "ja/d_famires_robot_1_2.mp3",
+  "text": "デザートにパフェはいかがですか。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/d_famires_robot_1_3.mp3",
+  "text": "はい、パフェを一つお願いします。食べ終わったら、伝票を持ってレジで払います。",
   "voice": "ja-JP-KeitaNeural"
  },
  {
@@ -16402,6 +17697,531 @@
  {
   "file": "id/p_street_parking_3.mp3",
   "text": "Aku hati-hati soal parkir pinggir jalan biar tidak mengganggu.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_grill_net.mp3",
+  "text": "jaring panggang",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_grill_net_0.mp3",
+  "text": "Aku lihat jaring panggang di meja.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_grill_net_1.mp3",
+  "text": "Api di bawah jaring panggang menyala merah.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_grill_net_2.mp3",
+  "text": "Aku taruh daging di atas jaring panggang.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_grill_net_3.mp3",
+  "text": "Aku panggang daging di jaring panggang.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_exhaust_duct.mp3",
+  "text": "cerobong asap",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_exhaust_duct_0.mp3",
+  "text": "Aku lihat cerobong asap di atas meja.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_exhaust_duct_1.mp3",
+  "text": "Aku turunkan cerobong asap sampai di atas jaring panggang.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_exhaust_duct_2.mp3",
+  "text": "Cerobong asap menyedot asap daging.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_exhaust_duct_3.mp3",
+  "text": "Setelah makan, aku naikkan cerobong asap.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_yakiniku_tongs.mp3",
+  "text": "penjepit",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_yakiniku_tongs_0.mp3",
+  "text": "Aku ambil penjepit di meja.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_yakiniku_tongs_1.mp3",
+  "text": "Aku jepit daging dengan penjepit.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_yakiniku_tongs_2.mp3",
+  "text": "Aku balik daging dengan penjepit.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_yakiniku_tongs_3.mp3",
+  "text": "Aku taruh daging yang sudah matang ke piring kecil dengan penjepit.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_yakiniku_tablet.mp3",
+  "text": "panel pesanan",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_yakiniku_tablet_0.mp3",
+  "text": "Aku lihat panel pesanan di meja.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_yakiniku_tablet_1.mp3",
+  "text": "Aku pilih paket yakiniku di panel pesanan.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_yakiniku_tablet_2.mp3",
+  "text": "Aku pesan daging untuk semua orang di panel pesanan.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_yakiniku_tablet_3.mp3",
+  "text": "Pesanan tambahan juga aku lakukan di panel pesanan.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_meat_platter.mp3",
+  "text": "daging campur",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_meat_platter_0.mp3",
+  "text": "Pelayan membawakan daging campur.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_meat_platter_1.mp3",
+  "text": "Di daging campur ada karubi dan harami.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_meat_platter_2.mp3",
+  "text": "Aku peras lemon di daging campur.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_meat_platter_3.mp3",
+  "text": "Aku ambil daging dari daging campur lalu panggang.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_sauce_dish.mp3",
+  "text": "piring saus",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_sauce_dish_0.mp3",
+  "text": "Di meja ada piring saus.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_sauce_dish_1.mp3",
+  "text": "Di piring saus ada tiga macam saus.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_sauce_dish_2.mp3",
+  "text": "Aku celupkan daging matang ke saus di piring saus.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_sauce_dish_3.mp3",
+  "text": "Aku juga pakai lemon dan garam di piring saus.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_rice_kimchi.mp3",
+  "text": "nasi dan kimchi",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_rice_kimchi_0.mp3",
+  "text": "Aku pesan nasi dan kimchi.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_rice_kimchi_1.mp3",
+  "text": "Nasi dan kimchi datang ke meja.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_rice_kimchi_2.mp3",
+  "text": "Aku ambil nasi dari nasi dan kimchi.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_rice_kimchi_3.mp3",
+  "text": "Aku makan nasi dan kimchi bersama daging.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_lettuce_wrap.mp3",
+  "text": "selada ssam",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_lettuce_wrap_0.mp3",
+  "text": "Aku taruh piring selada ssam di meja.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_lettuce_wrap_1.mp3",
+  "text": "Aku ambil selembar selada ssam.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_lettuce_wrap_2.mp3",
+  "text": "Aku taruh daging dan saus di atas selada ssam.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_lettuce_wrap_3.mp3",
+  "text": "Aku bungkus daging dengan selada ssam lalu makan.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_paper_apron.mp3",
+  "text": "celemek kertas",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_paper_apron_0.mp3",
+  "text": "Aku lihat celemek kertas di pintu masuk.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_paper_apron_1.mp3",
+  "text": "Aku ambil satu celemek kertas.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_paper_apron_2.mp3",
+  "text": "Aku pakai celemek kertas supaya baju tidak kotor.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_paper_apron_3.mp3",
+  "text": "Setelah makan, aku lepas celemek kertas.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_yakiniku_checkout.mp3",
+  "text": "kasir pembayaran",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_yakiniku_checkout_0.mp3",
+  "text": "Di dekat pintu keluar ada kasir pembayaran.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_yakiniku_checkout_1.mp3",
+  "text": "Aku bawa bon tagihan ke kasir pembayaran.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_yakiniku_checkout_2.mp3",
+  "text": "Aku bayar biaya yakiniku di kasir pembayaran.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_yakiniku_checkout_3.mp3",
+  "text": "Aku ambil permen mint di kasir pembayaran lalu pulang.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_drink_bar.mp3",
+  "text": "bar minuman",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_drink_bar_0.mp3",
+  "text": "Aku pergi ke depan bar minuman.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_drink_bar_1.mp3",
+  "text": "Aku ambil gelas di bar minuman.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_drink_bar_2.mp3",
+  "text": "Aku tekan tombol di bar minuman lalu isi jus.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_drink_bar_3.mp3",
+  "text": "Aku bawa jus dari bar minuman ke meja.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_coffee_machine.mp3",
+  "text": "mesin kopi",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_coffee_machine_0.mp3",
+  "text": "Di sebelah bar minuman ada mesin kopi.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_coffee_machine_1.mp3",
+  "text": "Aku taruh cangkir di bawah mesin kopi.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_coffee_machine_2.mp3",
+  "text": "Aku tekan tombol mesin kopi.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_coffee_machine_3.mp3",
+  "text": "Aku minum kopi yang aku buat di mesin kopi.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_ice_dispenser.mp3",
+  "text": "mesin es",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_ice_dispenser_0.mp3",
+  "text": "Aku lihat mesin es di bar minuman.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_ice_dispenser_1.mp3",
+  "text": "Aku taruh gelas di depan mesin es.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_ice_dispenser_2.mp3",
+  "text": "Aku tekan tuas mesin es untuk mengeluarkan es.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_ice_dispenser_3.mp3",
+  "text": "Aku isi jus ke gelas berisi es di sebelah mesin es.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_soup_bar.mp3",
+  "text": "bar sup",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_soup_bar_0.mp3",
+  "text": "Di sebelah bar minuman ada bar sup.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_soup_bar_1.mp3",
+  "text": "Aku ambil cangkir di bar sup.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_soup_bar_2.mp3",
+  "text": "Aku pakai sendok sayur di bar sup untuk menuang sup.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_soup_bar_3.mp3",
+  "text": "Aku minum sup dari bar sup di meja.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_delivery_robot.mp3",
+  "text": "robot pengantar",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_delivery_robot_0.mp3",
+  "text": "Robot pengantar datang lewat lorong.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_delivery_robot_1.mp3",
+  "text": "Wajah robot pengantar tersenyum.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_delivery_robot_2.mp3",
+  "text": "Robot pengantar berhenti di depan meja.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_delivery_robot_3.mp3",
+  "text": "Aku ambil makanan dari nampan robot pengantar.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_famires_bell.mp3",
+  "text": "bel panggil",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_famires_bell_0.mp3",
+  "text": "Aku lihat bel panggil di meja.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_famires_bell_1.mp3",
+  "text": "Aku tekan bel panggil untuk memesan tambahan.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_famires_bell_2.mp3",
+  "text": "Kalau aku tekan bel panggil, pelayan datang.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_famires_bell_3.mp3",
+  "text": "Aku bilang ke pelayan bahwa aku memanggil dengan bel panggil.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_famires_waiting.mp3",
+  "text": "tablet antrean",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_famires_waiting_0.mp3",
+  "text": "Aku lihat tablet antrean di pintu masuk.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_famires_waiting_1.mp3",
+  "text": "Aku masukkan jumlah orang di tablet antrean.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_famires_waiting_2.mp3",
+  "text": "Kertas nomor antrean keluar dari tablet antrean.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_famires_waiting_3.mp3",
+  "text": "Saat giliran tiba, aku diantar ke meja sesuai nomor tablet antrean.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_hamburg_steak.mp3",
+  "text": "hamburg steak",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_hamburg_steak_0.mp3",
+  "text": "Pelayan menaruh hamburg steak di meja.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_hamburg_steak_1.mp3",
+  "text": "Wajan besi hamburg steak berdesis.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_hamburg_steak_2.mp3",
+  "text": "Aku tuang saus demi-glace di atas hamburg steak.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_hamburg_steak_3.mp3",
+  "text": "Aku makan hamburg steak panas bersama telur mata sapi.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_famires_salad.mp3",
+  "text": "salad",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_famires_salad_0.mp3",
+  "text": "Aku bawa salad dari bar salad.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_famires_salad_1.mp3",
+  "text": "Aku masukkan sayuran kesukaanku ke salad.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_famires_salad_2.mp3",
+  "text": "Aku tuang dressing ke salad.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_famires_salad_3.mp3",
+  "text": "Aku makan salad sebelum hamburg steak.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_parfait_glass.mp3",
+  "text": "parfait",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_parfait_glass_0.mp3",
+  "text": "Aku pesan parfait dari menu dessert.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_parfait_glass_1.mp3",
+  "text": "Parfait datang ke meja.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_parfait_glass_2.mp3",
+  "text": "Aku sendok krim kocok di atas parfait.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_parfait_glass_3.mp3",
+  "text": "Aku makan buah dan es krim di parfait bersama-sama.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_famires_register.mp3",
+  "text": "kasir",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_famires_register_0.mp3",
+  "text": "Di dekat pintu masuk ada kasir.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_famires_register_1.mp3",
+  "text": "Aku bawa bon tagihan ke kasir.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_famires_register_2.mp3",
+  "text": "Aku minta barcode di bon tagihan dipindai di kasir.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_famires_register_3.mp3",
+  "text": "Aku bayar di kasir lalu keluar dari restoran.",
   "voice": "id-ID-GadisNeural"
  },
  {
@@ -20180,6 +22000,156 @@
   "voice": "id-ID-GadisNeural"
  },
  {
+  "file": "id/w_room_yakiniku_grill.mp3",
+  "text": "panggangan & cerobong asap",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_yakiniku_grill_0.mp3",
+  "text": "Aku duduk di kursi area panggangan & cerobong asap.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_yakiniku_grill_1.mp3",
+  "text": "Aku pesan lewat panel pesanan di area panggangan & cerobong asap.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_yakiniku_grill_2.mp3",
+  "text": "Aku panggang daging pakai penjepit di area panggangan & cerobong asap.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_yakiniku_grill_3.mp3",
+  "text": "Cerobong asap di area panggangan & cerobong asap menyedot asap.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_room_yakiniku_meat.mp3",
+  "text": "daging & saus",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_yakiniku_meat_0.mp3",
+  "text": "Aku lihat daging campur di area daging & saus.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_yakiniku_meat_1.mp3",
+  "text": "Aku celupkan saus di piring saus area daging & saus.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_yakiniku_meat_2.mp3",
+  "text": "Aku makan nasi dan kimchi di area daging & saus.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_yakiniku_meat_3.mp3",
+  "text": "Aku bungkus daging dengan selada ssam di area daging & saus.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_room_yakiniku_service.mp3",
+  "text": "swalayan & bayar",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_yakiniku_service_0.mp3",
+  "text": "Aku ambil celemek kertas di area swalayan & bayar.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_yakiniku_service_1.mp3",
+  "text": "Aku tambah nasi di area swalayan & bayar.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_yakiniku_service_2.mp3",
+  "text": "Aku bayar di kasir pembayaran area swalayan & bayar.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_yakiniku_service_3.mp3",
+  "text": "Aku keluar dari area swalayan & bayar lalu meninggalkan restoran.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_room_famires_bar.mp3",
+  "text": "bar minuman & sup",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_famires_bar_0.mp3",
+  "text": "Aku pergi ke bar minuman & sup.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_famires_bar_1.mp3",
+  "text": "Aku isi jus di bar minuman & sup.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_famires_bar_2.mp3",
+  "text": "Aku buat kopi di mesin kopi bar minuman & sup.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_famires_bar_3.mp3",
+  "text": "Aku juga ambil sup di bar minuman & sup.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_room_famires_seat.mp3",
+  "text": "kursi booth & robot",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_famires_seat_0.mp3",
+  "text": "Aku ambil nomor antrean di tablet antrean area kursi booth & robot.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_famires_seat_1.mp3",
+  "text": "Aku duduk di kursi area kursi booth & robot.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_famires_seat_2.mp3",
+  "text": "Aku tekan bel panggil di area kursi booth & robot.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_famires_seat_3.mp3",
+  "text": "Robot pengantar membawa makanan ke area kursi booth & robot.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_room_famires_food.mp3",
+  "text": "hidangan panas, pencuci mulut & bayar",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_famires_food_0.mp3",
+  "text": "Aku pesan hamburg steak di area hidangan panas, pencuci mulut & bayar.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_famires_food_1.mp3",
+  "text": "Aku makan salad di area hidangan panas, pencuci mulut & bayar.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_famires_food_2.mp3",
+  "text": "Aku makan parfait di area hidangan panas, pencuci mulut & bayar.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_famires_food_3.mp3",
+  "text": "Aku bayar di kasir area hidangan panas, pencuci mulut & bayar.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
   "file": "id/d_garden_1_0.mp3",
   "text": "Bunganya cantik, ya.",
   "voice": "id-ID-GadisNeural"
@@ -21187,6 +23157,86 @@
  {
   "file": "id/d_izakaya_bill_1_3.mp3",
   "text": "Iya, ayo lihat bon tagihan lalu patungan. Satu orang seribu enam ratus dua puluh yen, ya.",
+  "voice": "id-ID-ArdiNeural"
+ },
+ {
+  "file": "id/d_yakiniku_order_1_0.mp3",
+  "text": "Selamat datang. Silakan pesan lewat panel pesanan di meja.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/d_yakiniku_order_1_1.mp3",
+  "text": "Iya, aku pesan paket yakiniku di panel pesanan.",
+  "voice": "id-ID-ArdiNeural"
+ },
+ {
+  "file": "id/d_yakiniku_order_1_2.mp3",
+  "text": "Maaf menunggu. Ini daging campur. Silakan panggang di atas jaring panggang pakai penjepit.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/d_yakiniku_order_1_3.mp3",
+  "text": "Makasih. Daging yang sudah matang aku celupkan ke saus di piring saus lalu aku makan.",
+  "voice": "id-ID-ArdiNeural"
+ },
+ {
+  "file": "id/d_yakiniku_checkout_1_0.mp3",
+  "text": "Permisi, tolong ganti jaring panggangnya.",
+  "voice": "id-ID-ArdiNeural"
+ },
+ {
+  "file": "id/d_yakiniku_checkout_1_1.mp3",
+  "text": "Baik, aku ganti dengan jaring panggang baru. Ada pesanan lain?",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/d_yakiniku_checkout_1_2.mp3",
+  "text": "Tolong tambah nasi dan kimchi serta selada ssam.",
+  "voice": "id-ID-ArdiNeural"
+ },
+ {
+  "file": "id/d_yakiniku_checkout_1_3.mp3",
+  "text": "Baik. Saat pulang, silakan lepas celemek kertas dan bayar di kasir pembayaran.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/d_famires_seat_1_0.mp3",
+  "text": "Selamat datang. Silakan masukkan jumlah orang di tablet antrean di pintu masuk.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/d_famires_seat_1_1.mp3",
+  "text": "Iya, dua orang. Aku ambil kertas nomor antrean dari tablet antrean.",
+  "voice": "id-ID-ArdiNeural"
+ },
+ {
+  "file": "id/d_famires_seat_1_2.mp3",
+  "text": "Aku antar ke meja. Untuk memesan, silakan tekan bel panggil di meja.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/d_famires_seat_1_3.mp3",
+  "text": "Aku mau hamburg steak dan bar minuman. Aku akan isi jus di bar minuman.",
+  "voice": "id-ID-ArdiNeural"
+ },
+ {
+  "file": "id/d_famires_robot_1_0.mp3",
+  "text": "Robot pengantar sudah membawa hamburg steak. Silakan ambil dari nampannya.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/d_famires_robot_1_1.mp3",
+  "text": "Makasih. Nanti aku buat kopi di mesin kopi bar minuman, dan ambil sup juga di bar sup.",
+  "voice": "id-ID-ArdiNeural"
+ },
+ {
+  "file": "id/d_famires_robot_1_2.mp3",
+  "text": "Mau pesan parfait untuk pencuci mulut?",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/d_famires_robot_1_3.mp3",
+  "text": "Iya, aku mau satu parfait. Setelah selesai makan, aku bawa bon tagihan dan bayar di kasir.",
   "voice": "id-ID-ArdiNeural"
  },
  {
@@ -24247,6 +26297,531 @@
  {
   "file": "en/p_street_parking_3.mp3",
   "text": "I am careful with street parking so I don't get in the way.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_grill_net.mp3",
+  "text": "grill grate",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_grill_net_0.mp3",
+  "text": "I look at the grill grate on the table.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_grill_net_1.mp3",
+  "text": "The fire under the grill grate glows red.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_grill_net_2.mp3",
+  "text": "I put the meat on the grill grate.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_grill_net_3.mp3",
+  "text": "I grill the meat on the grill grate.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_exhaust_duct.mp3",
+  "text": "exhaust duct",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_exhaust_duct_0.mp3",
+  "text": "I look at the exhaust duct above the table.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_exhaust_duct_1.mp3",
+  "text": "I lower the exhaust duct down over the grill grate.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_exhaust_duct_2.mp3",
+  "text": "The exhaust duct sucks up the smoke from the meat.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_exhaust_duct_3.mp3",
+  "text": "After the meal, I raise the exhaust duct.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_yakiniku_tongs.mp3",
+  "text": "tongs",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_yakiniku_tongs_0.mp3",
+  "text": "I pick up the tongs on the table.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_yakiniku_tongs_1.mp3",
+  "text": "I grip the meat with the tongs.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_yakiniku_tongs_2.mp3",
+  "text": "I turn the meat over with the tongs.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_yakiniku_tongs_3.mp3",
+  "text": "I put the cooked meat on my plate with the tongs.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_yakiniku_tablet.mp3",
+  "text": "order panel",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_yakiniku_tablet_0.mp3",
+  "text": "I look at the order panel on the table.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_yakiniku_tablet_1.mp3",
+  "text": "I choose the yakiniku set on the order panel.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_yakiniku_tablet_2.mp3",
+  "text": "I order meat for everyone on the order panel.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_yakiniku_tablet_3.mp3",
+  "text": "I place extra orders on the order panel too.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_meat_platter.mp3",
+  "text": "meat platter",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_meat_platter_0.mp3",
+  "text": "The staff brings the meat platter.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_meat_platter_1.mp3",
+  "text": "The meat platter has short rib and skirt steak.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_meat_platter_2.mp3",
+  "text": "I squeeze the lemon on the meat platter.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_meat_platter_3.mp3",
+  "text": "I take meat from the meat platter and grill it.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_sauce_dish.mp3",
+  "text": "sauce dish",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_sauce_dish_0.mp3",
+  "text": "There is a sauce dish on the table.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_sauce_dish_1.mp3",
+  "text": "The sauce dish holds three kinds of sauce.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_sauce_dish_2.mp3",
+  "text": "I dip the grilled meat in the sauce on the sauce dish.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_sauce_dish_3.mp3",
+  "text": "I also use the lemon and salt on the sauce dish.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_rice_kimchi.mp3",
+  "text": "rice and kimchi",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_rice_kimchi_0.mp3",
+  "text": "I order rice and kimchi.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_rice_kimchi_1.mp3",
+  "text": "The rice and kimchi arrive at the table.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_rice_kimchi_2.mp3",
+  "text": "I serve myself rice from the rice and kimchi.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_rice_kimchi_3.mp3",
+  "text": "I eat the rice and kimchi together with the meat.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_lettuce_wrap.mp3",
+  "text": "lettuce wraps",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_lettuce_wrap_0.mp3",
+  "text": "I put the plate of lettuce wraps on the table.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_lettuce_wrap_1.mp3",
+  "text": "I take one lettuce wrap leaf.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_lettuce_wrap_2.mp3",
+  "text": "I put meat and sauce on the lettuce wrap.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_lettuce_wrap_3.mp3",
+  "text": "I wrap the meat in the lettuce wrap and eat it.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_paper_apron.mp3",
+  "text": "paper apron",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_paper_apron_0.mp3",
+  "text": "I look at the paper aprons by the entrance.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_paper_apron_1.mp3",
+  "text": "I take one paper apron.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_paper_apron_2.mp3",
+  "text": "I put on the paper apron so my clothes don't get dirty.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_paper_apron_3.mp3",
+  "text": "After the meal, I take off the paper apron.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_yakiniku_checkout.mp3",
+  "text": "checkout register",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_yakiniku_checkout_0.mp3",
+  "text": "There is a checkout register near the exit.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_yakiniku_checkout_1.mp3",
+  "text": "I take the bill slip to the checkout register.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_yakiniku_checkout_2.mp3",
+  "text": "I pay for the yakiniku at the checkout register.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_yakiniku_checkout_3.mp3",
+  "text": "I take a mint from the checkout register and head home.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_drink_bar.mp3",
+  "text": "drink bar",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_drink_bar_0.mp3",
+  "text": "I go over to the drink bar.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_drink_bar_1.mp3",
+  "text": "I take a glass at the drink bar.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_drink_bar_2.mp3",
+  "text": "I press a button at the drink bar and fill my glass with juice.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_drink_bar_3.mp3",
+  "text": "I carry the juice from the drink bar to the table.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_coffee_machine.mp3",
+  "text": "coffee machine",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_coffee_machine_0.mp3",
+  "text": "There is a coffee machine next to the drink bar.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_coffee_machine_1.mp3",
+  "text": "I put a cup under the coffee machine.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_coffee_machine_2.mp3",
+  "text": "I press the button on the coffee machine.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_coffee_machine_3.mp3",
+  "text": "I drink the coffee I made with the coffee machine.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_ice_dispenser.mp3",
+  "text": "ice dispenser",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_ice_dispenser_0.mp3",
+  "text": "I look at the ice dispenser at the drink bar.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_ice_dispenser_1.mp3",
+  "text": "I put a glass in front of the ice dispenser.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_ice_dispenser_2.mp3",
+  "text": "I press the lever on the ice dispenser to get ice.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_ice_dispenser_3.mp3",
+  "text": "I pour juice into the glass of ice next to the ice dispenser.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_soup_bar.mp3",
+  "text": "soup bar",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_soup_bar_0.mp3",
+  "text": "There is a soup bar next to the drink bar.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_soup_bar_1.mp3",
+  "text": "I take a cup at the soup bar.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_soup_bar_2.mp3",
+  "text": "I use the ladle at the soup bar to serve soup.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_soup_bar_3.mp3",
+  "text": "I drink the soup from the soup bar at the table.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_delivery_robot.mp3",
+  "text": "delivery robot",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_delivery_robot_0.mp3",
+  "text": "The delivery robot comes down the aisle.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_delivery_robot_1.mp3",
+  "text": "The delivery robot's face is smiling.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_delivery_robot_2.mp3",
+  "text": "The delivery robot stops in front of the table.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_delivery_robot_3.mp3",
+  "text": "I take the food from the delivery robot's tray.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_famires_bell.mp3",
+  "text": "call button",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_famires_bell_0.mp3",
+  "text": "I look at the call button on the table.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_famires_bell_1.mp3",
+  "text": "I press the call button to order something extra.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_famires_bell_2.mp3",
+  "text": "When I press the call button, a staff member comes.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_famires_bell_3.mp3",
+  "text": "I tell the staff member that I called with the call button.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_famires_waiting.mp3",
+  "text": "check-in tablet",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_famires_waiting_0.mp3",
+  "text": "I look at the check-in tablet by the entrance.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_famires_waiting_1.mp3",
+  "text": "I enter the number of people on the check-in tablet.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_famires_waiting_2.mp3",
+  "text": "A waiting ticket comes out of the check-in tablet.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_famires_waiting_3.mp3",
+  "text": "When my turn comes, I'm shown to a seat by the check-in tablet number.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_hamburg_steak.mp3",
+  "text": "hamburg steak",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_hamburg_steak_0.mp3",
+  "text": "The staff puts the hamburg steak on the table.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_hamburg_steak_1.mp3",
+  "text": "The hamburg steak skillet sizzles.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_hamburg_steak_2.mp3",
+  "text": "I pour demi-glace sauce over the hamburg steak.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_hamburg_steak_3.mp3",
+  "text": "I eat the hot hamburg steak together with the fried egg.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_famires_salad.mp3",
+  "text": "salad",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_famires_salad_0.mp3",
+  "text": "I bring a salad from the salad bar.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_famires_salad_1.mp3",
+  "text": "I add the vegetables I like to the salad.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_famires_salad_2.mp3",
+  "text": "I pour dressing on the salad.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_famires_salad_3.mp3",
+  "text": "I eat the salad before the hamburg steak.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_parfait_glass.mp3",
+  "text": "parfait",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_parfait_glass_0.mp3",
+  "text": "I order a parfait from the dessert menu.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_parfait_glass_1.mp3",
+  "text": "The parfait arrives at the table.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_parfait_glass_2.mp3",
+  "text": "I scoop the whipped cream on top of the parfait with a spoon.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_parfait_glass_3.mp3",
+  "text": "I eat the fruit and ice cream in the parfait together.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_famires_register.mp3",
+  "text": "register",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_famires_register_0.mp3",
+  "text": "There is a register near the entrance.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_famires_register_1.mp3",
+  "text": "I take the bill to the register.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_famires_register_2.mp3",
+  "text": "I have the barcode on the bill scanned at the register.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_famires_register_3.mp3",
+  "text": "I pay at the register and leave the restaurant.",
   "voice": "en-US-JennyNeural"
  },
  {
@@ -28025,6 +30600,156 @@
   "voice": "en-US-JennyNeural"
  },
  {
+  "file": "en/w_room_yakiniku_grill.mp3",
+  "text": "grill & exhaust duct",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_yakiniku_grill_0.mp3",
+  "text": "I sit down in the grill & exhaust duct area.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_yakiniku_grill_1.mp3",
+  "text": "I order on the order panel in the grill & exhaust duct area.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_yakiniku_grill_2.mp3",
+  "text": "I grill meat with the tongs in the grill & exhaust duct area.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_yakiniku_grill_3.mp3",
+  "text": "The duct in the grill & exhaust duct area sucks up the smoke.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_room_yakiniku_meat.mp3",
+  "text": "meat & sauce",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_yakiniku_meat_0.mp3",
+  "text": "I look at the meat platter in the meat & sauce area.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_yakiniku_meat_1.mp3",
+  "text": "I dip into the sauce on the sauce dish in the meat & sauce area.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_yakiniku_meat_2.mp3",
+  "text": "I eat the rice and kimchi in the meat & sauce area.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_yakiniku_meat_3.mp3",
+  "text": "I wrap the meat in lettuce in the meat & sauce area.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_room_yakiniku_service.mp3",
+  "text": "self-service & checkout",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_yakiniku_service_0.mp3",
+  "text": "I take a paper apron in the self-service & checkout area.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_yakiniku_service_1.mp3",
+  "text": "I order extra rice in the self-service & checkout area.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_yakiniku_service_2.mp3",
+  "text": "I pay at the checkout register in the self-service & checkout area.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_yakiniku_service_3.mp3",
+  "text": "I leave the self-service & checkout area and exit the restaurant.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_room_famires_bar.mp3",
+  "text": "drink bar & soup bar",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_famires_bar_0.mp3",
+  "text": "I go to the drink bar & soup bar.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_famires_bar_1.mp3",
+  "text": "I fill my glass with juice at the drink bar & soup bar.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_famires_bar_2.mp3",
+  "text": "I make coffee with the coffee machine at the drink bar & soup bar.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_famires_bar_3.mp3",
+  "text": "I get some soup at the drink bar & soup bar too.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_room_famires_seat.mp3",
+  "text": "booths & robot",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_famires_seat_0.mp3",
+  "text": "I take a waiting number at the check-in tablet in the booths & robot area.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_famires_seat_1.mp3",
+  "text": "I sit down in the booths & robot area.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_famires_seat_2.mp3",
+  "text": "I press the call button in the booths & robot area.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_famires_seat_3.mp3",
+  "text": "The delivery robot brings food to the booths & robot area.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_room_famires_food.mp3",
+  "text": "sizzling plates, dessert & checkout",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_famires_food_0.mp3",
+  "text": "I order a hamburg steak in the sizzling plates, dessert & checkout area.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_famires_food_1.mp3",
+  "text": "I eat the salad in the sizzling plates, dessert & checkout area.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_famires_food_2.mp3",
+  "text": "I eat a parfait in the sizzling plates, dessert & checkout area.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_famires_food_3.mp3",
+  "text": "I pay at the register in the sizzling plates, dessert & checkout area.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
   "file": "en/d_garden_1_0.mp3",
   "text": "What pretty flowers!",
   "voice": "en-US-JennyNeural"
@@ -29032,6 +31757,86 @@
  {
   "file": "en/d_izakaya_bill_1_3.mp3",
   "text": "Yeah, let's look at the bill slip and split it. That's 1,620 yen each.",
+  "voice": "en-US-GuyNeural"
+ },
+ {
+  "file": "en/d_yakiniku_order_1_0.mp3",
+  "text": "Welcome. Please order on the order panel at your table.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/d_yakiniku_order_1_1.mp3",
+  "text": "Okay, I'll order the yakiniku set on the order panel.",
+  "voice": "en-US-GuyNeural"
+ },
+ {
+  "file": "en/d_yakiniku_order_1_2.mp3",
+  "text": "Sorry for the wait. Here's the meat platter. Please grill it on the grill grate using the tongs.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/d_yakiniku_order_1_3.mp3",
+  "text": "Thanks. I'll dip the grilled meat in the sauce on the sauce dish and eat it.",
+  "voice": "en-US-GuyNeural"
+ },
+ {
+  "file": "en/d_yakiniku_checkout_1_0.mp3",
+  "text": "Excuse me, could you change the grill grate, please?",
+  "voice": "en-US-GuyNeural"
+ },
+ {
+  "file": "en/d_yakiniku_checkout_1_1.mp3",
+  "text": "Sure, I'll switch it for a new grill grate. Would you like anything else?",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/d_yakiniku_checkout_1_2.mp3",
+  "text": "Please add rice and kimchi, and some lettuce wraps.",
+  "voice": "en-US-GuyNeural"
+ },
+ {
+  "file": "en/d_yakiniku_checkout_1_3.mp3",
+  "text": "Certainly. When you leave, please take off your paper apron and pay at the checkout register.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/d_famires_seat_1_0.mp3",
+  "text": "Welcome. Please enter the number of people on the check-in tablet by the entrance.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/d_famires_seat_1_1.mp3",
+  "text": "Sure, two people. I'll take the waiting ticket from the check-in tablet.",
+  "voice": "en-US-GuyNeural"
+ },
+ {
+  "file": "en/d_famires_seat_1_2.mp3",
+  "text": "Let me show you to your table. To order, please press the call button on the table.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/d_famires_seat_1_3.mp3",
+  "text": "I'd like the hamburg steak and the drink bar. I'll get juice at the drink bar.",
+  "voice": "en-US-GuyNeural"
+ },
+ {
+  "file": "en/d_famires_robot_1_0.mp3",
+  "text": "The delivery robot has brought your hamburg steak. Please take it from the tray.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/d_famires_robot_1_1.mp3",
+  "text": "Thanks. Later I'll make coffee with the coffee machine at the drink bar, and get soup at the soup bar too.",
+  "voice": "en-US-GuyNeural"
+ },
+ {
+  "file": "en/d_famires_robot_1_2.mp3",
+  "text": "Would you like a parfait for dessert?",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/d_famires_robot_1_3.mp3",
+  "text": "Yes, one parfait, please. When we're done eating, I'll take the bill and pay at the register.",
   "voice": "en-US-GuyNeural"
  }
 ]

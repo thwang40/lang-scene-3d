@@ -95,6 +95,30 @@ export const CATEGORIES = [
       { id: "izakaya_food", floor: "Z", zh: "串燒・結帳區", emoji: "🍢", bounds: [-6.3, -4.8, 4.0, 3.4], view: { pos: [-1.6, 3.4, 5.0], target: [-4.2, 0.8, 2.0] }, name: { ja: J("焼き鳥・会計", "やきとり・かいけい", "yakitori kaikei"), id: { text: "Sate Ayam & Bayar" }, en: { text: "Yakitori & Bill" } } },
     ],
   },
+  {
+    id: "yakiniku", parent: "restaurant", zh: "燒肉店", emoji: "🥩", switchZh: "🥩 燒肉店", builder: "yakiniku", singleFloor: true, overviewZh: "全廳總覽",
+    subtitle: "一人燒肉吧台＋團體包廂抽油煙管＋炭火烤網",
+    name: { ja: J("焼肉店", "やきにくてん", "yakiniku ten"), id: { text: "Restoran Yakiniku" }, en: { text: "Yakiniku Restaurant" } },
+    views: { all: { pos: [7.4, 9.0, 11.2], target: [-0.4, 0.7, -0.4] }, Y: { pos: [7.4, 9.0, 11.2], target: [-0.4, 0.7, -0.4] } },
+    floors: [{ id: "Y", zh: "燒肉店", emoji: "🥩", level: 0 }],
+    rooms: [
+      { id: "yakiniku_grill", floor: "Y", zh: "烤網・抽煙區", emoji: "🔥", bounds: [-5.6, -4.0, -3.2, 3.2], view: { pos: [-1.4, 3.6, 4.6], target: [-4.4, 0.8, -0.4] }, name: { ja: J("焼き網・ダクト", "やきあみ・ダクト", "yakiami dakuto"), id: { text: "Panggangan & Cerobong Asap" }, en: { text: "Grill & Exhaust Duct" } } },
+      { id: "yakiniku_meat", floor: "Y", zh: "肉盤・沾醬區", emoji: "🥩", bounds: [1.8, 1.2, 5.4, 4.2], view: { pos: [1.2, 3.2, 5.6], target: [3.6, 0.8, 2.6] }, name: { ja: J("肉・タレ", "にく・タレ", "niku tare"), id: { text: "Daging & Saus" }, en: { text: "Meat & Sauce" } } },
+      { id: "yakiniku_service", floor: "Y", zh: "自助・結帳區", emoji: "🧾", bounds: [-6.3, 3.4, 6.3, 5.2], view: { pos: [2.0, 3.6, 8.6], target: [3.6, 0.9, 4.0] }, name: { ja: J("セルフ・会計", "セルフ・かいけい", "serufu kaikei"), id: { text: "Swalayan & Bayar" }, en: { text: "Self-Service & Checkout" } } },
+    ],
+  },
+  {
+    id: "famires", parent: "restaurant", zh: "家庭餐廳", emoji: "🍽️", switchZh: "🍽️ 家庭餐廳", builder: "famires", singleFloor: true, overviewZh: "全廳總覽",
+    subtitle: "飲料吧＋湯吧＋貓耳送餐機器人＋卡座鐵板漢堡排",
+    name: { ja: J("ファミリーレストラン", "ファミリーレストラン", "famirii resutoran"), id: { text: "Restoran Keluarga" }, en: { text: "Family Restaurant" } },
+    views: { all: { pos: [7.6, 9.2, 11.6], target: [-0.4, 0.7, -0.4] }, F: { pos: [7.6, 9.2, 11.6], target: [-0.4, 0.7, -0.4] } },
+    floors: [{ id: "F", zh: "家庭餐廳", emoji: "🍽️", level: 0 }],
+    rooms: [
+      { id: "famires_bar", floor: "F", zh: "飲料吧・湯吧區", emoji: "🥤", bounds: [-5.6, -5.0, 4.8, -3.4], view: { pos: [-0.6, 3.4, 0.6], target: [-1.2, 1.2, -4.4] }, name: { ja: J("ドリンクバー・スープバー", "ドリンクバー・スープバー", "dorinku baa suupu baa"), id: { text: "Bar Minuman & Sup" }, en: { text: "Drink Bar & Soup Bar" } } },
+      { id: "famires_seat", floor: "F", zh: "卡座・機器人區", emoji: "🤖", bounds: [-6.0, -3.4, 1.2, 4.6], view: { pos: [1.6, 4.0, 5.4], target: [-2.4, 0.8, 0.4] }, name: { ja: J("ボックス席・ロボット", "ボックスせき・ロボット", "bokkusu seki robotto"), id: { text: "Kursi Booth & Robot" }, en: { text: "Booths & Robot" } } },
+      { id: "famires_food", floor: "F", zh: "鐵板主餐・甜點結帳區", emoji: "🍳", bounds: [2.6, 1.0, 6.4, 5.0], view: { pos: [1.8, 3.2, 5.6], target: [4.4, 0.8, 2.6] }, name: { ja: J("鉄板・デザート・会計", "てっぱん・デザート・かいけい", "teppan dezaato kaikei"), id: { text: "Hidangan Panas, Pencuci Mulut & Bayar" }, en: { text: "Sizzling Plates, Dessert & Checkout" } } },
+    ],
+  },
 ];
 export const CATEGORY = Object.fromEntries(CATEGORIES.map((c) => [c.id, c]));
 // 🍜 餐廳的店型（拉麵食堂／藏壽司／すき家…）。新店型：加一個 parent: "restaurant" 的分類＋場景建構器即可。

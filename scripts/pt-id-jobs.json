@@ -4305,6 +4305,741 @@
   "voice": 3
  },
  {
+  "out": "id/w_grill_net",
+  "segs": [
+   "jaring panggang"
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_grill_net_0",
+  "segs": [
+   "Aku lihat jaring panggang di meja."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_grill_net_1",
+  "segs": [
+   "Api di bawah jaring panggang menyala merah."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_grill_net_2",
+  "segs": [
+   "Aku taruh daging di atas jaring panggang."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_grill_net_3",
+  "segs": [
+   "Aku panggang daging di jaring panggang."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/w_exhaust_duct",
+  "segs": [
+   "cerobong asap"
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_exhaust_duct_0",
+  "segs": [
+   "Aku lihat cerobong asap di atas meja."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_exhaust_duct_1",
+  "segs": [
+   "Aku turunkan cerobong asap sampai di atas jaring panggang."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_exhaust_duct_2",
+  "segs": [
+   "Cerobong asap menyedot asap daging."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_exhaust_duct_3",
+  "segs": [
+   "Setelah makan, aku naikkan cerobong asap."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/w_yakiniku_tongs",
+  "segs": [
+   "penjepit"
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_yakiniku_tongs_0",
+  "segs": [
+   "Aku ambil penjepit di meja."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_yakiniku_tongs_1",
+  "segs": [
+   "Aku jepit daging dengan penjepit."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_yakiniku_tongs_2",
+  "segs": [
+   "Aku balik daging dengan penjepit."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_yakiniku_tongs_3",
+  "segs": [
+   "Aku taruh daging yang sudah matang ke piring kecil dengan penjepit."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/w_yakiniku_tablet",
+  "segs": [
+   "panel pesanan"
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_yakiniku_tablet_0",
+  "segs": [
+   "Aku lihat panel pesanan di meja."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_yakiniku_tablet_1",
+  "segs": [
+   "Aku pilih paket yakiniku di panel pesanan."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_yakiniku_tablet_2",
+  "segs": [
+   "Aku pesan daging untuk semua orang di panel pesanan."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_yakiniku_tablet_3",
+  "segs": [
+   "Pesanan tambahan juga aku lakukan di panel pesanan."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/w_meat_platter",
+  "segs": [
+   "daging campur"
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_meat_platter_0",
+  "segs": [
+   "Pelayan membawakan daging campur."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_meat_platter_1",
+  "segs": [
+   "Di daging campur ada karubi dan harami."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_meat_platter_2",
+  "segs": [
+   "Aku peras lemon di daging campur."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_meat_platter_3",
+  "segs": [
+   "Aku ambil daging dari daging campur lalu panggang."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/w_sauce_dish",
+  "segs": [
+   "piring saus"
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_sauce_dish_0",
+  "segs": [
+   "Di meja ada piring saus."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_sauce_dish_1",
+  "segs": [
+   "Di piring saus ada tiga macam saus."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_sauce_dish_2",
+  "segs": [
+   "Aku celupkan daging matang ke saus di piring saus."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_sauce_dish_3",
+  "segs": [
+   "Aku juga pakai lemon dan garam di piring saus."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/w_rice_kimchi",
+  "segs": [
+   "nasi dan kimchi"
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_rice_kimchi_0",
+  "segs": [
+   "Aku pesan nasi dan kimchi."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_rice_kimchi_1",
+  "segs": [
+   "Nasi dan kimchi datang ke meja."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_rice_kimchi_2",
+  "segs": [
+   "Aku ambil nasi dari nasi dan kimchi."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_rice_kimchi_3",
+  "segs": [
+   "Aku makan nasi dan kimchi bersama daging."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/w_lettuce_wrap",
+  "segs": [
+   "selada ssam"
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_lettuce_wrap_0",
+  "segs": [
+   "Aku taruh piring selada ssam di meja."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_lettuce_wrap_1",
+  "segs": [
+   "Aku ambil selembar selada ssam."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_lettuce_wrap_2",
+  "segs": [
+   "Aku taruh daging dan saus di atas selada ssam."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_lettuce_wrap_3",
+  "segs": [
+   "Aku bungkus daging dengan selada ssam lalu makan."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/w_paper_apron",
+  "segs": [
+   "celemek kertas"
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_paper_apron_0",
+  "segs": [
+   "Aku lihat celemek kertas di pintu masuk."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_paper_apron_1",
+  "segs": [
+   "Aku ambil satu celemek kertas."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_paper_apron_2",
+  "segs": [
+   "Aku pakai celemek kertas supaya baju tidak kotor."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_paper_apron_3",
+  "segs": [
+   "Setelah makan, aku lepas celemek kertas."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/w_yakiniku_checkout",
+  "segs": [
+   "kasir pembayaran"
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_yakiniku_checkout_0",
+  "segs": [
+   "Di dekat pintu keluar ada kasir pembayaran."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_yakiniku_checkout_1",
+  "segs": [
+   "Aku bawa bon tagihan ke kasir pembayaran."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_yakiniku_checkout_2",
+  "segs": [
+   "Aku bayar biaya yakiniku di kasir pembayaran."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_yakiniku_checkout_3",
+  "segs": [
+   "Aku ambil permen mint di kasir pembayaran lalu pulang."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/w_drink_bar",
+  "segs": [
+   "bar minuman"
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_drink_bar_0",
+  "segs": [
+   "Aku pergi ke depan bar minuman."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_drink_bar_1",
+  "segs": [
+   "Aku ambil gelas di bar minuman."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_drink_bar_2",
+  "segs": [
+   "Aku tekan tombol di bar minuman lalu isi jus."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_drink_bar_3",
+  "segs": [
+   "Aku bawa jus dari bar minuman ke meja."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/w_coffee_machine",
+  "segs": [
+   "mesin kopi"
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_coffee_machine_0",
+  "segs": [
+   "Di sebelah bar minuman ada mesin kopi."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_coffee_machine_1",
+  "segs": [
+   "Aku taruh cangkir di bawah mesin kopi."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_coffee_machine_2",
+  "segs": [
+   "Aku tekan tombol mesin kopi."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_coffee_machine_3",
+  "segs": [
+   "Aku minum kopi yang aku buat di mesin kopi."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/w_ice_dispenser",
+  "segs": [
+   "mesin es"
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_ice_dispenser_0",
+  "segs": [
+   "Aku lihat mesin es di bar minuman."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_ice_dispenser_1",
+  "segs": [
+   "Aku taruh gelas di depan mesin es."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_ice_dispenser_2",
+  "segs": [
+   "Aku tekan tuas mesin es untuk mengeluarkan es."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_ice_dispenser_3",
+  "segs": [
+   "Aku isi jus ke gelas berisi es di sebelah mesin es."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/w_soup_bar",
+  "segs": [
+   "bar sup"
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_soup_bar_0",
+  "segs": [
+   "Di sebelah bar minuman ada bar sup."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_soup_bar_1",
+  "segs": [
+   "Aku ambil cangkir di bar sup."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_soup_bar_2",
+  "segs": [
+   "Aku pakai sendok sayur di bar sup untuk menuang sup."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_soup_bar_3",
+  "segs": [
+   "Aku minum sup dari bar sup di meja."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/w_delivery_robot",
+  "segs": [
+   "robot pengantar"
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_delivery_robot_0",
+  "segs": [
+   "Robot pengantar datang lewat lorong."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_delivery_robot_1",
+  "segs": [
+   "Wajah robot pengantar tersenyum."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_delivery_robot_2",
+  "segs": [
+   "Robot pengantar berhenti di depan meja."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_delivery_robot_3",
+  "segs": [
+   "Aku ambil makanan dari nampan robot pengantar."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/w_famires_bell",
+  "segs": [
+   "bel panggil"
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_famires_bell_0",
+  "segs": [
+   "Aku lihat bel panggil di meja."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_famires_bell_1",
+  "segs": [
+   "Aku tekan bel panggil untuk memesan tambahan."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_famires_bell_2",
+  "segs": [
+   "Kalau aku tekan bel panggil, pelayan datang."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_famires_bell_3",
+  "segs": [
+   "Aku bilang ke pelayan bahwa aku memanggil dengan bel panggil."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/w_famires_waiting",
+  "segs": [
+   "tablet antrean"
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_famires_waiting_0",
+  "segs": [
+   "Aku lihat tablet antrean di pintu masuk."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_famires_waiting_1",
+  "segs": [
+   "Aku masukkan jumlah orang di tablet antrean."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_famires_waiting_2",
+  "segs": [
+   "Kertas nomor antrean keluar dari tablet antrean."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_famires_waiting_3",
+  "segs": [
+   "Saat giliran tiba, aku diantar ke meja sesuai nomor tablet antrean."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/w_hamburg_steak",
+  "segs": [
+   "hamburg steak"
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_hamburg_steak_0",
+  "segs": [
+   "Pelayan menaruh hamburg steak di meja."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_hamburg_steak_1",
+  "segs": [
+   "Wajan besi hamburg steak berdesis."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_hamburg_steak_2",
+  "segs": [
+   "Aku tuang saus demi-glace di atas hamburg steak."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_hamburg_steak_3",
+  "segs": [
+   "Aku makan hamburg steak panas bersama telur mata sapi."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/w_famires_salad",
+  "segs": [
+   "salad"
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_famires_salad_0",
+  "segs": [
+   "Aku bawa salad dari bar salad."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_famires_salad_1",
+  "segs": [
+   "Aku masukkan sayuran kesukaanku ke salad."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_famires_salad_2",
+  "segs": [
+   "Aku tuang dressing ke salad."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_famires_salad_3",
+  "segs": [
+   "Aku makan salad sebelum hamburg steak."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/w_parfait_glass",
+  "segs": [
+   "parfait"
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_parfait_glass_0",
+  "segs": [
+   "Aku pesan parfait dari menu dessert."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_parfait_glass_1",
+  "segs": [
+   "Parfait datang ke meja."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_parfait_glass_2",
+  "segs": [
+   "Aku sendok krim kocok di atas parfait."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_parfait_glass_3",
+  "segs": [
+   "Aku makan buah dan es krim di parfait bersama-sama."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/w_famires_register",
+  "segs": [
+   "kasir"
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_famires_register_0",
+  "segs": [
+   "Di dekat pintu masuk ada kasir."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_famires_register_1",
+  "segs": [
+   "Aku bawa bon tagihan ke kasir."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_famires_register_2",
+  "segs": [
+   "Aku minta barcode di bon tagihan dipindai di kasir."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_famires_register_3",
+  "segs": [
+   "Aku bayar di kasir lalu keluar dari restoran."
+  ],
+  "voice": 2
+ },
+ {
   "out": "id/w_room_parking",
   "segs": [
    "tempat parkir"
@@ -9590,6 +10325,216 @@
   "voice": 1
  },
  {
+  "out": "id/w_room_yakiniku_grill",
+  "segs": [
+   "panggangan & cerobong asap"
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_room_yakiniku_grill_0",
+  "segs": [
+   "Aku duduk di kursi area panggangan & cerobong asap."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_room_yakiniku_grill_1",
+  "segs": [
+   "Aku pesan lewat panel pesanan di area panggangan & cerobong asap."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_room_yakiniku_grill_2",
+  "segs": [
+   "Aku panggang daging pakai penjepit di area panggangan & cerobong asap."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_room_yakiniku_grill_3",
+  "segs": [
+   "Cerobong asap di area panggangan & cerobong asap menyedot asap."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/w_room_yakiniku_meat",
+  "segs": [
+   "daging & saus"
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_room_yakiniku_meat_0",
+  "segs": [
+   "Aku lihat daging campur di area daging & saus."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_room_yakiniku_meat_1",
+  "segs": [
+   "Aku celupkan saus di piring saus area daging & saus."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_room_yakiniku_meat_2",
+  "segs": [
+   "Aku makan nasi dan kimchi di area daging & saus."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_room_yakiniku_meat_3",
+  "segs": [
+   "Aku bungkus daging dengan selada ssam di area daging & saus."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/w_room_yakiniku_service",
+  "segs": [
+   "swalayan & bayar"
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_room_yakiniku_service_0",
+  "segs": [
+   "Aku ambil celemek kertas di area swalayan & bayar."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_room_yakiniku_service_1",
+  "segs": [
+   "Aku tambah nasi di area swalayan & bayar."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_room_yakiniku_service_2",
+  "segs": [
+   "Aku bayar di kasir pembayaran area swalayan & bayar."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_room_yakiniku_service_3",
+  "segs": [
+   "Aku keluar dari area swalayan & bayar lalu meninggalkan restoran."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/w_room_famires_bar",
+  "segs": [
+   "bar minuman & sup"
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_room_famires_bar_0",
+  "segs": [
+   "Aku pergi ke bar minuman & sup."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_room_famires_bar_1",
+  "segs": [
+   "Aku isi jus di bar minuman & sup."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_room_famires_bar_2",
+  "segs": [
+   "Aku buat kopi di mesin kopi bar minuman & sup."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_room_famires_bar_3",
+  "segs": [
+   "Aku juga ambil sup di bar minuman & sup."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/w_room_famires_seat",
+  "segs": [
+   "kursi booth & robot"
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_room_famires_seat_0",
+  "segs": [
+   "Aku ambil nomor antrean di tablet antrean area kursi booth & robot."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_room_famires_seat_1",
+  "segs": [
+   "Aku duduk di kursi area kursi booth & robot."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_room_famires_seat_2",
+  "segs": [
+   "Aku tekan bel panggil di area kursi booth & robot."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_room_famires_seat_3",
+  "segs": [
+   "Robot pengantar membawa makanan ke area kursi booth & robot."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/w_room_famires_food",
+  "segs": [
+   "hidangan panas, pencuci mulut & bayar"
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_room_famires_food_0",
+  "segs": [
+   "Aku pesan hamburg steak di area hidangan panas, pencuci mulut & bayar."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_room_famires_food_1",
+  "segs": [
+   "Aku makan salad di area hidangan panas, pencuci mulut & bayar."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_room_famires_food_2",
+  "segs": [
+   "Aku makan parfait di area hidangan panas, pencuci mulut & bayar."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_room_famires_food_3",
+  "segs": [
+   "Aku bayar di kasir area hidangan panas, pencuci mulut & bayar."
+  ],
+  "voice": 0
+ },
+ {
   "out": "id/d_garden_1_0",
   "segs": [
    "Bunganya cantik, ya."
@@ -11000,6 +11945,118 @@
   "out": "id/d_izakaya_bill_1_3",
   "segs": [
    "Iya, ayo lihat bon tagihan lalu patungan. Satu orang seribu enam ratus dua puluh yen, ya."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/d_yakiniku_order_1_0",
+  "segs": [
+   "Selamat datang. Silakan pesan lewat panel pesanan di meja."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/d_yakiniku_order_1_1",
+  "segs": [
+   "Iya, aku pesan paket yakiniku di panel pesanan."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/d_yakiniku_order_1_2",
+  "segs": [
+   "Maaf menunggu. Ini daging campur. Silakan panggang di atas jaring panggang pakai penjepit."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/d_yakiniku_order_1_3",
+  "segs": [
+   "Makasih. Daging yang sudah matang aku celupkan ke saus di piring saus lalu aku makan."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/d_yakiniku_checkout_1_0",
+  "segs": [
+   "Permisi, tolong ganti jaring panggangnya."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/d_yakiniku_checkout_1_1",
+  "segs": [
+   "Baik, aku ganti dengan jaring panggang baru. Ada pesanan lain?"
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/d_yakiniku_checkout_1_2",
+  "segs": [
+   "Tolong tambah nasi dan kimchi serta selada ssam."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/d_yakiniku_checkout_1_3",
+  "segs": [
+   "Baik. Saat pulang, silakan lepas celemek kertas dan bayar di kasir pembayaran."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/d_famires_seat_1_0",
+  "segs": [
+   "Selamat datang. Silakan masukkan jumlah orang di tablet antrean di pintu masuk."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/d_famires_seat_1_1",
+  "segs": [
+   "Iya, dua orang. Aku ambil kertas nomor antrean dari tablet antrean."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/d_famires_seat_1_2",
+  "segs": [
+   "Aku antar ke meja. Untuk memesan, silakan tekan bel panggil di meja."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/d_famires_seat_1_3",
+  "segs": [
+   "Aku mau hamburg steak dan bar minuman. Aku akan isi jus di bar minuman."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/d_famires_robot_1_0",
+  "segs": [
+   "Robot pengantar sudah membawa hamburg steak. Silakan ambil dari nampannya."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/d_famires_robot_1_1",
+  "segs": [
+   "Makasih. Nanti aku buat kopi di mesin kopi bar minuman, dan ambil sup juga di bar sup."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/d_famires_robot_1_2",
+  "segs": [
+   "Mau pesan parfait untuk pencuci mulut?"
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/d_famires_robot_1_3",
+  "segs": [
+   "Iya, aku mau satu parfait. Setelah selesai makan, aku bawa bon tagihan dan bayar di kasir."
   ],
   "voice": 3
  }
