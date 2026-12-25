@@ -251,6 +251,30 @@ export const CATEGORIES = [
       { id: "bs_ride", floor: "Y", zh: "車內・下車區", emoji: "🔔", bounds: [-3.4, -1.9, 2.4, 0.9], view: { pos: [1.2, 7.2, 4.6], target: [-0.4, 1.0, -0.6] }, name: { ja: J("車内・降車", "しゃない・こうしゃ", "shanai kousha"), id: { text: "Dalam Bus & Turun" }, en: { text: "Inside the Bus & Getting Off" } } },
     ],
   },
+  {
+    id: "shinkansen", parent: "transit", zh: "新幹線・車廂", emoji: "🚅", switchZh: "🚅 新幹線・車廂", builder: "shinkansen", singleFloor: true, overviewZh: "全區總覽",
+    subtitle: "白藍 SHINKANSEN 新幹線 のぞみ 招牌＋N700S 開放式車頂剖面・月台・乗車口＋特急券・デッキ・電光掲示板＋指定席・テーブル・カーテン・コンセント＋荷物棚・特大荷物スペース・車内販売・トイレ",
+    name: { ja: J("新幹線", "しんかんせん", "shinkansen"), id: { text: "Shinkansen" }, en: { text: "Shinkansen" } },
+    views: { all: { pos: [9.2, 11.6, 16.0], target: [0.2, 0.8, -0.2] }, U: { pos: [9.2, 11.6, 16.0], target: [0.2, 0.8, -0.2] } },
+    floors: [{ id: "U", zh: "新幹線・車廂", emoji: "🚅", level: 0 }],
+    rooms: [
+      { id: "sk_board", floor: "U", zh: "月台・乘車口區", emoji: "🚉", bounds: [-6.5, 1.9, 6.5, 5.2], view: { pos: [1.0, 5.4, 8.6], target: [-0.2, 1.0, 1.6] }, name: { ja: J("ホーム・乗車口", "ホーム・じょうしゃぐち", "hoomu joushaguchi"), id: { text: "Peron & Pintu Naik" }, en: { text: "Platform & Boarding" } } },
+      { id: "sk_seat", floor: "U", zh: "指定席・座位區", emoji: "💺", bounds: [-4.6, -2.6, 0.2, 0.9], view: { pos: [-0.6, 5.6, 4.6], target: [-2.2, 1.0, -1.2] }, name: { ja: J("指定席・座席", "していせき・ざせき", "shiteiseki zaseki"), id: { text: "Kursi Pesan & Tempat Duduk" }, en: { text: "Reserved Seats" } } },
+      { id: "sk_luggage", floor: "U", zh: "行李・車內販售區", emoji: "🧳", bounds: [-2.6, -2.6, 5.6, 0.9], view: { pos: [2.6, 5.6, 4.6], target: [1.4, 1.1, -1.2] }, name: { ja: J("荷物・車内販売", "にもつ・しゃないはんばい", "nimotsu shanai hanbai"), id: { text: "Bagasi & Penjualan di Kereta" }, en: { text: "Luggage & Onboard Sales" } } },
+    ],
+  },
+  {
+    id: "carrental", parent: "transit", zh: "租車・加油站", emoji: "🚗", switchZh: "🚗 租車・加油站", builder: "carrental", singleFloor: true, overviewZh: "全區總覽",
+    subtitle: "RENT-A-CAR & GAS レンタカー・給油 招牌＋受付カウンター・運転免許証・車の鍵・保険＋白いレンタカー・カーナビ・ETCカード・満タン返し＋セルフ給油・給油機・給油ノズル・精算機・洗車機",
+    name: { ja: J("レンタカー", "レンタカー", "rentakaa"), id: { text: "Rental Mobil" }, en: { text: "Car Rental" } },
+    views: { all: { pos: [9.2, 11.6, 16.0], target: [0.2, 0.8, -0.2] }, W: { pos: [9.2, 11.6, 16.0], target: [0.2, 0.8, -0.2] } },
+    floors: [{ id: "W", zh: "租車・加油站", emoji: "🚗", level: 0 }],
+    rooms: [
+      { id: "cr_office", floor: "W", zh: "櫃檯・手續區", emoji: "🪪", bounds: [-6.5, -5.2, -0.2, -3.0], view: { pos: [-2.4, 4.6, 0.6], target: [-3.6, 1.0, -4.2] }, name: { ja: J("受付・手続き", "うけつけ・てつづき", "uketsuke tetsuzuki"), id: { text: "Konter & Pengurusan" }, en: { text: "Counter & Paperwork" } } },
+      { id: "cr_car", floor: "W", zh: "租賃車・出發區", emoji: "🚗", bounds: [-6.5, -3.0, -0.2, 5.2], view: { pos: [-1.6, 5.0, 6.6], target: [-3.6, 0.9, 2.0] }, name: { ja: J("レンタカー・出発", "レンタカー・しゅっぱつ", "rentakaa shuppatsu"), id: { text: "Mobil Sewaan & Berangkat" }, en: { text: "Rental Car & Departure" } } },
+      { id: "cr_gas", floor: "W", zh: "加油・洗車區", emoji: "⛽", bounds: [-0.2, -5.2, 6.5, 5.2], view: { pos: [4.6, 5.6, 6.4], target: [3.6, 1.2, -0.4] }, name: { ja: J("給油・洗車", "きゅうゆ・せんしゃ", "kyuuyu sensha"), id: { text: "Isi Bensin & Cuci Mobil" }, en: { text: "Refueling & Car Wash" } } },
+    ],
+  },
 ];
 export const CATEGORY = Object.fromEntries(CATEGORIES.map((c) => [c.id, c]));
 // 🍜 餐廳的店型（拉麵食堂／藏壽司／すき家…）。新店型：加一個 parent: "restaurant" 的分類＋場景建構器即可。

@@ -16240,6 +16240,1056 @@
   "voice": 3
  },
  {
+  "out": "id/w_sk_line",
+  "segs": [
+   "pintu naik"
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_sk_line_0",
+  "segs": [
+   "Aku lihat papan dan garis antrean di pintu naik peron."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_sk_line_1",
+  "segs": [
+   "Aku antre di belakang garis pintu naik dan menunggu Shinkansen."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_sk_line_2",
+  "segs": [
+   "Shinkansen berhenti, dan pintu di pintu naik terbuka."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_sk_line_3",
+  "segs": [
+   "Setelah penumpang yang turun keluar, aku naik Shinkansen dari pintu naik."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/w_sk_ticket",
+  "segs": [
+   "tiket ekspres"
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_sk_ticket_0",
+  "segs": [
+   "Sebelum naik, aku keluarkan tiket ekspres dan melihatnya."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_sk_ticket_1",
+  "segs": [
+   "Aku cek nomor gerbong dan kursi yang tertulis di tiket ekspres."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_sk_ticket_2",
+  "segs": [
+   "Di dalam kereta, aku tunjukkan tiket ekspres ke kondektur."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_sk_ticket_3",
+  "segs": [
+   "Tiket ekspres yang sudah dicek aku simpan di saku supaya tidak hilang."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/w_sk_deck",
+  "segs": [
+   "dek"
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_sk_deck_0",
+  "segs": [
+   "Aku lihat pintu dek di ujung gerbong."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_sk_deck_1",
+  "segs": [
+   "Aku buka pintu dek dan masuk ke dek."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_sk_deck_2",
+  "segs": [
+   "Waktu mau menelepon, aku keluar ke dek."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_sk_deck_3",
+  "segs": [
+   "Setelah selesai menelepon, aku kembali ke kursi dari dek."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/w_sk_display",
+  "segs": [
+   "papan informasi elektronik"
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_sk_display_0",
+  "segs": [
+   "Aku lihat papan informasi elektronik di atas kursi."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_sk_display_1",
+  "segs": [
+   "Aku cek nama stasiun berikutnya di papan informasi elektronik."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_sk_display_2",
+  "segs": [
+   "Di papan informasi elektronik muncul \"berikutnya Nagoya\"."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_sk_display_3",
+  "segs": [
+   "Aku lihat papan informasi elektronik dan bersiap untuk turun."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/w_room_sk_board",
+  "segs": [
+   "peron & pintu naik"
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_room_sk_board_0",
+  "segs": [
+   "Aku antre di pintu naik area peron & pintu naik."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_room_sk_board_1",
+  "segs": [
+   "Aku cek tiket ekspres di area peron & pintu naik."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_room_sk_board_2",
+  "segs": [
+   "Aku naik dari area peron & pintu naik dan lewat dek."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_room_sk_board_3",
+  "segs": [
+   "Setelah naik dari area peron & pintu naik, aku lihat papan informasi elektronik."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/w_sk_seat",
+  "segs": [
+   "kursi reservasi"
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_sk_seat_0",
+  "segs": [
+   "Aku lihat tiket ekspres dan mencari kursi reservasi milikku."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_sk_seat_1",
+  "segs": [
+   "Aku cek nomor kursi reservasi yang biru."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_sk_seat_2",
+  "segs": [
+   "Aku duduk di kursi reservasi dan menaruh tas di bawah kaki."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_sk_seat_3",
+  "segs": [
+   "Aku sandarkan punggung kursi reservasi dan istirahat dengan santai."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/w_sk_table",
+  "segs": [
+   "meja lipat"
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_sk_table_0",
+  "segs": [
+   "Aku lihat meja lipat di belakang kursi depan."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_sk_table_1",
+  "segs": [
+   "Aku turunkan meja lipat dan menaruh ekiben."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_sk_table_2",
+  "segs": [
+   "Di atas meja lipat, aku buka ekiben dan makan."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_sk_table_3",
+  "segs": [
+   "Setelah selesai makan, aku angkat meja lipat dan mengembalikannya."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/w_sk_curtain",
+  "segs": [
+   "tirai"
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_sk_curtain_0",
+  "segs": [
+   "Aku lihat tirai di samping jendela."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_sk_curtain_1",
+  "segs": [
+   "Aku buka tirai dan melihat pemandangan di luar."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_sk_curtain_2",
+  "segs": [
+   "Karena sinar mataharinya terik, aku tutup tirai."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_sk_curtain_3",
+  "segs": [
+   "Sebelum sampai di stasiun tujuan, aku buka tirai lagi."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/w_sk_outlet",
+  "segs": [
+   "stopkontak"
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_sk_outlet_0",
+  "segs": [
+   "Aku lihat stopkontak di bawah kursi dekat jendela."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_sk_outlet_1",
+  "segs": [
+   "Aku colokkan pengisi daya ke stopkontak."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_sk_outlet_2",
+  "segs": [
+   "Aku isi daya HP lewat stopkontak."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_sk_outlet_3",
+  "segs": [
+   "Waktu turun, aku cabut pengisi daya dari stopkontak."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/w_room_sk_seat",
+  "segs": [
+   "kursi reservasi & tempat duduk"
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_room_sk_seat_0",
+  "segs": [
+   "Aku duduk di kursi reservasiku di area kursi reservasi & tempat duduk."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_room_sk_seat_1",
+  "segs": [
+   "Aku turunkan meja lipat di area kursi reservasi & tempat duduk."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_room_sk_seat_2",
+  "segs": [
+   "Aku buka tirai di area kursi reservasi & tempat duduk."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_room_sk_seat_3",
+  "segs": [
+   "Aku isi daya HP di stopkontak area kursi reservasi & tempat duduk."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/w_sk_rack",
+  "segs": [
+   "rak bagasi"
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_sk_rack_0",
+  "segs": [
+   "Aku lihat rak bagasi di atas kursi."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_sk_rack_1",
+  "segs": [
+   "Aku naikkan koper ke rak bagasi."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_sk_rack_2",
+  "segs": [
+   "Aku cek apakah barang di rak bagasi tidak akan jatuh."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_sk_rack_3",
+  "segs": [
+   "Waktu turun, aku turunkan koper dari rak bagasi."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/w_sk_oversize",
+  "segs": [
+   "tempat bagasi besar"
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_sk_oversize_0",
+  "segs": [
+   "Aku lihat tempat bagasi besar di belakang kursi paling belakang."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_sk_oversize_1",
+  "segs": [
+   "Aku taruh koper besar di tempat bagasi besar."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_sk_oversize_2",
+  "segs": [
+   "Aku pastikan koper di tempat bagasi besar tidak roboh."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_sk_oversize_3",
+  "segs": [
+   "Waktu turun, aku ambil koper dari tempat bagasi besar."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/w_sk_cart",
+  "segs": [
+   "penjualan di kereta"
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_sk_cart_0",
+  "segs": [
+   "Aku lihat troli penjualan di kereta yang datang lewat lorong."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_sk_cart_1",
+  "segs": [
+   "Aku beli kopi hangat di penjualan di kereta."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_sk_cart_2",
+  "segs": [
+   "Aku bayar ke petugas penjualan di kereta."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_sk_cart_3",
+  "segs": [
+   "Kopi yang aku beli di penjualan di kereta, aku minum di kursi."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/w_sk_toilet",
+  "segs": [
+   "toilet"
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_sk_toilet_0",
+  "segs": [
+   "Aku lihat tanda toilet di sebelah dek."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_sk_toilet_1",
+  "segs": [
+   "Aku cek lampunya untuk tahu apakah toilet kosong."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_sk_toilet_2",
+  "segs": [
+   "Aku buka pintu toilet dan masuk ke dalam."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_sk_toilet_3",
+  "segs": [
+   "Aku keluar dari toilet, cuci tangan, lalu kembali ke kursi."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/w_room_sk_luggage",
+  "segs": [
+   "bagasi & penjualan di kereta"
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_room_sk_luggage_0",
+  "segs": [
+   "Aku naikkan koper ke rak bagasi di area bagasi & penjualan di kereta."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_room_sk_luggage_1",
+  "segs": [
+   "Aku taruh koper besar di tempat bagasi besar area bagasi & penjualan di kereta."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_room_sk_luggage_2",
+  "segs": [
+   "Aku beli kopi di penjualan di kereta area bagasi & penjualan di kereta."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_room_sk_luggage_3",
+  "segs": [
+   "Aku pakai toilet di area bagasi & penjualan di kereta."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/w_cr_counter",
+  "segs": [
+   "konter resepsionis"
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_cr_counter_0",
+  "segs": [
+   "Aku masuk ke toko dan melihat konter resepsionis."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_cr_counter_1",
+  "segs": [
+   "Aku pergi ke konter resepsionis dan menyebutkan nama yang aku pakai untuk pesan."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_cr_counter_2",
+  "segs": [
+   "Di konter resepsionis, aku tulis nama dan alamat di formulir."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_cr_counter_3",
+  "segs": [
+   "Aku bayar biaya di konter resepsionis dan menyelesaikan pengurusannya."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/w_cr_license",
+  "segs": [
+   "SIM"
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_cr_license_0",
+  "segs": [
+   "Di konter, aku keluarkan SIM dan terjemahannya."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_cr_license_1",
+  "segs": [
+   "Petugas mengecek foto dan nama di SIM."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_cr_license_2",
+  "segs": [
+   "Aku minta petugas melihat masa berlaku SIM."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_cr_license_3",
+  "segs": [
+   "Setelah selesai dicek, aku kembalikan SIM ke dompet."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/w_cr_key",
+  "segs": [
+   "kunci mobil"
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_cr_key_0",
+  "segs": [
+   "Di konter, aku terima kunci mobil."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_cr_key_1",
+  "segs": [
+   "Aku lihat label nomor yang terpasang di kunci mobil."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_cr_key_2",
+  "segs": [
+   "Aku tekan tombol di kunci mobil dan membuka pintu."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_cr_key_3",
+  "segs": [
+   "Waktu mengembalikan mobil, aku kembalikan kunci mobil ke konter."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/w_cr_insurance",
+  "segs": [
+   "asuransi"
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_cr_insurance_0",
+  "segs": [
+   "Aku dengarkan penjelasan asuransi dari petugas."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_cr_insurance_1",
+  "segs": [
+   "Karena lebih tenang, aku ikut asuransi."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_cr_insurance_2",
+  "segs": [
+   "Aku lihat kertas asuransi dan centang di lembar pemeriksaan bersama-sama."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_cr_insurance_3",
+  "segs": [
+   "Aku tanda tangan di kertas asuransi dan memberikannya ke petugas."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/w_room_cr_office",
+  "segs": [
+   "konter & pengurusan"
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_room_cr_office_0",
+  "segs": [
+   "Aku sebutkan nama di konter resepsionis area konter & pengurusan."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_room_cr_office_1",
+  "segs": [
+   "Aku tunjukkan SIM di area konter & pengurusan."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_room_cr_office_2",
+  "segs": [
+   "Aku ikut asuransi di area konter & pengurusan."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_room_cr_office_3",
+  "segs": [
+   "Aku terima kunci mobil di area konter & pengurusan."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/w_cr_car",
+  "segs": [
+   "mobil sewaan"
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_cr_car_0",
+  "segs": [
+   "Di tempat parkir, aku cari mobil sewaan yang putih."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_cr_car_1",
+  "segs": [
+   "Aku lihat sekeliling mobil sewaan dan cek apakah ada goresan."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_cr_car_2",
+  "segs": [
+   "Aku buka pintu mobil sewaan dan masuk ke kursi pengemudi."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_cr_car_3",
+  "segs": [
+   "Aku menyetir mobil sewaan dan berangkat."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/w_cr_navi",
+  "segs": [
+   "navigasi mobil"
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_cr_navi_0",
+  "segs": [
+   "Aku nyalakan navigasi mobil di depan kursi pengemudi."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_cr_navi_1",
+  "segs": [
+   "Aku masukkan alamat tujuan ke navigasi mobil."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_cr_navi_2",
+  "segs": [
+   "Aku cek rute dan waktu tiba di navigasi mobil."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_cr_navi_3",
+  "segs": [
+   "Aku menyetir mengikuti petunjuk navigasi mobil."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/w_cr_etc",
+  "segs": [
+   "kartu ETC"
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_cr_etc_0",
+  "segs": [
+   "Aku tanya petugas apakah bisa pinjam kartu ETC."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_cr_etc_1",
+  "segs": [
+   "Aku masukkan kartu ETC ke alat di samping kaca depan."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_cr_etc_2",
+  "segs": [
+   "Di gerbang tol jalan bebas hambatan, aku pakai kartu ETC."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_cr_etc_3",
+  "segs": [
+   "Waktu mengembalikan mobil, aku cabut kartu ETC dan mengembalikannya ke konter."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/w_cr_full",
+  "segs": [
+   "kembalikan tangki penuh"
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_cr_full_0",
+  "segs": [
+   "Aku lihat papan kembalikan tangki penuh di pintu keluar tempat parkir."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_cr_full_1",
+  "segs": [
+   "Karena harus kembalikan tangki penuh, aku isi bensin sebelum mengembalikan mobil."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_cr_full_2",
+  "segs": [
+   "Aku tanya petugas jenis bensin untuk kembalikan tangki penuh."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_cr_full_3",
+  "segs": [
+   "Aku ikuti aturan kembalikan tangki penuh dan mengembalikan mobil."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/w_room_cr_car",
+  "segs": [
+   "mobil sewaan & berangkat"
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_room_cr_car_0",
+  "segs": [
+   "Aku naik mobil sewaan putih di area mobil sewaan & berangkat."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_room_cr_car_1",
+  "segs": [
+   "Aku masukkan tujuan ke navigasi mobil di area mobil sewaan & berangkat."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_room_cr_car_2",
+  "segs": [
+   "Aku masukkan kartu ETC ke alat di area mobil sewaan & berangkat."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_room_cr_car_3",
+  "segs": [
+   "Aku lihat papan kembalikan tangki penuh di area mobil sewaan & berangkat."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/w_cr_pump",
+  "segs": [
+   "mesin pengisian"
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_cr_pump_0",
+  "segs": [
+   "Aku hentikan mobil di samping mesin pengisian."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_cr_pump_1",
+  "segs": [
+   "Aku lihat jumlah uang dan liter di layar mesin pengisian."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_cr_pump_2",
+  "segs": [
+   "Aku ambil nozzle dari mesin pengisian dan mengisi bensin."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_cr_pump_3",
+  "segs": [
+   "Setelah selesai mengisi, aku kembalikan nozzle ke mesin pengisian."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/w_cr_nozzle",
+  "segs": [
+   "nozzle pengisian"
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_cr_nozzle_0",
+  "segs": [
+   "Aku lihat tiga nozzle pengisian yang berjajar di mesin pengisian."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_cr_nozzle_1",
+  "segs": [
+   "Nozzle pengisian merah itu untuk bensin reguler, jadi aku ambil itu."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_cr_nozzle_2",
+  "segs": [
+   "Aku masukkan nozzle pengisian ke lubang tangki mobil dan menekan tuasnya."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_cr_nozzle_3",
+  "segs": [
+   "Setelah tangki penuh, aku kembalikan nozzle pengisian ke tempatnya."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/w_cr_pay",
+  "segs": [
+   "mesin pembayaran"
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_cr_pay_0",
+  "segs": [
+   "Sebelum mengisi bensin, aku sentuh layar mesin pembayaran."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_cr_pay_1",
+  "segs": [
+   "Di mesin pembayaran, aku pilih reguler dan tangki penuh."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_cr_pay_2",
+  "segs": [
+   "Aku masukkan kartu ke mesin pembayaran dan bayar lebih dulu."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_cr_pay_3",
+  "segs": [
+   "Aku ambil struk dari mesin pembayaran."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/w_cr_wash",
+  "segs": [
+   "mesin cuci mobil"
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_cr_wash_0",
+  "segs": [
+   "Aku lihat mesin cuci mobil di pojok SPBU."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_cr_wash_1",
+  "segs": [
+   "Aku masukkan uang ke mesin cuci mobil dan mencuci mobil."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_cr_wash_2",
+  "segs": [
+   "Dengan alat di samping mesin cuci mobil, aku isi angin ban."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_cr_wash_3",
+  "segs": [
+   "Aku buang sampah di tempat sampah dekat mesin cuci mobil."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/w_room_cr_gas",
+  "segs": [
+   "isi bensin & cuci mobil"
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/p_room_cr_gas_0",
+  "segs": [
+   "Di area isi bensin & cuci mobil, aku hentikan mobil di samping mesin pengisian."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/p_room_cr_gas_1",
+  "segs": [
+   "Aku pilih reguler di mesin pembayaran area isi bensin & cuci mobil."
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/p_room_cr_gas_2",
+  "segs": [
+   "Di area isi bensin & cuci mobil, aku pakai nozzle pengisian merah dan mengisi sampai penuh."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/p_room_cr_gas_3",
+  "segs": [
+   "Aku cuci mobil dengan mesin cuci mobil di area isi bensin & cuci mobil."
+  ],
+  "voice": 1
+ },
+ {
   "out": "id/d_garden_1_0",
   "segs": [
    "Bunganya cantik, ya."
@@ -18408,5 +19458,166 @@
    "Baik. Waktu turun, aku bayar di kotak tarif depan, ya?"
   ],
   "voice": 3
+ },
+ {
+  "out": "id/d_shinkansen_seat_1_0",
+  "segs": [
+   "Permisi, kursi reservasi di tiket ekspres ini di gerbong nomor berapa?"
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/d_shinkansen_seat_1_1",
+  "segs": [
+   "Gerbong tujuh, kursi sebelas A. Pintu naiknya di sana, tolong antre di belakang garis."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/d_shinkansen_seat_1_2",
+  "segs": [
+   "Makasih. Aku bawa koper besar, apakah muat di rak bagasi?"
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/d_shinkansen_seat_1_3",
+  "segs": [
+   "Koper besar tolong taruh di tempat bagasi besar di belakang kursi paling belakang. Kamu bisa lewat dek sampai ke kursi."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/d_shinkansen_seat_1_4",
+  "segs": [
+   "Oke. Setelah menaruhnya di tempat bagasi besar, aku duduk di kursi reservasi."
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/d_shinkansen_ride_1_0",
+  "segs": [
+   "Permisi, sandaran kursi reservasi ini cara menyandarkannya bagaimana?"
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/d_shinkansen_ride_1_1",
+  "segs": [
+   "Tekan tombol di sandaran tangan, nanti bisa disandarkan. Meja lipat di kursi depan juga bisa diturunkan dan dipakai."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/d_shinkansen_ride_1_2",
+  "segs": [
+   "Makasih. Aku mau makan ekiben di meja lipat. Apakah HP juga bisa diisi daya di stopkontak dekat jendela?"
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/d_shinkansen_ride_1_3",
+  "segs": [
+   "Bisa, kalau kursi dekat jendela. Kalau sinar mataharinya terik, tolong tutup tirai. Nanti penjualan di kereta akan lewat."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/d_shinkansen_ride_1_4",
+  "segs": [
+   "Kalau gitu, aku beli kopi di penjualan di kereta. Apakah stasiun berikutnya bisa diketahui dari papan informasi elektronik?"
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/d_shinkansen_ride_1_5",
+  "segs": [
+   "Ya, stasiun berikutnya muncul di papan informasi elektronik. Toilet ada di sebelah dek."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/d_carrental_pickup_1_0",
+  "segs": [
+   "Halo. Aku sudah pesan mobil sewaan, apakah konter resepsionis di sini?"
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/d_carrental_pickup_1_1",
+  "segs": [
+   "Ya, di sini. Tolong tunjukkan SIM dan terjemahannya."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/d_carrental_pickup_1_2",
+  "segs": [
+   "Ini, silakan. Aku juga mau ikut asuransi, berapa biayanya?"
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/d_carrental_pickup_1_3",
+  "segs": [
+   "Seribu seratus yen per hari. Tolong tanda tangan di kertas asuransi. Ini kunci mobilnya."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/d_carrental_pickup_1_4",
+  "segs": [
+   "Makasih. Apakah mobil sewaan ada navigasi mobil? Apakah kartu ETC juga bisa dipinjam?"
+  ],
+  "voice": 1
+ },
+ {
+  "out": "id/d_carrental_pickup_1_5",
+  "segs": [
+   "Ya, navigasi mobil sudah terpasang. Kartu ETC kami pinjamkan gratis, jadi tolong masukkan ke alatnya sebelum berangkat."
+  ],
+  "voice": 0
+ },
+ {
+  "out": "id/d_carrental_gas_1_0",
+  "segs": [
+   "Permisi, aku mau mengembalikan mobil sewaan, tapi tertulis kembalikan tangki penuh. Aku harus isi bensin di mana?"
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/d_carrental_gas_1_1",
+  "segs": [
+   "Bisa isi di SPBU swalayan dekat sini. Pertama, pilih reguler dan tangki penuh di mesin pembayaran."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/d_carrental_gas_1_2",
+  "segs": [
+   "Oke. Nozzle pengisian yang mana yang harus aku pakai?"
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/d_carrental_gas_1_3",
+  "segs": [
+   "Nozzle pengisian merah itu reguler. Hentikan mobil di samping mesin pengisian dan isi sampai penuh."
+  ],
+  "voice": 2
+ },
+ {
+  "out": "id/d_carrental_gas_1_4",
+  "segs": [
+   "Baik. Mobilnya kotor, apakah sebaiknya aku cuci dengan mesin cuci mobil?"
+  ],
+  "voice": 3
+ },
+ {
+  "out": "id/d_carrental_gas_1_5",
+  "segs": [
+   "Kalau cuma kotor sedikit, tidak dicuci juga tidak apa-apa. Bawa struknya dan kembalikan bersama kunci mobil."
+  ],
+  "voice": 2
  }
 ]

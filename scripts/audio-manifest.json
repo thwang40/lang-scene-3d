@@ -20870,6 +20870,1356 @@
   "voice": "ja-JP-NanamiNeural"
  },
  {
+  "file": "ja/w_sk_line.mp3",
+  "text": "じょうしゃぐち",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_sk_line_0.mp3",
+  "text": "月台の乗車口の看板と並ぶ線を見ます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_sk_line_0.mp3",
+  "text": "月台の乗車口の看板と並ぶ線を見る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_sk_line_1.mp3",
+  "text": "乗車口の線の後ろに並んで、新幹線を待ちます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_sk_line_1.mp3",
+  "text": "乗車口の線の後ろに並んで、新幹線を待つ。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_sk_line_2.mp3",
+  "text": "新幹線が止まって、乗車口のドアが開きます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_sk_line_2.mp3",
+  "text": "新幹線が止まって、乗車口のドアが開く。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_sk_line_3.mp3",
+  "text": "降りる人が出てから、乗車口から新幹線に乗ります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_sk_line_3.mp3",
+  "text": "降りる人が出てから、乗車口から新幹線に乗る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_sk_ticket.mp3",
+  "text": "とっきゅうけん",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_sk_ticket_0.mp3",
+  "text": "乗る前に、特急券を出して見ます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_sk_ticket_0.mp3",
+  "text": "乗る前に、特急券を出して見る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_sk_ticket_1.mp3",
+  "text": "特急券に書いてある号車と席の番号を確かめます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_sk_ticket_1.mp3",
+  "text": "特急券に書いてある号車と席の番号を確かめる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_sk_ticket_2.mp3",
+  "text": "車内で、車掌さんに特急券を見せます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_sk_ticket_2.mp3",
+  "text": "車内で、車掌さんに特急券を見せる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_sk_ticket_3.mp3",
+  "text": "見終わった特急券を、なくさないようにポケットにしまいます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_sk_ticket_3.mp3",
+  "text": "見終わった特急券を、なくさないようにポケットにしまう。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_sk_deck.mp3",
+  "text": "デッキ",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_sk_deck_0.mp3",
+  "text": "車両の端にあるデッキのドアを見ます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_sk_deck_0.mp3",
+  "text": "車両の端にあるデッキのドアを見る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_sk_deck_1.mp3",
+  "text": "デッキのドアを開けて、デッキに入ります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_sk_deck_1.mp3",
+  "text": "デッキのドアを開けて、デッキに入る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_sk_deck_2.mp3",
+  "text": "電話をするとき、デッキに出ます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_sk_deck_2.mp3",
+  "text": "電話をするとき、デッキに出る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_sk_deck_3.mp3",
+  "text": "電話が終わったら、デッキから席に戻ります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_sk_deck_3.mp3",
+  "text": "電話が終わったら、デッキから席に戻る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_sk_display.mp3",
+  "text": "でんこうけいじばん",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_sk_display_0.mp3",
+  "text": "座席の上にある電光掲示板を見ます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_sk_display_0.mp3",
+  "text": "座席の上にある電光掲示板を見る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_sk_display_1.mp3",
+  "text": "電光掲示板で、次の駅の名前を確かめます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_sk_display_1.mp3",
+  "text": "電光掲示板で、次の駅の名前を確かめる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_sk_display_2.mp3",
+  "text": "電光掲示板に「次は名古屋」と出ます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_sk_display_2.mp3",
+  "text": "電光掲示板に「次は名古屋」と出る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_sk_display_3.mp3",
+  "text": "電光掲示板を見て、降りる準備をします。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_sk_display_3.mp3",
+  "text": "電光掲示板を見て、降りる準備をする。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_room_sk_board.mp3",
+  "text": "ホーム・じょうしゃぐち",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_sk_board_0.mp3",
+  "text": "ホーム・乗車口の乗車口に並びます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_sk_board_0.mp3",
+  "text": "ホーム・乗車口の乗車口に並ぶ。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_sk_board_1.mp3",
+  "text": "ホーム・乗車口で特急券を確かめます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_sk_board_1.mp3",
+  "text": "ホーム・乗車口で特急券を確かめる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_sk_board_2.mp3",
+  "text": "ホーム・乗車口から乗って、デッキを通ります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_sk_board_2.mp3",
+  "text": "ホーム・乗車口から乗って、デッキを通る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_sk_board_3.mp3",
+  "text": "ホーム・乗車口から乗ったあと、電光掲示板を見ます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_sk_board_3.mp3",
+  "text": "ホーム・乗車口から乗ったあと、電光掲示板を見る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_sk_seat.mp3",
+  "text": "していせき",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_sk_seat_0.mp3",
+  "text": "特急券を見て、自分の指定席を探します。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_sk_seat_0.mp3",
+  "text": "特急券を見て、自分の指定席を探す。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_sk_seat_1.mp3",
+  "text": "青い指定席の番号を確かめます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_sk_seat_1.mp3",
+  "text": "青い指定席の番号を確かめる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_sk_seat_2.mp3",
+  "text": "指定席に座って、荷物を足の下に置きます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_sk_seat_2.mp3",
+  "text": "指定席に座って、荷物を足の下に置く。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_sk_seat_3.mp3",
+  "text": "指定席の背もたれを倒して、ゆっくり休みます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_sk_seat_3.mp3",
+  "text": "指定席の背もたれを倒して、ゆっくり休む。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_sk_table.mp3",
+  "text": "テーブル",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_sk_table_0.mp3",
+  "text": "前の席の後ろにあるテーブルを見ます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_sk_table_0.mp3",
+  "text": "前の席の後ろにあるテーブルを見る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_sk_table_1.mp3",
+  "text": "テーブルを下ろして、駅弁を置きます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_sk_table_1.mp3",
+  "text": "テーブルを下ろして、駅弁を置く。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_sk_table_2.mp3",
+  "text": "テーブルの上で駅弁を開けて、食べます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_sk_table_2.mp3",
+  "text": "テーブルの上で駅弁を開けて、食べる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_sk_table_3.mp3",
+  "text": "食べ終わったら、テーブルを上げて戻します。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_sk_table_3.mp3",
+  "text": "食べ終わったら、テーブルを上げて戻す。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_sk_curtain.mp3",
+  "text": "カーテン",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_sk_curtain_0.mp3",
+  "text": "窓の横のカーテンを見ます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_sk_curtain_0.mp3",
+  "text": "窓の横のカーテンを見る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_sk_curtain_1.mp3",
+  "text": "カーテンを開けて、外の景色を見ます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_sk_curtain_1.mp3",
+  "text": "カーテンを開けて、外の景色を見る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_sk_curtain_2.mp3",
+  "text": "日差しが強いので、カーテンを閉めます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_sk_curtain_2.mp3",
+  "text": "日差しが強いので、カーテンを閉める。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_sk_curtain_3.mp3",
+  "text": "降りる駅の前に、カーテンをもう一度開けます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_sk_curtain_3.mp3",
+  "text": "降りる駅の前に、カーテンをもう一度開ける。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_sk_outlet.mp3",
+  "text": "コンセント",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_sk_outlet_0.mp3",
+  "text": "窓側の席の下にあるコンセントを見ます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_sk_outlet_0.mp3",
+  "text": "窓側の席の下にあるコンセントを見る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_sk_outlet_1.mp3",
+  "text": "コンセントに充電器を差します。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_sk_outlet_1.mp3",
+  "text": "コンセントに充電器を差す。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_sk_outlet_2.mp3",
+  "text": "コンセントでスマホを充電します。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_sk_outlet_2.mp3",
+  "text": "コンセントでスマホを充電する。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_sk_outlet_3.mp3",
+  "text": "降りるとき、コンセントから充電器を抜きます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_sk_outlet_3.mp3",
+  "text": "降りるとき、コンセントから充電器を抜く。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_room_sk_seat.mp3",
+  "text": "していせき・ざせき",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_sk_seat_0.mp3",
+  "text": "指定席・座席で自分の指定席に座ります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_sk_seat_0.mp3",
+  "text": "指定席・座席で自分の指定席に座る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_sk_seat_1.mp3",
+  "text": "指定席・座席でテーブルを下ろします。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_sk_seat_1.mp3",
+  "text": "指定席・座席でテーブルを下ろす。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_sk_seat_2.mp3",
+  "text": "指定席・座席のカーテンを開けます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_sk_seat_2.mp3",
+  "text": "指定席・座席のカーテンを開ける。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_sk_seat_3.mp3",
+  "text": "指定席・座席のコンセントでスマホを充電します。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_sk_seat_3.mp3",
+  "text": "指定席・座席のコンセントでスマホを充電する。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_sk_rack.mp3",
+  "text": "にもつだな",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_sk_rack_0.mp3",
+  "text": "座席の上にある荷物棚を見ます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_sk_rack_0.mp3",
+  "text": "座席の上にある荷物棚を見る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_sk_rack_1.mp3",
+  "text": "荷物棚にスーツケースを上げます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_sk_rack_1.mp3",
+  "text": "荷物棚にスーツケースを上げる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_sk_rack_2.mp3",
+  "text": "荷物棚の荷物が落ちないか確かめます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_sk_rack_2.mp3",
+  "text": "荷物棚の荷物が落ちないか確かめる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_sk_rack_3.mp3",
+  "text": "降りるとき、荷物棚からスーツケースを下ろします。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_sk_rack_3.mp3",
+  "text": "降りるとき、荷物棚からスーツケースを下ろす。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_sk_oversize.mp3",
+  "text": "とくだいにもつスペース",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_sk_oversize_0.mp3",
+  "text": "最後の席の後ろにある特大荷物スペースを見ます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_sk_oversize_0.mp3",
+  "text": "最後の席の後ろにある特大荷物スペースを見る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_sk_oversize_1.mp3",
+  "text": "大きいスーツケースを特大荷物スペースに置きます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_sk_oversize_1.mp3",
+  "text": "大きいスーツケースを特大荷物スペースに置く。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_sk_oversize_2.mp3",
+  "text": "特大荷物スペースのスーツケースが倒れないようにします。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_sk_oversize_2.mp3",
+  "text": "特大荷物スペースのスーツケースが倒れないようにする。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_sk_oversize_3.mp3",
+  "text": "降りるとき、特大荷物スペースからスーツケースを取り出します。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_sk_oversize_3.mp3",
+  "text": "降りるとき、特大荷物スペースからスーツケースを取り出す。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_sk_cart.mp3",
+  "text": "しゃないはんばい",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_sk_cart_0.mp3",
+  "text": "通路を来る車内販売のワゴンを見ます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_sk_cart_0.mp3",
+  "text": "通路を来る車内販売のワゴンを見る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_sk_cart_1.mp3",
+  "text": "車内販売で、温かいコーヒーを買います。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_sk_cart_1.mp3",
+  "text": "車内販売で、温かいコーヒーを買う。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_sk_cart_2.mp3",
+  "text": "車内販売の人に、お金を払います。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_sk_cart_2.mp3",
+  "text": "車内販売の人に、お金を払う。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_sk_cart_3.mp3",
+  "text": "車内販売で買ったコーヒーを、席で飲みます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_sk_cart_3.mp3",
+  "text": "車内販売で買ったコーヒーを、席で飲む。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_sk_toilet.mp3",
+  "text": "トイレ",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_sk_toilet_0.mp3",
+  "text": "デッキの横にあるトイレのマークを見ます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_sk_toilet_0.mp3",
+  "text": "デッキの横にあるトイレのマークを見る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_sk_toilet_1.mp3",
+  "text": "トイレが空いているか、ランプを確かめます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_sk_toilet_1.mp3",
+  "text": "トイレが空いているか、ランプを確かめる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_sk_toilet_2.mp3",
+  "text": "トイレのドアを開けて、中に入ります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_sk_toilet_2.mp3",
+  "text": "トイレのドアを開けて、中に入る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_sk_toilet_3.mp3",
+  "text": "トイレから出て、手を洗って席に戻ります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_sk_toilet_3.mp3",
+  "text": "トイレから出て、手を洗って席に戻る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_room_sk_luggage.mp3",
+  "text": "にもつ・しゃないはんばい",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_sk_luggage_0.mp3",
+  "text": "荷物・車内販売の荷物棚にスーツケースを上げます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_sk_luggage_0.mp3",
+  "text": "荷物・車内販売の荷物棚にスーツケースを上げる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_sk_luggage_1.mp3",
+  "text": "荷物・車内販売の特大荷物スペースに大きいスーツケースを置きます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_sk_luggage_1.mp3",
+  "text": "荷物・車内販売の特大荷物スペースに大きいスーツケースを置く。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_sk_luggage_2.mp3",
+  "text": "荷物・車内販売の車内販売でコーヒーを買います。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_sk_luggage_2.mp3",
+  "text": "荷物・車内販売の車内販売でコーヒーを買う。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_sk_luggage_3.mp3",
+  "text": "荷物・車内販売のトイレを使います。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_sk_luggage_3.mp3",
+  "text": "荷物・車内販売のトイレを使う。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_cr_counter.mp3",
+  "text": "うけつけカウンター",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_cr_counter_0.mp3",
+  "text": "お店に入って、受付カウンターを見ます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_cr_counter_0.mp3",
+  "text": "お店に入って、受付カウンターを見る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_cr_counter_1.mp3",
+  "text": "受付カウンターまで行って、予約した名前を言います。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_cr_counter_1.mp3",
+  "text": "受付カウンターまで行って、予約した名前を言う。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_cr_counter_2.mp3",
+  "text": "受付カウンターで、申込書に名前と住所を書きます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_cr_counter_2.mp3",
+  "text": "受付カウンターで、申込書に名前と住所を書く。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_cr_counter_3.mp3",
+  "text": "受付カウンターで料金を払って、手続きを終わります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_cr_counter_3.mp3",
+  "text": "受付カウンターで料金を払って、手続きを終わる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_cr_license.mp3",
+  "text": "うんてんめんきょしょう",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_cr_license_0.mp3",
+  "text": "受付で、運転免許証と翻訳文を出します。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_cr_license_0.mp3",
+  "text": "受付で、運転免許証と翻訳文を出す。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_cr_license_1.mp3",
+  "text": "店員が運転免許証の写真と名前を確かめます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_cr_license_1.mp3",
+  "text": "店員が運転免許証の写真と名前を確かめる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_cr_license_2.mp3",
+  "text": "運転免許証の有効期限を見てもらいます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_cr_license_2.mp3",
+  "text": "運転免許証の有効期限を見てもらう。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_cr_license_3.mp3",
+  "text": "確認が終わったら、運転免許証を財布に戻します。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_cr_license_3.mp3",
+  "text": "確認が終わったら、運転免許証を財布に戻す。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_cr_key.mp3",
+  "text": "くるまの かぎ",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_cr_key_0.mp3",
+  "text": "カウンターで、車の鍵を受け取ります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_cr_key_0.mp3",
+  "text": "カウンターで、車の鍵を受け取る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_cr_key_1.mp3",
+  "text": "車の鍵についている番号の札を見ます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_cr_key_1.mp3",
+  "text": "車の鍵についている番号の札を見る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_cr_key_2.mp3",
+  "text": "車の鍵のボタンを押して、ドアを開けます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_cr_key_2.mp3",
+  "text": "車の鍵のボタンを押して、ドアを開ける。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_cr_key_3.mp3",
+  "text": "返すとき、車の鍵をカウンターに返します。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_cr_key_3.mp3",
+  "text": "返すとき、車の鍵をカウンターに返す。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_cr_insurance.mp3",
+  "text": "ほけん",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_cr_insurance_0.mp3",
+  "text": "店員に、保険の説明を聞きます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_cr_insurance_0.mp3",
+  "text": "店員に、保険の説明を聞く。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_cr_insurance_1.mp3",
+  "text": "安心なので、保険に入ります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_cr_insurance_1.mp3",
+  "text": "安心なので、保険に入る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_cr_insurance_2.mp3",
+  "text": "保険の紙と点検表のチェックを一緒に見ます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_cr_insurance_2.mp3",
+  "text": "保険の紙と点検表のチェックを一緒に見る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_cr_insurance_3.mp3",
+  "text": "保険の紙にサインをして、店員に渡します。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_cr_insurance_3.mp3",
+  "text": "保険の紙にサインをして、店員に渡す。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_room_cr_office.mp3",
+  "text": "うけつけ・てつづき",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_cr_office_0.mp3",
+  "text": "受付・手続きの受付カウンターで名前を言います。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_cr_office_0.mp3",
+  "text": "受付・手続きの受付カウンターで名前を言う。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_cr_office_1.mp3",
+  "text": "受付・手続きで運転免許証を見せます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_cr_office_1.mp3",
+  "text": "受付・手続きで運転免許証を見せる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_cr_office_2.mp3",
+  "text": "受付・手続きで保険に入ります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_cr_office_2.mp3",
+  "text": "受付・手続きで保険に入る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_cr_office_3.mp3",
+  "text": "受付・手続きで車の鍵を受け取ります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_cr_office_3.mp3",
+  "text": "受付・手続きで車の鍵を受け取る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_cr_car.mp3",
+  "text": "レンタカー",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_cr_car_0.mp3",
+  "text": "駐車場で、白いレンタカーを探します。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_cr_car_0.mp3",
+  "text": "駐車場で、白いレンタカーを探す。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_cr_car_1.mp3",
+  "text": "レンタカーの周りを見て、傷がないか確かめます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_cr_car_1.mp3",
+  "text": "レンタカーの周りを見て、傷がないか確かめる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_cr_car_2.mp3",
+  "text": "レンタカーのドアを開けて、運転席に乗ります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_cr_car_2.mp3",
+  "text": "レンタカーのドアを開けて、運転席に乗る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_cr_car_3.mp3",
+  "text": "レンタカーを運転して、出発します。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_cr_car_3.mp3",
+  "text": "レンタカーを運転して、出発する。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_cr_navi.mp3",
+  "text": "カーナビ",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_cr_navi_0.mp3",
+  "text": "運転席の前にあるカーナビをつけます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_cr_navi_0.mp3",
+  "text": "運転席の前にあるカーナビをつける。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_cr_navi_1.mp3",
+  "text": "カーナビに目的地の住所を入れます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_cr_navi_1.mp3",
+  "text": "カーナビに目的地の住所を入れる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_cr_navi_2.mp3",
+  "text": "カーナビで、道順と着く時間を確かめます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_cr_navi_2.mp3",
+  "text": "カーナビで、道順と着く時間を確かめる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_cr_navi_3.mp3",
+  "text": "カーナビの案内にしたがって、運転します。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_cr_navi_3.mp3",
+  "text": "カーナビの案内にしたがって、運転する。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_cr_etc.mp3",
+  "text": "イーティーシーカード",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_cr_etc_0.mp3",
+  "text": "店員に、ETCカードを借りられるか聞きます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_cr_etc_0.mp3",
+  "text": "店員に、ETCカードを借りられるか聞く。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_cr_etc_1.mp3",
+  "text": "ETCカードを、フロントガラスの横の機械に入れます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_cr_etc_1.mp3",
+  "text": "ETCカードを、フロントガラスの横の機械に入れる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_cr_etc_2.mp3",
+  "text": "高速道路の料金所で、ETCカードを使います。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_cr_etc_2.mp3",
+  "text": "高速道路の料金所で、ETCカードを使う。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_cr_etc_3.mp3",
+  "text": "返すとき、ETCカードを抜いて、カウンターに返します。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_cr_etc_3.mp3",
+  "text": "返すとき、ETCカードを抜いて、カウンターに返す。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_cr_full.mp3",
+  "text": "まんタンがえし",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_cr_full_0.mp3",
+  "text": "駐車場の出口にある満タン返しの看板を見ます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_cr_full_0.mp3",
+  "text": "駐車場の出口にある満タン返しの看板を見る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_cr_full_1.mp3",
+  "text": "満タン返しなので、返す前にガソリンを入れます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_cr_full_1.mp3",
+  "text": "満タン返しなので、返す前にガソリンを入れる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_cr_full_2.mp3",
+  "text": "店員に、満タン返しのガソリンの種類を聞きます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_cr_full_2.mp3",
+  "text": "店員に、満タン返しのガソリンの種類を聞く。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_cr_full_3.mp3",
+  "text": "満タン返しのルールを守って、車を返します。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_cr_full_3.mp3",
+  "text": "満タン返しのルールを守って、車を返す。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_room_cr_car.mp3",
+  "text": "レンタカー・しゅっぱつ",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_cr_car_0.mp3",
+  "text": "レンタカー・出発で白いレンタカーに乗ります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_cr_car_0.mp3",
+  "text": "レンタカー・出発で白いレンタカーに乗る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_cr_car_1.mp3",
+  "text": "レンタカー・出発でカーナビに目的地を入れます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_cr_car_1.mp3",
+  "text": "レンタカー・出発でカーナビに目的地を入れる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_cr_car_2.mp3",
+  "text": "レンタカー・出発でETCカードを機械に入れます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_cr_car_2.mp3",
+  "text": "レンタカー・出発でETCカードを機械に入れる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_cr_car_3.mp3",
+  "text": "レンタカー・出発の満タン返しの看板を見ます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_cr_car_3.mp3",
+  "text": "レンタカー・出発の満タン返しの看板を見る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_cr_pump.mp3",
+  "text": "きゅうゆき",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_cr_pump_0.mp3",
+  "text": "車を給油機の横に止めます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_cr_pump_0.mp3",
+  "text": "車を給油機の横に止める。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_cr_pump_1.mp3",
+  "text": "給油機の画面で、金額とリットルを見ます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_cr_pump_1.mp3",
+  "text": "給油機の画面で、金額とリットルを見る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_cr_pump_2.mp3",
+  "text": "給油機からノズルを取って、ガソリンを入れます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_cr_pump_2.mp3",
+  "text": "給油機からノズルを取って、ガソリンを入れる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_cr_pump_3.mp3",
+  "text": "入れ終わったら、ノズルを給油機に戻します。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_cr_pump_3.mp3",
+  "text": "入れ終わったら、ノズルを給油機に戻す。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_cr_nozzle.mp3",
+  "text": "きゅうゆノズル",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_cr_nozzle_0.mp3",
+  "text": "給油機に並んでいる三本の給油ノズルを見ます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_cr_nozzle_0.mp3",
+  "text": "給油機に並んでいる三本の給油ノズルを見る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_cr_nozzle_1.mp3",
+  "text": "赤い給油ノズルはレギュラーなので、それを取ります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_cr_nozzle_1.mp3",
+  "text": "赤い給油ノズルはレギュラーなので、それを取る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_cr_nozzle_2.mp3",
+  "text": "給油ノズルを車の給油口に入れて、レバーを握ります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_cr_nozzle_2.mp3",
+  "text": "給油ノズルを車の給油口に入れて、レバーを握る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_cr_nozzle_3.mp3",
+  "text": "満タンになったら、給油ノズルを元の場所に戻します。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_cr_nozzle_3.mp3",
+  "text": "満タンになったら、給油ノズルを元の場所に戻す。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_cr_pay.mp3",
+  "text": "せいさんき",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_cr_pay_0.mp3",
+  "text": "給油の前に、精算機の画面をタッチします。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_cr_pay_0.mp3",
+  "text": "給油の前に、精算機の画面をタッチする。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_cr_pay_1.mp3",
+  "text": "精算機でレギュラーと満タンを選びます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_cr_pay_1.mp3",
+  "text": "精算機でレギュラーと満タンを選ぶ。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_cr_pay_2.mp3",
+  "text": "精算機にカードを入れて、先に払います。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_cr_pay_2.mp3",
+  "text": "精算機にカードを入れて、先に払う。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_cr_pay_3.mp3",
+  "text": "精算機からレシートを取ります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_cr_pay_3.mp3",
+  "text": "精算機からレシートを取る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_cr_wash.mp3",
+  "text": "せんしゃき",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_cr_wash_0.mp3",
+  "text": "スタンドの隅にある洗車機を見ます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_cr_wash_0.mp3",
+  "text": "スタンドの隅にある洗車機を見る。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_cr_wash_1.mp3",
+  "text": "洗車機にお金を入れて、車を洗います。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_cr_wash_1.mp3",
+  "text": "洗車機にお金を入れて、車を洗う。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_cr_wash_2.mp3",
+  "text": "洗車機の横の機械で、タイヤに空気を入れます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_cr_wash_2.mp3",
+  "text": "洗車機の横の機械で、タイヤに空気を入れる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_cr_wash_3.mp3",
+  "text": "洗車機の近くのごみ箱に、ごみを捨てます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_cr_wash_3.mp3",
+  "text": "洗車機の近くのごみ箱に、ごみを捨てる。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/w_room_cr_gas.mp3",
+  "text": "きゅうゆ・せんしゃ",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_cr_gas_0.mp3",
+  "text": "給油・洗車で車を給油機の横に止めます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_cr_gas_0.mp3",
+  "text": "給油・洗車で車を給油機の横に止める。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_cr_gas_1.mp3",
+  "text": "給油・洗車の精算機でレギュラーを選びます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_cr_gas_1.mp3",
+  "text": "給油・洗車の精算機でレギュラーを選ぶ。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_cr_gas_2.mp3",
+  "text": "給油・洗車で赤い給油ノズルを使って、満タンにします。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_cr_gas_2.mp3",
+  "text": "給油・洗車で赤い給油ノズルを使って、満タンにする。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/p_room_cr_gas_3.mp3",
+  "text": "給油・洗車の洗車機で車を洗います。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/x_room_cr_gas_3.mp3",
+  "text": "給油・洗車の洗車機で車を洗う。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
   "file": "ja/d_garden_1_0.mp3",
   "text": "きれいな花ですね。",
   "voice": "ja-JP-NanamiNeural"
@@ -22418,6 +23768,121 @@
   "file": "ja/d_bus_ride_1_4.mp3",
   "text": "はい。降りるとき、前の運賃箱で払えばいいですか。",
   "voice": "ja-JP-KeitaNeural"
+ },
+ {
+  "file": "ja/d_shinkansen_seat_1_0.mp3",
+  "text": "すみません、この特急券の指定席は何号車ですか。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ {
+  "file": "ja/d_shinkansen_seat_1_1.mp3",
+  "text": "七号車の十一番A席です。乗車口はあちらで、線の後ろに並んでください。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/d_shinkansen_seat_1_2.mp3",
+  "text": "ありがとうございます。大きいスーツケースがあるんですが、荷物棚に入りますか。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ {
+  "file": "ja/d_shinkansen_seat_1_3.mp3",
+  "text": "大きいスーツケースは、最後の席の後ろの特大荷物スペースに置いてください。デッキを通って、席まで行けますよ。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/d_shinkansen_seat_1_4.mp3",
+  "text": "わかりました。特大荷物スペースに置いてから、指定席に座ります。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ {
+  "file": "ja/d_shinkansen_ride_1_0.mp3",
+  "text": "すみません、この指定席の背もたれは、どうやって倒しますか。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ {
+  "file": "ja/d_shinkansen_ride_1_1.mp3",
+  "text": "ひじかけのボタンを押すと倒れますよ。前の席のテーブルも下ろして使えます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/d_shinkansen_ride_1_2.mp3",
+  "text": "ありがとうございます。駅弁をテーブルで食べたいです。窓側のコンセントでスマホも充電できますか。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ {
+  "file": "ja/d_shinkansen_ride_1_3.mp3",
+  "text": "はい、窓側の席なら使えます。日差しが強いときは、カーテンを閉めてください。あとで車内販売が来ますよ。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/d_shinkansen_ride_1_4.mp3",
+  "text": "じゃあ、車内販売でコーヒーを買います。次の駅は、電光掲示板でわかりますか。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ {
+  "file": "ja/d_shinkansen_ride_1_5.mp3",
+  "text": "はい、電光掲示板に次の駅が出ます。トイレはデッキの横にありますよ。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/d_carrental_pickup_1_0.mp3",
+  "text": "こんにちは。レンタカーを予約したんですが、受付カウンターはこちらですか。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ {
+  "file": "ja/d_carrental_pickup_1_1.mp3",
+  "text": "はい、こちらです。運転免許証と翻訳文を見せてください。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/d_carrental_pickup_1_2.mp3",
+  "text": "はい、どうぞ。保険にも入りたいんですが、いくらですか。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ {
+  "file": "ja/d_carrental_pickup_1_3.mp3",
+  "text": "一日千百円です。保険の紙にサインをお願いします。こちらが車の鍵です。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/d_carrental_pickup_1_4.mp3",
+  "text": "ありがとうございます。レンタカーにカーナビはありますか。ETCカードも借りられますか。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ {
+  "file": "ja/d_carrental_pickup_1_5.mp3",
+  "text": "はい、カーナビはついています。ETCカードは無料で貸しますので、出発前に機械に入れてください。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/d_carrental_gas_1_0.mp3",
+  "text": "すみません、レンタカーを返したいんですが、満タン返しと書いてあります。どこでガソリンを入れればいいですか。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ {
+  "file": "ja/d_carrental_gas_1_1.mp3",
+  "text": "近くのセルフ給油のスタンドで入れられますよ。まず精算機でレギュラーと満タンを選んでください。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/d_carrental_gas_1_2.mp3",
+  "text": "わかりました。給油ノズルは、どれを使えばいいですか。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ {
+  "file": "ja/d_carrental_gas_1_3.mp3",
+  "text": "赤い給油ノズルがレギュラーです。給油機の横に車を止めて、満タンにしてください。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ {
+  "file": "ja/d_carrental_gas_1_4.mp3",
+  "text": "はい。車が汚れているので、洗車機で洗ったほうがいいですか。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ {
+  "file": "ja/d_carrental_gas_1_5.mp3",
+  "text": "軽く汚れているだけなら、洗わなくても大丈夫です。レシートを持って、車の鍵と一緒に返してください。",
+  "voice": "ja-JP-NanamiNeural"
  },
  {
   "file": "id/w_flower.mp3",
@@ -34020,6 +35485,756 @@
   "voice": "id-ID-GadisNeural"
  },
  {
+  "file": "id/w_sk_line.mp3",
+  "text": "pintu naik",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_sk_line_0.mp3",
+  "text": "Aku lihat papan dan garis antrean di pintu naik peron.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_sk_line_1.mp3",
+  "text": "Aku antre di belakang garis pintu naik dan menunggu Shinkansen.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_sk_line_2.mp3",
+  "text": "Shinkansen berhenti, dan pintu di pintu naik terbuka.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_sk_line_3.mp3",
+  "text": "Setelah penumpang yang turun keluar, aku naik Shinkansen dari pintu naik.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_sk_ticket.mp3",
+  "text": "tiket ekspres",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_sk_ticket_0.mp3",
+  "text": "Sebelum naik, aku keluarkan tiket ekspres dan melihatnya.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_sk_ticket_1.mp3",
+  "text": "Aku cek nomor gerbong dan kursi yang tertulis di tiket ekspres.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_sk_ticket_2.mp3",
+  "text": "Di dalam kereta, aku tunjukkan tiket ekspres ke kondektur.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_sk_ticket_3.mp3",
+  "text": "Tiket ekspres yang sudah dicek aku simpan di saku supaya tidak hilang.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_sk_deck.mp3",
+  "text": "dek",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_sk_deck_0.mp3",
+  "text": "Aku lihat pintu dek di ujung gerbong.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_sk_deck_1.mp3",
+  "text": "Aku buka pintu dek dan masuk ke dek.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_sk_deck_2.mp3",
+  "text": "Waktu mau menelepon, aku keluar ke dek.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_sk_deck_3.mp3",
+  "text": "Setelah selesai menelepon, aku kembali ke kursi dari dek.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_sk_display.mp3",
+  "text": "papan informasi elektronik",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_sk_display_0.mp3",
+  "text": "Aku lihat papan informasi elektronik di atas kursi.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_sk_display_1.mp3",
+  "text": "Aku cek nama stasiun berikutnya di papan informasi elektronik.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_sk_display_2.mp3",
+  "text": "Di papan informasi elektronik muncul \"berikutnya Nagoya\".",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_sk_display_3.mp3",
+  "text": "Aku lihat papan informasi elektronik dan bersiap untuk turun.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_room_sk_board.mp3",
+  "text": "peron & pintu naik",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_sk_board_0.mp3",
+  "text": "Aku antre di pintu naik area peron & pintu naik.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_sk_board_1.mp3",
+  "text": "Aku cek tiket ekspres di area peron & pintu naik.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_sk_board_2.mp3",
+  "text": "Aku naik dari area peron & pintu naik dan lewat dek.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_sk_board_3.mp3",
+  "text": "Setelah naik dari area peron & pintu naik, aku lihat papan informasi elektronik.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_sk_seat.mp3",
+  "text": "kursi reservasi",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_sk_seat_0.mp3",
+  "text": "Aku lihat tiket ekspres dan mencari kursi reservasi milikku.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_sk_seat_1.mp3",
+  "text": "Aku cek nomor kursi reservasi yang biru.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_sk_seat_2.mp3",
+  "text": "Aku duduk di kursi reservasi dan menaruh tas di bawah kaki.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_sk_seat_3.mp3",
+  "text": "Aku sandarkan punggung kursi reservasi dan istirahat dengan santai.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_sk_table.mp3",
+  "text": "meja lipat",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_sk_table_0.mp3",
+  "text": "Aku lihat meja lipat di belakang kursi depan.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_sk_table_1.mp3",
+  "text": "Aku turunkan meja lipat dan menaruh ekiben.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_sk_table_2.mp3",
+  "text": "Di atas meja lipat, aku buka ekiben dan makan.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_sk_table_3.mp3",
+  "text": "Setelah selesai makan, aku angkat meja lipat dan mengembalikannya.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_sk_curtain.mp3",
+  "text": "tirai",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_sk_curtain_0.mp3",
+  "text": "Aku lihat tirai di samping jendela.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_sk_curtain_1.mp3",
+  "text": "Aku buka tirai dan melihat pemandangan di luar.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_sk_curtain_2.mp3",
+  "text": "Karena sinar mataharinya terik, aku tutup tirai.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_sk_curtain_3.mp3",
+  "text": "Sebelum sampai di stasiun tujuan, aku buka tirai lagi.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_sk_outlet.mp3",
+  "text": "stopkontak",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_sk_outlet_0.mp3",
+  "text": "Aku lihat stopkontak di bawah kursi dekat jendela.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_sk_outlet_1.mp3",
+  "text": "Aku colokkan pengisi daya ke stopkontak.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_sk_outlet_2.mp3",
+  "text": "Aku isi daya HP lewat stopkontak.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_sk_outlet_3.mp3",
+  "text": "Waktu turun, aku cabut pengisi daya dari stopkontak.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_room_sk_seat.mp3",
+  "text": "kursi reservasi & tempat duduk",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_sk_seat_0.mp3",
+  "text": "Aku duduk di kursi reservasiku di area kursi reservasi & tempat duduk.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_sk_seat_1.mp3",
+  "text": "Aku turunkan meja lipat di area kursi reservasi & tempat duduk.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_sk_seat_2.mp3",
+  "text": "Aku buka tirai di area kursi reservasi & tempat duduk.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_sk_seat_3.mp3",
+  "text": "Aku isi daya HP di stopkontak area kursi reservasi & tempat duduk.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_sk_rack.mp3",
+  "text": "rak bagasi",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_sk_rack_0.mp3",
+  "text": "Aku lihat rak bagasi di atas kursi.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_sk_rack_1.mp3",
+  "text": "Aku naikkan koper ke rak bagasi.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_sk_rack_2.mp3",
+  "text": "Aku cek apakah barang di rak bagasi tidak akan jatuh.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_sk_rack_3.mp3",
+  "text": "Waktu turun, aku turunkan koper dari rak bagasi.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_sk_oversize.mp3",
+  "text": "tempat bagasi besar",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_sk_oversize_0.mp3",
+  "text": "Aku lihat tempat bagasi besar di belakang kursi paling belakang.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_sk_oversize_1.mp3",
+  "text": "Aku taruh koper besar di tempat bagasi besar.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_sk_oversize_2.mp3",
+  "text": "Aku pastikan koper di tempat bagasi besar tidak roboh.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_sk_oversize_3.mp3",
+  "text": "Waktu turun, aku ambil koper dari tempat bagasi besar.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_sk_cart.mp3",
+  "text": "penjualan di kereta",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_sk_cart_0.mp3",
+  "text": "Aku lihat troli penjualan di kereta yang datang lewat lorong.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_sk_cart_1.mp3",
+  "text": "Aku beli kopi hangat di penjualan di kereta.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_sk_cart_2.mp3",
+  "text": "Aku bayar ke petugas penjualan di kereta.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_sk_cart_3.mp3",
+  "text": "Kopi yang aku beli di penjualan di kereta, aku minum di kursi.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_sk_toilet.mp3",
+  "text": "toilet",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_sk_toilet_0.mp3",
+  "text": "Aku lihat tanda toilet di sebelah dek.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_sk_toilet_1.mp3",
+  "text": "Aku cek lampunya untuk tahu apakah toilet kosong.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_sk_toilet_2.mp3",
+  "text": "Aku buka pintu toilet dan masuk ke dalam.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_sk_toilet_3.mp3",
+  "text": "Aku keluar dari toilet, cuci tangan, lalu kembali ke kursi.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_room_sk_luggage.mp3",
+  "text": "bagasi & penjualan di kereta",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_sk_luggage_0.mp3",
+  "text": "Aku naikkan koper ke rak bagasi di area bagasi & penjualan di kereta.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_sk_luggage_1.mp3",
+  "text": "Aku taruh koper besar di tempat bagasi besar area bagasi & penjualan di kereta.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_sk_luggage_2.mp3",
+  "text": "Aku beli kopi di penjualan di kereta area bagasi & penjualan di kereta.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_sk_luggage_3.mp3",
+  "text": "Aku pakai toilet di area bagasi & penjualan di kereta.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_cr_counter.mp3",
+  "text": "konter resepsionis",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_cr_counter_0.mp3",
+  "text": "Aku masuk ke toko dan melihat konter resepsionis.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_cr_counter_1.mp3",
+  "text": "Aku pergi ke konter resepsionis dan menyebutkan nama yang aku pakai untuk pesan.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_cr_counter_2.mp3",
+  "text": "Di konter resepsionis, aku tulis nama dan alamat di formulir.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_cr_counter_3.mp3",
+  "text": "Aku bayar biaya di konter resepsionis dan menyelesaikan pengurusannya.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_cr_license.mp3",
+  "text": "SIM",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_cr_license_0.mp3",
+  "text": "Di konter, aku keluarkan SIM dan terjemahannya.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_cr_license_1.mp3",
+  "text": "Petugas mengecek foto dan nama di SIM.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_cr_license_2.mp3",
+  "text": "Aku minta petugas melihat masa berlaku SIM.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_cr_license_3.mp3",
+  "text": "Setelah selesai dicek, aku kembalikan SIM ke dompet.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_cr_key.mp3",
+  "text": "kunci mobil",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_cr_key_0.mp3",
+  "text": "Di konter, aku terima kunci mobil.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_cr_key_1.mp3",
+  "text": "Aku lihat label nomor yang terpasang di kunci mobil.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_cr_key_2.mp3",
+  "text": "Aku tekan tombol di kunci mobil dan membuka pintu.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_cr_key_3.mp3",
+  "text": "Waktu mengembalikan mobil, aku kembalikan kunci mobil ke konter.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_cr_insurance.mp3",
+  "text": "asuransi",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_cr_insurance_0.mp3",
+  "text": "Aku dengarkan penjelasan asuransi dari petugas.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_cr_insurance_1.mp3",
+  "text": "Karena lebih tenang, aku ikut asuransi.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_cr_insurance_2.mp3",
+  "text": "Aku lihat kertas asuransi dan centang di lembar pemeriksaan bersama-sama.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_cr_insurance_3.mp3",
+  "text": "Aku tanda tangan di kertas asuransi dan memberikannya ke petugas.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_room_cr_office.mp3",
+  "text": "konter & pengurusan",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_cr_office_0.mp3",
+  "text": "Aku sebutkan nama di konter resepsionis area konter & pengurusan.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_cr_office_1.mp3",
+  "text": "Aku tunjukkan SIM di area konter & pengurusan.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_cr_office_2.mp3",
+  "text": "Aku ikut asuransi di area konter & pengurusan.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_cr_office_3.mp3",
+  "text": "Aku terima kunci mobil di area konter & pengurusan.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_cr_car.mp3",
+  "text": "mobil sewaan",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_cr_car_0.mp3",
+  "text": "Di tempat parkir, aku cari mobil sewaan yang putih.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_cr_car_1.mp3",
+  "text": "Aku lihat sekeliling mobil sewaan dan cek apakah ada goresan.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_cr_car_2.mp3",
+  "text": "Aku buka pintu mobil sewaan dan masuk ke kursi pengemudi.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_cr_car_3.mp3",
+  "text": "Aku menyetir mobil sewaan dan berangkat.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_cr_navi.mp3",
+  "text": "navigasi mobil",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_cr_navi_0.mp3",
+  "text": "Aku nyalakan navigasi mobil di depan kursi pengemudi.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_cr_navi_1.mp3",
+  "text": "Aku masukkan alamat tujuan ke navigasi mobil.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_cr_navi_2.mp3",
+  "text": "Aku cek rute dan waktu tiba di navigasi mobil.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_cr_navi_3.mp3",
+  "text": "Aku menyetir mengikuti petunjuk navigasi mobil.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_cr_etc.mp3",
+  "text": "kartu ETC",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_cr_etc_0.mp3",
+  "text": "Aku tanya petugas apakah bisa pinjam kartu ETC.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_cr_etc_1.mp3",
+  "text": "Aku masukkan kartu ETC ke alat di samping kaca depan.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_cr_etc_2.mp3",
+  "text": "Di gerbang tol jalan bebas hambatan, aku pakai kartu ETC.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_cr_etc_3.mp3",
+  "text": "Waktu mengembalikan mobil, aku cabut kartu ETC dan mengembalikannya ke konter.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_cr_full.mp3",
+  "text": "kembalikan tangki penuh",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_cr_full_0.mp3",
+  "text": "Aku lihat papan kembalikan tangki penuh di pintu keluar tempat parkir.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_cr_full_1.mp3",
+  "text": "Karena harus kembalikan tangki penuh, aku isi bensin sebelum mengembalikan mobil.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_cr_full_2.mp3",
+  "text": "Aku tanya petugas jenis bensin untuk kembalikan tangki penuh.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_cr_full_3.mp3",
+  "text": "Aku ikuti aturan kembalikan tangki penuh dan mengembalikan mobil.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_room_cr_car.mp3",
+  "text": "mobil sewaan & berangkat",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_cr_car_0.mp3",
+  "text": "Aku naik mobil sewaan putih di area mobil sewaan & berangkat.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_cr_car_1.mp3",
+  "text": "Aku masukkan tujuan ke navigasi mobil di area mobil sewaan & berangkat.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_cr_car_2.mp3",
+  "text": "Aku masukkan kartu ETC ke alat di area mobil sewaan & berangkat.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_cr_car_3.mp3",
+  "text": "Aku lihat papan kembalikan tangki penuh di area mobil sewaan & berangkat.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_cr_pump.mp3",
+  "text": "mesin pengisian",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_cr_pump_0.mp3",
+  "text": "Aku hentikan mobil di samping mesin pengisian.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_cr_pump_1.mp3",
+  "text": "Aku lihat jumlah uang dan liter di layar mesin pengisian.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_cr_pump_2.mp3",
+  "text": "Aku ambil nozzle dari mesin pengisian dan mengisi bensin.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_cr_pump_3.mp3",
+  "text": "Setelah selesai mengisi, aku kembalikan nozzle ke mesin pengisian.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_cr_nozzle.mp3",
+  "text": "nozzle pengisian",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_cr_nozzle_0.mp3",
+  "text": "Aku lihat tiga nozzle pengisian yang berjajar di mesin pengisian.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_cr_nozzle_1.mp3",
+  "text": "Nozzle pengisian merah itu untuk bensin reguler, jadi aku ambil itu.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_cr_nozzle_2.mp3",
+  "text": "Aku masukkan nozzle pengisian ke lubang tangki mobil dan menekan tuasnya.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_cr_nozzle_3.mp3",
+  "text": "Setelah tangki penuh, aku kembalikan nozzle pengisian ke tempatnya.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_cr_pay.mp3",
+  "text": "mesin pembayaran",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_cr_pay_0.mp3",
+  "text": "Sebelum mengisi bensin, aku sentuh layar mesin pembayaran.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_cr_pay_1.mp3",
+  "text": "Di mesin pembayaran, aku pilih reguler dan tangki penuh.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_cr_pay_2.mp3",
+  "text": "Aku masukkan kartu ke mesin pembayaran dan bayar lebih dulu.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_cr_pay_3.mp3",
+  "text": "Aku ambil struk dari mesin pembayaran.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_cr_wash.mp3",
+  "text": "mesin cuci mobil",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_cr_wash_0.mp3",
+  "text": "Aku lihat mesin cuci mobil di pojok SPBU.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_cr_wash_1.mp3",
+  "text": "Aku masukkan uang ke mesin cuci mobil dan mencuci mobil.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_cr_wash_2.mp3",
+  "text": "Dengan alat di samping mesin cuci mobil, aku isi angin ban.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_cr_wash_3.mp3",
+  "text": "Aku buang sampah di tempat sampah dekat mesin cuci mobil.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/w_room_cr_gas.mp3",
+  "text": "isi bensin & cuci mobil",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_cr_gas_0.mp3",
+  "text": "Di area isi bensin & cuci mobil, aku hentikan mobil di samping mesin pengisian.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_cr_gas_1.mp3",
+  "text": "Aku pilih reguler di mesin pembayaran area isi bensin & cuci mobil.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_cr_gas_2.mp3",
+  "text": "Di area isi bensin & cuci mobil, aku pakai nozzle pengisian merah dan mengisi sampai penuh.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/p_room_cr_gas_3.mp3",
+  "text": "Aku cuci mobil dengan mesin cuci mobil di area isi bensin & cuci mobil.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
   "file": "id/d_garden_1_0.mp3",
   "text": "Bunganya cantik, ya.",
   "voice": "id-ID-GadisNeural"
@@ -35568,6 +37783,121 @@
   "file": "id/d_bus_ride_1_4.mp3",
   "text": "Baik. Waktu turun, aku bayar di kotak tarif depan, ya?",
   "voice": "id-ID-ArdiNeural"
+ },
+ {
+  "file": "id/d_shinkansen_seat_1_0.mp3",
+  "text": "Permisi, kursi reservasi di tiket ekspres ini di gerbong nomor berapa?",
+  "voice": "id-ID-ArdiNeural"
+ },
+ {
+  "file": "id/d_shinkansen_seat_1_1.mp3",
+  "text": "Gerbong tujuh, kursi sebelas A. Pintu naiknya di sana, tolong antre di belakang garis.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/d_shinkansen_seat_1_2.mp3",
+  "text": "Makasih. Aku bawa koper besar, apakah muat di rak bagasi?",
+  "voice": "id-ID-ArdiNeural"
+ },
+ {
+  "file": "id/d_shinkansen_seat_1_3.mp3",
+  "text": "Koper besar tolong taruh di tempat bagasi besar di belakang kursi paling belakang. Kamu bisa lewat dek sampai ke kursi.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/d_shinkansen_seat_1_4.mp3",
+  "text": "Oke. Setelah menaruhnya di tempat bagasi besar, aku duduk di kursi reservasi.",
+  "voice": "id-ID-ArdiNeural"
+ },
+ {
+  "file": "id/d_shinkansen_ride_1_0.mp3",
+  "text": "Permisi, sandaran kursi reservasi ini cara menyandarkannya bagaimana?",
+  "voice": "id-ID-ArdiNeural"
+ },
+ {
+  "file": "id/d_shinkansen_ride_1_1.mp3",
+  "text": "Tekan tombol di sandaran tangan, nanti bisa disandarkan. Meja lipat di kursi depan juga bisa diturunkan dan dipakai.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/d_shinkansen_ride_1_2.mp3",
+  "text": "Makasih. Aku mau makan ekiben di meja lipat. Apakah HP juga bisa diisi daya di stopkontak dekat jendela?",
+  "voice": "id-ID-ArdiNeural"
+ },
+ {
+  "file": "id/d_shinkansen_ride_1_3.mp3",
+  "text": "Bisa, kalau kursi dekat jendela. Kalau sinar mataharinya terik, tolong tutup tirai. Nanti penjualan di kereta akan lewat.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/d_shinkansen_ride_1_4.mp3",
+  "text": "Kalau gitu, aku beli kopi di penjualan di kereta. Apakah stasiun berikutnya bisa diketahui dari papan informasi elektronik?",
+  "voice": "id-ID-ArdiNeural"
+ },
+ {
+  "file": "id/d_shinkansen_ride_1_5.mp3",
+  "text": "Ya, stasiun berikutnya muncul di papan informasi elektronik. Toilet ada di sebelah dek.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/d_carrental_pickup_1_0.mp3",
+  "text": "Halo. Aku sudah pesan mobil sewaan, apakah konter resepsionis di sini?",
+  "voice": "id-ID-ArdiNeural"
+ },
+ {
+  "file": "id/d_carrental_pickup_1_1.mp3",
+  "text": "Ya, di sini. Tolong tunjukkan SIM dan terjemahannya.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/d_carrental_pickup_1_2.mp3",
+  "text": "Ini, silakan. Aku juga mau ikut asuransi, berapa biayanya?",
+  "voice": "id-ID-ArdiNeural"
+ },
+ {
+  "file": "id/d_carrental_pickup_1_3.mp3",
+  "text": "Seribu seratus yen per hari. Tolong tanda tangan di kertas asuransi. Ini kunci mobilnya.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/d_carrental_pickup_1_4.mp3",
+  "text": "Makasih. Apakah mobil sewaan ada navigasi mobil? Apakah kartu ETC juga bisa dipinjam?",
+  "voice": "id-ID-ArdiNeural"
+ },
+ {
+  "file": "id/d_carrental_pickup_1_5.mp3",
+  "text": "Ya, navigasi mobil sudah terpasang. Kartu ETC kami pinjamkan gratis, jadi tolong masukkan ke alatnya sebelum berangkat.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/d_carrental_gas_1_0.mp3",
+  "text": "Permisi, aku mau mengembalikan mobil sewaan, tapi tertulis kembalikan tangki penuh. Aku harus isi bensin di mana?",
+  "voice": "id-ID-ArdiNeural"
+ },
+ {
+  "file": "id/d_carrental_gas_1_1.mp3",
+  "text": "Bisa isi di SPBU swalayan dekat sini. Pertama, pilih reguler dan tangki penuh di mesin pembayaran.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/d_carrental_gas_1_2.mp3",
+  "text": "Oke. Nozzle pengisian yang mana yang harus aku pakai?",
+  "voice": "id-ID-ArdiNeural"
+ },
+ {
+  "file": "id/d_carrental_gas_1_3.mp3",
+  "text": "Nozzle pengisian merah itu reguler. Hentikan mobil di samping mesin pengisian dan isi sampai penuh.",
+  "voice": "id-ID-GadisNeural"
+ },
+ {
+  "file": "id/d_carrental_gas_1_4.mp3",
+  "text": "Baik. Mobilnya kotor, apakah sebaiknya aku cuci dengan mesin cuci mobil?",
+  "voice": "id-ID-ArdiNeural"
+ },
+ {
+  "file": "id/d_carrental_gas_1_5.mp3",
+  "text": "Kalau cuma kotor sedikit, tidak dicuci juga tidak apa-apa. Bawa struknya dan kembalikan bersama kunci mobil.",
+  "voice": "id-ID-GadisNeural"
  },
  {
   "file": "en/w_flower.mp3",
@@ -47155,6 +49485,756 @@
   "voice": "en-US-JennyNeural"
  },
  {
+  "file": "en/w_sk_line.mp3",
+  "text": "boarding gate",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_sk_line_0.mp3",
+  "text": "I look at the sign and the queue lines at the boarding gate on the platform.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_sk_line_1.mp3",
+  "text": "I line up behind the line at the boarding gate and wait for the Shinkansen.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_sk_line_2.mp3",
+  "text": "The Shinkansen stops, and the door at the boarding gate opens.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_sk_line_3.mp3",
+  "text": "After the people getting off come out, I board the Shinkansen through the boarding gate.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_sk_ticket.mp3",
+  "text": "limited express ticket",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_sk_ticket_0.mp3",
+  "text": "Before boarding, I take out my limited express ticket and look at it.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_sk_ticket_1.mp3",
+  "text": "I check the car and seat numbers written on the limited express ticket.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_sk_ticket_2.mp3",
+  "text": "On the train, I show my limited express ticket to the conductor.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_sk_ticket_3.mp3",
+  "text": "I put the checked limited express ticket in my pocket so I don't lose it.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_sk_deck.mp3",
+  "text": "deck",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_sk_deck_0.mp3",
+  "text": "I look at the deck door at the end of the car.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_sk_deck_1.mp3",
+  "text": "I open the deck door and step into the deck.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_sk_deck_2.mp3",
+  "text": "When I make a phone call, I go out to the deck.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_sk_deck_3.mp3",
+  "text": "When the call is over, I go back to my seat from the deck.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_sk_display.mp3",
+  "text": "LED display",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_sk_display_0.mp3",
+  "text": "I look at the LED display above the seats.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_sk_display_1.mp3",
+  "text": "I check the name of the next station on the LED display.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_sk_display_2.mp3",
+  "text": "The LED display shows \"Next is Nagoya.\"",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_sk_display_3.mp3",
+  "text": "I look at the LED display and get ready to get off.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_room_sk_board.mp3",
+  "text": "platform & boarding",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_sk_board_0.mp3",
+  "text": "I line up at the boarding gate in the platform & boarding area.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_sk_board_1.mp3",
+  "text": "I check my limited express ticket in the platform & boarding area.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_sk_board_2.mp3",
+  "text": "I board from the platform & boarding area and go through the deck.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_sk_board_3.mp3",
+  "text": "After boarding from the platform & boarding area, I look at the LED display.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_sk_seat.mp3",
+  "text": "reserved seat",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_sk_seat_0.mp3",
+  "text": "I look at my ticket and find my reserved seat.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_sk_seat_1.mp3",
+  "text": "I check the number of the blue reserved seat.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_sk_seat_2.mp3",
+  "text": "I sit in my reserved seat and put my bag under my feet.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_sk_seat_3.mp3",
+  "text": "I recline my reserved seat and relax for a while.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_sk_table.mp3",
+  "text": "tray table",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_sk_table_0.mp3",
+  "text": "I look at the tray table on the back of the seat in front.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_sk_table_1.mp3",
+  "text": "I fold down the tray table and put my ekiben bento on it.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_sk_table_2.mp3",
+  "text": "I open my ekiben on the tray table and eat it.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_sk_table_3.mp3",
+  "text": "When I finish eating, I lift the tray table back up.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_sk_curtain.mp3",
+  "text": "curtain",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_sk_curtain_0.mp3",
+  "text": "I look at the curtain beside the window.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_sk_curtain_1.mp3",
+  "text": "I open the curtain and look at the scenery outside.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_sk_curtain_2.mp3",
+  "text": "The sunlight is strong, so I close the curtain.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_sk_curtain_3.mp3",
+  "text": "Before my station, I open the curtain again.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_sk_outlet.mp3",
+  "text": "power outlet",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_sk_outlet_0.mp3",
+  "text": "I look at the power outlet under the window seat.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_sk_outlet_1.mp3",
+  "text": "I plug my charger into the power outlet.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_sk_outlet_2.mp3",
+  "text": "I charge my phone with the power outlet.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_sk_outlet_3.mp3",
+  "text": "When I get off, I unplug my charger from the power outlet.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_room_sk_seat.mp3",
+  "text": "reserved seats",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_sk_seat_0.mp3",
+  "text": "I sit in my reserved seat in the reserved seats area.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_sk_seat_1.mp3",
+  "text": "I fold down the tray table in the reserved seats area.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_sk_seat_2.mp3",
+  "text": "I open the curtain in the reserved seats area.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_sk_seat_3.mp3",
+  "text": "I charge my phone at the power outlet in the reserved seats area.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_sk_rack.mp3",
+  "text": "luggage rack",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_sk_rack_0.mp3",
+  "text": "I look at the luggage rack above the seats.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_sk_rack_1.mp3",
+  "text": "I lift my suitcase onto the luggage rack.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_sk_rack_2.mp3",
+  "text": "I check that the bags on the luggage rack won't fall.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_sk_rack_3.mp3",
+  "text": "When I get off, I take my suitcase down from the luggage rack.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_sk_oversize.mp3",
+  "text": "oversized baggage space",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_sk_oversize_0.mp3",
+  "text": "I look at the oversized baggage space behind the last row of seats.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_sk_oversize_1.mp3",
+  "text": "I put my large suitcase in the oversized baggage space.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_sk_oversize_2.mp3",
+  "text": "I make sure the suitcase in the oversized baggage space doesn't fall over.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_sk_oversize_3.mp3",
+  "text": "When I get off, I take my suitcase out of the oversized baggage space.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_sk_cart.mp3",
+  "text": "onboard sales cart",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_sk_cart_0.mp3",
+  "text": "I look at the onboard sales cart coming down the aisle.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_sk_cart_1.mp3",
+  "text": "I buy a hot coffee from the onboard sales cart.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_sk_cart_2.mp3",
+  "text": "I pay the attendant at the onboard sales cart.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_sk_cart_3.mp3",
+  "text": "I drink the coffee I bought from the onboard sales cart at my seat.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_sk_toilet.mp3",
+  "text": "toilet",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_sk_toilet_0.mp3",
+  "text": "I look at the toilet sign next to the deck.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_sk_toilet_1.mp3",
+  "text": "I check the light to see if the toilet is free.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_sk_toilet_2.mp3",
+  "text": "I open the toilet door and go inside.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_sk_toilet_3.mp3",
+  "text": "I come out of the toilet, wash my hands, and go back to my seat.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_room_sk_luggage.mp3",
+  "text": "luggage & onboard sales",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_sk_luggage_0.mp3",
+  "text": "I lift my suitcase onto the luggage rack in the luggage & onboard sales area.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_sk_luggage_1.mp3",
+  "text": "I put my large suitcase in the oversized baggage space in the luggage & onboard sales area.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_sk_luggage_2.mp3",
+  "text": "I buy a coffee from the onboard sales cart in the luggage & onboard sales area.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_sk_luggage_3.mp3",
+  "text": "I use the toilet in the luggage & onboard sales area.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_cr_counter.mp3",
+  "text": "rental counter",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_cr_counter_0.mp3",
+  "text": "I go into the office and look at the rental counter.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_cr_counter_1.mp3",
+  "text": "I go to the rental counter and say the name I booked under.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_cr_counter_2.mp3",
+  "text": "At the rental counter, I write my name and address on the form.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_cr_counter_3.mp3",
+  "text": "I pay the fee at the rental counter and finish the paperwork.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_cr_license.mp3",
+  "text": "driver's license",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_cr_license_0.mp3",
+  "text": "At the counter, I take out my driver's license and its translation.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_cr_license_1.mp3",
+  "text": "The staff member checks the photo and name on my driver's license.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_cr_license_2.mp3",
+  "text": "I have them check the expiration date on my driver's license.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_cr_license_3.mp3",
+  "text": "When the check is done, I put my driver's license back in my wallet.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_cr_key.mp3",
+  "text": "car key",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_cr_key_0.mp3",
+  "text": "At the counter, I receive the car key.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_cr_key_1.mp3",
+  "text": "I look at the number tag attached to the car key.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_cr_key_2.mp3",
+  "text": "I press the button on the car key and unlock the door.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_cr_key_3.mp3",
+  "text": "When I return the car, I give the car key back at the counter.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_cr_insurance.mp3",
+  "text": "insurance",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_cr_insurance_0.mp3",
+  "text": "I listen to the staff explain the insurance.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_cr_insurance_1.mp3",
+  "text": "For peace of mind, I take the insurance.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_cr_insurance_2.mp3",
+  "text": "I look over the insurance paper and the inspection checklist together.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_cr_insurance_3.mp3",
+  "text": "I sign the insurance paper and hand it to the staff member.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_room_cr_office.mp3",
+  "text": "counter & paperwork",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_cr_office_0.mp3",
+  "text": "I say my name at the rental counter in the counter & paperwork area.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_cr_office_1.mp3",
+  "text": "I show my driver's license in the counter & paperwork area.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_cr_office_2.mp3",
+  "text": "I take the insurance in the counter & paperwork area.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_cr_office_3.mp3",
+  "text": "I receive the car key in the counter & paperwork area.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_cr_car.mp3",
+  "text": "rental car",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_cr_car_0.mp3",
+  "text": "In the parking lot, I look for the white rental car.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_cr_car_1.mp3",
+  "text": "I walk around the rental car and check for scratches.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_cr_car_2.mp3",
+  "text": "I open the rental car door and get into the driver's seat.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_cr_car_3.mp3",
+  "text": "I drive the rental car and set off.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_cr_navi.mp3",
+  "text": "car navigation",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_cr_navi_0.mp3",
+  "text": "I turn on the car navigation in front of the driver's seat.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_cr_navi_1.mp3",
+  "text": "I enter the destination address into the car navigation.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_cr_navi_2.mp3",
+  "text": "I check the route and arrival time on the car navigation.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_cr_navi_3.mp3",
+  "text": "I drive following the directions from the car navigation.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_cr_etc.mp3",
+  "text": "ETC card",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_cr_etc_0.mp3",
+  "text": "I ask the staff if I can borrow an ETC card.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_cr_etc_1.mp3",
+  "text": "I insert the ETC card into the device beside the windshield.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_cr_etc_2.mp3",
+  "text": "At the expressway toll gate, I use the ETC card.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_cr_etc_3.mp3",
+  "text": "When I return the car, I remove the ETC card and give it back at the counter.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_cr_full.mp3",
+  "text": "full-tank return",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_cr_full_0.mp3",
+  "text": "I look at the full-tank return sign at the exit of the parking lot.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_cr_full_1.mp3",
+  "text": "Because it's a full-tank return, I put in gas before returning the car.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_cr_full_2.mp3",
+  "text": "I ask the staff which type of gas to use for the full-tank return.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_cr_full_3.mp3",
+  "text": "I follow the full-tank return rule and return the car.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_room_cr_car.mp3",
+  "text": "rental car & departure",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_cr_car_0.mp3",
+  "text": "Before departure, I get into the white rental car in the rental car & departure area.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_cr_car_1.mp3",
+  "text": "Before departure, I enter my destination into the car navigation in the rental car & departure area.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_cr_car_2.mp3",
+  "text": "Before departure, I insert the ETC card into the device in the rental car & departure area.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_cr_car_3.mp3",
+  "text": "Before departure, I look at the full-tank return sign in the rental car & departure area.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_cr_pump.mp3",
+  "text": "fuel pump",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_cr_pump_0.mp3",
+  "text": "I stop the car beside the fuel pump.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_cr_pump_1.mp3",
+  "text": "I look at the price and liters on the fuel pump screen.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_cr_pump_2.mp3",
+  "text": "I take the nozzle from the fuel pump and put in gas.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_cr_pump_3.mp3",
+  "text": "When I'm done filling up, I put the nozzle back on the fuel pump.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_cr_nozzle.mp3",
+  "text": "fuel nozzle",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_cr_nozzle_0.mp3",
+  "text": "I look at the three fuel nozzles lined up on the fuel pump.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_cr_nozzle_1.mp3",
+  "text": "The red fuel nozzle is for regular, so I take that one.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_cr_nozzle_2.mp3",
+  "text": "I put the fuel nozzle into the car's fuel opening and squeeze the lever.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_cr_nozzle_3.mp3",
+  "text": "When the tank is full, I put the fuel nozzle back in its place.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_cr_pay.mp3",
+  "text": "payment machine",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_cr_pay_0.mp3",
+  "text": "Before refueling, I touch the screen of the payment machine.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_cr_pay_1.mp3",
+  "text": "On the payment machine, I choose regular and a full tank.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_cr_pay_2.mp3",
+  "text": "I insert my card into the payment machine and pay first.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_cr_pay_3.mp3",
+  "text": "I take the receipt from the payment machine.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_cr_wash.mp3",
+  "text": "car wash machine",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_cr_wash_0.mp3",
+  "text": "I look at the car wash machine in the corner of the station.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_cr_wash_1.mp3",
+  "text": "I put money into the car wash machine and wash the car.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_cr_wash_2.mp3",
+  "text": "I put air in the tires with the machine next to the car wash machine.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_cr_wash_3.mp3",
+  "text": "I throw away trash in the bin near the car wash machine.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/w_room_cr_gas.mp3",
+  "text": "refueling & car wash",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_cr_gas_0.mp3",
+  "text": "In the refueling & car wash area, I stop the car beside the fuel pump.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_cr_gas_1.mp3",
+  "text": "I choose regular on the payment machine in the refueling & car wash area.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_cr_gas_2.mp3",
+  "text": "In the refueling & car wash area, I use the red fuel nozzle and fill the tank.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/p_room_cr_gas_3.mp3",
+  "text": "I wash the car with the car wash machine in the refueling & car wash area.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
   "file": "en/d_garden_1_0.mp3",
   "text": "What pretty flowers!",
   "voice": "en-US-JennyNeural"
@@ -48703,5 +51783,120 @@
   "file": "en/d_bus_ride_1_4.mp3",
   "text": "Okay. When I get off, should I pay at the fare box in the front?",
   "voice": "en-US-GuyNeural"
+ },
+ {
+  "file": "en/d_shinkansen_seat_1_0.mp3",
+  "text": "Excuse me, which car is the reserved seat on this limited express ticket in?",
+  "voice": "en-US-GuyNeural"
+ },
+ {
+  "file": "en/d_shinkansen_seat_1_1.mp3",
+  "text": "It's car 7, seat 11A. The boarding gate is over there, so please line up behind the line.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/d_shinkansen_seat_1_2.mp3",
+  "text": "Thank you. I have a big suitcase. Will it fit on the luggage rack?",
+  "voice": "en-US-GuyNeural"
+ },
+ {
+  "file": "en/d_shinkansen_seat_1_3.mp3",
+  "text": "Please put a big suitcase in the oversized baggage space behind the last row of seats. You can go through the deck to your seat.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/d_shinkansen_seat_1_4.mp3",
+  "text": "Got it. I'll put it in the oversized baggage space, then sit in my reserved seat.",
+  "voice": "en-US-GuyNeural"
+ },
+ {
+  "file": "en/d_shinkansen_ride_1_0.mp3",
+  "text": "Excuse me, how do I recline this reserved seat?",
+  "voice": "en-US-GuyNeural"
+ },
+ {
+  "file": "en/d_shinkansen_ride_1_1.mp3",
+  "text": "Press the button on the armrest and it reclines. You can also fold down the tray table on the seat in front and use it.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/d_shinkansen_ride_1_2.mp3",
+  "text": "Thank you. I'd like to eat my ekiben on the tray table. Can I also charge my phone at the power outlet by the window?",
+  "voice": "en-US-GuyNeural"
+ },
+ {
+  "file": "en/d_shinkansen_ride_1_3.mp3",
+  "text": "Yes, you can use it if you're in a window seat. When the sunlight is strong, please close the curtain. The onboard sales cart will come by later.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/d_shinkansen_ride_1_4.mp3",
+  "text": "Then I'll buy a coffee from the onboard sales cart. Can I tell the next station from the LED display?",
+  "voice": "en-US-GuyNeural"
+ },
+ {
+  "file": "en/d_shinkansen_ride_1_5.mp3",
+  "text": "Yes, the next station appears on the LED display. The toilet is next to the deck.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/d_carrental_pickup_1_0.mp3",
+  "text": "Hello. I booked a rental car. Is the rental counter here?",
+  "voice": "en-US-GuyNeural"
+ },
+ {
+  "file": "en/d_carrental_pickup_1_1.mp3",
+  "text": "Yes, it's here. Please show me your driver's license and its translation.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/d_carrental_pickup_1_2.mp3",
+  "text": "Here you go. I'd also like to take the insurance. How much is it?",
+  "voice": "en-US-GuyNeural"
+ },
+ {
+  "file": "en/d_carrental_pickup_1_3.mp3",
+  "text": "It's 1,100 yen a day. Please sign the insurance paper. Here is the car key.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/d_carrental_pickup_1_4.mp3",
+  "text": "Thank you. Does the rental car have car navigation? Can I borrow an ETC card too?",
+  "voice": "en-US-GuyNeural"
+ },
+ {
+  "file": "en/d_carrental_pickup_1_5.mp3",
+  "text": "Yes, it comes with car navigation. We lend ETC cards for free, so please insert it into the device before you leave.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/d_carrental_gas_1_0.mp3",
+  "text": "Excuse me, I'd like to return the rental car, but it says full-tank return. Where should I put in gas?",
+  "voice": "en-US-GuyNeural"
+ },
+ {
+  "file": "en/d_carrental_gas_1_1.mp3",
+  "text": "You can fill up at the self-service gas station nearby. First, choose regular and a full tank on the payment machine.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/d_carrental_gas_1_2.mp3",
+  "text": "Got it. Which fuel nozzle should I use?",
+  "voice": "en-US-GuyNeural"
+ },
+ {
+  "file": "en/d_carrental_gas_1_3.mp3",
+  "text": "The red fuel nozzle is regular. Stop the car beside the fuel pump and fill it up.",
+  "voice": "en-US-JennyNeural"
+ },
+ {
+  "file": "en/d_carrental_gas_1_4.mp3",
+  "text": "Okay. The car is dirty. Should I wash it with the car wash machine?",
+  "voice": "en-US-GuyNeural"
+ },
+ {
+  "file": "en/d_carrental_gas_1_5.mp3",
+  "text": "If it's only a little dirty, you don't have to wash it. Bring the receipt and return it together with the car key.",
+  "voice": "en-US-JennyNeural"
  }
 ]
