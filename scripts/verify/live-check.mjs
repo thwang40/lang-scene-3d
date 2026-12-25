@@ -23,6 +23,22 @@ for (const [name, w, h] of [["desktop", 1440, 900], ["m375", 375, 667], ["m390",
   const geo = await p.evaluate(() => { const kids = [...document.querySelectorAll(".topbar > *")].filter((e) => e.offsetParent && e.getBoundingClientRect().width > 0).map((e) => e.getBoundingClientRect()); let ov = 0; for (let i = 0; i < kids.length; i++) for (let j = i + 1; j < kids.length; j++) { const a = kids[i], c = kids[j]; if (a.left < c.right - 1 && c.left < a.right - 1 && a.top < c.bottom - 1 && c.top < a.bottom - 1) ov++; } return { ov, sw: document.documentElement.scrollWidth, iw: innerWidth }; });
   ok(geo.ov === 0, name + ": no overlapping topbar items"); ok(geo.sw <= geo.iw + 1, name + ": no horizontal overflow (" + geo.sw + "/" + geo.iw + ")");
   if (mp3s.length && name === "desktop") { const base = url.replace(/\/?$/, "/") + "audio/"; const res = await Promise.all(mp3s.map(async (f) => [f, (await fetch(base + f, { method: "HEAD" })).status])); const bad = res.filter(([, c]) => c !== 200); ok(!bad.length, "MP3 HTTP 200: " + (res.length - bad.length) + "/" + res.length + (bad.length ? " bad: " + bad.map((x) => x.join("=")).join(" ") : "")); }
+  // v11：大分類切換 🏠 家裡 → 🍜 餐廳 → 🏠 家裡
+  const visPins = () => p.evaluate(() => [...document.querySelectorAll("#labels .pin")].filter((e) => getComputedStyle(e).display !== "none").map((e) => e.dataset.id));
+  await p.selectOption("#cat", "restaurant"); await p.waitForTimeout(2200);
+  const rest = await p.evaluate(() => ({ cat: window.__lang.state.cat, learned: document.querySelector("#learned-count")?.textContent || "", floors: document.querySelector("#floors")?.innerText || "", rooms: document.querySelectorAll("#rooms .view-btn").length, roots: Object.fromEntries(Object.entries(window.__lang.sc.roots).map(([k, v]) => [k, v.visible])) }));
+  const restPins = await visPins();
+  ok(rest.cat === "restaurant" && rest.roots.restaurant === true && rest.roots.home === false, name + ": switch to 🍜 餐廳 swaps the 3D scene");
+  ok(/\/ 34$/.test(rest.learned.trim()), name + ": 餐廳 learned counter is out of 34 (" + rest.learned + ")");
+  ok(rest.rooms === 5 && !/B1|1F|2F|3F|只看單層/.test(rest.floors), name + ": 餐廳 nav shows 5 zones without floor buttons (" + rest.floors.replace(/\n/g, " ") + ")");
+  ok(restPins.length > 0 && await p.evaluate((ids) => ids.every((id) => window.__lang.OBJECTS.find((o) => o.id === id)?.room.startsWith("rest_")), restPins), name + ": 餐廳 labels only (" + restPins.length + ")");
+  await p.screenshot({ path: out + "/" + name + "-restaurant.png" });
+  await p.selectOption("#cat", "home"); await p.waitForTimeout(2000);
+  const home = await p.evaluate(() => ({ cat: window.__lang.state.cat, learned: document.querySelector("#learned-count")?.textContent || "", floors: document.querySelector("#floors")?.innerText || "", roots: Object.fromEntries(Object.entries(window.__lang.sc.roots).map(([k, v]) => [k, v.visible])) }));
+  const homePins = await visPins();
+  ok(home.cat === "home" && home.roots.home === true && home.roots.restaurant === false, name + ": switch back to 🏠 家裡");
+  ok(/\/ 178$/.test(home.learned.trim()) && /B1/.test(home.floors) && /3F/.test(home.floors), name + ": 家裡 counter /178 and floor bar restored (" + home.learned + ")");
+  ok(homePins.length > 0 && !homePins.some((id) => restPins.includes(id)), name + ": no leftover 餐廳 labels in 家裡 (" + homePins.length + ")");
   await p.screenshot({ path: out + "/" + name + ".png" }); ok(errs.length === 0, name + ": 0 console/page errors" + (errs.length ? " -> " + errs.slice(0, 3).join(" | ") : ""));
   await p.close();
 }

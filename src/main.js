@@ -20,10 +20,22 @@ const state = { cat: "home", lang: LANG[saved.lang] ? saved.lang : DEFAULT_LANG,
 const persist = () => localStorage.setItem("langscene.v2", JSON.stringify({ lang: state.lang, labels: state.labels, best: state.quiz.best }));
 const cat = () => CATEGORY[state.cat];
 const L = () => LANG[state.lang];
-const roomOf = (id) => cat().rooms.find((r) => r.id === id);
+const roomOf = (id) => { for (const c of CATEGORIES) { const r = c.rooms.find((x) => x.id === id); if (r) return r; } return undefined; }; // 跨大分類查找（註記／複習跳轉用）
+const catOfRoom = (rid) => CATEGORIES.find((c) => c.rooms.some((r) => r.id === rid))?.id || "home";
+const catObjs = () => OBJECTS.filter((o) => catOfRoom(o.room) === state.cat); // 目前大分類的單字
+// 切換大分類：換 3D 場景、回到該分類總覽
+function switchCategory(cid, reset = true) {
+  if (!CATEGORY[cid] || cid === state.cat) return;
+  state.cat = cid; sc.setCategory(cid); audio.stop(); xrefStack.length = 0;
+  if (reset) { state.floor = null; state.room = null; state.obj = null; state.quiz.target = null; sc.clearSelection(); sc.mark([]); }
+  const sel = $("#cat"); if (sel && sel.value !== cid) sel.value = cid;
+  document.body.classList.toggle("cat-single", !!cat().singleFloor);
+  renderAll();
+}
+const ensureCatOfRoom = (rid) => { const c = catOfRoom(rid); if (c !== state.cat) switchCategory(c, false); };
 const floorRooms = (f) => cat().rooms.filter((r) => !f || r.floor === f);
-const objsIn = (rid) => OBJECTS.filter((o) => !rid || o.room === rid).sort((a, b) => (b.isRoomWord ? 1 : 0) - (a.isRoomWord ? 1 : 0)); // 空間單字排在最前面
-const scopeObjs = () => (state.room ? objsIn(state.room) : state.floor ? OBJECTS.filter((o) => roomOf(o.room).floor === state.floor) : OBJECTS);
+const objsIn = (rid) => catObjs().filter((o) => !rid || o.room === rid).sort((a, b) => (b.isRoomWord ? 1 : 0) - (a.isRoomWord ? 1 : 0)); // 空間單字排在最前面
+const scopeObjs = () => (state.room ? objsIn(state.room) : state.floor ? catObjs().filter((o) => roomOf(o.room).floor === state.floor) : catObjs());
 const W = (o, l = state.lang) => o.w[l] || { text: "—" };
 const lvl = (o, l = state.lang) => o.level?.[l] || LANG[l].badge;
 const badge = (b) => '<span class="badge' + (b === "N5+" ? " plus" : "") + '" title="' + (b === "N5+" ? "居家必備字（不在 N5 字表，句型仍是 N5）" : esc(L().levelName)) + '">' + esc(b) + "</span>";
@@ -50,18 +62,19 @@ const xrefStack = [];
 let xrefNav = false;
 function selectObject(id, fly = true, quiet = false) {
   if (!xrefNav) xrefStack.length = 0;
-  const o = OBJ[id], r = roomOf(o.room); if (state.obj !== id) state.triShow = false; state.obj = id;
+  const o = OBJ[id], r = roomOf(o.room); ensureCatOfRoom(o.room); if (state.obj !== id) state.triShow = false; state.obj = id;
   if (o.isRoomWord) { state.room = o.room; state.floor = r.floor; sc.setView(r.floor, o.room); sc.highlightRoom(o.room); renderNav(); renderLabels(); }
   else if (state.room !== o.room) { state.room = o.room; state.floor = r.floor; sc.setView(r.floor, o.room); renderNav(); renderLabels(); setTimeout(() => sc.focusObject(id, fly), 650); } else sc.focusObject(id, fly);
   sc.mark([]); if (state.tab !== "vocab") setTab("vocab"); else renderVocab();
   if (!quiet) audio.play(wordItem(o)); openPanel(); bmPaint();
 }
 function setFloor(f) { if (!f) setNavOpen(false); xrefStack.length = 0; if (f) { state.isolate = true; sc.setIsolate(true); } state.floor = f; state.room = null; state.obj = null; sc.clearSelection(); sc.mark([]); sc.setView(f, null); renderNav(); renderAll(); }
-function setRoom(id) { setNavOpen(false); xrefStack.length = 0; const r = roomOf(id); state.room = id; state.floor = r.floor; state.obj = null; sc.clearSelection(); sc.mark([]); sc.setView(r.floor, id); renderNav(); renderAll(); }
+function setRoom(id) { setNavOpen(false); xrefStack.length = 0; ensureCatOfRoom(id); const r = roomOf(id); state.room = id; state.floor = r.floor; state.obj = null; sc.clearSelection(); sc.mark([]); sc.setView(r.floor, id); renderNav(); renderAll(); }
 function hideTip() { $("#tooltip").hidden = true; }
 
 // ---------- 頂部 ----------
-$("#cat").innerHTML = CATEGORIES.map((c) => '<option value="' + c.id + '">' + c.emoji + " " + esc(c.zh) + "</option>").join("") + '<option disabled>🍜 餐廳（即將推出）</option><option disabled>🚉 車站（即將推出）</option><option disabled>🛒 超市（即將推出）</option><option disabled>🏢 辦公室（即將推出）</option>';
+$("#cat").innerHTML = CATEGORIES.map((c) => '<option value="' + c.id + '">' + c.emoji + " " + esc(c.zh) + "</option>").join("") + '<option disabled>🚉 車站（即將推出）</option><option disabled>🛒 超市（即將推出）</option><option disabled>🏢 辦公室（即將推出）</option>';
+$("#cat").addEventListener("change", (e) => { const v = e.target.value; if (CATEGORY[v]) switchCategory(v); else e.target.value = state.cat; });
 $("#langs").innerHTML = LANGUAGES.map((l) => '<button class="lang-btn" role="tab" data-lang="' + l.code + '" title="' + esc(l.label + "（" + l.levelName + "）") + '">' + l.flag + ' <span class="nm">' + esc(l.label) + '</span><span class="lv">' + esc(l.badge) + "</span></button>").join("");
 $("#langs").addEventListener("click", (e) => { const b = e.target.closest(".lang-btn"); if (b) setLang(b.dataset.lang); });
 function setLang(code) { xrefStack.length = 0; state.lang = code; sc.setLang(code); persist(); audio.stop(); state.quiz.target = null; renderAll(); }
@@ -72,14 +85,16 @@ function renderTopBtns() { const b = $("#label-btn"); b.classList.toggle("on", s
 document.addEventListener("click", (e) => { const p = e.target.closest('[data-act="peek"]'); if (p) { e.stopPropagation(); p.parentElement.classList.toggle("peek"); } }, true);
 
 function renderNavPill() { const t = $("#nav-toggle"); if (!t) return; const r = state.room ? roomOf(state.room) : null; const f = cat().floors.find((x) => x.id === state.floor);
-  const txt = r ? (r.floor === "G" ? "🌳 " : "🏠 " + r.floor + "・") + r.zh : state.floor ? (f ? f.emoji + " " : "") + (f ? f.zh : state.floor) : "🏠 全棟總覽";
+  const single = !!cat().singleFloor;
+  const txt = r ? (single ? "" : r.floor === "G" ? "🌳 " : "🏠 " + r.floor + "・") + r.zh : state.floor && !single ? (f ? f.emoji + " " : "") + (f ? f.zh : state.floor) : cat().emoji + " " + (cat().overviewZh || "全棟總覽");
   t.textContent = txt + " ▾"; t.setAttribute("aria-expanded", String(document.body.classList.contains("nav-open"))); }
 function setNavOpen(b) { document.body.classList.toggle("nav-open", !!b); renderNavPill(); sc.updateMobileOffset?.(); }
 function renderNav() {
-  const fl = [{ id: null, emoji: "🏠", zh: "全棟總覽" }].concat(cat().floors);
-  $("#floors").innerHTML = fl.map((f) => '<button class="floor-btn' + (state.floor === f.id ? " active" : "") + '" data-floor="' + (f.id || "") + '">' + (f.id === null ? "🏠 " : f.id === "G" ? "🌳 " : "") + esc(f.zh) + "</button>").join("") +
-    (state.floor ? '<button class="floor-btn iso' + (state.isolate ? " on" : "") + '" id="iso-btn" title="只顯示選取的樓層／疊層顯示">' + (state.isolate ? "🔲 只看單層" : "🧱 疊層顯示") + "</button>" : "");
-  $("#rooms").innerHTML = floorRooms(state.floor).map((r) => '<button class="view-btn' + (state.room === r.id ? " active" : "") + '" data-room="' + r.id + '">' + r.emoji + " " + esc(r.zh) + "<small>" + esc(r.name[state.lang]?.text || "") + "</small></button>").join("");
+  const single = !!cat().singleFloor;
+  const fl = [{ id: null, emoji: cat().emoji, zh: cat().overviewZh || "全棟總覽" }].concat(single ? [] : cat().floors);
+  $("#floors").innerHTML = fl.map((f) => '<button class="floor-btn' + (state.floor === f.id ? " active" : "") + '" data-floor="' + (f.id || "") + '">' + (f.id === null ? cat().emoji + " " : f.id === "G" ? "🌳 " : "") + esc(f.zh) + "</button>").join("") +
+    (state.floor && !single ? '<button class="floor-btn iso' + (state.isolate ? " on" : "") + '" id="iso-btn" title="只顯示選取的樓層／疊層顯示">' + (state.isolate ? "🔲 只看單層" : "🧱 疊層顯示") + "</button>" : "");
+  $("#rooms").innerHTML = floorRooms(single ? null : state.floor).map((r) => '<button class="view-btn' + (state.room === r.id ? " active" : "") + '" data-room="' + r.id + '">' + r.emoji + " " + esc(r.zh) + "<small>" + esc(r.name[state.lang]?.text || "") + "</small></button>").join("");
   renderNavPill();
 }
 $("#floors").addEventListener("click", (e) => { const b = e.target.closest(".floor-btn"); if (!b) return; hideTip(); if (b.id === "iso-btn") { state.isolate = !state.isolate; sc.setIsolate(state.isolate); renderNav(); return; } setFloor(b.dataset.floor || null); });
@@ -95,6 +110,7 @@ function renderLabels() {
     if (sc.openBuilding) return h === sc.openBuilding || id === sc.openBuilding;
     if (state.room) return OBJ[id].room === state.room && (!h || OUTDOOR_OPEN.has(id));
     if (state.floor) return roomOf(OBJ[id].room).floor === state.floor && (!h || OUTDOOR_OPEN.has(id));
+    if (cat().singleFloor) return !!OBJ[id] && catOfRoom(OBJ[id].room) === state.cat;
     return roomOf(OBJ[id].room).floor === "G" && !h;
   });
 }
@@ -135,7 +151,7 @@ function renderVocab0() {
     return;
   }
   const rooms = state.room ? [roomOf(state.room)] : floorRooms(state.floor);
-  el.innerHTML = '<div class="room-head"><b>' + (state.room ? rooms[0].emoji + " " + esc(rooms[0].zh) : state.floor ? (state.floor === "G" ? "🌳 戶外" : "🏠 " + state.floor) : "🏠 全棟總覽") + "</b><span>" + esc(state.room ? rooms[0].name[state.lang]?.text : cat().name[state.lang]?.text) + "</span></div>" +
+  el.innerHTML = '<div class="room-head"><b>' + (state.room ? rooms[0].emoji + " " + esc(rooms[0].zh) : state.floor && !cat().singleFloor ? (state.floor === "G" ? "🌳 戶外" : "🏠 " + state.floor) : cat().emoji + " " + (cat().overviewZh || "全棟總覽")) + "</b><span>" + esc(state.room ? rooms[0].name[state.lang]?.text : cat().name[state.lang]?.text) + "</span></div>" +
     '<p class="muted">點物品（或 3D 場景裡的物品）會飛過去並打開學習卡。目前語言：' + lg.flag + " " + esc(lg.label) + " " + esc(lg.levelName) + "</p>" +
     rooms.map((r) => '<div class="room-group">' + (state.room ? "" : "<h4>" + r.emoji + " " + esc(r.zh) + "・" + esc(r.name[state.lang]?.text) + "</h4>") + '<div class="grid">' + objsIn(r.id).map((o) => { const w = W(o); return '<button class="obj-chip' + (lnHas(state.lang, o.id) ? " learned" : "") + '" data-obj="' + o.id + '"><span class="em">' + o.emoji + '</span><span class="t"><b>' + esc(w.text) + (lnHas(state.lang, o.id) ? '<i class="learned-pill">已學習</i>' : "") + '</b>' + (o.isRoomWord ? '<i class="space-pill">空間</i>' : "") + "</b><small>" + (lg.showReading && w.reading !== w.text ? esc(w.reading) : lg.showRomaji ? esc(w.romaji) : "&nbsp;") + "</small>" + (state.lang !== "en" ? '<small class="en-hint">' + esc(o.w.en.text) + "</small>" : "") + "</span></button>"; }).join("") + "</div></div>").join("");
 }
@@ -205,7 +221,7 @@ function flashIcon(b) { b.classList.add("playing"); setTimeout(() => b.classList
 // 情境對話
 function renderDialog() { renderDialog0(); bmPaint(); }
 function renderDialog0() {
-  const el = $("#tab-dialog"); const list = DIALOGUES.filter((d) => state.room ? d.room === state.room : state.floor ? roomOf(d.room).floor === state.floor : true);
+  const el = $("#tab-dialog"); const list = DIALOGUES.filter((d) => catOfRoom(d.room) === state.cat && (state.room ? d.room === state.room : state.floor && !cat().singleFloor ? roomOf(d.room).floor === state.floor : true));
   el.innerHTML = '<div class="toggles"><button class="chip' + (state.listenOnly ? " on" : "") + '" data-act="listen">只聽不看</button>' + (state.lang !== "en" ? '<span class="muted" style="align-self:center">英文提示：右上「👁」或點 EN</span>' : "") + "</div>" +
     '<div class="' + (state.listenOnly ? "listen-only" : "") + '">' +
     list.map((d) => { const r = roomOf(d.room); return '<div class="card dlg" data-d="' + d.id + '"><div class="dlg-head"><b>' + r.emoji + " " + esc(r.zh) + "｜" + esc(d.title) + '</b><button class="bm-btn" data-bm="' + bmKey("dlg", d.id) + '"></button><button class="btn sm warm" data-act="all">▶ 播放整段對話</button></div>' +
@@ -232,20 +248,20 @@ $("#tab-dialog").addEventListener("click", (e) => {
 // 找物品測驗
 function renderQuiz() {
   const q = state.quiz, el = $("#tab-quiz"), lg = L();
-  const scopeTxt = state.room ? roomOf(state.room).zh : state.floor ? (state.floor === "G" ? "戶外" : state.floor) : "全棟";
+  const scopeTxt = state.room ? roomOf(state.room).zh : state.floor && !cat().singleFloor ? (state.floor === "G" ? "戶外" : state.floor) : (cat().singleFloor ? "全廳" : "全棟");
   let body = "";
   if (q.target) { const o = OBJ[q.target], w = W(o);
     body = '<div class="card quiz-q"><div class="muted">請在 3D 場景中點出這個物品 👇</div>' + (q.mode === "see" ? '<div class="big">' + esc(w.text) + "</div>" + (lg.showReading && w.reading !== w.text ? '<div class="reading">' + esc(w.reading) + "</div>" : "") + (lg.showRomaji ? '<div class="romaji">' + esc(w.romaji || "") + "</div>" : "") : '<div class="big">🎧</div><div class="muted">只聽發音模式</div>') +
       '<div class="play-row" style="justify-content:center"><button class="btn" data-act="replay">🔊 再聽一次</button><button class="btn ghost" data-act="slow">🐢 0.7× 慢速</button><button class="btn ghost" data-act="skip">略過（看答案）</button></div><div class="fb ' + (q.fb?.ok ? "ok" : q.fb ? "bad" : "") + '">' + (q.fb ? q.fb.msg : "") + "</div></div>";
   } else body = '<div class="card quiz-q"><div class="big">🎯</div><p class="muted">系統會播放一個' + esc(lg.label) + "單字，請在 3D 場景裡點出對應的物品。建議先「隱藏標籤」再挑戰！</p>" + (q.fb ? '<div class="fb ' + (q.fb.ok ? "ok" : "bad") + '">' + q.fb.msg + "</div>" : "") + '<button class="btn warm" data-act="start" style="margin-top:8px">▶ 開始測驗（' + esc(q.scope === "all" ? "全棟" : scopeTxt) + "）</button></div>";
-  el.innerHTML = '<div class="muted">範圍</div><div class="seg"><button class="chip' + (q.scope === "room" ? " on" : "") + '" data-act="scope" data-v="room">目前範圍（' + esc(scopeTxt) + ')</button><button class="chip' + (q.scope === "all" ? " on" : "") + '" data-act="scope" data-v="all">整棟＋戶外</button></div>' +
+  el.innerHTML = '<div class="muted">範圍</div><div class="seg"><button class="chip' + (q.scope === "room" ? " on" : "") + '" data-act="scope" data-v="room">目前範圍（' + esc(scopeTxt) + ')</button><button class="chip' + (q.scope === "all" ? " on" : "") + '" data-act="scope" data-v="all">' + (cat().singleFloor ? "🍜 全廳" : "整棟＋戶外") + '</button></div>' +
     '<div class="muted">模式</div><div class="seg"><button class="chip' + (q.mode === "see" ? " on" : "") + '" data-act="mode" data-v="see">看字＋聽音</button><button class="chip' + (q.mode === "listen" ? " on" : "") + '" data-act="mode" data-v="listen">🎧 只聽音</button></div>' +
     body + '<div class="score"><div><b>' + q.score + "/" + q.total + "</b><small>答對</small></div><div><b>" + q.streak + "🔥</b><small>連續答對</small></div><div><b>" + q.best + "</b><small>最佳連勝</small></div></div>";
 }
 const wd = (o) => esc(W(o).text) + " " + o.emoji;
 function nextQuestion() {
   const q = state.quiz; if (q.scope === "all" && (state.room || state.floor)) { state.room = null; state.floor = null; sc.setView(null, null); renderNav(); renderLabels(); }
-  const pool = (q.scope === "all" ? OBJECTS : scopeObjs()).filter((o) => o.id !== q.target && !o.isRoomWord); // 空間單字沒有對應的 3D 物品，不出題
+  const pool = (q.scope === "all" ? catObjs() : scopeObjs()).filter((o) => o.id !== q.target && !o.isRoomWord); // 空間單字沒有對應的 3D 物品，不出題
   q.target = pool[Math.floor(Math.random() * pool.length)].id; q.fb = null; sc.clearSelection(); state.obj = null; renderQuiz(); audio.play(wordItem(OBJ[q.target]));
 }
 function answerQuiz(id) {
@@ -265,7 +281,7 @@ $("#tab-quiz").addEventListener("click", (e) => {
 
 function renderAll() {
   const lg = L(); document.querySelectorAll(".lang-btn").forEach((b) => b.classList.toggle("active", b.dataset.lang === state.lang));
-  $("#subtitle").textContent = cat().emoji + " " + cat().zh + "（B1～3F＋陽台＋電梯＋前院＋停車場）・正在學 " + lg.flag + " " + lg.label + "（" + lg.levelName + "）";
+  $("#subtitle").textContent = cat().emoji + " " + cat().zh + "（" + (cat().subtitle || "B1～3F＋陽台＋電梯＋前院＋停車場") + "）・正在學 " + lg.flag + " " + lg.label + "（" + lg.levelName + "）";
   renderNav(); renderLabels(); renderTopBtns();
   if (state.tab === "vocab") renderVocab(); else if (state.tab === "dialog") renderDialog(); else renderQuiz();
   bmPaint(); syncInteriorFab(); syncPanelHint(); rvCountBadge(); learnedCountPaint();
@@ -392,7 +408,7 @@ let rvLang = null, rvShowAll = false, rvReveal = new Set(), rvPlayTok = 0;
 const rvItem = (lang, kind, id, i) => kind === "dl" ? { src: audio.lineSrc(lang, id, i), text: DIALOGUES.find((d) => d.id === id)?.lines[i]?.[lang]?.text, speechLang: LANG[lang].speechLang } : { src: audio.phraseSrc(lang, id, i), text: OBJ[id]?.ph[i]?.[lang]?.text, speechLang: LANG[lang].speechLang };
 const rvDictItem = (lang, id, i) => ({ src: audio.dictSrc(lang, id, i), text: OBJ[id]?.ph[i]?.[lang]?.dictText, speechLang: LANG[lang].speechLang });
 function rvValid(key) { const p = rvParse(key); if (!LANG[p.lang]) return false; if (p.kind === "ph") return !!OBJ[p.id]?.ph[p.i]; if (p.kind === "dl") return !!DIALOGUES.find((d) => d.id === p.id)?.lines[p.i]; return false; }
-function learnedCountPaint() { const e = $("#learned-count"); if (!e) return; const n = OBJECTS.filter((o) => lnHas(state.lang, o.id)).length; e.textContent = "✅ 已學習 " + n + " / " + OBJECTS.length; e.title = L().label + "已學習 " + n + " 個，共 " + OBJECTS.length + " 個單字（依語言分開計算）"; }
+function learnedCountPaint() { const e = $("#learned-count"); if (!e) return; const CO = catObjs(); const n = CO.filter((o) => lnHas(state.lang, o.id)).length; const all = OBJECTS.filter((o) => lnHas(state.lang, o.id)).length; e.textContent = "✅ 已學習 " + n + " / " + CO.length; e.title = L().label + "・" + cat().emoji + " " + cat().zh + "：已學習 " + n + " 個，共 " + CO.length + " 個單字；全部分類合計 " + all + " / " + OBJECTS.length + "（依語言分開計算）"; }
 function rvCountBadge() { const n = rvKeys(state.lang).filter(rvValid).length; const c = $("#rv-count"); if (c) c.textContent = n ? String(n) : ""; const b = $("#rv-top"); if (b) b.title = "不熟句子複習清單（" + L().label + " " + n + " 句・依語言分開）"; }
 function openRvModal() { rvLang = state.lang; rvShowAll = false; rvReveal = new Set(); $("#rv-modal").hidden = false; renderRvModal(); }
 function closeRvModal() { $("#rv-modal").hidden = true; rvPlayTok++; audio.stop(); }

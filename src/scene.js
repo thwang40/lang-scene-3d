@@ -3,8 +3,10 @@ import * as THREE from "three";
 import { OrbitControls } from "three/examples/jsm/controls/OrbitControls.js";
 import { RoomEnvironment } from "three/examples/jsm/environments/RoomEnvironment.js";
 import { buildHome } from "./models/home.js";
+import { buildRestaurant } from "./models/restaurant.js";
+import { CATEGORY } from "./data/categories.js";
 import { createAnimator } from "./animations.js";
-const BUILDERS = { home: buildHome }; // 新的大分類場景在這裡登錄
+const BUILDERS = { home: buildHome, restaurant: buildRestaurant }; // 新的大分類場景在這裡登錄
 
 export function createScene(canvas, category, { onPick, onHover } = {}) {
   const renderer = new THREE.WebGLRenderer({ canvas, antialias: true, alpha: true, preserveDrawingBuffer: false });
@@ -21,32 +23,46 @@ export function createScene(canvas, category, { onPick, onHover } = {}) {
   const key = new THREE.DirectionalLight("#fff4e2", 2.3); key.position.set(10, 22, 14); key.castShadow = true; key.shadow.mapSize.set(2048, 2048);
   Object.assign(key.shadow.camera, { left: -32, right: 64, top: 36, bottom: -54, near: 1, far: 145 }); key.shadow.bias = -0.0004; key.shadow.normalBias = 0.02; scene.add(key);
   const fill = new THREE.DirectionalLight("#9fc2ff", 0.5); fill.position.set(-10, 8, -6); scene.add(fill);
-  const root = new THREE.Group(); scene.add(root);
-  const { rooms, objects, floors, H } = BUILDERS[category.builder](root, category);
+  const roots = {}; const rootOf = (cid) => { if (!roots[cid]) { roots[cid] = new THREE.Group(); roots[cid].name = "cat-" + cid; scene.add(roots[cid]); } return roots[cid]; };
+  let root = rootOf(category.id); let catId = category.id;
+  const built = BUILDERS[category.builder](root, category);
+  let rooms = built.rooms, objects = built.objects, floors = built.floors, H = built.H;
   scene.updateMatrixWorld(true);
-  const roomFloor = Object.fromEntries(category.rooms.map((r) => [r.id, r.floor]));
-  const meshRoom = []; for (const [rid, g] of Object.entries(rooms)) g.traverse((m) => { if (m.isMesh && !m.userData.hit) { m.material = m.material.clone(); m.userData.base = m.material.color.clone(); m.userData.baseE = m.material.emissive.clone(); m.userData.baseEI = m.material.emissiveIntensity; let p = m.parent; while (p && !p.userData.objId && p !== root) p = p.parent; meshRoom.push([m, rid, p && p.userData.objId]); } });
-  for (const e of meshRoom) if (!e[2]) { const s = new THREE.Box3().setFromObject(e[0]).getSize(new THREE.Vector3()); e[0].userData.flat = s.y < 0.3 && s.x * s.z > 1; } // 地板／地面薄片：空間單字的柔和高亮用
-  const anchors = {}; for (const [id, g] of Object.entries(objects)) { const bb = new THREE.Box3().setFromObject(g); anchors[id] = new THREE.Vector3((bb.min.x + bb.max.x) / 2, bb.max.y + 0.18, (bb.min.z + bb.max.z) / 2); g.userData.center = bb.getCenter(new THREE.Vector3()); g.userData.size = bb.getSize(new THREE.Vector3()).length(); g.userData.minY = bb.min.y; }
-  const anim = createAnimator(scene, objects);
+  let roomFloor = {};
+  const meshRoom = [];
+  const anchors = {};
+  const allObjects = {}; // 所有已建立分類的物品（動畫器共用；動畫只會播放目前分類的物品）
+  const cats = {}; // cid → { rooms, objects, floors, H, roomFloor, category }
+  function prepCategory(cid, b, rt, cat) {
+    const mr = [];
+    for (const [rid, g] of Object.entries(b.rooms)) g.traverse((m) => { if (m.isMesh && !m.userData.hit) { m.material = m.material.clone(); m.userData.base = m.material.color.clone(); m.userData.baseE = m.material.emissive.clone(); m.userData.baseEI = m.material.emissiveIntensity; let p = m.parent; while (p && !p.userData.objId && p !== rt) p = p.parent; mr.push([m, rid, p && p.userData.objId]); } });
+    for (const e of mr) if (!e[2]) { const s = new THREE.Box3().setFromObject(e[0]).getSize(new THREE.Vector3()); e[0].userData.flat = s.y < 0.3 && s.x * s.z > 1; } // 地板／地面薄片：空間單字的柔和高亮用
+    for (const [id, g] of Object.entries(b.objects)) { const bb = new THREE.Box3().setFromObject(g); anchors[id] = new THREE.Vector3((bb.min.x + bb.max.x) / 2, bb.max.y + 0.18, (bb.min.z + bb.max.z) / 2); g.userData.center = bb.getCenter(new THREE.Vector3()); g.userData.size = bb.getSize(new THREE.Vector3()).length(); g.userData.minY = bb.min.y; }
+    meshRoom.push(...mr); Object.assign(allObjects, b.objects);
+    cats[cid] = { ...b, roomFloor: Object.fromEntries(cat.rooms.map((r) => [r.id, r.floor])), category: cat, meshRoom: mr };
+  }
+  prepCategory(category.id, built, root, category);
+  roomFloor = cats[category.id].roomFloor;
+  const anim = createAnimator(scene, allObjects);
   const outline = new THREE.LineLoop(new THREE.BufferGeometry(), new THREE.LineBasicMaterial({ color: "#ffc35a", transparent: true, opacity: 0.9 })); outline.visible = false; scene.add(outline);
 
   const v3 = (x, y, z) => new THREE.Vector3(x, y, z);
-  const VIEWS = { B1: { pos: v3(10.5, 10.5, 15.5), target: v3(2.0, -3.2, 0.3) }, all: { pos: v3(66, 56, 86), target: v3(31.0, 1.0, 19.0) }, G: { pos: v3(62, 52, 82), target: v3(31.0, 0.4, 19.5) }, "1F": { pos: v3(10.5, 13.5, 15.5), target: v3(2.0, 0, 0.3) }, "2F": { pos: v3(12.5, 16.5, 16), target: v3(3.0, H, 0.3) }, "3F": { pos: v3(10.5, 18.5, 15), target: v3(1.5, 2 * H, -0.5) } };
-  camera.position.copy(VIEWS.all.pos); controls.target.copy(VIEWS.all.target);
+  const VIEWS_HOME = { B1: { pos: v3(10.5, 10.5, 15.5), target: v3(2.0, -3.2, 0.3) }, all: { pos: v3(66, 56, 86), target: v3(31.0, 1.0, 19.0) }, G: { pos: v3(62, 52, 82), target: v3(31.0, 0.4, 19.5) }, "1F": { pos: v3(10.5, 13.5, 15.5), target: v3(2.0, 0, 0.3) }, "2F": { pos: v3(12.5, 16.5, 16), target: v3(3.0, H, 0.3) }, "3F": { pos: v3(10.5, 18.5, 15), target: v3(1.5, 2 * H, -0.5) } };
+  const viewsOf = () => (category.views ? Object.fromEntries(Object.entries(category.views).map(([k, v]) => [k, { pos: v3(...v.pos), target: v3(...v.target) }])) : VIEWS_HOME);
+  camera.position.copy(VIEWS_HOME.all.pos); controls.target.copy(VIEWS_HOME.all.target);
   let fly = null; const ease = (t) => (t < 0.5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2);
   function flyTo(pos, target, dur = 1000) { fly = { p0: camera.position.clone(), t0: controls.target.clone(), p1: pos, t1: target, start: performance.now(), dur }; }
   let activeRoom = null, activeFloor = null, dimT = 0, dimCur = 0, isolate = true;
   // 樓層可見度：1F 隱藏 2F/3F；2F 隱藏 3F；前院/3F/全棟 全部顯示
   let shadowDirty = true;
-  function applyFloor(f) { shadowDirty = true; if (isolate && f) { for (const [id, g] of Object.entries(floors)) g.visible = id === f; return; } const hide = f === "B1" ? ["G", "1F", "2F", "3F"] : f === "1F" ? ["2F", "3F"] : f === "2F" ? ["3F"] : []; for (const [id, g] of Object.entries(floors)) g.visible = !hide.includes(id); }
+  function applyFloor(f) { shadowDirty = true; if (category.singleFloor) { for (const g of Object.values(floors)) g.visible = true; return; } if (isolate && f) { for (const [id, g] of Object.entries(floors)) g.visible = id === f; return; } const hide = f === "B1" ? ["G", "1F", "2F", "3F"] : f === "1F" ? ["2F", "3F"] : f === "2F" ? ["3F"] : []; for (const [id, g] of Object.entries(floors)) g.visible = !hide.includes(id); }
   const floorY = (fid) => floors[fid].position.y;
-  function roomView(r) { if (r.id === "street") return { pos: v3(34, 32, 50), target: v3(17.5, 0.4, 14.0) }; if (r.id === "neighbors") return { pos: v3(38, 35, 58), target: v3(17.0, 1.0, 11.5) }; if (r.id === "town") return { pos: v3(62, 46, 74), target: v3(38.0, 1.0, 21.0) }; const [x0, z0, x1, z1] = r.bounds; const y = floorY(r.floor); const c = v3((x0 + x1) / 2, y + 0.4, (z0 + z1) / 2); const s = Math.max(x1 - x0, z1 - z0) * (r.id === "third_floor" ? 0.75 : 1); return { pos: c.clone().add(v3(s * 0.32, s * 0.95 + 2.2, s * 0.95 + 2.4)), target: c }; }
+  function roomView(r) { if (r.view) return { pos: v3(...r.view.pos), target: v3(...r.view.target) }; if (r.id === "street") return { pos: v3(34, 32, 50), target: v3(17.5, 0.4, 14.0) }; if (r.id === "neighbors") return { pos: v3(38, 35, 58), target: v3(17.0, 1.0, 11.5) }; if (r.id === "town") return { pos: v3(62, 46, 74), target: v3(38.0, 1.0, 21.0) }; const [x0, z0, x1, z1] = r.bounds; const y = floorY(r.floor); const c = v3((x0 + x1) / 2, y + 0.4, (z0 + z1) / 2); const s = Math.max(x1 - x0, z1 - z0) * (r.id === "third_floor" ? 0.75 : 1); return { pos: c.clone().add(v3(s * 0.32, s * 0.95 + 2.2, s * 0.95 + 2.4)), target: c }; }
   function setView(floor, roomId) {
     activeFloor = floor || null; activeRoom = roomId || null; setOpenBuilding(null); applyFloor(activeFloor);
     const r = category.rooms.find((x) => x.id === roomId);
     if (r) { const v = roomView(r); flyTo(v.pos, v.target); const [x0, z0, x1, z1] = r.bounds; const y = floorY(r.floor) + 0.04; outline.geometry.setFromPoints([[x0, z0], [x1, z0], [x1, z1], [x0, z1]].map(([x, z]) => v3(x, y, z))); outline.visible = true; }
-    else { const v = VIEWS[floor || "all"]; flyTo(v.pos.clone(), v.target.clone()); outline.visible = false; }
+    else { const v = viewsOf()[floor || "all"] || viewsOf().all; flyTo(v.pos.clone(), v.target.clone()); outline.visible = false; }
     dimT = r ? 1 : 0;
   }
   const shown = (o) => { for (let p = o; p; p = p.parent) if (!p.visible) return false; return true; };
@@ -68,8 +84,9 @@ export function createScene(canvas, category, { onPick, onHover } = {}) {
   function flash(id, ok) { const g = objects[id]; if (g) g.userData.flash = { t: performance.now(), ok }; }
 
   const layer = document.getElementById("labels"); const pins = {};
-  for (const id of Object.keys(objects)) { const el = document.createElement("button"); el.className = "pin"; el.dataset.id = id; el.addEventListener("click", (e) => { e.stopPropagation(); onPick?.(id); }); layer.appendChild(el); pins[id] = el; }
-  const pinState = {}; for (const id of Object.keys(pins)) pinState[id] = {};
+  function addPins(ids) { for (const id of ids) { if (pins[id]) continue; const el = document.createElement("button"); el.className = "pin"; el.dataset.id = id; el.addEventListener("click", (e) => { e.stopPropagation(); onPick?.(id); }); layer.appendChild(el); pins[id] = el; pinState[id] = {}; } }
+  const pinState = {};
+  addPins(Object.keys(objects));
   let labelVer = 0;
   const visVer = () => { let k = ""; for (const id in floors) k += floors[id].visible ? 1 : 0; for (const id in rooms) k += rooms[id].visible ? 1 : 0; return k; };
   let labelsOn = true, labelFilter = null;
@@ -117,7 +134,7 @@ export function createScene(canvas, category, { onPick, onHover } = {}) {
     const matStatic = matKey === frame.matKey && !selected && !marked.size && !flashing && !animEmissive && !roomHi; frame.matKey = matKey;
     if (!matStatic) for (const [m, rid, oid] of meshRoom) {
       const f = activeRoom && rid !== activeRoom ? 1 - 0.72 * dimCur : 1; m.material.color.copy(m.userData.base).multiplyScalar(f);
-      let e = null, ei = 0; const fl = oid && objects[oid].userData.flash;
+      let e = null, ei = 0; const fl = oid && allObjects[oid].userData.flash;
       if (m.userData.animE) { e = m.userData.animE; ei = m.userData.animEI; }
       else if (fl && now - fl.t < 900) { e = fl.ok ? cOk : cBad; ei = 0.6 * (1 - (now - fl.t) / 900) + 0.2; }
       else if (oid && oid === selected) { e = cSel; ei = 0.34 + 0.34 * pulse; }
@@ -129,7 +146,7 @@ export function createScene(canvas, category, { onPick, onHover } = {}) {
       // 只在相機／畫面尺寸／篩選條件改變時才重新投影；隱藏的標籤不投影，也不重複寫 DOM
       const camKey = camera.matrixWorld.elements.join(",") + "|" + camera.projectionMatrix.elements.join(",") + "|" + w + "x" + h + "|" + selected + "|" + [...marked].join(",") + "|" + labelVer + "|" + visVer();
       if (camKey !== frame.camKey) { frame.camKey = camKey;
-        for (const [id, el] of Object.entries(pins)) { const st = pinState[id]; const show = (!labelFilter || labelFilter(id) || id === selected) && shown(objects[id]);
+        for (const [id, el] of Object.entries(pins)) { const st = pinState[id]; const show = (!labelFilter || labelFilter(id) || id === selected) && !!objects[id] && shown(objects[id]);
           if (show) tmp.copy(anchors[id]).project(camera);
           if (!show || tmp.z > 1 || !el.innerHTML) { if (st.disp !== "none") { el.style.display = "none"; st.disp = "none"; } continue; }
           if (st.disp !== "") { el.style.display = ""; st.disp = ""; }
@@ -143,6 +160,21 @@ export function createScene(canvas, category, { onPick, onHover } = {}) {
   }
   requestAnimationFrame(frame);
   function setIsolate(b) { isolate = !!b; applyFloor(activeFloor); }
-  function setLang(code) { for (const g of Object.values(objects)) g.userData.setBrand?.(code); }
-  return { setView, setIsolate, setLang, get isolate() { return isolate; }, focusObject, clearSelection, highlightRoom, mark, flash, setLabels, setLabelsVisible, setLabelFilter, objects, floors, anim, roomFloor, get activeRoom() { return activeRoom; }, get activeFloor() { return activeFloor; }, get openBuilding() { return openBuilding; }, updateMobileOffset, get viewShift() { return viewShift; }, setOpenBuilding, enterBuilding, exitBuilding, camera, controls, renderer };
+  function setLang(code) { curLang = code; for (const g of Object.values(allObjects)) g.userData.setBrand?.(code); }
+  // 大分類切換：第一次切到某分類時才建立它的 3D 場景；之後只切換顯示／隱藏，並把 rooms/objects/floors 指向該分類
+  function setCategory(cid) {
+    if (cid === catId || !CATEGORY[cid]) return;
+    anim.stop(); fly = null;
+    if (!cats[cid]) { const cat = CATEGORY[cid], rt = rootOf(cid); const b = BUILDERS[cat.builder](rt, cat); scene.updateMatrixWorld(true); prepCategory(cid, b, rt, cat); addPins(Object.keys(b.objects)); for (const g of Object.values(b.objects)) g.userData.setBrand?.(curLang); }
+    for (const [k, rt] of Object.entries(roots)) rt.visible = k === cid;
+    catId = cid; root = roots[cid]; category = cats[cid].category;
+    rooms = cats[cid].rooms; objects = cats[cid].objects; floors = cats[cid].floors; H = cats[cid].H; roomFloor = cats[cid].roomFloor;
+    selected = null; roomHi = null; marked = new Set(); openBuilding = null; activeRoom = null; activeFloor = null; dimT = 0; dimCur = 0; isolate = true;
+    outline.visible = false; hoverId = null;
+    for (const [id, el] of Object.entries(pins)) { el.style.display = "none"; pinState[id].disp = "none"; }
+    labelVer++; shadowDirty = true; renderer.shadowMap.needsUpdate = true;
+    const v = viewsOf().all; camera.position.copy(v.pos); controls.target.copy(v.target); controls.update();
+  }
+  let curLang = null;
+  return { setCategory, get category() { return catId; }, get roots() { return roots; }, setView, setIsolate, setLang, get isolate() { return isolate; }, focusObject, clearSelection, highlightRoom, mark, flash, setLabels, setLabelsVisible, setLabelFilter, objects, floors, anim, roomFloor, get activeRoom() { return activeRoom; }, get activeFloor() { return activeFloor; }, get openBuilding() { return openBuilding; }, updateMobileOffset, get viewShift() { return viewShift; }, setOpenBuilding, enterBuilding, exitBuilding, camera, controls, renderer };
 }

@@ -33,5 +33,19 @@ export const CATEGORIES = [
       { id: "third_floor", floor: "3F", zh: "三樓・書房", emoji: "🎸", bounds: [-7, -5, 3, 5], name: { ja: J("三階", "さんがい", "sangai"), id: { text: "Lantai Tiga" }, en: { text: "Third Floor" } } },
     ],
   },
+  {
+    id: "restaurant", zh: "餐廳", emoji: "🍜", builder: "restaurant", singleFloor: true, overviewZh: "全廳總覽",
+    subtitle: "入口候位＋用餐座位＋料理餐點＋吧台出餐＋結帳洗手間",
+    name: { ja: J("レストラン", "レストラン", "resutoran"), id: { text: "Restoran" }, en: { text: "Restaurant" } },
+    views: { all: { pos: [11, 13.5, 19], target: [0, 0.4, 0.3] }, R: { pos: [11, 13.5, 19], target: [0, 0.4, 0.3] } },
+    floors: [{ id: "R", zh: "餐廳", emoji: "🍜", level: 0 }],
+    rooms: [
+      { id: "rest_entrance", floor: "R", zh: "入口・候位區", emoji: "🚪", bounds: [-8, 4.2, 8, 7.6], view: { pos: [-2.2, 6.2, 0.6], target: [-1.6, 0.5, 5.8] }, name: { ja: J("入口・待合", "いりぐち・まちあい", "iriguchi machiai"), id: { text: "Pintu Masuk" }, en: { text: "Entrance & Waiting" } } },
+      { id: "rest_dining", floor: "R", zh: "用餐座位區", emoji: "🪑", bounds: [-8, -1.4, 0.4, 4.2], view: { pos: [-1.5, 3.4, 2.9], target: [-1.6, 0.7, -0.45] }, name: { ja: J("客席", "きゃくせき", "kyakuseki"), id: { text: "Area Meja Makan" }, en: { text: "Dining Area" } } },
+      { id: "rest_food", floor: "R", zh: "料理・餐點區", emoji: "🍜", bounds: [-4.4, 1.8, -2.0, 3.4], view: { pos: [-2.6, 3.2, 5.6], target: [-3.2, 0.75, 2.6] }, name: { ja: J("料理", "りょうり", "ryouri"), id: { text: "Hidangan" }, en: { text: "Food & Drinks" } } },
+      { id: "rest_counter", floor: "R", zh: "吧台・出餐口", emoji: "🍳", bounds: [-5.2, -6, 2.4, -3.2], view: { pos: [-1.2, 4.4, 1.2], target: [-1.6, 1.0, -5.0] }, name: { ja: J("カウンター", "カウンター", "kauntaa"), id: { text: "Konter" }, en: { text: "Counter & Kitchen" } } },
+      { id: "rest_checkout", floor: "R", zh: "結帳櫃檯・洗手間", emoji: "🧾", bounds: [4.4, -6, 8, 5.4], view: { pos: [1.0, 8.2, 4.6], target: [6.3, 0.5, -0.8] }, name: { ja: J("レジ・トイレ", "レジ・トイレ", "reji toire"), id: { text: "Kasir & Toilet" }, en: { text: "Checkout & Restroom" } } },
+    ],
+  },
 ];
 export const CATEGORY = Object.fromEntries(CATEGORIES.map((c) => [c.id, c]));
