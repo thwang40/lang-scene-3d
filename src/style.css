@@ -404,3 +404,5 @@ body.log-open #learned-count,body.log-open #interior-fab,body.log-open #nav,body
   .sl-body{flex-wrap:wrap}
   .sl-acts{width:100%;justify-content:flex-end}
 }
+@media (max-width:1700px){.view-tab span{display:none}.view-tab{padding:6px 9px}}
+@media (min-width:861px) and (max-width:1760px){.brand p{display:none}}
