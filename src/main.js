@@ -10,6 +10,7 @@ import { ST, stOnChange, stReplace, rvKey, rvHas, rvToggle, rvDel, rvKeys, rvPar
 import { xrefFor } from "./data/crossref.js";
 import { GRAMMAR } from "./data/grammar.js";
 import { initSync, syncNow, signIn, signOutSync, notifyLocalChange, syncState } from "./sync.js";
+import { createStudyLog } from "./studylog.js";
 
 const $ = (s) => document.querySelector(s);
 const esc = (s) => String(s ?? "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]);
@@ -317,6 +318,7 @@ function bmBtnPaint(b, key) {
 function bmPaint() {
   document.querySelectorAll("[data-bm]").forEach((b) => { bmBtnPaint(b, b.dataset.bm); b.closest(".ph-block, .dlg, .card")?.classList.toggle("bm-on", !!BM.items[b.dataset.bm]); });
   const n = bmNewest().length; $("#bm-count").textContent = n ? String(n) : "";
+  studyLog?.render();
   if (!$("#bm-modal").hidden) renderBmModal();
 }
 function renderBmModal() {
@@ -326,9 +328,9 @@ function renderBmModal() {
   $("#bm-list").innerHTML = keys.length ? keys.map((k, i) => { const it = BM.items[k], lb = bmLabel(k); const kind = it.kind === "dlg" ? "對話" : it.kind === "ph" ? "短句" : "單字";
     return '<div class="bm-row' + (i ? "" : " latest") + '"><button class="bm-go" data-bma="go" data-k="' + esc(k) + '"><span class="tm">🏷 ' + esc(bmTime(it.t)) + ' <em>' + kind + "</em></span>" + (lb.f ? lb.f + " " : "") + '<span class="bm-a">' + esc(lb.a || "") + '</span><span class="bm-b">' + esc(lb.b || "") + ' <span class="bm-arrow">›</span></span></button><button class="bm-x" data-bma="x" data-k="' + esc(k) + '" title="刪除這個註記" aria-label="刪除這個註記">×</button></div>'; }).join("")
     : '<div class="bm-empty"><div>🏷 ' + (all.length ? "這個語言還沒有註記" : "尚未建立任何時間註記") + '</div><div class="bm-hint">在單字卡、短句或情境對話上按 🏷，就會記下日期時間。</div></div>';
-  $("#bm-foot").innerHTML = !all.length ? '<button class="btn sm ghost" data-bma="close">關閉</button>'
+  $("#bm-foot").innerHTML = !all.length ? '<button class="btn sm" data-bma="log">📅 學習紀錄</button><button class="btn sm ghost" data-bma="close">關閉</button>'
     : bmClearArm ? '<span class="bm-confirm">確定要清除全部？</span><button class="btn sm danger" data-bma="clearyes">確定清除</button><button class="btn sm ghost" data-bma="clearno">取消</button>'
-    : '<button class="btn sm ghost" data-bma="clear">清除全部</button><button class="btn sm" data-bma="close">關閉</button>';
+    : '<button class="btn sm ghost" data-bma="clear">清除全部</button><button class="btn sm" data-bma="log">📅 學習紀錄</button><button class="btn sm" data-bma="close">關閉</button>';
 }
 function openBmModal() { closeBmAsk(); bmClearArm = false; $("#bm-modal").hidden = false; renderBmModal(); renderSync(); }
 function closeBmModal() { $("#bm-modal").hidden = true; bmClearArm = false; }
@@ -365,6 +367,7 @@ document.addEventListener("click", (e) => {
     else if (act === "x") { bmDel(key); bmToast("🏷 已刪除這個註記"); bmPaint(); }
     else if (act === "all") openBmModal();
     else if (act === "close") closeBmModal();
+    else if (act === "log") { closeBmModal(); studyLog?.open(); }
     else if (act === "filter") { bmFilter = key; renderBmModal(); }
     else if (act === "clear") { bmClearArm = true; renderBmModal(); }
     else if (act === "clearno") { bmClearArm = false; renderBmModal(); }
@@ -402,7 +405,7 @@ initSync({
   getStore: () => ({ items: { ...BM.items }, tomb: { ...BM.tomb } }),
   applyStore: (st) => { bmReplace(st); bmPaint(); },
   getStudy: () => ({ review: { items: { ...ST.review.items }, tomb: { ...ST.review.tomb } }, learned: { items: { ...ST.learned.items }, tomb: { ...ST.learned.tomb } } }),
-  applyStudy: (kind, st) => { stReplace(kind, st); renderAll(); if (!$("#rv-modal").hidden) renderRvModal(); },
+  applyStudy: (kind, st) => { stReplace(kind, st); renderAll(); studyLog?.render(); if (!$("#rv-modal").hidden) renderRvModal(); },
   onStatus: (st) => { syncSt = st; renderSync(); const em = st.user ? st.user.email : ""; if (syncWasUser !== null && em && em !== syncWasUser) bmToast("已登入，時間註記開始同步・" + em); syncWasUser = em; },
 });
 // ---------- v10：不熟句子複習清單 ⭐ ＋ 已學習單字 ✅（皆依語言 ja / id / en 分開記錄，雲端同步於 users/{uid}/apps/lang-scene-3d） ----------
@@ -484,7 +487,7 @@ document.addEventListener("click", (e) => {
   if (e.target.id === "rv-modal") closeRvModal();
 });
 document.addEventListener("keydown", (e) => { if (e.key === "Escape" && !$("#rv-modal").hidden) closeRvModal(); });
-stOnChange(() => { notifyLocalChange(); rvCountBadge(); });
+stOnChange(() => { notifyLocalChange(); rvCountBadge(); studyLog?.render(); });
 window.__lang.bm = () => ({ keys: bmNewest(), items: BM.items });
 window.__lang.study = () => JSON.parse(JSON.stringify(ST));
 window.__lang.syncState = syncState;
@@ -499,6 +502,7 @@ function placeLearnedCount() {
   const tb = document.querySelector(".topbar"), lc = $("#learned-count"); if (!tb || !lc) return;
   const bottom = tb.getBoundingClientRect().bottom;
   lc.style.top = Math.round(bottom + 8) + "px";
+  document.documentElement.style.setProperty("--tb-bottom", Math.round(bottom) + "px");
   const fab = $("#interior-fab"); if (fab) fab.style.top = Math.round(bottom + 8 + lc.offsetHeight + 8) + "px";
 }
 {
@@ -511,3 +515,21 @@ function placeLearnedCount() {
 }
 
 $("#interior-fab")?.addEventListener("click", (e) => toggleInterior(e.currentTarget.dataset.bid));
+
+// ---------- v23：📅 學習紀錄（左側月曆＋右側三天學習清單；資料＝🏷 時間註記，可選擇一併顯示 ✅ 已學習） ----------
+var studyLog = null;
+{
+  const catLabelOfRoom = (rid) => { const c = CATEGORY[catOfRoom(rid)]; const t = c ? CATEGORY[topOf(c.id)] || c : null; return t ? t.emoji + " " + t.zh : ""; };
+  studyLog = createStudyLog({
+    $, OBJ, roomOf, catLabelOfRoom, LANG, LANGUAGES, DIALOGUES, audio,
+    wordItem: (o, l) => ({ src: audio.wordSrc(l, o.id), text: W(o, l).text, speechLang: LANG[l].speechLang }),
+    phraseItem: (o, i, l) => ({ src: audio.phraseSrc(l, o.id, i), text: o.ph[i][l]?.text, speechLang: LANG[l].speechLang }),
+    dictItem: (o, i, l) => ({ src: audio.dictSrc(l, o.id, i), text: o.ph[i][l]?.dictText, speechLang: LANG[l].speechLang }),
+    lineItem: (d, i, l) => ({ src: audio.lineSrc(l, d.id, i), text: d.lines[i][l]?.text, speechLang: LANG[l].speechLang }),
+    goMark: (key) => bmGo(key),
+    goLearned: (key) => { const [lang, ...rest] = key.split(":"); const id = rest.join(":"); if (!OBJ[id]) return; if (lang !== state.lang && LANG[lang]) setLang(lang); state.isolate = true; sc.setIsolate(true); if (innerWidth <= 860) document.body.classList.remove("panel-min", "panel-max"); state.tab = "vocab"; document.querySelectorAll(".tab").forEach((b) => b.classList.toggle("active", b.dataset.tab === "vocab")); for (const k of ["vocab", "dialog", "quiz"]) $("#tab-" + k).hidden = k !== "vocab"; state.room = null; selectObject(id, true, true); },
+    toast: (m) => bmToast(m),
+    afterDelete: () => { bmPaint(); learnedCountPaint(); renderAll(); },
+  });
+  window.__lang.studyLog = studyLog;
+}

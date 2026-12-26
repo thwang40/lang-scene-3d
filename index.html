@@ -14,6 +14,7 @@
 <div id="loading">載入 3D 家裡中…</div>
 <header class="topbar">
   <div class="brand"><svg width="30" height="30" viewBox="0 0 64 64"><use href="#logo" /></svg><div><h1>3D 語言情境學習</h1><p id="subtitle">點 3D 物品學單字・情境對話・找物品測驗</p></div></div>
+  <div class="view-tabs" id="view-tabs" role="tablist" aria-label="頁面切換"><button type="button" class="view-tab on" data-view="3d" role="tab" aria-selected="true" title="3D 學習">🗺️ <span>3D 學習</span></button><button type="button" class="view-tab" data-view="log" role="tab" aria-selected="false" title="學習紀錄：月曆＋三天學習清單">📅 <span>學習紀錄</span></button></div>
   <label class="cat"><span>大分類</span><select id="cat"></select></label>
   <div class="langs" id="langs" role="tablist" aria-label="學習語言"></div>
   <button id="en-btn" class="tool-btn" title="顯示／隱藏英文提示">👁 <span>顯示英文提示</span></button>
@@ -22,6 +23,19 @@
   <button id="rv-top" class="tool-btn rv-top" data-rva="all" title="不熟句子複習清單（依語言分開）">⭐<span id="rv-count"></span></button>
   <button id="bm-top" class="tool-btn bm-top" data-bma="all" title="全部時間註記">🏷<span id="bm-count"></span></button>
 </header>
+<section id="studylog" class="studylog" hidden aria-label="學習紀錄">
+  <div class="sl-wrap">
+    <aside class="sl-cal" id="sl-cal" aria-label="行事曆月曆"></aside>
+    <div class="sl-main">
+      <div class="sl-head">
+        <div class="sl-title"><h2>📅 學習紀錄</h2><span class="sl-range" id="sl-range"></span><span class="sl-total" id="sl-total"></span></div>
+        <div class="sl-navs"><button class="sl-nav" data-sl="prev3">‹ 前三天</button><button class="sl-today" data-sl="back-today">回到今天</button><button class="sl-nav" data-sl="next3">後三天 ›</button><button class="sl-nav sl-to3d" data-sl="to3d">🗺️ 回 3D</button></div>
+      </div>
+      <div class="sl-filters" id="sl-filters"></div>
+      <div class="sl-days" id="sl-days"></div>
+    </div>
+  </div>
+</section>
 <nav class="views" id="nav" aria-label="樓層與房間"><button id="nav-toggle" class="nav-pill" aria-expanded="false"></button><div class="rtypes" id="rtypes" hidden></div><div class="floors" id="floors"></div><div class="rooms" id="rooms"></div><button id="nav-close" class="nav-close" aria-label="收合樓層導覽">✕</button></nav>
 <aside id="panel">
   <button id="panel-handle" aria-label="展開／收合學習面板"><span></span><em class="ph-hint" aria-hidden="true"></em></button>

@@ -165,6 +165,47 @@ for (const [name, w, h] of [["desktop", 1440, 900], ["m375", 375, 667], ["m390",
   ok(home.cat === "home" && home.roots.home === true && home.roots.restaurant === false && !home.roots.convenience && !home.roots.seven && !home.roots.indomaret && !home.roots.shopping && !home.roots.apparel && !home.roots.transit && !home.roots.airport && !home.roots.taxi && !home.roots.bus && !home.roots.shinkansen && !home.roots.carrental && !home.roots.hotel && !home.roots.ryokan && home.rtypesHidden, name + ": switch back to 🏠 家裡 (no store switcher)");
   ok(/\/ 178$/.test(home.learned.trim()) && /B1/.test(home.floors) && /3F/.test(home.floors), name + ": 家裡 counter /178 and floor bar restored (" + home.learned + ")");
   ok(homePins.length > 0 && !homePins.some((id) => restPins.includes(id)), name + ": no leftover 餐廳 labels in 家裡 (" + homePins.length + ")");
+  // v23：📅 學習紀錄頁籤（月曆＋三天學習清單）
+  {
+    const before = await p.evaluate(() => ({ cat: window.__lang.state.cat, obj: window.__lang.state.obj, room: window.__lang.state.room }));
+    await p.$eval('[data-view="log"]', (e) => e.click()); await p.waitForTimeout(500);
+    const v1 = await p.evaluate(() => ({ open: !document.querySelector("#studylog").hidden, cells: document.querySelectorAll(".sl-cells .sl-day:not(.blank)").length, wd: document.querySelector(".sl-wd")?.textContent, days: document.querySelectorAll("#sl-days .sl-daycard").length, tabOn: document.querySelector('[data-view="log"]').classList.contains("on"), lc: getComputedStyle(document.querySelector("#learned-count")).visibility, sw: document.documentElement.scrollWidth, iw: innerWidth }));
+    ok(v1.open && v1.tabOn && v1.cells >= 28 && v1.cells <= 31 && v1.wd === "日一二三四五六" && v1.days === 3, name + ": 📅 學習紀錄 tab opens monthly calendar + 3 day sections (" + JSON.stringify(v1) + ")");
+    ok(v1.lc === "hidden", name + ": #learned-count hidden behind 學習紀錄 view");
+    ok(v1.sw <= v1.iw + 1, name + ": 學習紀錄 no horizontal overflow (" + v1.sw + "/" + v1.iw + ")");
+    await p.$eval('[data-view="3d"]', (e) => e.click()); await p.waitForTimeout(400);
+    const back = await p.evaluate(() => ({ open: !document.querySelector("#studylog").hidden, cat: window.__lang.state.cat, obj: window.__lang.state.obj, room: window.__lang.state.room, lc: getComputedStyle(document.querySelector("#learned-count")).visibility }));
+    ok(!back.open && back.cat === before.cat && back.obj === before.obj && back.room === before.room && back.lc !== "hidden", name + ": 🗺️ 3D 學習 returns with 3D state preserved (" + JSON.stringify(back) + ")");
+    // 加上 🏷 時間註記（單語）→ 立刻出現在月曆與三天清單
+    await p.$eval(".obj-chip", (e) => e.click()); await p.waitForTimeout(1200);
+    const bmKey = await p.evaluate(() => [...document.querySelectorAll("#tab-vocab .card [data-bm]")].map((b) => b.dataset.bm).find((k) => k.split(":")[1] === "obj"));
+    await p.$eval('#tab-vocab .card [data-bm="' + bmKey + '"]', (e) => e.click()); await p.waitForTimeout(300);
+    await p.$eval('[data-view="log"]', (e) => e.click()); await p.waitForTimeout(500);
+    const tp = await p.evaluate(() => new Intl.DateTimeFormat("en-CA", { timeZone: "Asia/Taipei", year: "numeric", month: "2-digit", day: "2-digit" }).format(new Date()));
+    const v2 = await p.evaluate(([k, d]) => ({ item: !!document.querySelector('#sl-days .sl-item[data-key="' + k + '"]'), inToday: !!document.querySelector('#sl-days .sl-daycard[data-day="' + d + '"] .sl-item[data-key="' + k + '"]'), badge: document.querySelector('.sl-cells .sl-day[data-d="' + d + '"] .sl-cnt')?.textContent.trim() || "", kind: document.querySelector('#sl-days .sl-item[data-key="' + k + '"] .sl-kind')?.textContent, time: document.querySelector('#sl-days .sl-item[data-key="' + k + '"] .sl-time')?.textContent }), [bmKey, tp]);
+    ok(v2.item && v2.inToday && /\d/.test(v2.badge) && v2.kind === "單語" && /^\d\d:\d\d$/.test(v2.time || ""), name + ": new 🏷 note (" + bmKey + ") appears in calendar badge + today's list (" + JSON.stringify(v2) + ")");
+    // 點月曆日期 → 三天清單更新
+    const other = await p.evaluate((d) => [...document.querySelectorAll(".sl-cells .sl-day:not(.blank)")].map((e) => e.dataset.d).filter((x) => x !== d)[0], tp);
+    await p.$eval('.sl-cells .sl-day[data-d="' + other + '"]', (e) => e.click()); await p.waitForTimeout(300);
+    const v3 = await p.evaluate(() => ({ days: [...document.querySelectorAll("#sl-days .sl-daycard")].map((d) => d.dataset.day), sel: document.querySelector(".sl-day.sel")?.dataset.d, win: document.querySelectorAll(".sl-cells .sl-day.win").length }));
+    ok(v3.sel === other && v3.days[0] === other && v3.days.length === 3 && v3.win >= 1, name + ": clicking calendar date " + other + " updates the 3-day list (" + JSON.stringify(v3) + ")");
+    await p.$eval('[data-sl="back-today"]', (e) => e.click()); await p.waitForTimeout(300);
+    await p.$eval('[data-sl="type"][data-k="ph"]', (e) => e.click()); await p.waitForTimeout(200);
+    const f1 = await p.evaluate((k) => !!document.querySelector('#sl-days .sl-item[data-key="' + k + '"]'), bmKey);
+    await p.$eval('[data-sl="type"][data-k="all"]', (e) => e.click()); await p.waitForTimeout(200);
+    ok(!f1, name + ": type filter 例句 hides 單語 note");
+    const oid = bmKey.split(":")[2];
+    await p.$eval('#sl-days .sl-item[data-key="' + bmKey + '"] [data-sl="go"]', (e) => e.click()); await p.waitForTimeout(1500);
+    const v4 = await p.evaluate(() => ({ open: !document.querySelector("#studylog").hidden, obj: window.__lang.state.obj, tab3d: document.querySelector('[data-view="3d"]').classList.contains("on") }));
+    ok(!v4.open && v4.tab3d && v4.obj === oid, name + ": 🎯 前往 3D returns to 3D and selects " + oid + " (" + JSON.stringify(v4) + ")");
+    await p.$eval('[data-view="log"]', (e) => e.click()); await p.waitForTimeout(400);
+    await p.$eval('#sl-days .sl-item[data-key="' + bmKey + '"] [data-sl="del"]', (e) => e.click()); await p.waitForTimeout(300);
+    const v5 = await p.evaluate((k) => ({ gone: !document.querySelector('#sl-days .sl-item[data-key="' + k + '"]'), stored: !!JSON.parse(localStorage.getItem("langscene.marks") || "{}").items?.[k] }), bmKey);
+    ok(v5.gone && !v5.stored, name + ": ✕ removes the time note from list and storage (" + JSON.stringify(v5) + ")");
+    await p.$eval('[data-view="3d"]', (e) => e.click()); await p.waitForTimeout(400);
+    const geo2 = await p.evaluate(() => { const kids = [...document.querySelectorAll(".topbar > *")].filter((e) => e.offsetParent && e.getBoundingClientRect().width > 0).map((e) => e.getBoundingClientRect()); let ov = 0; for (let i = 0; i < kids.length; i++) for (let j = i + 1; j < kids.length; j++) { const a = kids[i], c = kids[j]; if (a.left < c.right - 1 && c.left < a.right - 1 && a.top < c.bottom - 1 && c.top < a.bottom - 1) ov++; } const tb = document.querySelector(".topbar").getBoundingClientRect(), lc = document.querySelector("#learned-count").getBoundingClientRect(); return { ov, sw: document.documentElement.scrollWidth, iw: innerWidth, lcBelow: lc.top >= tb.bottom - 1, tabs: !!document.querySelector("#view-tabs") }; });
+    ok(geo2.tabs && geo2.ov === 0 && geo2.lcBelow && geo2.sw <= geo2.iw + 1, name + ": topbar with view tabs no overlap, #learned-count below topbar (" + JSON.stringify(geo2) + ")");
+  }
   await p.screenshot({ path: out + "/" + name + ".png" }); ok(errs.length === 0, name + ": 0 console/page errors" + (errs.length ? " -> " + errs.slice(0, 3).join(" | ") : ""));
   await p.close();
 }
