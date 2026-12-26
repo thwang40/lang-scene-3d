@@ -516,7 +516,7 @@ function placeLearnedCount() {
 
 $("#interior-fab")?.addEventListener("click", (e) => toggleInterior(e.currentTarget.dataset.bid));
 
-// ---------- v23：📅 學習紀錄（左側月曆＋右側三天學習清單；資料＝🏷 時間註記，可選擇一併顯示 ✅ 已學習） ----------
+// ---------- v23/v24：📅 學習紀錄（左側月曆＋右側每週學習清單；資料＝🏷 時間註記，可選擇一併顯示 ✅ 已學習） ----------
 var studyLog = null;
 {
   const catLabelOfRoom = (rid) => { const c = CATEGORY[catOfRoom(rid)]; const t = c ? CATEGORY[topOf(c.id)] || c : null; return t ? t.emoji + " " + t.zh : ""; };
@@ -528,6 +528,8 @@ var studyLog = null;
     lineItem: (d, i, l) => ({ src: audio.lineSrc(l, d.id, i), text: d.lines[i][l]?.text, speechLang: LANG[l].speechLang }),
     goMark: (key) => bmGo(key),
     goLearned: (key) => { const [lang, ...rest] = key.split(":"); const id = rest.join(":"); if (!OBJ[id]) return; if (lang !== state.lang && LANG[lang]) setLang(lang); state.isolate = true; sc.setIsolate(true); if (innerWidth <= 860) document.body.classList.remove("panel-min", "panel-max"); state.tab = "vocab"; document.querySelectorAll(".tab").forEach((b) => b.classList.toggle("active", b.dataset.tab === "vocab")); for (const k of ["vocab", "dialog", "quiz"]) $("#tab-" + k).hidden = k !== "vocab"; state.room = null; selectObject(id, true, true); },
+    // v24：▶ 動畫 —— 回 3D、切到這筆顯示的語言、選取物品並播放該句既有的 3D 動作
+    playAnim: (oid, i, lang) => { const o = OBJ[oid]; if (!o || !o.ph[i]) return; if (lang && lang !== state.lang && LANG[lang]) setLang(lang); state.isolate = true; sc.setIsolate(true); if (innerWidth <= 860) document.body.classList.remove("panel-min", "panel-max"); xrefStack.length = 0; state.tab = "vocab"; document.querySelectorAll(".tab").forEach((b) => b.classList.toggle("active", b.dataset.tab === "vocab")); for (const k of ["vocab", "dialog", "quiz"]) $("#tab-" + k).hidden = k !== "vocab"; state.room = null; selectObject(oid, true, true); setTimeout(() => { act(o, i); flashEl(document.querySelector('.ph-block[data-i="' + i + '"]')); }, 900); },
     toast: (m) => bmToast(m),
     afterDelete: () => { bmPaint(); learnedCountPaint(); renderAll(); },
   });
