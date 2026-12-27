@@ -129,7 +129,7 @@ export function createScene(canvas, category, { onPick, onHover } = {}) {
   let viewShift = 0, lastTop = -1, lastBottom = -1;
   function updateMobileOffset() {
     const w = innerWidth, h = innerHeight;
-    if (w > 860) { if (viewShift !== 0 || (camera.view && camera.view.enabled)) { camera.clearViewOffset(); viewShift = 0; labelVer++; } lastTop = lastBottom = -1; return; }
+    if (w > 860 || document.body.classList.contains("sl-preview-open")) { if (viewShift !== 0 || (camera.view && camera.view.enabled)) { camera.clearViewOffset(); viewShift = 0; labelVer++; } lastTop = lastBottom = -1; return; }
     const tb = document.querySelector(".topbar"), pn = document.getElementById("panel");
     const top = tb ? tb.getBoundingClientRect().bottom : 0;
     let bottom = pn ? pn.getBoundingClientRect().top : h;
@@ -199,5 +199,5 @@ export function createScene(canvas, category, { onPick, onHover } = {}) {
     const v = viewsOf().all; const pos = v.pos.clone(), tgt = v.target.clone(); if (innerWidth <= 860 && (cid === "kurasushi" || cid === "sukiya" || cid === "ichiran" || cid === "izakaya" || cid === "yakiniku" || cid === "famires" || cid === "marugame" || cid === "komeda" || cid === "convenience" || cid === "seven" || cid === "indomaret" || cid === "shopping" || cid === "apparel" || cid === "transit" || cid === "airport" || cid === "taxi" || cid === "bus" || cid === "shinkansen" || cid === "carrental" || cid === "hotel" || cid === "ryokan")) pos.sub(tgt).multiplyScalar(1.45).add(tgt); camera.position.copy(pos); controls.target.copy(tgt); controls.update();
   }
   let curLang = null;
-  return { setCategory, get category() { return catId; }, get roots() { return roots; }, setView, setIsolate, setLang, get isolate() { return isolate; }, focusObject, clearSelection, highlightRoom, mark, flash, setLabels, setLabelsVisible, setLabelFilter, objects, floors, anim, roomFloor, get activeRoom() { return activeRoom; }, get activeFloor() { return activeFloor; }, get openBuilding() { return openBuilding; }, updateMobileOffset, get viewShift() { return viewShift; }, setOpenBuilding, enterBuilding, exitBuilding, camera, controls, renderer };
+  return { setCategory, get category() { return catId; }, get roots() { return roots; }, setView, setIsolate, setLang, get isolate() { return isolate; }, focusObject, clearSelection, highlightRoom, mark, flash, setLabels, setLabelsVisible, setLabelFilter, objects, floors, anim, roomFloor, get activeRoom() { return activeRoom; }, get activeFloor() { return activeFloor; }, get openBuilding() { return openBuilding; }, updateMobileOffset, get viewShift() { return viewShift; }, snapCamera: (pos, tgt) => { fly = null; camera.position.copy(pos); controls.target.copy(tgt); controls.update(); }, setOpenBuilding, enterBuilding, exitBuilding, camera, controls, renderer };
 }

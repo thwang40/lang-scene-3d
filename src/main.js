@@ -516,6 +516,63 @@ function placeLearnedCount() {
 
 $("#interior-fab")?.addEventListener("click", (e) => toggleInterior(e.currentTarget.dataset.bid));
 
+
+// ---------- v25：📅 學習紀錄的 3D 動畫預覽窗 ----------
+// 把既有的 #scene 畫布縮小、移到浮動預覽窗 #sl-preview 的顯示區上方（z-index 在學習紀錄之上），切到該物品的場景並選取、聚焦，
+// 再用與 3D 面板相同的 act(o, i) 演出動畫。關閉預覽或離開學習紀錄時，畫布與原本的 3D 檢視狀態（分類、樓層、房間、物品、鏡頭、只看單層）全部還原。
+var slPrev = null, slPrevSeq = 0;
+function slPreviewPlace() {
+  const pv = $("#sl-preview"), view = $("#sl-pv-view"), c = $("#scene"); if (!pv || pv.hidden) return;
+  const r = view.getBoundingClientRect();
+  Object.assign(c.style, { inset: "auto", left: r.left + "px", top: r.top + "px", right: "auto", bottom: "auto", width: r.width + "px", height: r.height + "px" });
+  sc.renderer.setSize(r.width, r.height, false);
+  sc.camera.aspect = r.width / Math.max(1, r.height);
+  if (sc.camera.view && sc.camera.view.enabled) sc.camera.clearViewOffset();
+  sc.camera.updateProjectionMatrix();
+}
+function slPreviewPosition(sentEl) {
+  const pv = $("#sl-preview");
+  pv.classList.remove("avoid-left", "avoid-right");
+  if (innerWidth <= 899) { pv.classList.add("avoid-bottom"); return; }
+  pv.classList.remove("avoid-bottom");
+  // 桌機：預設放左下（蓋在月曆上）；若正在播放的句子落在左下，就改放右下
+  if (sentEl) { const r = sentEl.getBoundingClientRect(), p = pv.getBoundingClientRect(); const hit = r.left < p.right + 8 && r.right > p.left - 8 && r.top < p.bottom + 8 && r.bottom > p.top - 8; if (hit) pv.classList.add("avoid-right"); }
+}
+function slPreviewShow(oid, i, lang, sentEl) {
+  const o = OBJ[oid]; if (!o || !o.ph[i]) return;
+  const pv = $("#sl-preview"); if (!pv) return;
+  if (!slPrev) {
+    slPrev = { cat: state.cat, floor: state.floor, room: state.room, obj: state.obj, isolate: state.isolate, scIsolate: sc.isolate, pos: sc.camera.position.clone(), tgt: sc.controls.target.clone(), body: [...document.body.classList].filter((k) => /^panel-/.test(k)) };
+  }
+  pv.hidden = false; document.body.classList.add("sl-preview-open");
+  slPreviewPosition(sentEl); slPreviewPlace();
+  const w = o.w[lang] || o.w.ja || {}; const t = $("#sl-pv-title"); if (t) t.textContent = "🎬 " + (o.emoji || "") + " " + (w.text || "") + "・例句 " + (i + 1);
+  state.isolate = true; sc.setIsolate(true);
+  xrefStack.length = 0;
+  selectObject(oid, true, true);
+  const seq = ++slPrevSeq;
+  setTimeout(() => { if (seq !== slPrevSeq || !slPrev) return; slPreviewPlace(); act(o, i); }, 1000);
+}
+function slPreviewClose() {
+  const pv = $("#sl-preview"); if (!pv || !slPrev) { if (pv) pv.hidden = true; return; }
+  slPrevSeq++;
+  const s = slPrev; slPrev = null;
+  pv.hidden = true; document.body.classList.remove("sl-preview-open");
+  const c = $("#scene"); for (const k of ["left", "top", "right", "bottom", "width", "height", "inset"]) c.style.removeProperty(k);
+  sc.renderer.setSize(innerWidth, innerHeight);
+  sc.camera.aspect = innerWidth / innerHeight; sc.camera.clearViewOffset(); sc.camera.updateProjectionMatrix();
+  if (s.cat !== state.cat) switchCategory(s.cat, false);
+  state.floor = s.floor; state.room = s.room; state.obj = s.obj; state.isolate = s.isolate;
+  sc.setIsolate(s.scIsolate);
+  if (s.obj && OBJ[s.obj]) { const o = OBJ[s.obj]; if (o.isRoomWord) { sc.setView(s.floor, o.room); sc.highlightRoom(o.room); } else { sc.setView(s.floor, s.room); sc.focusObject(s.obj, false); } }
+  else if (s.room) sc.setView(s.floor, s.room);
+  else { sc.clearSelection(); sc.setView(s.floor, null); }
+  sc.snapCamera(s.pos, s.tgt); // 停止還原前殘留的飛行動畫，鏡頭精確回到原本位置
+  document.body.classList.remove("panel-min", "panel-max"); for (const k of s.body) document.body.classList.add(k);
+  renderNav(); renderAll();
+}
+$("#sl-pv-close")?.addEventListener("click", () => slPreviewClose());
+addEventListener("resize", () => { if (slPrev) setTimeout(slPreviewPlace, 0); });
 // ---------- v23/v24：📅 學習紀錄（左側月曆＋右側每週學習清單；資料＝🏷 時間註記，可選擇一併顯示 ✅ 已學習） ----------
 var studyLog = null;
 {
@@ -528,8 +585,9 @@ var studyLog = null;
     lineItem: (d, i, l) => ({ src: audio.lineSrc(l, d.id, i), text: d.lines[i][l]?.text, speechLang: LANG[l].speechLang }),
     goMark: (key) => bmGo(key),
     goLearned: (key) => { const [lang, ...rest] = key.split(":"); const id = rest.join(":"); if (!OBJ[id]) return; if (lang !== state.lang && LANG[lang]) setLang(lang); state.isolate = true; sc.setIsolate(true); if (innerWidth <= 860) document.body.classList.remove("panel-min", "panel-max"); state.tab = "vocab"; document.querySelectorAll(".tab").forEach((b) => b.classList.toggle("active", b.dataset.tab === "vocab")); for (const k of ["vocab", "dialog", "quiz"]) $("#tab-" + k).hidden = k !== "vocab"; state.room = null; selectObject(id, true, true); },
-    // v24：▶ 動畫 —— 回 3D、切到這筆顯示的語言、選取物品並播放該句既有的 3D 動作
-    playAnim: (oid, i, lang) => { const o = OBJ[oid]; if (!o || !o.ph[i]) return; if (lang && lang !== state.lang && LANG[lang]) setLang(lang); state.isolate = true; sc.setIsolate(true); if (innerWidth <= 860) document.body.classList.remove("panel-min", "panel-max"); xrefStack.length = 0; state.tab = "vocab"; document.querySelectorAll(".tab").forEach((b) => b.classList.toggle("active", b.dataset.tab === "vocab")); for (const k of ["vocab", "dialog", "quiz"]) $("#tab-" + k).hidden = k !== "vocab"; state.room = null; selectObject(oid, true, true); setTimeout(() => { act(o, i); flashEl(document.querySelector('.ph-block[data-i="' + i + '"]')); }, 900); },
+    // v25：學習紀錄裡點例句 🔊／🔊辞 → 播放的同時，在學習紀錄畫面上的浮動 3D 預覽窗演出該句動畫（不離開學習紀錄）。
+    previewAnim: (oid, i, lang, sentEl) => slPreviewShow(oid, i, lang, sentEl),
+    closePreview: () => slPreviewClose(),
     toast: (m) => bmToast(m),
     afterDelete: () => { bmPaint(); learnedCountPaint(); renderAll(); },
   });

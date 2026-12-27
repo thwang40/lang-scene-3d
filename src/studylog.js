@@ -1,7 +1,8 @@
 // v23：📅 學習紀錄頁籤 —— 左側月曆＋右側學習清單。
+// v25：拿掉獨立的「▶ 動畫」鈕；點例句 🔊／🔊辞 播放的同時，在學習紀錄畫面上的 3D 預覽窗演出該句動畫。
 // v24：右側改為「點選日期所在的整週」（週日～週六，7 天）；例句／對話註記一併秀出所屬單語與圖示；
 //      每筆可切換顯示語言（🇯🇵／🇮🇩／🇺🇸，預設＝註記當時的語言）；「延伸練習」展開該單語的其他例句；
-//      例句文字遵守「先用聽的」：預設模糊，點一下顯示，顯示後可用 🙈 收合；每句例句有 ▶ 動畫（回 3D 播放該句動作）。
+//      例句文字遵守「先用聽的」：預設模糊，點一下顯示，顯示後可用 🙈 收合；每句例句有 ▶ 動畫（回 3D 播放該句動作）。〔v25 已改為點 🔊 同時在本畫面預覽〕
 // 主要資料＝🏷 時間註記（BM：單語 obj／例句 ph／對話 dlg）；可選擇一併顯示 ✅ 已學習單字（ST.learned，本身就有 t 時間）。
 // 日期一律用 Asia/Taipei（與 bmTime 顯示的時間註記同一個時鐘），避免瀏覽器時區不同造成日期錯位。
 import { BM, bmDel, bmNewest } from "./bookmarks.js";
@@ -88,9 +89,8 @@ export function createStudyLog(ctx) {
     const dict = vl === "ja" && p.dictText ? p.dictText + (p.dictReading && p.dictReading !== p.dictText ? "（" + p.dictReading + "）" : "") : "";
     return '<div class="sl-sent' + (hid ? " hid" : "") + (extra || "") + '" data-rk="' + esc(rk) + '"><span class="sl-slabel">' + esc(label) + "</span>"
       + '<div class="sl-stx" data-sl="reveal" title="' + (hid ? "點一下顯示文字" : "") + '">' + (vl === "ja" ? '<em class="sl-form">ます形</em>' : "") + '<div class="t1">' + esc(p.text) + "</div>" + (reading ? '<div class="t2">' + esc(reading) + "</div>" : "") + (dict ? '<div class="t3 sl-dict"><em>辞書形</em> ' + esc(dict) + "</div>" : "") + "</div>"
-      + '<div class="sl-sacts"><button class="sl-btn play" data-sl="pplay" data-oid="' + esc(o.id) + '" data-i="' + i + '" title="播放（依目前語速）" aria-label="播放例句">🔊</button>'
-      + (dict ? '<button class="sl-btn play dict" data-sl="pdict" data-oid="' + esc(o.id) + '" data-i="' + i + '" title="播放辞書形" aria-label="播放辞書形">🔊<small>辞</small></button>' : "")
-      + '<button class="sl-btn anim" data-sl="anim" data-oid="' + esc(o.id) + '" data-i="' + i + '" title="回到 3D，選取這個物品並播放這句的動作">▶ 動畫</button>'
+      + '<div class="sl-sacts"><button class="sl-btn play" data-sl="pplay" data-oid="' + esc(o.id) + '" data-i="' + i + '" title="播放＋在此畫面顯示 3D 動畫（依目前語速）" aria-label="播放例句與動畫">🔊</button>'
+      + (dict ? '<button class="sl-btn play dict" data-sl="pdict" data-oid="' + esc(o.id) + '" data-i="' + i + '" title="播放辞書形＋在此畫面顯示 3D 動畫" aria-label="播放辞書形與動畫">🔊<small>辞</small></button>' : "")
       + '<button class="sl-btn eye" data-sl="eye" title="' + (hid ? "顯示這句文字" : "收合這句文字") + '">' + (hid ? "👁" : "🙈 收合") + "</button></div></div>";
   }
 
@@ -206,7 +206,7 @@ export function createStudyLog(ctx) {
   }
   function close() {
     if (!root) return;
-    S.open = false; root.hidden = true; document.body.classList.remove("log-open"); audio.stop();
+    S.open = false; root.hidden = true; ctx.closePreview?.(); document.body.classList.remove("log-open"); audio.stop();
     document.querySelectorAll("[data-view]").forEach((b) => { const on = b.dataset.view === "3d"; b.classList.toggle("on", on); b.setAttribute("aria-selected", on ? "true" : "false"); });
   }
 
@@ -230,8 +230,7 @@ export function createStudyLog(ctx) {
     if (a === "reveal") { const s = b.closest(".sl-sent"); if (s && s.classList.contains("hid")) { S.rev[s.dataset.rk] = true; render(); } return; }
     if (a === "eye") { const s = b.closest(".sl-sent"); if (s) { if (S.rev[s.dataset.rk]) delete S.rev[s.dataset.rk]; else S.rev[s.dataset.rk] = true; render(); } return; }
     if (a === "wplay") { const o = OBJ[b.dataset.oid]; if (o) audio.play(ctx.wordItem(o, vl)); return; }
-    if (a === "pplay" || a === "pdict") { const o = OBJ[b.dataset.oid], i = +b.dataset.i; if (o && o.ph[i]) audio.play(a === "pdict" ? ctx.dictItem(o, i, vl) : ctx.phraseItem(o, i, vl)); return; }
-    if (a === "anim") { const o = OBJ[b.dataset.oid], i = +b.dataset.i; if (o && o.ph[i]) { close(); ctx.playAnim(o.id, i, vl); } return; }
+    if (a === "pplay" || a === "pdict") { const o = OBJ[b.dataset.oid], i = +b.dataset.i; if (o && o.ph[i]) { audio.play(a === "pdict" ? ctx.dictItem(o, i, vl) : ctx.phraseItem(o, i, vl)); ctx.previewAnim?.(o.id, i, vl, b.closest(".sl-sent")); } return; } // v25：與原本 3D 面板相同，播放同時演出動畫（在學習紀錄畫面上的預覽窗）
     if (a === "play") { // 對話整段（以這筆目前顯示的語言播放）
       if (f.src === "bm") { const it = BM.items[f.key]; if (!it) return; const d = ctx.DIALOGUES.find((x) => x.id === (it.id || f.key.split(":")[2])); if (d) audio.playSequence(d.lines.map((_, j) => ctx.lineItem(d, j, vl))); }
       return;
