@@ -9,7 +9,7 @@ let syncing = false, pending = false, timer = null, gen = 0;
 const S = { ready: false, failed: false, user: null, syncing: false, lastSynced: +(localStorage.getItem("langscene.syncAt") || 0) || 0, err: "", initErr: "" };
 let hooks = { getStore: () => ({ items: {}, tomb: {} }), applyStore: () => {}, onStatus: () => {}, getStudy: null, applyStudy: null };
 // v10：同一份文件內另存 review（不熟複習）與 learned（已學習），同樣 per-key 合併；舊資料沒有這兩個欄位時視為空。
-const EXTRA = ["review", "learned"];
+const EXTRA = ["review", "learned", "trios"];
 const packExtra = () => { const st = hooks.getStudy ? hooks.getStudy() : null; const o = {}; if (st) for (const k of EXTRA) o[k] = packMarks(st[k]); return o; };
 const sameKeys = (a, b) => JSON.stringify(Object.keys(a).sort()) === JSON.stringify(Object.keys(b).sort()) && Object.keys(a).every((k) => (a[k].updatedAt || 0) === (b[k]?.updatedAt || 0));
 const emit = () => { S.user = user ? { email: user.email || "", name: user.displayName || "" } : null; S.syncing = syncing; try { hooks.onStatus({ ...S }); } catch (e) {} };

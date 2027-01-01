@@ -7,6 +7,7 @@ import { createScene } from "./scene.js";
 import * as audio from "./audio.js";
 import { BM, bmSet, bmDel, bmClear, bmNewest, bmTime, bmOnChange, bmReplace } from "./bookmarks.js";
 import { ST, stOnChange, stReplace, rvKey, rvHas, rvToggle, rvDel, rvKeys, rvParse, lnHas, lnToggle, lnCount } from "./study.js";
+import { createTrios } from "./trios.js";
 import { xrefFor } from "./data/crossref.js";
 import { GRAMMAR } from "./data/grammar.js";
 import { initSync, syncNow, signIn, signOutSync, notifyLocalChange, syncState } from "./sync.js";
@@ -78,7 +79,7 @@ $("#cat").innerHTML = TOP_CATEGORIES.map((c) => '<option value="' + c.id + '">' 
 $("#cat").addEventListener("change", (e) => { const v = e.target.value; if (CATEGORY[v]) { switchCategory(topOf(state.cat) === v ? state.cat : v); } else e.target.value = state.cat; }); // 再選同一個大分類時留在目前的子店型
 $("#langs").innerHTML = LANGUAGES.map((l) => '<button class="lang-btn" role="tab" data-lang="' + l.code + '" title="' + esc(l.label + "（" + l.levelName + "）") + '">' + l.flag + ' <span class="nm">' + esc(l.label) + '</span><span class="lv">' + esc(l.badge) + "</span></button>").join("");
 $("#langs").addEventListener("click", (e) => { const b = e.target.closest(".lang-btn"); if (b) setLang(b.dataset.lang); });
-function setLang(code) { xrefStack.length = 0; state.lang = code; sc.setLang(code); persist(); audio.stop(); state.quiz.target = null; renderAll(); }
+function setLang(code) { xrefStack.length = 0; state.lang = code; sc.setLang(code); persist(); audio.stop(); state.quiz.target = null; renderAll(); trios?.refresh(); }
 $("#label-btn").addEventListener("click", () => { state.labels = !state.labels; persist(); renderTopBtns(); });
 $("#en-btn").addEventListener("click", () => { state.showEn = !state.showEn; document.querySelectorAll(".gl.peek").forEach((x) => x.classList.remove("peek")); renderTopBtns(); });
 function renderTopBtns() { const b = $("#label-btn"); b.classList.toggle("on", state.labels); b.querySelector("span").textContent = state.labels ? "隱藏標籤" : "顯示標籤"; sc.setLabelsVisible(state.labels);
@@ -404,8 +405,8 @@ bmOnChange(() => notifyLocalChange());
 initSync({
   getStore: () => ({ items: { ...BM.items }, tomb: { ...BM.tomb } }),
   applyStore: (st) => { bmReplace(st); bmPaint(); },
-  getStudy: () => ({ review: { items: { ...ST.review.items }, tomb: { ...ST.review.tomb } }, learned: { items: { ...ST.learned.items }, tomb: { ...ST.learned.tomb } } }),
-  applyStudy: (kind, st) => { stReplace(kind, st); renderAll(); studyLog?.render(); if (!$("#rv-modal").hidden) renderRvModal(); },
+  getStudy: () => ({ review: { items: { ...ST.review.items }, tomb: { ...ST.review.tomb } }, learned: { items: { ...ST.learned.items }, tomb: { ...ST.learned.tomb } }, trios: { items: { ...ST.trios.items }, tomb: { ...ST.trios.tomb } } }),
+  applyStudy: (kind, st) => { stReplace(kind, st); renderAll(); studyLog?.render(); trios?.refresh(); if (!$("#rv-modal").hidden) renderRvModal(); },
   onStatus: (st) => { syncSt = st; renderSync(); const em = st.user ? st.user.email : ""; if (syncWasUser !== null && em && em !== syncWasUser) bmToast("已登入，時間註記開始同步・" + em); syncWasUser = em; },
 });
 // ---------- v10：不熟句子複習清單 ⭐ ＋ 已學習單字 ✅（皆依語言 ja / id / en 分開記錄，雲端同步於 users/{uid}/apps/lang-scene-3d） ----------
@@ -487,7 +488,7 @@ document.addEventListener("click", (e) => {
   if (e.target.id === "rv-modal") closeRvModal();
 });
 document.addEventListener("keydown", (e) => { if (e.key === "Escape" && !$("#rv-modal").hidden) closeRvModal(); });
-stOnChange(() => { notifyLocalChange(); rvCountBadge(); studyLog?.render(); });
+stOnChange(() => { notifyLocalChange(); rvCountBadge(); studyLog?.render(); trios?.refresh(); });
 window.__lang.bm = () => ({ keys: bmNewest(), items: BM.items });
 window.__lang.study = () => JSON.parse(JSON.stringify(ST));
 window.__lang.syncState = syncState;
@@ -592,4 +593,38 @@ var studyLog = null;
     afterDelete: () => { bmPaint(); learnedCountPaint(); renderAll(); },
   });
   window.__lang.studyLog = studyLog;
+}
+
+// ---------- v26：🧩 三字一組 ----------
+var trios = null;
+{
+  const trioRooms = (g) => [...new Set(g.ids.map((id) => OBJ[id].room))];
+  const showTrioRooms = (g) => { // 同樓層：只看單層；跨樓層（例如電梯組）：顯示相關樓層
+    const fl = [...new Set(trioRooms(g).map((r) => roomOf(r).floor))];
+    if (fl.length > 1 && !cat().singleFloor) { state.isolate = false; sc.setIsolate(false); for (const f of fl) { state.floor = f; } }
+    else { state.isolate = true; sc.setIsolate(true); }
+  };
+  trios = createTrios({
+    $, OBJ, LANG, CATEGORY, TOP_CATEGORIES, topOf, catOfRoom, roomOf, state, L, W, audio,
+    wordItem: (o, l) => ({ src: audio.wordSrc(l, o.id), text: W(o, l).text, speechLang: LANG[l].speechLang }),
+    phraseItem: (o, i, l) => ({ src: audio.phraseSrc(l, o.id, i), text: o.ph[i][l]?.text, speechLang: LANG[l].speechLang }),
+    dictItem: (o, i, l) => ({ src: audio.dictSrc(l, o.id, i), text: o.ph[i][l]?.dictText, speechLang: LANG[l].speechLang }),
+    act: (o, i) => act(o, i),
+    focusTrio: (g, k) => {
+      const rooms = trioRooms(g);
+      ensureCatOfRoom(g.ids[0] && OBJ[g.ids[0]].room);
+      showTrioRooms(g);
+      if (innerWidth <= 860) document.body.classList.add("panel-min");
+      if (k < 0) { const r = roomOf(rooms[0]); state.room = rooms.length === 1 ? r.id : null; state.floor = r.floor; state.obj = null; sc.clearSelection(); sc.setView(r.floor, rooms.length === 1 ? r.id : null); sc.mark(g.ids); renderNav(); renderAll(); }
+      else { const o = OBJ[g.ids[k]]; xrefStack.length = 0; state.tab = "vocab"; selectObject(o.id, true, true); showTrioRooms(g); sc.mark(g.ids.filter((id) => id !== o.id)); }
+    },
+    highlightTrio: (g) => { ensureCatOfRoom(OBJ[g.ids[0]].room); showTrioRooms(g); const rooms = trioRooms(g), r = roomOf(rooms[0]); state.obj = null; sc.clearSelection(); state.room = rooms.length === 1 ? r.id : null; state.floor = r.floor; sc.setView(r.floor, rooms.length === 1 ? r.id : null); sc.mark(g.ids); renderNav(); renderAll(); },
+    leaveTrio: () => { sc.mark([]); },
+    copyText: (t, b, m) => copyText(t, b, m),
+    bmKey: (kind, id, i) => bmKey(kind, id, i),
+    bmPaint: () => bmPaint(),
+    markLearned: (l, ids) => { let n = 0; for (const id of ids) if (!lnHas(l, id)) { lnToggle(l, id); n++; } if (n) { learnedCountPaint(); renderAll(); } },
+    toast: (m) => bmToast(m),
+  });
+  window.__lang.trios = trios;
 }

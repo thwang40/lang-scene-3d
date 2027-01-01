@@ -1,4 +1,5 @@
 // 學習紀錄（v10）：不熟句子複習清單（review）＋ 已學習單字（learned），兩者都「依語言分開」記錄。
+// v26：三字一組完成紀錄（trios），key：<語言>:<組id>（例：ja:transit_tr_ticket_1），同樣依語言分開。
 // 資料模型同時間註記：{ items: { [key]: { ...data, t, u } }, tomb: { [key]: 刪除時間 } }，存在自己的 localStorage 鍵。
 // review key：<語言>:ph:<物品>:<句序> ／ <語言>:dl:<對話>:<句序>（例：id:ph:projector:2）
 // learned key：<語言>:<物品>（例：ja:fridge）
@@ -6,8 +7,9 @@ const KEY = "langscene.study";
 const ok = (o) => (o && typeof o === "object" ? o : {});
 function load() {
   try { const o = ok(JSON.parse(localStorage.getItem(KEY) || "{}")); const rv = ok(o.review), ln = ok(o.learned);
-    return { review: { items: ok(rv.items), tomb: ok(rv.tomb) }, learned: { items: ok(ln.items), tomb: ok(ln.tomb) } }; }
-  catch (e) { return { review: { items: {}, tomb: {} }, learned: { items: {}, tomb: {} } }; }
+    const tr = ok(o.trios);
+    return { review: { items: ok(rv.items), tomb: ok(rv.tomb) }, learned: { items: ok(ln.items), tomb: ok(ln.tomb) }, trios: { items: ok(tr.items), tomb: ok(tr.tomb) } }; }
+  catch (e) { return { review: { items: {}, tomb: {} }, learned: { items: {}, tomb: {} }, trios: { items: {}, tomb: {} } }; }
 }
 export const ST = load();
 let onChange = null;
@@ -30,3 +32,8 @@ export const lnKey = (lang, id) => lang + ":" + id;
 export const lnHas = (lang, id) => !!ST.learned.items[lnKey(lang, id)];
 export const lnToggle = (lang, id) => toggleItem("learned", lnKey(lang, id), { lang, id });
 export const lnCount = (lang) => Object.keys(ST.learned.items).filter((k) => ST.learned.items[k].lang === lang).length;
+
+export const trKey = (lang, gid) => lang + ":" + gid;
+export const trDone = (lang, gid) => !!ST.trios.items[trKey(lang, gid)];
+export function trMark(lang, gid) { if (!ST.trios.items[trKey(lang, gid)]) setItem("trios", trKey(lang, gid), { lang, id: gid }); }
+export const trCount = (lang) => Object.keys(ST.trios.items).filter((k) => ST.trios.items[k].lang === lang).length;

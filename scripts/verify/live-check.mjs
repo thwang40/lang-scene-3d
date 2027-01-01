@@ -245,6 +245,49 @@ for (const [name, w, h] of [["desktop", 1440, 900], ["m375", 375, 667], ["m390",
     const geo2 = await p.evaluate(() => { const kids = [...document.querySelectorAll(".topbar > *")].filter((e) => e.offsetParent && e.getBoundingClientRect().width > 0).map((e) => e.getBoundingClientRect()); let ov = 0; for (let i = 0; i < kids.length; i++) for (let j = i + 1; j < kids.length; j++) { const a = kids[i], c = kids[j]; if (a.left < c.right - 1 && c.left < a.right - 1 && a.top < c.bottom - 1 && c.top < a.bottom - 1) ov++; } const tb = document.querySelector(".topbar").getBoundingClientRect(), lc = document.querySelector("#learned-count").getBoundingClientRect(); return { ov, sw: document.documentElement.scrollWidth, iw: innerWidth, lcBelow: lc.top >= tb.bottom - 1, tabs: !!document.querySelector("#view-tabs") }; });
     ok(geo2.tabs && geo2.ov === 0 && geo2.lcBelow && geo2.sw <= geo2.iw + 1, name + ": topbar with view tabs no overlap, #learned-count below topbar (" + JSON.stringify(geo2) + ")");
   }
+  // v26：🧩 三字一組
+  {
+    await p.evaluate(() => { localStorage.removeItem("langscene.study"); });
+    await p.reload({ waitUntil: "load" }); await p.waitForFunction(() => window.__lang); await p.waitForTimeout(800);
+    await p.$eval('[data-view="trio"]', (e) => e.click()); await p.waitForTimeout(500);
+    const t1 = await p.evaluate(() => ({ open: !document.querySelector("#trios").hidden, cards: document.querySelectorAll("#trios .tr-card").length, tabOn: document.querySelector('[data-view="trio"]').classList.contains("on"), chains: [...document.querySelectorAll("#trios .tr-card .tr-chain")].every((c) => c.querySelectorAll(".tr-node").length === 3 && c.querySelectorAll(".tr-arrow").length === 2), sw: document.documentElement.scrollWidth, iw: innerWidth }));
+    ok(t1.open && t1.tabOn && t1.cards >= 190 && t1.chains && t1.sw <= t1.iw + 1, name + ": 🧩 三字一組 tab opens group list, every card shows 3 words with arrows (" + JSON.stringify(t1) + ")");
+    await p.$eval('.tr-card[data-g="transit_tr_ticket_1"]', (e) => e.click()); await p.waitForTimeout(1500);
+    const t2 = await p.evaluate(() => ({ list: !document.querySelector("#trios").hidden, panel: !document.querySelector("#trio-panel").hidden, phase: window.__lang.trios.state.phase, cat: window.__lang.state.cat, chain: document.querySelector("#trio-panel .tp-chain")?.innerText.replace(/s+/g, " ") || "" }));
+    ok(!t2.list && t2.panel && t2.phase === "intro" && t2.cat === "transit" && /券売機/.test(t2.chain) && /ICカード/.test(t2.chain) && /改札機/.test(t2.chain), name + ": picking a group switches to its scene and shows 1 → 2 → 3 (" + JSON.stringify(t2) + ")");
+    await p.$eval('#trio-panel [data-tr="begin"]', (e) => e.click()); await p.waitForTimeout(1500);
+    const t3 = await p.evaluate(() => { const s = document.querySelector("#trio-panel .tp-sent"); return { step: window.__lang.trios.state.step, obj: window.__lang.state.obj, hid: s?.classList.contains("hid"), bm: !!document.querySelector('#trio-panel .tp-sent [data-bm]'), copy: !!document.querySelector('#trio-panel .tp-sent [data-tr="copy"]'), eye: s?.querySelector('[data-tr="eye"]')?.textContent }; });
+    ok(t3.step === 0 && t3.obj === "tr_ticket_machine" && t3.hid === true && t3.bm && t3.copy, name + ": step 1 focuses the first object, linked sentence blurred (listening first), with 📋 and 🏷 (" + JSON.stringify(t3) + ")");
+    await p.$eval('#trio-panel .tp-sent [data-tr="eye"]', (e) => e.click()); await p.waitForTimeout(200);
+    const t4 = await p.evaluate(() => { const s = document.querySelector("#trio-panel .tp-sent"); return { hid: s.classList.contains("hid"), eye: s.querySelector('[data-tr="eye"]').textContent, dict: /辞書形/.test(s.textContent) }; });
+    ok(!t4.hid && /收合/.test(t4.eye) && t4.dict, name + ": 👁 reveals the linked sentence (JA with 辞書形) and shows 🙈 收合 (" + JSON.stringify(t4) + ")");
+    await p.$eval('#trio-panel [data-tr="next"]', (e) => e.click()); await p.waitForTimeout(1500);
+    await p.$eval('#trio-panel [data-tr="next"]', (e) => e.click()); await p.waitForTimeout(1500);
+    await p.$eval('#trio-panel [data-tr="to-quiz"]', (e) => e.click()); await p.waitForTimeout(600);
+    const ids = ["tr_ticket_machine", "tr_ic_card", "tr_gate"];
+    const t5 = await p.evaluate(() => ({ phase: window.__lang.trios.state.phase, kind: window.__lang.trios.state.quiz?.kind, opts: document.querySelectorAll("#trio-panel .tp-opt").length }));
+    ok(t5.phase === "quiz" && t5.kind === "listen" && t5.opts === 3, name + ": after 3 steps the listen-and-pick check starts (" + JSON.stringify(t5) + ")");
+    for (let k = 0; k < 3; k++) { const tg = await p.evaluate(() => window.__lang.trios.state.quiz.target); await p.$eval('#trio-panel .tp-opt[data-id="' + ids[tg] + '"]', (e) => e.click()); await p.waitForTimeout(900); }
+    await p.waitForTimeout(400);
+    const t6 = await p.evaluate(() => ({ kind: window.__lang.trios.state.quiz?.kind, slots: document.querySelectorAll("#trio-panel .tp-slot").length }));
+    ok(t6.kind === "order" && t6.slots === 3, name + ": listen check leads to the put-in-order check (" + JSON.stringify(t6) + ")");
+    await p.$eval('#trio-panel .tp-opt[data-id="tr_gate"]', (e) => e.click()); await p.waitForTimeout(200);
+    const t7 = await p.evaluate(() => ({ picked: window.__lang.trios.state.order.picked.length, msg: window.__lang.trios.state.order.msg }));
+    ok(t7.picked === 0 && !!t7.msg, name + ": wrong order is rejected (" + JSON.stringify(t7) + ")");
+    for (const id of ids) { await p.$eval('#trio-panel .tp-opt[data-id="' + id + '"]', (e) => e.click()); await p.waitForTimeout(250); }
+    await p.waitForTimeout(800);
+    const t8 = await p.evaluate(() => { const st = JSON.parse(localStorage.getItem("langscene.study") || "{}"); return { phase: window.__lang.trios.state.phase, trio: !!st.trios?.items?.["ja:transit_tr_ticket_1"], learned: ["tr_ticket_machine", "tr_ic_card", "tr_gate"].every((id) => !!st.learned?.items?.["ja:" + id]), doneBadge: !!document.querySelector("#trio-panel .tr-done"), next: document.querySelector('#trio-panel [data-tr="next-group"]')?.dataset.g || "" }; });
+    ok(t8.phase === "done" && t8.trio && t8.learned && t8.doneBadge && !!t8.next, name + ": finishing marks the group done, marks its 3 words ✅ 已學習, suggests 下一組 (" + JSON.stringify({ ...t8, learned: t8.learned }) + ")");
+    await p.$eval('#trio-panel [data-tr="back-list"]', (e) => e.click()); await p.waitForTimeout(500);
+    const t9 = await p.evaluate(() => ({ done: document.querySelector('#trios .tr-card[data-g="transit_tr_ticket_1"]')?.classList.contains("done"), panel: !document.querySelector("#trio-panel").hidden }));
+    ok(t9.done && !t9.panel, name + ": group list shows ✅ 已完成 on the finished group (" + JSON.stringify(t9) + ")");
+    await p.$eval('[data-view="log"]', (e) => e.click()); await p.waitForTimeout(500);
+    await p.$eval('#sl-learned', (e) => { if (!e.checked) e.click(); }); await p.waitForTimeout(400);
+    const t10 = await p.evaluate((ids) => ids.filter((id) => document.querySelector('#sl-days .sl-item[data-src="ln"][data-key="ja:' + id + '"]')).length, ids);
+    ok(t10 === 3, name + ": the 3 ✅ 已學習 words appear in 📅 學習紀錄 (" + t10 + "/3)");
+    await p.evaluate(() => { localStorage.removeItem("langscene.study"); localStorage.removeItem("langscene.marks"); });
+    await p.$eval('[data-view="3d"]', (e) => e.click()); await p.waitForTimeout(400);
+  }
   await p.screenshot({ path: out + "/" + name + ".png" }); ok(errs.length === 0, name + ": 0 console/page errors" + (errs.length ? " -> " + errs.slice(0, 3).join(" | ") : ""));
   await p.close();
 }

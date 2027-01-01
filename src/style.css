@@ -462,3 +462,83 @@ body.sl-preview-open #scene{z-index:32;border-radius:0 0 15px 15px;cursor:grab}
   .sl-preview,.sl-preview.avoid-right{left:8px;right:8px;bottom:8px;width:auto}
   .sl-pv-view{height:min(300px,40vh)}
 }
+
+/* v26：🧩 三字一組 */
+.tr-wrap{max-width:1200px;margin:0 auto;display:flex;flex-direction:column;gap:12px}
+.tr-head{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.tr-sub{color:var(--mut);font-size:13px}
+.tr-filters{display:flex;gap:6px;flex-wrap:wrap}
+.tr-prog{font-size:13.5px;color:#d6e0ef;display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.tr-prog b{color:#fff;font-size:16px}
+.tr-cat{margin:8px 0 0;font-size:16px;color:#ffe2a8}
+.tr-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:10px}
+.tr-card{text-align:left;background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:10px 12px;color:var(--txt);cursor:pointer;display:flex;flex-direction:column;gap:8px;font:inherit}
+.tr-card:hover{border-color:rgba(140,180,255,.5)}
+.tr-card.done{border-color:rgba(61,220,132,.45)}
+.tr-card-t{font-size:13px;color:#b9c6da;display:flex;gap:6px;align-items:center;flex-wrap:wrap}
+.tr-done{font-style:normal;font-size:11.5px;color:#b6f5d2;border:1px solid rgba(61,220,132,.5);border-radius:999px;padding:0 7px}
+.tr-chain{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+.tr-node{display:inline-flex;align-items:center;gap:4px;background:rgba(95,184,255,.08);border:1px solid rgba(95,184,255,.22);border-radius:10px;padding:3px 7px}
+.tr-node b{font-size:15px;color:#fff}
+.tr-node small{font-size:11px;color:#b9c6da}
+.tr-em{font-size:20px;line-height:1}
+.tr-em.big{font-size:30px}
+.tr-arrow{font-style:normal;color:#ffc35a;font-weight:700;font-size:16px}
+.trio-panel{position:fixed;left:50%;bottom:14px;transform:translateX(-50%);z-index:27;width:min(720px,calc(100vw - 24px));max-height:62vh;overflow-y:auto;background:rgba(10,16,30,.94);border:1px solid rgba(255,195,90,.45);border-radius:16px;padding:10px 12px;box-shadow:0 16px 50px rgba(0,0,0,.55);display:flex;flex-direction:column;gap:8px}
+.trio-panel[hidden]{display:none}
+body.trio-on #nav,body.trio-on #panel,body.trio-on #learned-count,body.trio-on #interior-fab{visibility:hidden}
+.tp-head{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.tp-title{flex:1;min-width:0;font-size:14px;color:#ffe2a8;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.tp-chain{display:flex;align-items:center;justify-content:center;gap:6px;flex-wrap:wrap}
+.tp-node{position:relative;display:inline-flex;align-items:center;gap:5px;background:rgba(255,255,255,.04);border:1px solid var(--line);border-radius:12px;padding:6px 10px 6px 8px;color:#d6e0ef;cursor:pointer;font:inherit}
+.tp-node b{font-size:16px}
+.tp-node.on{border-color:#5fb8ff;background:rgba(95,184,255,.22);color:#fff;box-shadow:0 0 0 2px rgba(95,184,255,.35)}
+.tp-node.past{border-color:rgba(61,220,132,.45)}
+.tp-num{display:inline-flex;align-items:center;justify-content:center;width:20px;height:20px;border-radius:50%;background:rgba(255,195,90,.22);border:1px solid rgba(255,195,90,.55);color:#ffe2a8;font-size:12px;font-weight:700}
+.tp-num.big{width:26px;height:26px;font-size:14px}
+.tp-intro{font-size:13px;color:#b9c6da;text-align:center}
+.tp-word{display:flex;align-items:center;gap:8px;flex-wrap:wrap;padding:6px 10px;border-radius:12px;background:rgba(95,184,255,.08);border:1px solid rgba(95,184,255,.22)}
+.tp-w{display:inline-flex;align-items:baseline;gap:6px;flex:1;min-width:0}
+.tp-w b{font-size:24px;color:#fff;white-space:nowrap}
+.tp-w small{font-size:14px;color:#b9c6da;white-space:nowrap}
+.tp-sent{padding:6px 8px;border-radius:10px;background:rgba(255,255,255,.03);border:1px solid rgba(255,140,210,.25);display:flex;flex-direction:column;gap:4px}
+.tp-sent-h{font-size:12px;color:#ffd9f0}
+.tp-stx .t1{font-size:18px;color:#fff;line-height:1.4}
+.tp-stx .t2{font-size:13px;color:#b9c6da}
+.tp-stx .t3{font-size:13px;color:#93a3bd}
+.tp-sent.hid .tp-stx .t1,.tp-sent.hid .tp-stx .t2,.tp-sent.hid .tp-stx .t3{filter:blur(7px);opacity:.55;user-select:none;-webkit-user-select:none}
+.tp-sent.hid .tp-stx{cursor:pointer}
+.tp-sacts{display:flex;gap:6px;align-items:center;flex-wrap:wrap;justify-content:flex-end}
+.tp-nav{display:flex;gap:8px;justify-content:flex-end;flex-wrap:wrap;align-items:center}
+.tp-quiz{display:flex;flex-direction:column;gap:8px}
+.tp-q-h{font-size:14px;color:#ffe2a8;font-weight:600}
+.tp-q-play{display:flex;gap:8px;align-items:center}
+.tp-q-opts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.tp-opt{display:flex;flex-direction:column;align-items:center;gap:4px;padding:10px 6px;border-radius:12px;border:1px solid var(--line);background:rgba(255,255,255,.04);color:#fff;cursor:pointer;font:inherit}
+.tp-opt b{font-size:16px;overflow-wrap:anywhere;text-align:center}
+.tp-opt.ok{border-color:#3ddc84;background:rgba(61,220,132,.18)}
+.tp-opt.bad{border-color:#ff4d5e;background:rgba(255,77,94,.15)}
+.tp-opt.used{opacity:.35}
+.tp-order-slot{display:flex;align-items:center;justify-content:center;gap:6px;flex-wrap:wrap}
+.tp-slot{display:inline-flex;align-items:center;gap:4px;min-width:80px;justify-content:center;padding:6px 8px;border-radius:10px;border:1px dashed var(--line);color:#b9c6da}
+.tp-slot.filled{border-style:solid;border-color:rgba(61,220,132,.5);color:#fff}
+.tp-slot i{font-style:normal;color:#ffe2a8;font-weight:700}
+.tp-msg{font-size:13px;color:#ffb3bb}
+.tp-done{display:flex;flex-direction:column;gap:8px}
+.tp-done-h{font-size:15px;color:#b6f5d2;font-weight:600}
+.tp-story{display:flex;flex-direction:column;gap:3px}
+.tp-story-l{font-size:15px;color:#fff;display:flex;gap:6px;align-items:center}
+@media (min-width:861px){ body.trio-on .trio-panel{left:calc(50% - 190px)} }
+@media (max-width:860px){
+  .trio-panel{bottom:0;left:0;right:0;transform:none;width:auto;border-radius:16px 16px 0 0;max-height:58vh;padding:8px 10px calc(8px + env(safe-area-inset-bottom))}
+  body.trio-on #panel,body.trio-on #learned-count,body.trio-on #interior-fab{visibility:hidden}
+  .tp-w b{font-size:21px}
+  .tr-grid{grid-template-columns:minmax(0,1fr)}
+}
+
+.tr-card .tr-chain{flex-direction:column;align-items:flex-start;gap:2px}
+.tr-card .tr-arrow{transform:rotate(90deg);margin-left:14px;line-height:1}
+
+/* v26 fix: long readings wrap under the word instead of sliding under the 🔊📋🏷 buttons on phones */
+.tp-w{flex-wrap:wrap}
+.tp-w small{white-space:normal}
